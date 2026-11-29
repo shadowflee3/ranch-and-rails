@@ -634,5 +634,11 @@ open(os.path.join(OUT, "data.snbt"), "w").write(snbt({
     "default_quest_shape": "circle", "default_quest_disable_jei": False, "detection_delay": 20, "drop_loot_crates": False,
     "icon": {"id": "swem:western_saddle_brown", "count": 1}, "disable_gui": False, "grid_scale": 0.5,
     "pause_game": False, "progression_mode": "linear", "lock_message": "", "drop_book_on_death": False}) + "\n")
+# FTB Quests reads & as a colour code; a literal "& " must be written as "\\& "
+def _esc(v):
+    if isinstance(v, list):
+        return [_esc(x) for x in v]
+    return re.sub(r"(?<!\\)& ", r"\\& ", v)
+lang = {k: _esc(v) for k, v in lang.items()}
 open(os.path.join(OUT, "lang", "en_us.snbt"), "w").write(snbt(lang) + "\n")
 print(f"wrote {len(CH)} chapters, {nquests} quests, {len(lang)} lang entries")

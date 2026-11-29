@@ -49,7 +49,7 @@
 	chapter_group.4EAE695AD1F489F7.title: "Main Path"
 	chapter_group.6C692513DC16BD2C.title: "Side Chapters"
 	chapter_group.6CB0DA2A0180314A.title: "Bundles"
-	file.0000000000000001.title: "Ranch & Rails"
+	file.0000000000000001.title: "Ranch \\& Rails"
 	quest.0024EB507FEF3373.title: "Metallurgic Infuser"
 	quest.0033437B70B4F338.title: "Certus Quartz Crystal"
 	quest.0039A77CCB43A842.title: "Pumpkin Pie"
@@ -224,7 +224,7 @@
 	quest.36BBD979C7D12DAF.title: "Diamond"
 	quest.36CC82D756B35160.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.36CC82D756B35160.title: "Carrot"
-	quest.36DA9BDF13A521B4.quest_desc: ["A Blaze Burner heats the mixer hot enough for brass.", "", "Bring one to unlock &6brass, trains and Crafts & Additions&r."]
+	quest.36DA9BDF13A521B4.quest_desc: ["A Blaze Burner heats the mixer hot enough for brass.", "", "Bring one to unlock &6brass, trains and Crafts \\& Additions&r."]
 	quest.36DA9BDF13A521B4.quest_subtitle: "Unlocks brass and trains"
 	quest.36DA9BDF13A521B4.title: "Gate: Brass and Rail"
 	quest.3747ACA7D5AEED44.title: "Dolphin Plushie"
@@ -234,7 +234,7 @@
 	quest.37FFD906E6A53934.title: "Cookie"
 	quest.382B70C60309F0E2.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.382B70C60309F0E2.title: "Zinc Ingot"
-	quest.385C7839E32DCE63.quest_desc: ["Crafts & Additions turns power into rotation and back."]
+	quest.385C7839E32DCE63.quest_desc: ["Crafts \\& Additions turns power into rotation and back."]
 	quest.385C7839E32DCE63.title: "Electric Motor"
 	quest.3889065702191823.quest_desc: ["Create trains carry you and your cargo on a schedule."]
 	quest.3889065702191823.title: "Trains"
@@ -458,7 +458,7 @@
 	quest.6FB305A3F246C92F.title: "Gate: Electric Age"
 	quest.6FD788128882ED4A.quest_desc: ["You start with nothing but a field and a dream.", "", "Raise horses, grow food, and build a ranch town.", "Then build machines, trains and airships.", "", "The &6Main Path&r unlocks new mods one chapter at a time.", "The &aSide Chapters&r are open any time. Their rewards help a lot.", "", "Tick the box to get a few things to start."]
 	quest.6FD788128882ED4A.quest_subtitle: "Start here"
-	quest.6FD788128882ED4A.title: "Welcome to Ranch & Rails"
+	quest.6FD788128882ED4A.title: "Welcome to Ranch \\& Rails"
 	quest.7038125B196866ED.title: "Barley Beer"
 	quest.7062F6478418F1F0.quest_desc: ["Made on a belt with deployers. Take your time."]
 	quest.7062F6478418F1F0.title: "Precision Mechanism"
