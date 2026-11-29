@@ -59,6 +59,7 @@
 	chapter.3A88DE9F6B147ECA.title: "Farm and Garden"
 	chapter.3B616F23D7DD35BD.chapter_subtitle: ["Steel, wire and parts for Immersive Engineering"]
 	chapter.3B616F23D7DD35BD.title: "Engineer"
+	chapter.3BAC68DC67E57131.chapter_subtitle: ["Short notes on Mekanism power, pipes and ore lines"]
 	chapter.3BAC68DC67E57131.title: "Mekanism Basics"
 	chapter.3DA6772C4A5CA91F.chapter_subtitle: ["A gentle guide to staying alive."]
 	chapter.3DA6772C4A5CA91F.title: "Gear and Protection"
@@ -90,6 +91,7 @@
 	chapter.519DB7030DDE1ABB.title: "Feed and Tack Shop"
 	chapter.55C8A5326CD1D080.chapter_subtitle: ["Short pages on how SWEM horses work"]
 	chapter.55C8A5326CD1D080.title: "Horses"
+	chapter.55FFA17280BC31D7.chapter_subtitle: ["Short notes on AE2 storage, channels and autocrafting"]
 	chapter.55FFA17280BC31D7.title: "AE2 Basics"
 	chapter.57913337478DA9AA.chapter_subtitle: ["Parts for Create Aeronautics"]
 	chapter.57913337478DA9AA.title: "Airship"
@@ -107,6 +109,7 @@
 	chapter.623ACB0760DA1B59.title: "Vault"
 	chapter.626DAEA7D2B3D01A.chapter_subtitle: ["Earn coins, change them, bank them and open your own shop"]
 	chapter.626DAEA7D2B3D01A.title: "Market and Trade"
+	chapter.69CF4C6A289D5936.chapter_subtitle: ["Short notes on Immersive Engineering"]
 	chapter.69CF4C6A289D5936.title: "Engineering"
 	chapter.6BAB90CB9EF16C6C.chapter_subtitle: ["Eggs, milk, honey and more. The Farm Animals chapter shows how"]
 	chapter.6BAB90CB9EF16C6C.title: "Animals"
@@ -172,7 +175,7 @@
 	quest.0209E6C5C3D25FA6.title: "Millstone"
 	quest.020BBE1948D5E238.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.020BBE1948D5E238.title: "Noir Wine"
-	quest.026DD2A64AAEAB64.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.026DD2A64AAEAB64.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.026DD2A64AAEAB64.title: "Wooden Propeller"
 	quest.027D3D2192F076FC.quest_desc: ["Hard to find. Worth the trip.", "", "Collect every item in this row. Then tick the box."]
 	quest.027D3D2192F076FC.quest_subtitle: "Row reward"
@@ -190,7 +193,7 @@
 	quest.0306C1F7DCA1BFD3.title: "Nether Quartz"
 	quest.03172733EC88C04D.quest_desc: ["Fill the kettle with a water bucket. Put fuel in the oven.", "Add Hops, a dried grain and Yeast. Press the timer button.", "Brewing takes 1 minute. Parts act up while it brews.", "Right-click them fast to fix them. Good care means better beer.", "Then right-click the kettle with a Beer Mug. Beer sells for &68 spurs&r.", "Reward: a &eSentry Armor Trim&r template. You need it for whiskey."]
 	quest.03172733EC88C04D.title: "Brew a beer"
-	quest.0340A247B3DDC93B.quest_desc: ["Pipes do not pull by themselves.", "Sneak + right-click a pipe end with a Configurator to change it.", "&ePull&r takes things out of the block. &ePush&r only puts things in.", "Or skip pulling: let the machine auto-eject into the pipe.", "Transporter for items. Mechanical Pipe for liquids. Pressurized Tube for chemicals."]
+	quest.0340A247B3DDC93B.quest_desc: ["Pipes do not pull by themselves.", "Sneak + right-click a pipe end with a Configurator to change it.", "&ePull&r takes things out of the block. &ePush&r only puts things in.", "Or skip pulling: let the machine auto-eject into the pipe.", "Transporter: items. Mechanical Pipe: liquids. Pressurized Tube: chemicals."]
 	quest.0340A247B3DDC93B.title: "Pipes: push and pull"
 	quest.03CBDF56D37DCD4C.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.03CBDF56D37DCD4C.title: "Apple"
@@ -202,7 +205,7 @@
 	quest.04329C2564348549.title: "Find a shipwreck"
 	quest.043D6FFE4AB4B2E9.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.043D6FFE4AB4B2E9.title: "Constantan Ingot"
-	quest.04468225DCCA7A22.quest_desc: ["Hand in 1.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.04468225DCCA7A22.quest_desc: ["Hand in 1.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.04468225DCCA7A22.title: "Throttle Lever"
 	quest.044848536A0C9C01.quest_desc: ["The workshop shelves are full.", "", "Prize: &6builder's tools&r.", "A Wand of Symmetry mirrors every block you place.", "An Extendo Grip in your other hand lets you reach much further.", "Also an Advanced Pickup Upgrade for your backpack."]
 	quest.044848536A0C9C01.quest_subtitle: "Finish every set"
@@ -241,7 +244,7 @@
 	quest.05D9A65AC8DC1085.quest_desc: ["Huge ore veins hide under the ground. You cannot mine them by hand.", "Use &eSurvey Tools&r on stone or dirt. They point toward a vein.", "Walk a little and test again to close in.", "Then place a &eCore Sample Drill&r and give it power.", "Right-click the drill to take the &ecore sample&r.", "It lists the ores in the vein."]
 	quest.05D9A65AC8DC1085.quest_subtitle: "Survey Tools and Core Sample Drill"
 	quest.05D9A65AC8DC1085.title: "Find a mineral vein"
-	quest.05F63DF81CD1CA3D.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.05F63DF81CD1CA3D.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full.", "", "An Iron Sheet on a belt. Deployers add a Cogwheel, a Shaft and a Brass Nugget."]
 	quest.05F63DF81CD1CA3D.title: "Gyroscopic Mechanism"
 	quest.060C85FA15FA80EF.quest_desc: ["Treats keep a horse happy.", "", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.060C85FA15FA80EF.quest_subtitle: "Set bonus"
@@ -283,7 +286,7 @@
 	quest.0757B519B6F78EC2.title: "Carp"
 	quest.075FDE9534DE53B3.quest_desc: ["Glass makes a greenhouse.", "Put any glass block above a crop, up to 16 blocks up.", "That crop then grows in every season.", "Crops in a cave below Y 48, with no sky above, also grow all year."]
 	quest.075FDE9534DE53B3.title: "Greenhouse"
-	quest.076869D441C81756.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.076869D441C81756.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.076869D441C81756.title: "Steel Mechanical Component"
 	quest.077D11DE88154363.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.077D11DE88154363.title: "Mangrove Propagule"
@@ -346,8 +349,8 @@
 	quest.098B26997BFA6715.title: "Carpenter's Table"
 	quest.099AE25931E024F2.quest_desc: ["Mechanical Crafters build recipes that are too big for a crafting table.", "Place them in a flat grid. Each one holds one item of the recipe.", "Use a wrench so the arrows all lead to one crafter. That one drops the result.", "Every crafter needs rotation. Crafters side by side pass it along.", "One recipe makes 3: an Electron Tube, Brass Casing and a crafting table."]
 	quest.099AE25931E024F2.title: "Mechanical Crafter"
-	quest.099F46E2C16B37BF.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
-	quest.099F46E2C16B37BF.title: "Steel Ingot"
+	quest.099F46E2C16B37BF.quest_desc: ["Hand in 16.", "You get coins right away. The big prize comes when the bundle is full.", "", "Two steel ingots, one above the other, make 4 rods.", "Steel from any mod works."]
+	quest.099F46E2C16B37BF.title: "Steel Rod"
 	quest.09A39FAD20910338.quest_desc: ["These bite in rivers and lakes.", "Different fish live in different biomes.", "The &6Fishing&r chapter shows rods, hooks and bait.", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.09A39FAD20910338.quest_subtitle: "Set bonus"
 	quest.09A39FAD20910338.title: "River Fish"
@@ -414,6 +417,9 @@
 	quest.0C760F0888864A0F.title: "Champion horse"
 	quest.0C875C839E483666.quest_desc: ["Hand in 3.", "You get paid right away. It pays more than the Shipping Bin.", "", "You get the buckets back."]
 	quest.0C875C839E483666.title: "Milk Bucket"
+	quest.0CD1223D0331FF6D.quest_desc: ["Fission is a choice. Take your time, or skip it.", "You need it only for polonium: the MekaSuit, fusion and the SPS.", "&6Rule 1:&r build it far from the house and the horses.", "&6Rule 2:&r keep water going in and steam going out.", "&6Rule 3:&r start at the lowest burn rate. Watch the heat.", "Too hot for too long and it melts down. That spreads radiation."]
+	quest.0CD1223D0331FF6D.quest_subtitle: "Read this first"
+	quest.0CD1223D0331FF6D.title: "Reactor safety"
 	quest.0CF9B3F46C1C4EC2.quest_desc: ["Sneak + right-click your tamed horse with an empty hand.", "This opens the horse inventory. You can also press E while riding.", "It shows hunger, thirst and the four skills.", "A horse needs one full meal every day.", "It also needs to drink twice a day.", "A hungry or thirsty horse gets slower and may refuse to gallop."]
 	quest.0CF9B3F46C1C4EC2.quest_subtitle: "Start here"
 	quest.0CF9B3F46C1C4EC2.title: "What a horse needs"
@@ -527,7 +533,7 @@
 	quest.1121E429F302393F.title: "48 Clay"
 	quest.11310E0186D7232D.quest_desc: ["Armor needs a full set of &eAdventure&r tack on the horse first.", "Each tier is crafted from the one before it.", "Leather and Cloth: basic protection. Copper: heals when badly hurt.", "Iron: no damage from cactus or berry bushes. Gold: frost walk on water.", "Diamond: fireproof and walks on lava. Netherite: the toughest.", "Amethyst: your horse can fly."]
 	quest.11310E0186D7232D.title: "Horse armor"
-	quest.1156B700AA263ADA.quest_desc: ["Craft it from a book and a lever.", "It has a page for every machine and every item in the mod.", "Big machines are shown as a 3D picture. You can step through it layer by layer.", "Click a coloured word to jump to that page.", "When a quest says 'follow the manual', this is the book it means."]
+	quest.1156B700AA263ADA.quest_desc: ["Craft it from a book and a lever.", "It has a page for every machine and every item in the mod.", "Big machines are shown as a 3D picture.", "You can step through the picture layer by layer.", "Click a coloured word to jump to that page.", "When a quest says 'see the manual', this is the book it means."]
 	quest.1156B700AA263ADA.title: "The Engineer's Manual"
 	quest.117D7D5562B71BB6.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.117D7D5562B71BB6.title: "Mechanical Arm"
@@ -599,7 +605,10 @@
 	quest.14C436F314541937.title: "Tuna"
 	quest.151385B3A65C9648.quest_desc: ["Price: 1 Sprocket (16 Spurs).", "Use bone meal on one to get more.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.151385B3A65C9648.title: "Tall flowers"
-	quest.1554CCDBD28B6B65.quest_desc: ["Barns, a train line, an airship port, shops and happy horses.", "Fusion power hums behind the hill.", "Tick this when your town feels done.", "Congratulations, and thank you for playing &6Ranch \\& Rails&r!"]
+	quest.154297A760785C15.quest_desc: ["Fissile Fuel starts with an acid.", "Build a &eChemical Dissolution Chamber&r.", "Put &eFluorite&r in the big slot.", "Put &eSulfur Dust&r in the small slot. It works as sulfuric acid.", "Out comes hydrofluoric acid.", "Pipe it away with Pressurized Tubes."]
+	quest.154297A760785C15.quest_subtitle: "The first half of Fissile Fuel"
+	quest.154297A760785C15.title: "Hydrofluoric acid"
+	quest.1554CCDBD28B6B65.quest_desc: ["Barns, a train line, an airship port, shops and happy horses.", "Fusion power hums behind the hill.", "Tick this when your town feels done.", "The Amethyst Horse Armor goes on over Adventure tack.", "Congratulations, and thank you for playing &6Ranch \\& Rails&r!"]
 	quest.1554CCDBD28B6B65.quest_subtitle: "The last quest"
 	quest.1554CCDBD28B6B65.title: "A finished ranch town"
 	quest.1561EF6DB2B9F2ED.quest_desc: ["Hold one to tick this off. You keep it."]
@@ -709,7 +718,7 @@
 	quest.196A8E6D19D9B263.quest_desc: ["Take your horse out of the arena.", "Horses swim on their own in deep water. Swimming is slow.", "A fall of 9 blocks or more hurts the horse.", "The &eTrail Riding&r chapter has the long rides. It pays for them too."]
 	quest.196A8E6D19D9B263.quest_subtitle: "More in Trail Riding"
 	quest.196A8E6D19D9B263.title: "Go for a ride"
-	quest.196E85A5D9441AE5.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.196E85A5D9441AE5.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.196E85A5D9441AE5.title: "Copper Coil Block"
 	quest.196E9A0641C337B4.quest_desc: ["The Tea Kettle brews tea and coffee.", "Craft it from 4 iron ingots and 2 sticks.", "Add water. Add Blaze Powder to raise the heat.", "Put in the tea and a glass bottle. Some recipes want sugar.", "Hibiscus Tea and Lavender Tea need no heat at all."]
 	quest.196E9A0641C337B4.title: "Tea time"
@@ -745,7 +754,8 @@
 	quest.1A99C8B33FCB42EF.title: "Grain, Vine and Hay"
 	quest.1AB7F67F07619312.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.1AB7F67F07619312.title: "White Grape Seeds"
-	quest.1ADFD5A588094819.quest_desc: ["The Induction Matrix is a giant battery.", "Build a hollow box of Induction Casing, up to 18 blocks each way.", "Inside: Induction Cells store power. Induction Providers set how fast it moves.", "You need at least one of each, so start with a 3 x 3 x 4 box.", "Add 2 Induction Ports. Sneak + right-click one with a Configurator to make it the output.", "Lithium Dust: lithium through a Rotary Condensentrator, then a Chemical Crystallizer."]
+	quest.1ADFD5A588094819.quest_desc: ["The &eInduction Matrix&r is a giant battery.", "Build a hollow box of Induction Casing.", "Start with 3 x 3 x 4. It has room for 2 blocks inside.", "It can grow up to 18 blocks each way.", "Put 2 &eInduction Ports&r in the walls.", "Sneak + right-click one with a Configurator. That one is the output."]
+	quest.1ADFD5A588094819.quest_subtitle: "Build the box"
 	quest.1ADFD5A588094819.title: "Induction Matrix"
 	quest.1B1F02870B2834EC.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.1B1F02870B2834EC.title: "Bread"
@@ -827,7 +837,8 @@
 	quest.1E52B9609A6CC8BC.title: "Smelting Upgrade"
 	quest.1E5960AE7DF0D516.quest_desc: ["Warp Stone: jump to any waystone you have used. Never used up.", "Warp Scroll: the same, but one use.", "Return Scroll: one use. Takes you to the nearest waystone.", "Blank Scroll: use it on a waystone first. Then it takes you there.", "Recipes: &aExploring the Valley&r, quests Warp Stone and Travel scrolls."]
 	quest.1E5960AE7DF0D516.title: "Warp Stone and scrolls"
-	quest.1E6D488C0685DB31.quest_desc: ["Pipe antimatter into a Chemical Crystallizer.", "1000 mB makes 1 Antimatter Pellet.", "The Antiprotonic Nucleosynthesizer uses antimatter to turn cheap things into rare ones.", "Coal becomes a diamond. An egg becomes a dragon egg.", "A golden apple becomes an enchanted golden apple."]
+	quest.1E6D488C0685DB31.quest_desc: ["Put a &eSupercharged Coil&r on the inside of the power port.", "The SPS needs huge power. Feed it from the Fusion Reactor.", "Pipe the antimatter into a Chemical Crystallizer.", "1000 mB (one bucket) makes 1 &eAntimatter Pellet&r.", "The Antiprotonic Nucleosynthesizer turns cheap things into rare ones.", "Coal becomes a diamond. An egg becomes a dragon egg."]
+	quest.1E6D488C0685DB31.quest_subtitle: "Run the SPS"
 	quest.1E6D488C0685DB31.title: "Antimatter"
 	quest.1E71E08A87EF9C96.quest_desc: ["Solar Generators make power from sunlight.", "Craft Solar Panels first. Three panels go into one generator.", "They need open sky and only work in the day.", "Tip: add an Energy Cube so your machines get through the night."]
 	quest.1E71E08A87EF9C96.title: "Solar power"
@@ -852,7 +863,7 @@
 	quest.1F16A307487F39F7.title: "Totem of Undying"
 	quest.1F1C1E1CF58B689A.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.1F1C1E1CF58B689A.title: "Sheep Plushie"
-	quest.1F290E27155CE2E5.quest_desc: ["Nuclear waste, polonium and plutonium are radioactive.", "Radiation leaks if you break a block that holds them.", "It also leaks if a fission reactor melts down or its waste tank is full.", "A Geiger Counter shows the radiation where you stand.", "A full Hazmat Suit protects you. So does a MekaSuit with Radiation Shielding Units."]
+	quest.1F290E27155CE2E5.quest_desc: ["Nuclear waste, polonium and plutonium are radioactive.", "Radiation leaks if you break a block that holds them.", "It also leaks if a fission reactor melts down.", "A Geiger Counter shows the radiation where you stand.", "A full Hazmat Suit protects you.", "So does a MekaSuit with Radiation Shielding Units."]
 	quest.1F290E27155CE2E5.title: "Radiation"
 	quest.1F5978850ABEA0D1.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.1F5978850ABEA0D1.title: "Stuffed Potato"
@@ -860,6 +871,9 @@
 	quest.1F5D33E3CDA2F061.title: "Collect the harvest"
 	quest.1F83ABFA22FDF7A1.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.1F83ABFA22FDF7A1.title: "Hose"
+	quest.1FAFDDC5EB47655A.quest_desc: ["The inside of the matrix does the work.", "&eInduction Cells&r store power. &eProviders&r set how fast it moves.", "You need at least one of each.", "Cells need &eLithium Dust&r.", "A Rotary Condensentrator turns liquid lithium into a gas.", "A Chemical Crystallizer turns that gas into dust."]
+	quest.1FAFDDC5EB47655A.quest_subtitle: "Fill the matrix"
+	quest.1FAFDDC5EB47655A.title: "Cells and Providers"
 	quest.1FBB224CF5AE2FDA.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.1FBB224CF5AE2FDA.title: "Cristel Wine"
 	quest.1FD20D94C7837009.quest_desc: ["Both start as Farm \\& Charm wild crops.", "Craft a strawberry into seeds.", "Craft corn into Kernels to plant it.", "Strawberries make jam and cake.", "Corn makes whiskey and Roasted Corn."]
@@ -1098,15 +1112,15 @@
 	quest.292702DE172E514C.title: "Thread"
 	quest.2928A339F033A5A2.quest_desc: ["Price: 1 Crown (512 Spurs).", "Enough for one shulker box.", "Shulkers live in End cities.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.2928A339F033A5A2.title: "2 Shulker Shells"
-	quest.292E6390190266C3.quest_desc: ["A mineral vein is a huge patch of thin ore hidden in the ground.", "You never see it. Only the &eExcavator&r can dig it out.", "&eSurvey Tools&r: use on stone or dirt to get a hint where a vein is.", "&eCore Sample Drill&r: tells you which ores are there and how rich it is.", "Place the core sample and right-click it with a map to mark the spot.", "A vein holds a lot of ore, but it does run out."]
+	quest.292E6390190266C3.quest_desc: ["A mineral vein is a huge patch of thin ore hidden in the ground.", "You never see it. Only the &eExcavator&r can dig it out.", "&eSurvey Tools&r: use on stone or dirt for a hint.", "&eCore Sample Drill&r: shows which ores are there.", "Right-click a placed core sample with a map to mark the spot.", "A vein holds a lot of ore, but it does run out."]
 	quest.292E6390190266C3.title: "Mineral veins"
 	quest.294FB1817BF8CD8B.quest_desc: ["Recipe: 6 copper rivets and Cloth Horse Armor.", "Perk: the horse heals itself when it is badly hurt."]
 	quest.294FB1817BF8CD8B.title: "Copper Horse Armor"
 	quest.29630E48C124D59C.quest_desc: ["A Deployer is a robot hand. It does what your right-click does.", "Give it an item and it uses that item on the block or belt in front of it.", "It can plant, place blocks, shear sheep, or add parts to items on a belt.", "Craft it from an Electron Tube, Andesite Casing and a Brass Hand.", "Tip: a Deployer can feed fuel to a Blaze Burner."]
 	quest.29630E48C124D59C.title: "Deployer"
-	quest.297C164B26D6EDBB.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.297C164B26D6EDBB.quest_desc: ["Hand in 16.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.297C164B26D6EDBB.title: "Coal Coke"
-	quest.298B1FA02D65C0D3.quest_desc: ["Hand in 32.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.298B1FA02D65C0D3.quest_desc: ["Hand in 32.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.298B1FA02D65C0D3.title: "Treated Wood Planks"
 	quest.29CD7C6C05C724D0.quest_desc: ["Wheel Mounts hold tires. Right-click the front of a mount with a tire.", "Tires come in four sizes: Small, normal, Large and Monstrous.", "Rotation into the mount drives the wheel.", "Redstone on top brakes. Redstone on a side steers to that side.", "Each mount has a suspension strength setting.", "A Swivel Bearing makes a joint, for a trailer or a turning axle."]
 	quest.29CD7C6C05C724D0.title: "Ground vehicles"
@@ -1376,7 +1390,7 @@
 	quest.360B09C5E01137DD.title: "Leg Wraps"
 	quest.360B87F1F9016658.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.360B87F1F9016658.title: "Barley Seeds"
-	quest.361C0CCACCB71B1E.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.361C0CCACCB71B1E.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.361C0CCACCB71B1E.title: "Andesite Propeller"
 	quest.362244022FF49863.quest_desc: ["The &eHot Air Burner&r fills the balloon above it.", "It only runs with a redstone signal.", "A stronger signal makes more hot air.", "Lift gets weaker the higher you go. So the ship floats at one height.", "More heat means higher. Less heat means lower.", "Recipe: Iron Sheets, a Block of Coal, Andesite Alloy and Redstone."]
 	quest.362244022FF49863.title: "Hot air"
@@ -1396,6 +1410,9 @@
 	quest.3680797547BB263A.title: "Polar Bear Plushie"
 	quest.368D28CF6708D02A.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.368D28CF6708D02A.title: "Nether Quartz"
+	quest.368DF3DCF46CCF6B.quest_desc: ["Pipe water in. Pipe the steam out. Do both before you start.", "An &eIndustrial Turbine&r uses up the steam and makes power.", "Start at burn rate 0.1.", "The reactor screen shows heat and damage.", "The &eSCRAM&r button stops it at once.", "If the steam cannot leave, the reactor gets hot."]
+	quest.368DF3DCF46CCF6B.quest_subtitle: "Low and slow"
+	quest.368DF3DCF46CCF6B.title: "Run it gently"
 	quest.36A64FF6BFC96E15.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.36A64FF6BFC96E15.title: "Barley Beer"
 	quest.36AE69530C2CCAFC.quest_desc: ["Price: 1 Sprocket (16 Spurs).", "Kelp grows in water. Plant it to grow your own.", "Smelt it into Dried Kelp for SWEM leather and troughs.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
@@ -1448,7 +1465,7 @@
 	quest.37FDDC08B86BD2D3.title: "Improved Blast Furnace"
 	quest.37FFD906E6A53934.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.37FFD906E6A53934.title: "Cookie"
-	quest.38013C495E2F2153.quest_desc: ["Pipe nuclear waste out of the reactor with Pressurized Tubes.", "Solar Neutron Activator: waste becomes polonium. It needs sunlight.", "Isotopic Centrifuge: waste becomes plutonium.", "PRC: polonium or plutonium + water + Fluorite Dust makes a pellet.", "Left-over spent waste goes into Radioactive Waste Barrels. It slowly fades away.", "&6Never break&r a tube or barrel that holds waste. It leaks radiation."]
+	quest.38013C495E2F2153.quest_desc: ["Pipe nuclear waste out of the reactor with Pressurized Tubes.", "Solar Neutron Activator: waste becomes polonium. It needs sunlight.", "Isotopic Centrifuge: waste becomes plutonium.", "PRC: polonium or plutonium + water + Fluorite Dust makes a pellet.", "Spent waste goes into Radioactive Waste Barrels. It slowly fades.", "&6Never break&r a tube or barrel that holds waste. It leaks radiation."]
 	quest.38013C495E2F2153.title: "Polonium and plutonium"
 	quest.380912103107EAFC.quest_desc: ["Let the network craft for you.", "1. Pattern Encoding Terminal: lay out a recipe. Save it on a Blank Pattern.", "2. Put the pattern in a Pattern Provider.", "3. Put a Molecular Assembler touching the provider. It does the crafting.", "4. Build a Crafting CPU. That is the next quest.", "Then click the item in a terminal to order it."]
 	quest.380912103107EAFC.title: "Autocrafting"
@@ -1483,7 +1500,7 @@
 	quest.38FABEAE28A029F4.title: "Feeding Trough (Farm \\& Charm)"
 	quest.390E4CB2E6B07931.quest_desc: ["A Crafting CPU runs one crafting job at a time.", "The smallest CPU is a single Crafting Storage block on a cable.", "Bigger jobs need more storage. Stack the blocks into a solid box.", "Crafting Co-Processing Units in the box make jobs faster.", "Tip: build 2 CPUs to run 2 jobs at once."]
 	quest.390E4CB2E6B07931.title: "Crafting CPU"
-	quest.3913FC614043FDEC.quest_desc: ["Hand in 1.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.3913FC614043FDEC.quest_desc: ["Hand in 1.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.3913FC614043FDEC.title: "Altitude Sensor"
 	quest.391422F7AD4EC178.quest_desc: ["Price: 2 Cogs (128 Spurs).", "Big lights for a hall or a dining room.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.391422F7AD4EC178.title: "4 Golden Chandeliers"
@@ -1495,7 +1512,7 @@
 	quest.39449A99AB52C229.title: "Bronze Ingot"
 	quest.39470F46D854DB22.quest_desc: ["&6Shafts&r carry rotation in a straight line. 2 alloy make 8 shafts.", "&6Cogwheels&r pass rotation sideways. Craft a shaft with 1 plank.", "A &6Large Cogwheel&r is a shaft with 2 planks.", "Two cogs side by side turn in opposite directions.", "Tip: a large cog can turn a corner when it meets another large cog at a right angle."]
 	quest.39470F46D854DB22.title: "Shafts and cogwheels"
-	quest.394D01DD32EEF113.quest_desc: ["Hand in 8.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.394D01DD32EEF113.quest_desc: ["Hand in 8.", "You get coins right away. The big prize comes when the bundle is full.", "", "Craft the Engineer's Hammer with a steel ingot.", "Steel from any mod works."]
 	quest.394D01DD32EEF113.title: "Steel Plate"
 	quest.39921D1D4E9A67D6.quest_desc: ["Farmer's Delight cooking starts here.", "Put food on the Cutting Board. Then right-click it with a knife.", "It cuts meat, fish and vegetables into parts.", "A knife also gets Straw from grass and extra drops from animals.", "Tip: a Flint Knife is cheap and works fine."]
 	quest.39921D1D4E9A67D6.quest_subtitle: "Start here"
@@ -1651,12 +1668,12 @@
 	quest.4125C2908CF30963.title: "Farm \\& Charm crops"
 	quest.4142A616D0056AE1.quest_desc: ["Recipe: 3 Refined Leather, 1 iron nugget, 1 tripwire hook, 1 dye.", "Any color counts."]
 	quest.4142A616D0056AE1.title: "Western Bridle"
-	quest.414BD7A4CBBC40DD.quest_desc: ["Hand in 1.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.414BD7A4CBBC40DD.quest_desc: ["Hand in 1.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.414BD7A4CBBC40DD.title: "Steering Wheel"
 	quest.419AC3954990C1BA.quest_desc: ["Not every catch is a fish.", "Smelt a Tin Can for 7 iron nuggets.", "Driftwood crafts into 4 planks.", "Fish Bones craft into bone meal.", "A Goldfish crafts into a gold nugget."]
 	quest.419AC3954990C1BA.quest_subtitle: "Use your junk catches"
 	quest.419AC3954990C1BA.title: "Tin cans and driftwood"
-	quest.41DCF1B11D76C733.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.41DCF1B11D76C733.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.41DCF1B11D76C733.title: "Steam Vent"
 	quest.41E7DD717A5C054F.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.41E7DD717A5C054F.title: "Potato"
@@ -1722,7 +1739,7 @@
 	quest.43AF553188392E9C.title: "Gar"
 	quest.43D7D7E397533251.quest_desc: ["The Mason's Table does stone.", "It also does bricks, terracotta and concrete.", "Good for chimneys, floors and garden walls."]
 	quest.43D7D7E397533251.title: "Mason's Table"
-	quest.43F43CA4CBCBD9BC.quest_desc: ["There are three voltages. A wire only fits connectors of its own voltage.", "&eLV&r: copper. 256 per tick per connector. Wires reach 16 blocks.", "&eMV&r: electrum. 1,024 per tick. Wires reach 16 blocks.", "&eHV&r: steel and aluminium. 4,096 per tick. Wires reach 32 blocks.", "A Transformer joins LV and MV. An HV Transformer joins HV to MV or LV.", "Too many connectors feeding one wire can burn it out."]
+	quest.43F43CA4CBCBD9BC.quest_desc: ["There are three voltages. A wire only fits its own kind of connector.", "&eLV&r: copper. 256 per tick. Wires reach 16 blocks.", "&eMV&r: electrum. 1,024 per tick. Wires reach 16 blocks.", "&eHV&r: steel and aluminium. 4,096 per tick. Wires reach 32 blocks.", "A Transformer joins LV and MV. An HV Transformer joins HV to the others.", "Too many connectors feeding one wire can burn it out."]
 	quest.43F43CA4CBCBD9BC.title: "LV, MV and HV"
 	quest.442115B95B37396D.quest_desc: ["Hand in 32.", "You get coins right away.", "The big prize comes when the bundle is full."]
 	quest.442115B95B37396D.title: "Copper Ingot"
@@ -1869,8 +1886,11 @@
 	quest.49B236BF90B95F0B.quest_desc: ["Your animals are well looked after.", "Prize: a &6Mob Catcher Upgrade&r for your backpack. It can carry an animal home.", "Also hay bales and golden carrots for breeding.", "And 4 leads, 4 name tags and a Goat plushie."]
 	quest.49B236BF90B95F0B.quest_subtitle: "Finish every set"
 	quest.49B236BF90B95F0B.title: "Animal Bundle"
-	quest.49B6FC4A9377DC48.quest_desc: ["The biggest power source in the pack.", "It is a hollow 5 x 5 x 5 ball of Fusion Reactor Frame.", "The Controller sits in the centre of the top layer.", "Swap some frames for 2 Ports and 1 Laser Focus Matrix. Reactor Glass lets you look in.", "Frames need polonium pellets and Atomic Alloy. One craft gives 4.", "Tip: the Mekanism wiki shows the shape layer by layer."]
+	quest.49B6FC4A9377DC48.quest_desc: ["The biggest power source in the pack.", "It is a hollow 5 x 5 x 5 ball of Fusion Reactor Frame.", "The Controller sits in the centre of the top layer.", "Swap some frames for 2 Ports and 1 Laser Focus Matrix.", "One frame craft gives 4. It needs polonium pellets and Atomic Alloy.", "Tip: the Mekanism wiki shows the shape layer by layer."]
 	quest.49B6FC4A9377DC48.title: "Fusion Reactor"
+	quest.49B7F8B8F22392B4.quest_desc: ["Starting the reactor takes one huge laser shot.", "Aim &eLasers&r into a &eLaser Amplifier&r. It saves up their energy.", "Aim the Amplifier at the Laser Focus Matrix.", "Save up at least 1 billion FE.", "FE is the unit of power that Mekanism cables carry.", "More Lasers fill it faster."]
+	quest.49B7F8B8F22392B4.quest_subtitle: "One huge shot"
+	quest.49B7F8B8F22392B4.title: "Charge the laser"
 	quest.49C96BD60344868C.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.49C96BD60344868C.title: "Kinetic Dynamo"
 	quest.49D4FAFD8DD65941.quest_desc: ["A Skillet fries food fast.", "Sneak and right-click to place it on a Stove. Then put food in it.", "Or hold it near heat, with the food in your other hand.", "It works well for quick steaks and fried eggs."]
@@ -1906,7 +1926,7 @@
 	quest.4AC52F2862FEE9D5.title: "Pumpkin"
 	quest.4AE8B253AE6305EA.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.4AE8B253AE6305EA.title: "Mule Plushie"
-	quest.4AF89B6B7C6711D3.quest_desc: ["Starting the reactor takes one huge laser shot.", "Aim Lasers into a Laser Amplifier. It saves up their energy.", "Aim the Amplifier at the Laser Focus Matrix. Save at least 1 billion FE (1 GFE).", "Put the filled Hohlraum in the Controller. Fire the Amplifier with redstone.", "Then pipe deuterium and tritium into a Port. Set the other Port to output for power.", "&6Never stand inside&r a running reactor. Tip: run it without water. It is simpler."]
+	quest.4AF89B6B7C6711D3.quest_desc: ["Put the filled Hohlraum in the Controller.", "Fire the Amplifier with a redstone signal.", "Then pipe deuterium and tritium into a Port.", "Set the other Port to output. Power comes out there.", "&6Never stand inside&r a running reactor.", "Tip: run it without water. It is simpler."]
 	quest.4AF89B6B7C6711D3.quest_subtitle: "Light the sun"
 	quest.4AF89B6B7C6711D3.title: "Ignition"
 	quest.4B19B03ADF2550C3.quest_desc: ["You got a halter and 2 leads when you tamed your horse.", "A halter goes on the head. Use it to lead and tie up.", "&eShift + right-click&r the horse with an empty hand. Put the halter in its slot.", "Then hold a lead and right-click the horse. Walk it home.", "", "More halters: 4 carpet and 1 iron nugget. Any color works."]
@@ -1933,7 +1953,7 @@
 	quest.4C1661883536AA30.title: "Obsidian"
 	quest.4C254850E1D0FFE1.quest_desc: ["Ride 1000 blocks from home.", "Check the distance on your map.", "Gallop has a cooldown. Save it for open ground."]
 	quest.4C254850E1D0FFE1.title: "One kilometer"
-	quest.4C5FFA9A2D07B435.quest_desc: ["Hand in 4.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.4C5FFA9A2D07B435.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.4C5FFA9A2D07B435.title: "LV Wire Coil"
 	quest.4C63F5E71AA35F56.quest_desc: ["Rose Feed is the breeding food.", "Recipe: 1 Sweet Feed and 1 rose bush.", "Right-click with the bag in your hand to open it.", "One bag has 4 servings, so one bag is enough for both parents."]
 	quest.4C63F5E71AA35F56.title: "Rose Feed"
@@ -2005,8 +2025,8 @@
 	quest.4FEF8BCC9B8A122F.quest_desc: ["Some machines need more speed than a water wheel gives.", "A &6large cog driving a small cog&r doubles the speed.", "A small cog driving a large cog halves it.", "Faster machines use more stress, so gearing up is not free.", "The Speedometer (a compass on top of Andesite Casing) shows the RPM of a shaft."]
 	quest.4FEF8BCC9B8A122F.quest_subtitle: "Make a Speedometer"
 	quest.4FEF8BCC9B8A122F.title: "Speed and gearing"
-	quest.5013FA1E23D9C326.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
-	quest.5013FA1E23D9C326.title: "Copper Wire"
+	quest.5013FA1E23D9C326.quest_desc: ["Hand in 8.", "You get coins right away. The big prize comes when the bundle is full.", "", "One craft gives 8: a copper ingot on top,", "then terracotta, copper ingot, terracotta."]
+	quest.5013FA1E23D9C326.title: "LV Wire Relay"
 	quest.501837E90E98EF25.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.501837E90E98EF25.title: "Water Wheel"
 	quest.502AE4AF118D0ACE.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
@@ -2017,6 +2037,9 @@
 	quest.506DB20644C68CF9.title: "Catfish"
 	quest.507DCD077B472485.quest_desc: ["Price: 1 Cog (64 Spurs).", "Dark planks. Great for barns.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.507DCD077B472485.title: "64 Treated Wood"
+	quest.508283E79EC978BD.quest_desc: ["The two ends find each other with a linked pair of Singularities.", "Put a 64k Storage Component in a &eMatter Condenser&r.", "Feed it 256,000 items of any kind. Cobblestone is fine.", "That makes 1 Singularity.", "Drop it with an ender pearl. Blow them up with TNT.", "You get 2 linked ones. Put one in each Link Chamber."]
+	quest.508283E79EC978BD.quest_subtitle: "A pair of Singularities"
+	quest.508283E79EC978BD.title: "Link the bridge"
 	quest.508807F807C3250C.quest_desc: ["Turn your grain into food.", "Craft Wheat Flour with a water bucket to make &6Dough&r.", "Or mix flour and water in the Basin to make it in bulk.", "Cook dough in a furnace to get bread.", "One wheat makes at least one flour, so this beats crafting bread by hand.", "This is Create dough. Farm \\& Charm dough is a different item for the kitchen."]
 	quest.508807F807C3250C.title: "Flour and dough (Create)"
 	quest.50D3287B82309202.quest_desc: ["Cast from a beach or a boat.", "", "Fill every slot in this row. Then tick the box for a bonus."]
@@ -2064,7 +2087,7 @@
 	quest.52C0D27D013C1D33.title: "Money all year"
 	quest.52E2D9415D7AB042.quest_desc: ["Hand in 32.", "You get coins right away.", "The big prize comes when the bundle is full."]
 	quest.52E2D9415D7AB042.title: "Andesite Alloy"
-	quest.52E6803501EB1BF8.quest_desc: ["Tritium is the other half of fusion fuel. It is made from lithium.", "A Rotary Condensentrator turns liquid lithium into a chemical.", "Pipe that into a Solar Neutron Activator. It becomes tritium.", "The Activator needs open sky and only works in the day."]
+	quest.52E6803501EB1BF8.quest_desc: ["Tritium is the other half of fusion fuel. It is made from lithium.", "A Rotary Condensentrator turns liquid lithium into a gas.", "Pipe the gas into a &eSolar Neutron Activator&r. It becomes tritium.", "The Activator needs open sky and only works in the day."]
 	quest.52E6803501EB1BF8.title: "Tritium"
 	quest.532D96F98F97CF85.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.532D96F98F97CF85.title: "Water Trough"
@@ -2098,12 +2121,12 @@
 	quest.545E9C0C1DB6480A.title: "If you die"
 	quest.546CCF3C6F556AF2.quest_desc: ["Wind Generators make free power, day and night.", "They make more power the higher you place them.", "They need open sky above them.", "Tip: put them on a hill or a tower next to the ranch."]
 	quest.546CCF3C6F556AF2.title: "Wind power"
-	quest.547DDF61A632F2B9.quest_desc: ["This reactor makes nuclear waste. You need the waste for polonium.", "Smallest build: a 3 x 4 x 3 box of Fission Reactor Casing.", "Inside: 1 Fuel Assembly with a Control Rod Assembly on top.", "4 Ports: fuel in, water in, steam out, waste out. Set them with the Configurator.", "&6Danger:&r with no water it overheats and melts down. That spreads radiation.", "Build it far from the horses. Send the steam to an Industrial Turbine. Start at burn rate 0.1."]
-	quest.547DDF61A632F2B9.quest_subtitle: "Handle with care"
+	quest.547DDF61A632F2B9.quest_desc: ["This reactor makes nuclear waste. Polonium is made from the waste.", "Smallest build: a 3 x 4 x 3 box of Fission Reactor Casing.", "Casing needs lead and steel. Any mod's lead works.", "Inside: 1 Fuel Assembly with a Control Rod Assembly on top.", "Add 4 Ports: fuel in, water in, steam out, waste out.", "Set each Port with the Configurator."]
+	quest.547DDF61A632F2B9.quest_subtitle: "Build it"
 	quest.547DDF61A632F2B9.title: "Fission Reactor"
 	quest.548351596DA87DCC.quest_desc: ["Hand in 16.", "You get coins right away.", "The big prize comes when the bundle is full.", "", "Press copper ingots in a Mechanical Press."]
 	quest.548351596DA87DCC.title: "Copper Sheet"
-	quest.54C66EDF928C83A8.quest_desc: ["Hand in 8.", "You get paid right away. It pays more than the Shipping Bin.", "", "Hit an ingot with the Engineer's Hammer in the crafting grid."]
+	quest.54C66EDF928C83A8.quest_desc: ["Hand in 8.", "You get coins right away. The big prize comes when the bundle is full.", "", "Hit an ingot with the Engineer's Hammer in the crafting grid."]
 	quest.54C66EDF928C83A8.title: "Iron Plate"
 	quest.54C940F70934411B.quest_desc: ["A limited barrel has only 1 to 4 slots.", "Each slot holds a very large pile of one item.", "The item shows on the front, so you can see what is inside.", "Tip: use them for crops, cobblestone and other bulk items."]
 	quest.54C940F70934411B.title: "Limited barrels"
@@ -2115,13 +2138,13 @@
 	quest.54E32C7BDADE728A.title: "White Grape"
 	quest.551B289F86EAD72A.quest_desc: ["Jungle.", "Hold one to tick this off. You keep it."]
 	quest.551B289F86EAD72A.title: "Piranha"
-	quest.552D32B46677B87E.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.552D32B46677B87E.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.552D32B46677B87E.title: "Propeller Bearing"
 	quest.5534B95EC1065ED4.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.5534B95EC1065ED4.title: "Amethyst Shard"
 	quest.55527FE1F909995F.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.55527FE1F909995F.title: "Cog"
-	quest.557F2B47AE74DE08.quest_desc: ["Wires carry power between connectors.", "", "Fill every slot in this row. Then tick the box for a bonus."]
+	quest.557F2B47AE74DE08.quest_desc: ["Wires carry power between connectors.", "Relays join wires on the way.", "", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.557F2B47AE74DE08.quest_subtitle: "Set bonus"
 	quest.557F2B47AE74DE08.title: "Wiring"
 	quest.55AF2287E625B5D4.quest_desc: ["Price: 1 Sprocket (16 Spurs).", "Six kinds of small flower.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
@@ -2145,7 +2168,7 @@
 	quest.5648CFF649E2951C.title: "Cattle Grid"
 	quest.564A27644C189658.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.564A27644C189658.title: "Baguette"
-	quest.564ED89051FBBA0E.quest_desc: ["Hand in 4.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.564ED89051FBBA0E.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.564ED89051FBBA0E.title: "Iron Mechanical Component"
 	quest.566506A6C21A7149.quest_desc: ["Tier upgrades make a placed chest or barrel bigger.", "Use one on the block. The items stay inside.", "&eBasic to Iron&r: 8 iron ingots and a lever.", "The &eBasic Tier Upgrade&r turns a vanilla chest into a sophisticated one.", "Have any Basic to Iron upgrade to finish this quest."]
 	quest.566506A6C21A7149.title: "Tier upgrades"
@@ -2221,7 +2244,7 @@
 	quest.58CFA60E6A326C96.title: "Halter"
 	quest.58D652A1FE1AD6CD.quest_desc: ["Every show needs prizes.", "Rosette: 1 carpet and 1 dye. Hang it on a wall.", "Ribbons, plaques and trophies cannot be crafted in this pack.", "This quest gives you a starter set of prizes to hand out."]
 	quest.58D652A1FE1AD6CD.title: "Ribbons and trophies"
-	quest.58DCD3956056BE49.quest_desc: ["One tool that digs any block and hits hard.", "It is built from an Atomic Disassembler, a Configurator, HDPE, polonium and an Induction Cell.", "Excavation Escalation Unit: digs faster.", "Vein Mining Unit: takes a whole ore vein at once.", "Farming Unit: tills soil in an area. Handy on the ranch.", "Tip: install modules in the Modification Station."]
+	quest.58DCD3956056BE49.quest_desc: ["One tool that digs any block and hits hard.", "Built from an Atomic Disassembler, a Configurator, HDPE,", "polonium pellets and an Induction Cell.", "Vein Mining Unit: takes a whole ore vein at once.", "Farming Unit: tills soil in an area. Handy on the ranch.", "Install modules in the Modification Station."]
 	quest.58DCD3956056BE49.title: "Meka-Tool"
 	quest.59172387BA1C5628.quest_desc: ["A good day of cooking earns 300 to 1500 Spurs.", "Plan it: grow in bulk, cook in bulk, sell a mix.", "Create machines can do the chopping and mixing for you.", "The morning chat message tells you what you were paid."]
 	quest.59172387BA1C5628.title: "A 500 Spur day"
@@ -2333,7 +2356,7 @@
 	quest.5CDA419A29B7679A.title: "Fabric"
 	quest.5CE898DEA2662A8C.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.5CE898DEA2662A8C.title: "Roasted Corn"
-	quest.5CEE52212693FF93.quest_desc: ["Coke Oven, Blast Furnaces: the middle block of one side.", "Alloy Kiln: any side block. Metal Press: the piston.", "Crusher: the middle fence on the long side with the redstone block.", "Squeezer: the middle barrel. Fermenter and Arc Furnace: the cauldron.", "Refinery: the Heavy Engineering Block in the middle layer.", "Diesel Generator: the middle Generator Block. Excavator: the back middle Heavy block."]
+	quest.5CEE52212693FF93.quest_desc: ["Coke Oven and Blast Furnaces: the middle block of one side.", "Alloy Kiln: any side. Metal Press: the piston.", "Crusher: the middle fence on the side with the redstone block.", "Squeezer: the middle barrel. Fermenter and Arc Furnace: the cauldron.", "Refinery: the Heavy Engineering Block in the middle layer.", "Diesel Generator: the middle Generator Block."]
 	quest.5CEE52212693FF93.title: "Where to hammer"
 	quest.5CFC4BC8F06BD248.quest_desc: ["Upgrades go in the slots on the left side of the backpack.", "Most are crafted from an &eUpgrade Base&r.", "Here are 2 bases to start with.", "", "The &aStorage&r chapter teaches each upgrade."]
 	quest.5CFC4BC8F06BD248.quest_subtitle: "Where they go"
@@ -2352,7 +2375,8 @@
 	quest.5D8A446478E1EF4A.title: "Tambaqui"
 	quest.5DB13E8FFF4574B0.quest_desc: ["Warp Plates link two spots. Step on one to go to the other.", "Sharestones of one color link to each other.", "A Portstone only sends you out. You cannot arrive at one.", "Steps: &aExploring the Valley&r, quests Warp Plates and Sharestones."]
 	quest.5DB13E8FFF4574B0.title: "Warp Plates and more"
-	quest.5DBA027F7607EBED.quest_desc: ["A fission reactor burns Fissile Fuel. It is made from uranium.", "1. Uranium ingot in the Enrichment Chamber makes Yellow Cake.", "2. Yellow Cake in a Chemical Oxidizer makes uranium oxide.", "3. Fluorite + sulfuric acid in a Chemical Dissolution Chamber makes hydrofluoric acid.", "4. A Chemical Infuser joins the two. An Isotopic Centrifuge turns that into Fissile Fuel.", "Tip: Sulfur Dust in the Dissolution Chamber's small slot works as the acid."]
+	quest.5DBA027F7607EBED.quest_desc: ["A fission reactor burns &eFissile Fuel&r. It is made from uranium.", "1. Uranium ingot in the Enrichment Chamber makes Yellow Cake.", "2. Yellow Cake in a Chemical Oxidizer makes uranium oxide.", "3. A Chemical Infuser joins uranium oxide and hydrofluoric acid.", "4. An &eIsotopic Centrifuge&r turns that into Fissile Fuel.", "Uranium from Immersive Engineering works too."]
+	quest.5DBA027F7607EBED.quest_subtitle: "Uranium into reactor fuel"
 	quest.5DBA027F7607EBED.title: "Fissile Fuel"
 	quest.5DCA1AD17C0C37DB.quest_desc: ["A &6Water Wheel&r makes rotation from flowing water.", "Craft it from 8 planks around 1 shaft.", "Place it, then let water flow over or past it. A shaft goes through the middle.", "One wheel is slow: 8 RPM. RPM means turns per minute.", "It gives 256 su. That is stress units: how much work it can power.", "Tip: several wheels on the same shaft add their power together."]
 	quest.5DCA1AD17C0C37DB.title: "Water power"
@@ -2360,7 +2384,7 @@
 	quest.5E307DFD9E2FF53D.title: "Hand Crank"
 	quest.5E32A941BEDD638A.quest_desc: ["Hold right-click to block.", "A shield stops arrows and most hits from the front.", "It even blocks a creeper blast.", "Craft it from 6 planks and 1 iron ingot. Keep it in your off hand."]
 	quest.5E32A941BEDD638A.title: "Shield"
-	quest.5E59394863AECCA0.quest_desc: ["A multiblock is a big machine built from many normal blocks.", "1. Place every block just as the manual shows.", "2. Right-click one special block with the &eEngineer's Hammer&r.", "The blocks then change into the machine.", "If nothing happens, a block is wrong or you hit the wrong block or side.", "Break any part and the machine turns back into its blocks."]
+	quest.5E59394863AECCA0.quest_desc: ["A multiblock is a big machine built from many normal blocks.", "1. Place every block just as the manual shows.", "2. Right-click one special block with the &eEngineer's Hammer&r.", "The blocks then change into the machine.", "Nothing happens? A block is wrong, or you hit the wrong block.", "Break any part and the machine turns back into its blocks."]
 	quest.5E59394863AECCA0.title: "Forming a multiblock"
 	quest.5E7D29E56CE9A61B.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.5E7D29E56CE9A61B.title: "Coal"
@@ -2374,7 +2398,7 @@
 	quest.5EAAEC1D93DC63E1.quest_desc: ["Craft the hammer with an ingot to get one &eplate&r.", "Four plates in a diamond shape make &esheetmetal&r blocks.", "Four iron plates and a copper ingot make an &eIron Mechanical Component&r.", "Steel plates make the steel version.", "The hammer wears out. The Metal Press does this job later."]
 	quest.5EAAEC1D93DC63E1.quest_subtitle: "Hammer ingots flat"
 	quest.5EAAEC1D93DC63E1.title: "Plates and parts"
-	quest.5ECF060703152137.quest_desc: ["Coal coke comes from a Coke Oven.", "Steel comes from a Blast Furnace.", "", "Fill every slot in this row. Then tick the box for a bonus."]
+	quest.5ECF060703152137.quest_desc: ["Coal coke comes from a Coke Oven.", "Steel comes from a Blast Furnace. Any mod's steel makes the rods and plates.", "", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.5ECF060703152137.quest_subtitle: "Set bonus"
 	quest.5ECF060703152137.title: "Foundry"
 	quest.5EF013822B585B32.quest_desc: ["A foal grows up in about 30 minutes.", "It follows adult horses around. You can lead it and tie it up.", "You cannot ride a foal or put tack on it.", "It eats and drinks like the others, so keep hay and water close.", "The halter is white. Craft it with any dye to change the color.", "A halter is only for looks. A lead does the leading."]
@@ -2423,8 +2447,8 @@
 	quest.60CAB76088EEDD99.title: "Balloons"
 	quest.60D338ED86AF4D66.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.60D338ED86AF4D66.title: "Red Grape"
-	quest.60E9EA8B8C26C48B.quest_desc: ["The Supercritical Phase Shifter (SPS) turns polonium into antimatter.", "It is a hollow 7 x 7 x 7 ball. Each face is 7 x 7 with the corners cut off.", "The frame is SPS Casing. Fill the faces with Structural Glass or Reactor Glass.", "3 SPS Ports: polonium in, power in, antimatter out.", "Put a Supercharged Coil on the inside of the power port.", "It needs huge power. Feed it from the Fusion Reactor."]
-	quest.60E9EA8B8C26C48B.quest_subtitle: "Antimatter factory"
+	quest.60E9EA8B8C26C48B.quest_desc: ["The SPS turns polonium into antimatter.", "Its full name is Supercritical Phase Shifter.", "It is a hollow 7 x 7 x 7 ball of SPS Casing. The corners are cut off.", "Fill the faces with Structural Glass or Reactor Glass.", "3 SPS Ports: polonium in, power in, antimatter out.", "&eHold all 60 casings before you build.&r The quest counts them."]
+	quest.60E9EA8B8C26C48B.quest_subtitle: "Build the antimatter factory"
 	quest.60E9EA8B8C26C48B.title: "The SPS"
 	quest.611A330344D9A805.quest_desc: ["Dough is the base of bread, pasta and pastry.", "This is the Farm \\& Charm Dough. Create has its own Dough. It is a different item.", "Mincer: wheat into Flour.", "Cooking Pot: Yeast.", "Crafting Bowl: Flour, Yeast and a water bottle.", "Chop Dough on the Cutting Board for Raw Pasta."]
 	quest.611A330344D9A805.title: "Dough (Farm \\& Charm)"
@@ -2578,7 +2602,7 @@
 	quest.675B3A309A02783C.title: "Kitchen"
 	quest.677C10C12A355FBD.quest_desc: ["A Schedule lets the train drive itself.", "Right-click the Schedule in your hand to edit it.", "Add each station by name, and how long to wait there.", "Seat a mob or a Blaze Burner in front of the Train Controls.", "Right-click that driver with the Schedule and the train sets off."]
 	quest.677C10C12A355FBD.title: "Schedules"
-	quest.679BA67C8CE6E3F2.quest_desc: ["Hand in 4.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.679BA67C8CE6E3F2.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.679BA67C8CE6E3F2.title: "LV Wire Connector"
 	quest.67BF67CBC4DBF5AF.quest_desc: ["This Feeding Trough is from Farming for Blockheads.", "Put breeding food in it.", "It feeds nearby animals that are ready to breed.", "It stops when there are enough animals of that kind.", "Recipe: planks, a hay bale and a golden carrot."]
 	quest.67BF67CBC4DBF5AF.quest_subtitle: "Feeding Trough (Farming for Blockheads)"
@@ -2804,7 +2828,7 @@
 	quest.719F431F2E178411.title: "Train station"
 	quest.71A2453A152C5807.quest_desc: ["Good habit: land and park before you log off.", "Hold on with a Handle when the ship moves.", "You cannot take a ship apart high up or while it moves fast.", "A balloon with a hole leaks. Check the shell for gaps.", "Tie down or dock a parked ship so it stays put."]
 	quest.71A2453A152C5807.title: "Safety"
-	quest.71B64BEE6DFD52E9.quest_desc: ["Three things can hold a ship up.", "&6Hot air or steam&r in a balloon. You can turn it up and down.", "&6Levitite&r crystal. It floats but cannot climb by itself.", "&6Propellers&r pointing down, like a helicopter.", "All lift gets weaker the higher you go.", "A ship rises until its lift and its weight are equal."]
+	quest.71B64BEE6DFD52E9.quest_desc: ["Three things can hold a ship up.", "&eHot air or steam&r in a balloon. You can turn it up and down.", "&eLevitite&r crystal. It floats but cannot climb by itself.", "&ePropellers&r pointing down, like a helicopter.", "All lift gets weaker the higher you go.", "A ship rises until its lift and its weight are equal."]
 	quest.71B64BEE6DFD52E9.title: "Lift"
 	quest.71B669D7D6236568.quest_desc: ["&eSpeed&r: ride. More blocks covered means more XP.", "&eJump&r: jump over things.", "&eHealth&r: eat well every day. Each level adds hearts.", "&eAffinity&r: ride, brush and give treats. 7 brushes a day count. It means fewer refusals.", "Speed, Jump and Health go to level 5. Affinity goes higher.", "An XP potion adds a big chunk of XP to one skill."]
 	quest.71B669D7D6236568.title: "Skills and levels"
@@ -2949,7 +2973,7 @@
 	quest.77966EE184CCC47F.quest_desc: ["Not everything on the hook is a fish.", "", "Collect every item in this row. Then tick the box."]
 	quest.77966EE184CCC47F.quest_subtitle: "Row reward"
 	quest.77966EE184CCC47F.title: "Odd Catches"
-	quest.77A2F0190E5CED6E.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin.", "", "Grow Industrial Hemp. The seeds drop when you break grass."]
+	quest.77A2F0190E5CED6E.quest_desc: ["Hand in 16.", "You get coins right away. The big prize comes when the bundle is full.", "", "Grow Industrial Hemp. The seeds drop when you break grass."]
 	quest.77A2F0190E5CED6E.title: "Industrial Hemp Fiber"
 	quest.77B27AA05B746E27.quest_desc: ["A raw crop sells for only a quarter spur.", "A cooked meal sells for 3 to 12 spurs.", "Wine sells for 12, beer 8, whiskey 20 and tea 5.", "So cook or brew your harvest first.", "See the &6Kitchen&r and &6Winery and Brewery&r chapters."]
 	quest.77B27AA05B746E27.quest_subtitle: "The money tip"
@@ -3009,7 +3033,7 @@
 	quest.7A54A10DD3A3935A.title: "Roaster"
 	quest.7A6E894907E2AF33.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.7A6E894907E2AF33.title: "Tropical Fish"
-	quest.7A796EB543ECC531.quest_desc: ["&eConnectors&r put power in or out of a block. &eRelays&r only join wires together.", "Right-click the first one with a wire coil. Then right-click the second one.", "A block in the way breaks the wire. Wire cutters take a wire down.", "Bare wires with power in them can shock you and your animals.", "Hang them high on posts. LV and MV also come as safe insulated coils."]
+	quest.7A796EB543ECC531.quest_desc: ["&eConnectors&r put power in or out of a block.", "&eRelays&r only join wires together.", "Right-click one with a wire coil. Then right-click the next one.", "A block in the way breaks the wire. Wire cutters take a wire down.", "Bare wires with power can shock you and your animals. Hang them high.", "LV and MV also come as safe insulated coils."]
 	quest.7A796EB543ECC531.title: "Hanging wires"
 	quest.7A7BAA26B3DC9A7D.quest_desc: ["Hand in 8.", "You get coins right away. The big prize comes when the bundle is full.", "", "Made from timothy and alfalfa together."]
 	quest.7A7BAA26B3DC9A7D.title: "Quality Bale"
@@ -3042,7 +3066,8 @@
 	quest.7B3A2018B0087C28.title: "Fried Rice"
 	quest.7B3CCF5BEBF61141.quest_desc: ["The year has four seasons: spring, summer, autumn and winter.", "Each season lasts 24 days.", "Each has an early, a mid and a late part of 8 days.", "A full year is 96 days."]
 	quest.7B3CCF5BEBF61141.title: "Four seasons"
-	quest.7B5021DAECDE097F.quest_desc: ["A Quantum Bridge joins two far places into one network.", "Each end is a flat 3 x 3: 8 Quantum Rings around 1 Quantum Link Chamber.", "Singularity: feed 256,000 items into a Matter Condenser with a 64k Component in it.", "Drop the Singularity and an ender pearl together. Blow them up with TNT.", "You get 2 linked Singularities. Put one in each Link Chamber.", "Both ends must stay loaded. Cables join the side rings, not the corner rings."]
+	quest.7B5021DAECDE097F.quest_desc: ["A Quantum Bridge joins two far places into one network.", "Each end is a flat 3 x 3.", "8 &eQuantum Rings&r go around 1 &eQuantum Link Chamber&r.", "Build two of them, one at each place.", "Cables join the side rings, not the corner rings.", "Both ends must stay loaded."]
+	quest.7B5021DAECDE097F.quest_subtitle: "Build the two rings"
 	quest.7B5021DAECDE097F.title: "Quantum Network Bridge"
 	quest.7B67161907298A4F.quest_desc: ["A full iron set takes 24 iron ingots.", "It is enough for almost everything in the valley.", "Tip: keep a spare set in a chest at home."]
 	quest.7B67161907298A4F.title: "Iron armor"
@@ -3073,7 +3098,7 @@
 	quest.7C71B8EC80893159.title: "Pantry"
 	quest.7C7325488ABE8110.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.7C7325488ABE8110.title: "Sweet Berries"
-	quest.7C756C6B6F692932.quest_desc: ["Hand in 1.", "You get paid right away. It pays more than the Shipping Bin."]
+	quest.7C756C6B6F692932.quest_desc: ["Hand in 1.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.7C756C6B6F692932.title: "Hot Air Burner"
 	quest.7C90298A46A2BD8E.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.7C90298A46A2BD8E.title: "Brown Trout"
@@ -3372,7 +3397,6 @@
 	task.50EC6922A49CFD5E.title: "Claim the set bonus"
 	task.51D812DC1FA2E625.title: "Pick up any grapes"
 	task.51D99B8B72033D2D.title: "Marked a trail from the ranch"
-	task.520C46CABC8EA665.title: "Ignite the Fusion Reactor"
 	task.5298F6225EC275DF.title: "Have 8 lead ingots (any mod)"
 	task.529DB76BD5953AE9.title: "Both Vendors stand in your market stalls"
 	task.52B701BC6B3C3376.title: "Build a jump with the Jump Builder"
@@ -3404,8 +3428,10 @@
 	task.5AD0415387522DB6.title: "Claim the row reward"
 	task.5B3EA92925A917FE.title: "My homestead is ready"
 	task.5B4718473B777858.title: "Bridle on"
+	task.5BA4EC3BA68A087C.title: "Run the reactor at a low burn rate"
 	task.5C2ACD6FCF88C935.title: "Claim the row reward"
 	task.5C4FD98C426D92C4.title: "Ate a cooked meal on a picnic"
+	task.5C817B040A71AD03.title: "I read the safety rules"
 	task.5D06F3DF0B616DC4.title: "Claim the set bonus"
 	task.5D5F7EBA6645DF1E.title: "Link the stable yard to the square with a road"
 	task.5E1839312B5B983D.title: "Own an English saddle in any color"
@@ -3503,6 +3529,7 @@
 	task.7A2F649E0445221D.title: "Blanket on"
 	task.7AAFFE002FA81027.title: "Build a fenced arena with a flat sand or grass floor"
 	task.7B4A0D48CB59B6A3.title: "Claim the row reward"
+	task.7C39AEBAC89F184D.title: "Ignite the Fusion Reactor"
 	task.7D3008F8CE4D5842.title: "I formed an Excavator"
 	task.7DBAD184428C50BE.title: "Lay rugs or a patterned floor in 2 rooms"
 	task.7DE8498EBB5450A0.title: "Make any Factory with a Tier Installer"

@@ -34,7 +34,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1156B700AA263ADA"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:hammer"
@@ -57,7 +56,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5E59394863AECCA0"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:coke_oven"
@@ -80,7 +78,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5CEE52212693FF93"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:wirecoil_copper"
@@ -103,7 +100,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["7A796EB543ECC531"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:connector_hv"
@@ -122,11 +118,10 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["43F43CA4CBCBD9BC"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:screwdriver"
@@ -145,11 +140,10 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["56A2F34A4CA253E0"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:coresample"
@@ -168,11 +162,10 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 4.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["292E6390190266C3"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:cloche"
@@ -191,8 +184,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 6.0d
+			y: 2.0d
 		}
 	]
 }

@@ -44,6 +44,10 @@
 			y: -4.75d
 		}
 		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:stick_steel"
+			}
 			id: "099F46E2C16B37BF"
 			rewards: [
 				{
@@ -68,7 +72,7 @@
 					id: "714543F5D4DE59D9"
 					item: {
 						count: 1
-						id: "immersiveengineering:ingot_steel"
+						id: "immersiveengineering:stick_steel"
 					}
 					type: "item"
 				}
@@ -210,6 +214,10 @@
 			y: -2.75d
 		}
 		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:connector_lv_relay"
+			}
 			id: "5013FA1E23D9C326"
 			rewards: [
 				{
@@ -230,11 +238,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 16L
+					count: 8L
 					id: "32BFBAC4A5811F31"
 					item: {
 						count: 1
-						id: "immersiveengineering:wire_copper"
+						id: "immersiveengineering:connector_lv_relay"
 					}
 					type: "item"
 				}
@@ -344,7 +352,7 @@
 			dependencies: ["5013FA1E23D9C326", "4C5FFA9A2D07B435", "196E85A5D9441AE5", "679BA67C8CE6E3F2"]
 			icon: {
 				count: 1
-				id: "immersiveengineering:wire_copper"
+				id: "immersiveengineering:wirecoil_copper"
 			}
 			id: "557F2B47AE74DE08"
 			rewards: [
@@ -536,10 +544,11 @@
 			id: "2B38CADFEEAB7C24"
 			rewards: [
 				{
+					count: 2
 					id: "3243732A96E54311"
 					item: {
 						count: 1
-						id: "immersiveengineering:toolbox"
+						id: "immersiveengineering:crate"
 					}
 					type: "item"
 				}

@@ -34,7 +34,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["24E48B66953F4A89"]
 			icon: {
 				count: 1
 				id: "ae2:fluix_smart_cable"
@@ -57,7 +56,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["220BC90CAB87EA62"]
 			icon: {
 				count: 1
 				id: "ae2:fluix_covered_dense_cable"
@@ -80,7 +78,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2D02E4CB6EE25A4B"]
 			icon: {
 				count: 1
 				id: "ae2:me_p2p_tunnel"
@@ -103,7 +100,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["576938D65BDEE396"]
 			icon: {
 				count: 1
 				id: "ae2:item_storage_cell_4k"
@@ -126,7 +122,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["49EBCF9158763786"]
 			icon: {
 				count: 1
 				id: "ae2:cell_workbench"
@@ -149,7 +144,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["70F5E89AC54E96F9"]
 			icon: {
 				count: 1
 				id: "ae2:pattern_provider"
@@ -172,7 +166,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["3081C5CFD79CC6F4"]
 			icon: {
 				count: 1
 				id: "ae2:processing_pattern"

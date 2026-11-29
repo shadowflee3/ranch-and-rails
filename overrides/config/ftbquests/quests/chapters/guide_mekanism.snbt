@@ -34,7 +34,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["74AC3D4AAB070D99"]
 			icon: {
 				count: 1
 				id: "mekanism:configuration_card"
@@ -57,7 +56,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["32A66D66A7A90904"]
 			icon: {
 				count: 1
 				id: "mekanism:basic_logistical_transporter"
@@ -80,7 +78,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["0340A247B3DDC93B"]
 			icon: {
 				count: 1
 				id: "mekanism:basic_tier_installer"
@@ -103,7 +100,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2DF91D56FCB35DC9"]
 			icon: {
 				count: 1
 				id: "mekanism:upgrade_speed"
@@ -126,7 +122,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1D7DE9947C628DD1"]
 			icon: {
 				count: 1
 				id: "mekanism:enrichment_chamber"
@@ -149,7 +144,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7173F71CFA92F3EF"]
 			icon: {
 				count: 1
 				id: "mekanism:basic_chemical_tank"
@@ -172,7 +166,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["6567E47D4809C8F9"]
 			icon: {
 				count: 1
 				id: "mekanism:geiger_counter"

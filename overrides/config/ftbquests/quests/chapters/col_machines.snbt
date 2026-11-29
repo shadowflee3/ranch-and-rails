@@ -19,10 +19,11 @@
 			id: "501837E90E98EF25"
 			rewards: [
 				{
+					count: 2
 					id: "7EE33A16EC505537"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "0209E6C5C3D25FA6"
 			rewards: [
 				{
+					count: 2
 					id: "54FDEF493BE1113E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "25E1E31163F441DC"
 			rewards: [
 				{
+					count: 2
 					id: "5BF8F0C0CF035662"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -121,10 +124,11 @@
 			id: "142F55AFFB9299DA"
 			rewards: [
 				{
+					count: 2
 					id: "53626CDE632ACA9B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -155,10 +159,11 @@
 			id: "0AECD51084B6EA5E"
 			rewards: [
 				{
+					count: 2
 					id: "57693751073C54AE"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -189,10 +194,11 @@
 			id: "5C22201C6B5C0EEF"
 			rewards: [
 				{
+					count: 2
 					id: "7DD0430F34BDBDE9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -223,10 +229,11 @@
 			id: "192C63C11C86E9A6"
 			rewards: [
 				{
+					count: 2
 					id: "3049AA301E74992B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -257,10 +264,11 @@
 			id: "2C298A560E68B045"
 			rewards: [
 				{
+					count: 2
 					id: "07DECA735E50FBA7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -341,10 +349,11 @@
 			id: "61F39AEDEFE95895"
 			rewards: [
 				{
+					count: 2
 					id: "5E4F58454BBFB37F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -375,10 +384,11 @@
 			id: "117D7D5562B71BB6"
 			rewards: [
 				{
+					count: 2
 					id: "39AC46EF1DAD6654"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -409,10 +419,11 @@
 			id: "51AB570169256160"
 			rewards: [
 				{
+					count: 2
 					id: "542AC59A08177206"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -443,10 +454,11 @@
 			id: "399C07369E462A00"
 			rewards: [
 				{
+					count: 2
 					id: "206F712DD6902B6A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -477,10 +489,11 @@
 			id: "22452C133ED92F54"
 			rewards: [
 				{
+					count: 2
 					id: "6268EEEDB925AD6A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -511,10 +524,11 @@
 			id: "02B145805B5DF14E"
 			rewards: [
 				{
+					count: 2
 					id: "2219BB88BEC3E21C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -545,10 +559,11 @@
 			id: "7BF44C46572AD6A4"
 			rewards: [
 				{
+					count: 2
 					id: "13FEB832841780E2"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -579,10 +594,11 @@
 			id: "2BB89870E7EF77BE"
 			rewards: [
 				{
+					count: 2
 					id: "2918D9B4FC48B4A9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:shaft"
 					}
 					type: "item"
 				}
@@ -672,10 +688,11 @@
 			id: "45412A7BA849B234"
 			rewards: [
 				{
+					count: 4
 					id: "194092990E578BA3"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -706,10 +723,11 @@
 			id: "7750E93356077952"
 			rewards: [
 				{
+					count: 4
 					id: "4A1625B2890E71D6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -740,10 +758,11 @@
 			id: "66710619AE774DB6"
 			rewards: [
 				{
+					count: 4
 					id: "1EBF5BDA7047A0F9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -774,10 +793,11 @@
 			id: "07EC9ABFBE5852DB"
 			rewards: [
 				{
+					count: 4
 					id: "1CB11FCB5F03BA83"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -808,10 +828,11 @@
 			id: "49C96BD60344868C"
 			rewards: [
 				{
+					count: 4
 					id: "256EE90EA489BA8D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -842,10 +863,11 @@
 			id: "2E555B50B4EBCA66"
 			rewards: [
 				{
+					count: 4
 					id: "0FF851D2FE40C79D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -876,10 +898,11 @@
 			id: "313B1D63E502B69A"
 			rewards: [
 				{
+					count: 4
 					id: "201E547B2122F784"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -910,10 +933,11 @@
 			id: "17F51FA9A45298D4"
 			rewards: [
 				{
+					count: 4
 					id: "50522CE16CC2ABCC"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1003,10 +1027,11 @@
 			id: "1B7033A300B6479B"
 			rewards: [
 				{
+					count: 4
 					id: "6913E2A6D95499C8"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1037,10 +1062,11 @@
 			id: "0DBCF9EE40FF034C"
 			rewards: [
 				{
+					count: 4
 					id: "0D48690943131311"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1071,10 +1097,11 @@
 			id: "46535A7CAEF2700F"
 			rewards: [
 				{
+					count: 4
 					id: "308A470D5EE4385A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1105,10 +1132,11 @@
 			id: "182AA89946F84C25"
 			rewards: [
 				{
+					count: 4
 					id: "19EAB5697E08FB7F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1139,10 +1167,11 @@
 			id: "6E89F4D476987B65"
 			rewards: [
 				{
+					count: 4
 					id: "194DA048321DCEDA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1173,10 +1202,11 @@
 			id: "0A309C9A879E2774"
 			rewards: [
 				{
+					count: 4
 					id: "0087D3702004006F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1207,10 +1237,11 @@
 			id: "71C4175CF9C16811"
 			rewards: [
 				{
+					count: 4
 					id: "15145CBB7FFDD74F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1241,10 +1272,11 @@
 			id: "44BC6E7672FB604D"
 			rewards: [
 				{
+					count: 4
 					id: "5A930712CA03F4C6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}
@@ -1325,10 +1357,11 @@
 			id: "29E732880CF89AA8"
 			rewards: [
 				{
+					count: 2
 					id: "0301A7DE1104D39B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1359,10 +1392,11 @@
 			id: "13BE58A10DDF4FA4"
 			rewards: [
 				{
+					count: 2
 					id: "6D25317EC42C5710"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1393,10 +1427,11 @@
 			id: "61279FC25516E57F"
 			rewards: [
 				{
+					count: 2
 					id: "77FFB776B7E10348"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1427,10 +1462,11 @@
 			id: "27715660FBC7DCFC"
 			rewards: [
 				{
+					count: 2
 					id: "5D1383432BA198AF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1461,10 +1497,11 @@
 			id: "48F25FA2446FAB55"
 			rewards: [
 				{
+					count: 2
 					id: "54353AA092B45A0E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1495,10 +1532,11 @@
 			id: "3BFD7183F2813957"
 			rewards: [
 				{
+					count: 2
 					id: "6BD1BC2390F74062"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "ae2:certus_quartz_crystal"
 					}
 					type: "item"
 				}
@@ -1529,10 +1567,11 @@
 			id: "3D4B2F3FFE97C071"
 			rewards: [
 				{
+					count: 2
 					id: "750958EBD4295546"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "create:andesite_alloy"
 					}
 					type: "item"
 				}
@@ -1563,10 +1602,11 @@
 			id: "32773D96410F81B2"
 			rewards: [
 				{
+					count: 4
 					id: "4427BEA55A677730"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:redstone"
 					}
 					type: "item"
 				}

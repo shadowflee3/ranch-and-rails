@@ -34,7 +34,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["71B64BEE6DFD52E9"]
 			icon: {
 				count: 1
 				id: "simulated:physics_assembler"
@@ -57,7 +56,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["0924D56A1EA41218"]
 			icon: {
 				count: 1
 				id: "simulated:iron_handle"
@@ -80,7 +78,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["71A2453A152C5807"]
 			icon: {
 				count: 1
 				id: "aeronautics:white_envelope"
@@ -103,7 +100,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["60CAB76088EEDD99"]
 			icon: {
 				count: 1
 				id: "aeronautics:levitite"
@@ -126,7 +122,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["71B64BEE6DFD52E9"]
 			icon: {
 				count: 1
 				id: "aeronautics:propeller_bearing"
@@ -149,7 +144,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1A25EDEBF0093E60"]
 			icon: {
 				count: 1
 				id: "offroad:tire"
@@ -172,7 +166,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["29CD7C6C05C724D0"]
 			icon: {
 				count: 1
 				id: "simulated:rope_winch"
@@ -195,7 +188,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["24845D5288192ACF"]
 			icon: {
 				count: 1
 				id: "simulated:altitude_sensor"
@@ -218,7 +210,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["21A871CF55DCC6AB"]
 			icon: {
 				count: 1
 				id: "swem:western_saddle_brown"
