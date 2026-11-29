@@ -17,6 +17,8 @@ def raw_ores(ns):
 
 KEEP_RAW = []
 
+LOCKS_ON = False
+
 STAGES = [
     dict(key="mechanical", name="Mechanical Age", icon="create:cogwheel", color="#c9a26b", deps=[], order=10,
          desc="Water wheels, millstones and your first Create machines.",
@@ -90,7 +92,12 @@ locked_outputs = [
 ]
 
 '''
-    open(os.path.join(d, "rules.toml"), "w").write(rules)
+    # 2026-11-29: owner turned gating off - all items available from the start.
+    # Stages stay (quest stage rewards reference them) but lock nothing. Set LOCKS_ON = True to restore.
+    if LOCKS_ON:
+        open(os.path.join(d, "rules.toml"), "w").write(rules)
+    elif os.path.exists(os.path.join(d, "rules.toml")):
+        os.remove(os.path.join(d, "rules.toml"))
     progression = f'''[unlock]
 toast = "{s["toast"]}"
 sound = "minecraft:ui.toast.challenge_complete"
