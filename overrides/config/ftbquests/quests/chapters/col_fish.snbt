@@ -17,7 +17,21 @@
 				id: "minecraft:cod"
 			}
 			id: "45EFECBE058D87C2"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "73F5E12A74B0A897"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "29E32076CD31EF55"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0CEE821B94E9009B"
@@ -37,7 +51,21 @@
 				id: "minecraft:salmon"
 			}
 			id: "2AEDBCEDADCE5F01"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "374689AF038CA7D0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0DAC51844685AA3C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1F02FD446AEACE22"
@@ -57,7 +85,21 @@
 				id: "minecraft:tropical_fish"
 			}
 			id: "7A6E894907E2AF33"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "573A3860DA20C46E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "333760E7275F5530"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0748EBCC8821D1B6"
@@ -77,7 +119,21 @@
 				id: "minecraft:pufferfish"
 			}
 			id: "61E1374AAB841B73"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "16D577FF9AF30FFC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "281757E187644395"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "4DD70EDFD823867F"
@@ -97,7 +153,21 @@
 				id: "aquaculture:smallmouth_bass"
 			}
 			id: "3F368C7D378597AA"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5901C477A28904AD"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "49BF75A94A17539C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3553937E97322C1A"
@@ -117,7 +187,21 @@
 				id: "aquaculture:brown_trout"
 			}
 			id: "7C90298A46A2BD8E"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4A0EC58B73D0D0E7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "313372C075597F76"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "026509F391C4570A"
@@ -137,7 +221,21 @@
 				id: "aquaculture:catfish"
 			}
 			id: "506DB20644C68CF9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "475450AC20F2B5C7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "38AEFEBD98B42CEB"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "57A9BBB53B2A59C6"
@@ -157,7 +255,21 @@
 				id: "aquaculture:jellyfish"
 			}
 			id: "6578D9879800C2BE"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4F936D761772F7D5"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "65B77D39D6CEAC97"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "498F0A309FE51B95"
@@ -180,13 +292,42 @@
 			id: "10413388FB43002B"
 			rewards: [
 				{
-					count: 6
 					id: "58D94A05D5C2AEF7"
+					item: {
+						count: 1
+						id: "aquaculture:diamond_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "11F9DC8CD95507C8"
+					item: {
+						count: 1
+						id: "aquaculture:diamond_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "58EB7EB1AC180D6A"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "595278F9FFDFF433"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "77DB58142D4AEA21"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

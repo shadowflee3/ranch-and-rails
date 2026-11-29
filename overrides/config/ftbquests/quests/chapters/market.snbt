@@ -22,6 +22,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "2A664AAAF79D1451"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -48,6 +53,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "2B481B0CD3558423"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -76,6 +86,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4B37068F1330C518"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -101,6 +116,11 @@
 						id: "plushie_buddies:plushie_allay"
 					}
 					type: "item"
+				}
+				{
+					id: "1FC8EBC8D9F9F307"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d
@@ -129,6 +149,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "27F814E180F4D0B5"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [

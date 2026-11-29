@@ -13,7 +13,22 @@
 	quests: [
 		{
 			id: "5F503F5F7B9FDF99"
-			rewards: [ ]
+			rewards: [
+				{
+					count: 2
+					id: "247D940F0BDE7A10"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "144379F79F53CB8B"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -31,7 +46,22 @@
 		}
 		{
 			id: "5FDD2E2673D4B848"
-			rewards: [ ]
+			rewards: [
+				{
+					count: 2
+					id: "2B15DE30AC8B4764"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "03A96F77CC531469"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -49,7 +79,29 @@
 		}
 		{
 			id: "563044B550E550E9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2855D5EAB84F3155"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "533E479403203860"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2BEB3CBE27632F72"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -67,7 +119,29 @@
 		}
 		{
 			id: "5749F65AA60B1C4F"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7000A071880347B1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "55F503A4427DC68F"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "29B966499F4059C1"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -85,7 +159,21 @@
 		}
 		{
 			id: "5E8F83AD21EF6DB5"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "10B3D1D4134B76DA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5D51C3DA4483BCD4"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -103,7 +191,29 @@
 		}
 		{
 			id: "5435BF27F53DF70B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "060E57E06F61730D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "593CFAB7A3553C0B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "327F7448AC732250"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -131,18 +241,39 @@
 					id: "2194A612EE5C0999"
 					item: {
 						count: 1
-						id: "aquaculture:gold_fishing_rod"
+						id: "aquaculture:neptunium_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "61777BD37AE5890B"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+					type: "item"
+				}
+				{
+					id: "345167D7CB5D7266"
+					item: {
+						count: 1
+						id: "aquaculture:double_hook"
 					}
 					type: "item"
 				}
 				{
 					count: 4
-					id: "61777BD37AE5890B"
+					id: "3F34F1215D6FCE67"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "4F58AAB79B9B5783"
+					type: "xp"
+					xp: 250
 				}
 			]
 			shape: "gear"

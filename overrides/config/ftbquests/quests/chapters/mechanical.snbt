@@ -24,6 +24,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "12A314E9AC636425"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -52,6 +57,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "47105907A76B3396"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -77,6 +87,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "1A3688AED2328794"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -105,6 +120,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "38F06C7D25D94979"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -131,6 +151,11 @@
 						id: "minecraft:iron_ingot"
 					}
 					type: "item"
+				}
+				{
+					id: "4B05B49EA8538697"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -159,6 +184,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "22032CF785EC0673"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -186,6 +216,11 @@
 						id: "create:zinc_ingot"
 					}
 					type: "item"
+				}
+				{
+					id: "5807C437729E056F"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -221,6 +256,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "049649C6081FE8FA"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -251,8 +291,24 @@
 					type: "stage"
 				}
 				{
-					count: 3
 					id: "28CA38D8F504ACC8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "512593117BEB5DFB"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "652E7E9DE152AF55"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -260,7 +316,7 @@
 					type: "item"
 				}
 				{
-					id: "512593117BEB5DFB"
+					id: "378FE5E9F10CF24F"
 					type: "xp"
 					xp: 200
 				}

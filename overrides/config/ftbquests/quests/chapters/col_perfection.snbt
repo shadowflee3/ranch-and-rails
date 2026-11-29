@@ -20,11 +20,10 @@
 			id: "27D88B9E75BEC097"
 			rewards: [
 				{
-					count: 4
 					id: "6D957A86B89D4517"
 					item: {
 						count: 1
-						id: "numismatics:sun"
+						id: "minecraft:elytra"
 					}
 					type: "item"
 				}
@@ -32,9 +31,31 @@
 					id: "3E7FD46596F03F88"
 					item: {
 						count: 1
-						id: "plushie_buddies:plushie_allay"
+						id: "minecraft:totem_of_undying"
 					}
 					type: "item"
+				}
+				{
+					id: "6CE32ED5A2A19D11"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_wither"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "27F4FC7DAC8BD2AC"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "6DF36B0161EA0291"
+					type: "xp"
+					xp: 2000
 				}
 			]
 			shape: "gear"

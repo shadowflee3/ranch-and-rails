@@ -17,7 +17,21 @@
 				id: "minecraft:bread"
 			}
 			id: "1039D9B3BF75BC3F"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1316A0E8D97149F2"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7713C2D4277B03EC"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "671B1C04DAA5A378"
@@ -37,7 +51,21 @@
 				id: "minecraft:cake"
 			}
 			id: "20637B112FE11ED2"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6B6D95D7387DC82A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0C9C212A9EAD9849"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "4878BC946D671347"
@@ -57,7 +85,21 @@
 				id: "minecraft:pumpkin_pie"
 			}
 			id: "0039A77CCB43A842"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0943E90B9529953A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "256562471D12B264"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "38485EEE10A8AB7D"
@@ -77,7 +119,21 @@
 				id: "minecraft:cookie"
 			}
 			id: "37FFD906E6A53934"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2F75904988370514"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "3AFC760FAA16A5BE"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "5F8A96EAEC41FCC8"
@@ -97,7 +153,21 @@
 				id: "farmersdelight:beef_stew"
 			}
 			id: "20432CA2614093DE"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0AF1FA7B5CF581B0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "3C59B59BF161792A"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1259C6FDBEBC280E"
@@ -117,7 +187,21 @@
 				id: "farmersdelight:fish_stew"
 			}
 			id: "6BF33842B94DFE1B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7FAB3943E7D19C98"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "42DCF439FB5184EA"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "16D09345EAA3C8E9"
@@ -137,7 +221,21 @@
 				id: "farmersdelight:fried_rice"
 			}
 			id: "7B3A2018B0087C28"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7915BC9E362E860D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "088FCAC398319A42"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "59BDEED80FB9BADE"
@@ -157,7 +255,21 @@
 				id: "bakery:croissant"
 			}
 			id: "48CF97282437FB80"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "785C3BEB371D484E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5D95C2DE63428F77"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "05EF462D1D0F0F9B"
@@ -177,7 +289,21 @@
 				id: "bakery:strawberry_cake"
 			}
 			id: "42F652931E57CF10"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4919E04ABDC00A7A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "700D8F531D7FB484"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "653A13513EF9318C"
@@ -197,7 +323,21 @@
 				id: "bakery:bread_with_jam"
 			}
 			id: "46CF4F8905867150"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0B0923A54A9EE728"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4D45460D4C03D8E4"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "414DB565384C0A1C"
@@ -217,7 +357,21 @@
 				id: "farm_and_charm:barley_soup"
 			}
 			id: "7488B812FD579244"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "558032BCE977BF96"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0B942798619E03FC"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3F0F751F95521ED9"
@@ -237,7 +391,21 @@
 				id: "farm_and_charm:oatmeal_with_strawberries"
 			}
 			id: "450D63B3131E9463"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "788B9E2B1FE87C24"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2DDA2F152D25C7ED"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6FE7C6A9C9684026"
@@ -263,9 +431,39 @@
 					id: "3891F677D06214C2"
 					item: {
 						count: 1
+						id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "680F95337D9A5E48"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5745B628B5613638"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4BEB4D4124AE105D"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
+				}
+				{
+					id: "659CC2C69BC288E9"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

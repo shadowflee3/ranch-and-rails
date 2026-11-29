@@ -17,7 +17,21 @@
 				id: "plushie_buddies:plushie_cat"
 			}
 			id: "79AB85D7D9D5FC8B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "73ADB2DD0B5DF50E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "618C36BF13096654"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "150864668306A61B"
@@ -37,7 +51,21 @@
 				id: "plushie_buddies:plushie_cow"
 			}
 			id: "633F503FB21AC050"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "12E0C1C70691F4F7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "68E1DEC5E40A98AC"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1D8DA582E8E52147"
@@ -57,7 +85,21 @@
 				id: "plushie_buddies:plushie_chicken"
 			}
 			id: "01C8BE422E823DCF"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7DD96F39FB9924EA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0100ACA18F1B12A8"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "36D0C82F19A550C7"
@@ -77,7 +119,21 @@
 				id: "plushie_buddies:plushie_donkey"
 			}
 			id: "6BF09CB7632AAAD0"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "164C5EC639CED6AB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2F6AC594806B95D7"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "02970A4F5FED1D87"
@@ -97,7 +153,21 @@
 				id: "plushie_buddies:plushie_allay"
 			}
 			id: "6C968798FA9B1BF9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3CDC227A873EE399"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "29DB9581DFD866B6"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "17DC8D0DEA06D40A"
@@ -117,7 +187,21 @@
 				id: "plushie_buddies:plushie_axolotl"
 			}
 			id: "570CC23FB3C8D68C"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "717A32F5259B8E09"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "79A43DE5DF13328B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6E7D658BAED12FDA"
@@ -137,7 +221,21 @@
 				id: "plushie_buddies:plushie_bee"
 			}
 			id: "147C303872978848"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "00F05AB59A67E996"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "52BFF4934C0969D8"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1C81CA3EFCC37887"
@@ -157,7 +255,21 @@
 				id: "plushie_buddies:plushie_camel"
 			}
 			id: "3359C46BC70316DF"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "48373F8D87E5984A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7FF1454E2CF26425"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1239936DDE267662"
@@ -177,7 +289,21 @@
 				id: "plushie_buddies:plushie_dolphin"
 			}
 			id: "3747ACA7D5AEED44"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4D01657C488A37B7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "27E715A872032F84"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "2D300F8D3C74C107"
@@ -197,7 +323,21 @@
 				id: "plushie_buddies:plushie_armadillo"
 			}
 			id: "562517D4D850860B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7118BC133C21D9E2"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "218B6A4DAA300E43"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "07451AC9D85E24B7"
@@ -217,7 +357,21 @@
 				id: "plushie_buddies:plushie_bat"
 			}
 			id: "59770A18F7BC53FE"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3FE87937C765DCA8"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "758102F44A3B1F3F"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "78C32522F8D69205"
@@ -237,7 +391,21 @@
 				id: "plushie_buddies:plushie_creeper"
 			}
 			id: "606B6022C2F5D277"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2A00F03D5680AF7A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7904B2285012F352"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0B03FBE6B1CD1D70"
@@ -263,9 +431,38 @@
 					id: "56C9FED707E411E4"
 					item: {
 						count: 1
+						id: "plushie_buddies:plushie_enderdragon"
+					}
+					type: "item"
+				}
+				{
+					id: "18F6690100A532D6"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_warden"
+					}
+					type: "item"
+				}
+				{
+					id: "4606BAF3CA95CF52"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_horse"
+					}
+					type: "item"
+				}
+				{
+					id: "5A64252BE0492F1D"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
+				}
+				{
+					id: "087797DA2300A998"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

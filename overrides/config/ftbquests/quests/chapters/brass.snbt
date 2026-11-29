@@ -24,6 +24,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "2BE1802EEE3E68F9"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -52,6 +57,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "16ACC9D2CA97CC58"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -78,6 +88,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "55522FFD14FE25DD"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -107,6 +122,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "50D7232ED6F2FBD4"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -134,6 +154,11 @@
 						id: "create:schedule"
 					}
 					type: "item"
+				}
+				{
+					id: "4516D67445B0E2D3"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -171,6 +196,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "0D98C96ED232B391"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -206,6 +236,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "59109CEBE29ACDDF"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -232,6 +267,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "1181848156AEDC9F"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -262,8 +302,24 @@
 					type: "stage"
 				}
 				{
-					count: 4
 					id: "459047836646BD71"
+					item: {
+						count: 1
+						id: "swem:horse_armor_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "7B8D34CD6F270B72"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7FB05D630A7C8995"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -271,7 +327,7 @@
 					type: "item"
 				}
 				{
-					id: "7B8D34CD6F270B72"
+					id: "2217EF654BC13E4E"
 					type: "xp"
 					xp: 300
 				}

@@ -22,6 +22,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "731A988C08F3ADDF"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -44,6 +49,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "1AECBAF80EA8D824"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -65,6 +75,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "7E570D96D211B71F"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -92,6 +107,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "5414FC7A4CA54E3E"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -113,6 +133,11 @@
 						id: "waystones:warp_stone"
 					}
 					type: "item"
+				}
+				{
+					id: "02A0974125FE6E10"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [

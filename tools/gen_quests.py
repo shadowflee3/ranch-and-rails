@@ -110,6 +110,8 @@ def build_rewards(qid, rewards):
     for r in rewards:
         if r[0] == "coins":
             spurs = r[1]
+            if spurs <= 0:
+                continue
             for coin, val in COINS:
                 c = spurs // val
                 if c:
@@ -147,6 +149,12 @@ def chapter(name, title, icon, group, order, quests, subtitle=None, repeatable=F
             lang[f"quest.{qid}.quest_subtitle"] = q["sub"]
         if q.get("desc"):
             lang[f"quest.{qid}.quest_desc"] = q["desc"]
+        rw = list(q.get("rewards", []))
+        if not rw:
+            problems.append(f"quest with no reward: {name}.{q['key']} ({q['title']})")
+        if not any(r[0] == "xp" for r in rw) and not (repeatable or q.get("repeat")):
+            rw.append(("xp", 25))
+        q["rewards"] = rw
         deps = []
         for dkey in q.get("deps", []):
             full = dkey if "." in dkey else f"{name}.{dkey}"
@@ -200,17 +208,17 @@ CH.append(chapter("welcome", "Welcome", "minecraft:book", "", 0, [
                "Right-click it while holding a stack.",
                "You get paid at sunrise.",
                "",
-               "Cooked food and drinks pay much more than raw crops."]),
+               "Cooked food and drinks pay much more than raw crops."], rewards=[("coins", 16)]),
     dict(key="bin", title="Build a Shipping Bin", deps=["money"], pos=(5, -1), tasks=[("item", "kubejs:shipping_bin", 1)],
          desc=["Make a Shipping Bin from planks, slabs and a chest.", "Put it near your house."],
          rewards=[("coins", 32)]),
     dict(key="stages", title="Locked items", sub="Why some items have a lock", deps=["start"], pos=(2.5, 1), icon="create:cogwheel",
          desc=["Some mods start locked.", "Finish a chapter on the Main Path to unlock the next set of mods.",
                "Locked items show a lock in EMI and can't be crafted yet.",
-               "", "Type &e/stage&r to see the progression map."]),
+               "", "Type &e/stage&r to see the progression map."], rewards=[("coins", 16)]),
     dict(key="team", title="Play together", sub="Teams share quests", deps=["start"], pos=(0, 2.5), icon="minecraft:white_bed",
          desc=["Make a team with &e/ftbteams party create&r.", "Your team shares quest progress and unlocks.",
-               "Claim land on the map (press M) so nobody breaks your stuff."]),
+               "Claim land on the map (press M) so nobody breaks your stuff."], rewards=[("item", "minecraft:white_bed", 1), ("coins", 16)]),
 ]))
 
 # ---------------- Main path ----------------
@@ -238,11 +246,11 @@ main_ch("homestead", 0, "1 · Homestead", "swem:western_saddle_brown", "Hand too
     dict(key="water", title="Water trough", deps=["horse"], pos=(6, 2), tasks=[("item", "swem:water_trough", 1)],
          desc=["Horses get thirsty. Keep a trough by the stable."], rewards=[("item", "swem:oat_bushel", 8)]),
     dict(key="stall", title="A barn of your own", deps=["saddle", "water"], pos=(8, 1), tasks=[("item", "swem:oak_stall_horse", 4)],
-         desc=["Build a barn with a few stalls.", "Put hay and water in each one."], rewards=[("coins", 64)]),
+         desc=["Build a barn with a few stalls.", "Put hay and water in each one."], rewards=[("item", "sophisticatedbackpacks:backpack", 1), ("coins", 64)]),
     dict(key="gate", title="Gate: The Mechanical Age", sub="Unlocks Create", deps=["stall", "pot"], pos=(10, 0), size=2.0, shape="hexagon",
          icon="create:cogwheel", tasks=[("check",)],
          desc=["Your homestead is up and running.", "", "Claim this to unlock &6Create&r for your whole team."],
-         rewards=[("stage", "rr:mechanical"), ("coins", 128), ("xp", 100)]),
+         rewards=[("stage", "rr:mechanical"), ("item", "waystones:waystone", 1), ("item", "swem:all_xp_potion", 1), ("coins", 128), ("xp", 100)]),
 ])
 
 main_ch("mechanical", 1, "2 · Mechanical Age", "create:water_wheel", "Create basics: water wheels, auto feed and water", [
@@ -265,7 +273,7 @@ main_ch("mechanical", 1, "2 · Mechanical Age", "create:water_wheel", "Create ba
     dict(key="gate", title="Gate: Brass and Rail", sub="Unlocks brass and trains", deps=["feed"], pos=(10, 0), size=2.0, shape="hexagon",
          icon="create:brass_ingot", tasks=[("item", "create:blaze_burner", 1)],
          desc=["A Blaze Burner heats the mixer hot enough for brass.", "", "Bring one to unlock &6brass, trains and Crafts & Additions&r."],
-         rewards=[("stage", "rr:brass"), ("coins", 192), ("xp", 200)]),
+         rewards=[("stage", "rr:brass"), ("item", "sophisticatedbackpacks:iron_backpack", 1), ("item", "sophisticatedbackpacks:pickup_upgrade", 1), ("coins", 192), ("xp", 200)]),
 ])
 
 main_ch("brass", 2, "3 · Brass and Rail", "create:track", "Brass, trains, Create power turned into FE", [
@@ -287,7 +295,7 @@ main_ch("brass", 2, "3 · Brass and Rail", "create:track", "Brass, trains, Creat
     dict(key="gate", title="Gate: Steam and Steel", sub="Unlocks Immersive Engineering", deps=["alt", "station"], pos=(10, 0), size=2.0, shape="hexagon",
          icon="immersiveengineering:ingot_steel", tasks=[("item", "create:steam_engine", 1)],
          desc=["Build a steam engine to show you're ready for heavy industry.", "", "Unlocks &6Immersive Engineering&r."],
-         rewards=[("stage", "rr:steel"), ("coins", 256), ("xp", 300)]),
+         rewards=[("stage", "rr:steel"), ("item", "swem:horse_armor_gold", 1), ("item", "waystones:warp_stone", 1), ("coins", 256), ("xp", 300)]),
 ])
 
 main_ch("steel", 3, "4 · Steam and Steel", "immersiveengineering:ingot_steel", "Immersive Engineering: steel, steam, multiblocks", [
@@ -310,7 +318,7 @@ main_ch("steel", 3, "4 · Steam and Steel", "immersiveengineering:ingot_steel", 
     dict(key="gate", title="Gate: Flight", sub="Unlocks Create Aeronautics", deps=["light"], pos=(10, 0), size=2.0, shape="hexagon",
          icon="aeronautics:propeller_bearing", tasks=[("item", "immersiveengineering:plate_steel", 16)],
          desc=["Steel plates for a strong airframe.", "", "Unlocks &6Create Aeronautics&r."],
-         rewards=[("stage", "rr:flight"), ("coins", 384), ("xp", 400)]),
+         rewards=[("stage", "rr:flight"), ("item", "sophisticatedbackpacks:gold_backpack", 1), ("item", "sophisticatedbackpacks:magnet_upgrade", 1), ("coins", 384), ("xp", 400)]),
 ])
 
 main_ch("flight", 4, "5 · Flight", "aeronautics:white_envelope", "Aeronautics airships, including horse transport", [
@@ -331,7 +339,7 @@ main_ch("flight", 4, "5 · Flight", "aeronautics:white_envelope", "Aeronautics a
     dict(key="gate", title="Gate: Electric Age", sub="Unlocks Mekanism and AE2", deps=["horsebox"], pos=(12, 0), size=2.0, shape="hexagon",
          icon="mekanism:metallurgic_infuser", tasks=[("item", "createaddition:modular_accumulator", 4)],
          desc=["Store enough power to run real machines.", "", "Unlocks &6Mekanism&r and &6Applied Energistics 2&r."],
-         rewards=[("stage", "rr:electric"), ("coins", 512), ("xp", 500)]),
+         rewards=[("stage", "rr:electric"), ("item", "minecraft:elytra", 1), ("item", "swem:horse_armor_diamond", 1), ("coins", 512), ("xp", 500)]),
 ])
 
 main_ch("electric", 5, "6 · Electric Age", "mekanism:metallurgic_infuser", "Mekanism power and ore doubling, AE2 storage", [
@@ -350,7 +358,7 @@ main_ch("electric", 5, "6 · Electric Age", "mekanism:metallurgic_infuser", "Mek
     dict(key="gate", title="Gate: Endgame", sub="Unlocks fusion and the MekaSuit", deps=["enrich", "gen", "me"], pos=(9, 0), size=2.0, shape="hexagon",
          icon="mekanismgenerators:fusion_reactor_controller", tasks=[("item", "mekanism:digital_miner", 1)],
          desc=["A Digital Miner proves your factory is ready.", "", "Unlocks the &6Endgame&r."],
-         rewards=[("stage", "rr:endgame"), ("coins", 1024), ("xp", 800)]),
+         rewards=[("stage", "rr:endgame"), ("item", "sophisticatedbackpacks:diamond_backpack", 1), ("item", "minecraft:netherite_ingot", 4), ("coins", 1024), ("xp", 800)]),
 ])
 
 main_ch("endgame", 6, "7 · Endgame", "mekanismgenerators:fusion_reactor_controller", "Fusion power, big automation, the final builds", [
@@ -460,28 +468,38 @@ CH.append(chapter("feed_shop", "Feed and Tack Shop", "swem:timothy_bale", G["sho
 ], repeatable=True))
 
 # ---------------- Bundles ----------------
+# Each slot pays you back right away (coins worth more than shipping the items, plus XP).
+# The finished bundle gives real items, not just coins.
 def bundle(name, order, title, icon, slots, reward, note):
     qs = []
-    for i, (item, n) in enumerate(slots):
+    for i, (item, n, pay) in enumerate(slots):
         qs.append(dict(key=f"s{i}", title=INDEX.get(item.split(':')[0], {}).get(item.split(':')[1], item.split(':')[1].replace('_', ' ').title()),
-                       pos=((i % 3) * 1.5 - 1.5, -2 if i < 3 else 2), tasks=[("give", item, n)]))
+                       pos=((i % 3) * 1.5 - 1.5, -2 if i < 3 else 2), tasks=[("give", item, n)],
+                       desc=[f"Hand in {n}. You get paid for it right away."],
+                       rewards=[("coins", pay), ("xp", 30)]))
     qs.append(dict(key="hub", title=f"{title} Bundle", sub="Fill every slot", deps=[f"s{i}" for i in range(len(slots))],
-                   pos=(0, 0), size=2.5, shape="gear", icon=icon, tasks=[("check",)], desc=[note, "", "Hand in every item around this bundle to claim the reward."],
-                   rewards=reward))
+                   pos=(0, 0), size=2.5, shape="gear", icon=icon, tasks=[("check",)], desc=[note, "", "Hand in every item around this bundle to claim the big reward."],
+                   rewards=reward + [("xp", 250)]))
     CH.append(chapter(name, title, icon, G["bundles"], order, qs))
 
-bundle("bundle_stable", 0, "Stable", "swem:timothy_bale", [("swem:timothy_bale", 16), ("swem:alfalfa_bale", 16), ("swem:oat_bushel", 16), ("minecraft:carrot", 32), ("minecraft:apple", 16), ("minecraft:golden_carrot", 4)],
-       [("item", "swem:quality_bale", 16), ("coins", 256)], "Everything a well-fed stable needs.")
-bundle("bundle_pantry", 1, "Pantry", "minecraft:bread", [("minecraft:bread", 16), ("farmersdelight:beef_stew", 4), ("bakery:croissant", 8), ("farm_and_charm:flour", 16), ("minecraft:egg", 16), ("minecraft:milk_bucket", 1)],
-       [("item", "farmersdelight:stove", 1), ("coins", 256)], "A full pantry for the winter.")
-bundle("bundle_workshop", 2, "Workshop", "create:cogwheel", [("create:andesite_alloy", 32), ("create:cogwheel", 16), ("create:shaft", 16), ("minecraft:iron_ingot", 32), ("minecraft:copper_ingot", 32), ("create:zinc_ingot", 16)],
-       [("item", "create:blaze_burner", 1), ("coins", 256)], "Spare parts for the machine shop.")
-bundle("bundle_fish", 3, "Fish Tank", "aquaculture:smallmouth_bass", [("aquaculture:smallmouth_bass", 4), ("aquaculture:brown_trout", 4), ("aquaculture:catfish", 2), ("minecraft:salmon", 8), ("minecraft:cod", 8), ("minecraft:tropical_fish", 2)],
-       [("item", "aquaculture:gold_fishing_rod", 1), ("coins", 256)], "Fish from every river and sea.")
-bundle("bundle_brewery", 4, "Brewery", "vinery:red_wine", [("vinery:red_wine", 2), ("brewery:beer_wheat", 2), ("herbalbrews:hibiscus", 8), ("brewery:hops", 16), ("vinery:red_grape", 32), ("minecraft:honey_bottle", 4)],
-       [("item", "brewery:copper_brewingstation", 1), ("coins", 384)], "The finest drinks in the valley.")
-bundle("bundle_vault", 5, "Vault", "numismatics:crown", [("numismatics:crown", 1), ("numismatics:cog", 4), ("minecraft:emerald", 8), ("minecraft:diamond", 4), ("minecraft:gold_ingot", 16), ("minecraft:amethyst_shard", 16)],
-       [("item", "plushie_buddies:plushie_allay", 1), ("item", "numismatics:crown", 3)], "Invest now, get more back.")
+bundle("bundle_stable", 0, "Stable", "swem:timothy_bale",
+       [("swem:timothy_bale", 16, 48), ("swem:alfalfa_bale", 16, 64), ("swem:oat_bushel", 16, 32), ("minecraft:carrot", 32, 24), ("minecraft:apple", 16, 24), ("minecraft:golden_carrot", 4, 48)],
+       [("item", "swem:horse_armor_iron", 1), ("item", "swem:all_xp_potion", 2), ("item", "swem:quality_bale", 16), ("coins", 256)], "Everything a well-fed stable needs. Reward: iron horse armor and training potions.")
+bundle("bundle_pantry", 1, "Pantry", "minecraft:bread",
+       [("minecraft:bread", 16, 64), ("farmersdelight:beef_stew", 4, 64), ("bakery:croissant", 8, 64), ("farm_and_charm:flour", 16, 32), ("minecraft:egg", 16, 16), ("minecraft:milk_bucket", 1, 8)],
+       [("item", "farmersdelight:stove", 1), ("item", "farmersdelight:diamond_knife", 1), ("item", "sophisticatedbackpacks:feeding_upgrade", 1), ("coins", 256)], "A full pantry for the winter. Reward: a stove, a diamond knife and a backpack that feeds you.")
+bundle("bundle_workshop", 2, "Workshop", "create:cogwheel",
+       [("create:andesite_alloy", 32, 48), ("create:cogwheel", 16, 32), ("create:shaft", 16, 24), ("minecraft:iron_ingot", 32, 64), ("minecraft:copper_ingot", 32, 48), ("create:zinc_ingot", 16, 48)],
+       [("item", "create:blaze_burner", 1), ("item", "sophisticatedbackpacks:magnet_upgrade", 1), ("coins", 256)], "Spare parts for the machine shop. Reward: a Blaze Burner and a magnet upgrade for your backpack.")
+bundle("bundle_fish", 3, "Fish Tank", "aquaculture:smallmouth_bass",
+       [("aquaculture:smallmouth_bass", 4, 32), ("aquaculture:brown_trout", 4, 32), ("aquaculture:catfish", 2, 24), ("minecraft:salmon", 8, 24), ("minecraft:cod", 8, 16), ("minecraft:tropical_fish", 2, 24)],
+       [("item", "aquaculture:neptunium_fishing_rod", 1), ("item", "aquaculture:tackle_box", 1), ("item", "aquaculture:double_hook", 1), ("coins", 256)], "Fish from every river and sea. Reward: the Neptunium rod, the best in the game.")
+bundle("bundle_brewery", 4, "Brewery", "vinery:red_wine",
+       [("vinery:red_wine", 2, 48), ("brewery:beer_wheat", 2, 32), ("herbalbrews:hibiscus", 8, 16), ("brewery:hops", 16, 24), ("vinery:red_grape", 32, 24), ("minecraft:honey_bottle", 4, 16)],
+       [("item", "brewery:copper_brewingstation", 1), ("item", "brewery:brewfest_hat", 1), ("item", "vinery:oak_wine_rack_big", 2), ("coins", 384)], "The finest drinks in the valley. Reward: a copper brewing station and a brewfest hat.")
+bundle("bundle_vault", 5, "Vault", "numismatics:crown",
+       [("numismatics:crown", 1, 0), ("numismatics:cog", 4, 0), ("minecraft:emerald", 8, 32), ("minecraft:diamond", 4, 64), ("minecraft:gold_ingot", 16, 48), ("minecraft:amethyst_shard", 16, 16)],
+       [("item", "numismatics:crown", 4), ("item", "minecraft:totem_of_undying", 1), ("item", "sophisticatedbackpacks:gold_backpack", 1), ("item", "plushie_buddies:plushie_allay", 1)], "An investment. Put in about 2 Crowns of value, get 4 Crowns back plus a gold backpack and a Totem.")
 
 # ---------------- Guides (info only) ----------------
 def guide(name, order, title, icon, pages):
@@ -523,40 +541,58 @@ guide("guide_travel", 5, "Travel", "waystones:waystone", [
 ])
 
 # ---------------- Collections ----------------
-def collection(name, order, title, icon, items, reward):
+# Every entry pays a little when you first get it. Finishing a collection gives a themed item.
+def collection(name, order, title, icon, items, reward, note):
     qs = []
     cols = 6
     for i, it in enumerate(items):
         nm = INDEX.get(it.split(':')[0], {}).get(it.split(':')[1], it.split(':')[1].replace('_', ' ').title())
-        qs.append(dict(key=f"c{i}", title=nm, pos=((i % cols) * 1.25, (i // cols) * 1.25 + 2), tasks=[("item", it, 1)], icon=it))
+        qs.append(dict(key=f"c{i}", title=nm, pos=((i % cols) * 1.25, (i // cols) * 1.25 + 2), tasks=[("item", it, 1)], icon=it,
+                       rewards=[("coins", 8), ("xp", 20)]))
     qs.append(dict(key="done", title=f"{title} complete", sub="Collect them all", deps=[f"c{i}" for i in range(len(items))],
-                   pos=((cols - 1) * 0.625, 0), size=2.0, shape="gear", icon=icon, tasks=[("check",)], rewards=reward))
+                   pos=((cols - 1) * 0.625, 0), size=2.0, shape="gear", icon=icon, tasks=[("check",)], desc=[note],
+                   rewards=reward + [("xp", 500)]))
     CH.append(chapter(name, title, icon, G["collection"], order, qs))
     return f"{name}.done"
 
 done = []
 done.append(collection("col_crops", 0, "Crops", "minecraft:wheat", ["minecraft:wheat", "minecraft:carrot", "minecraft:potato", "minecraft:beetroot", "minecraft:pumpkin", "minecraft:melon",
     "farmersdelight:tomato", "farmersdelight:cabbage", "farmersdelight:onion", "farmersdelight:rice", "farm_and_charm:barley", "farm_and_charm:oat",
-    "farm_and_charm:corn", "farm_and_charm:lettuce", "vinery:red_grape", "vinery:white_grape", "brewery:hops", "herbalbrews:green_tea_leaf"], [("coins", 512)]))
+    "farm_and_charm:corn", "farm_and_charm:lettuce", "vinery:red_grape", "vinery:white_grape", "brewery:hops", "herbalbrews:green_tea_leaf"],
+    [("item", "farmingforblockheads:green_fertilizer", 32), ("item", "farmingforblockheads:red_fertilizer", 32), ("item", "farmingforblockheads:yellow_fertilizer", 32), ("item", "farmersdelight:rich_soil", 32), ("coins", 512)],
+    "Reward: a big stack of every fertilizer and rich soil for a top-tier farm."))
 done.append(collection("col_fish", 1, "Fish", "aquaculture:smallmouth_bass", ["minecraft:cod", "minecraft:salmon", "minecraft:tropical_fish", "minecraft:pufferfish",
-    "aquaculture:smallmouth_bass", "aquaculture:brown_trout", "aquaculture:catfish", "aquaculture:jellyfish"], [("coins", 384)]))
+    "aquaculture:smallmouth_bass", "aquaculture:brown_trout", "aquaculture:catfish", "aquaculture:jellyfish"],
+    [("item", "aquaculture:diamond_fishing_rod", 1), ("item", "aquaculture:diamond_hook", 1), ("item", "minecraft:heart_of_the_sea", 1), ("coins", 384)],
+    "Reward: a diamond rod and hook, and a Heart of the Sea."))
 done.append(collection("col_foods", 2, "Foods", "farmersdelight:beef_stew", ["minecraft:bread", "minecraft:cake", "minecraft:pumpkin_pie", "minecraft:cookie",
     "farmersdelight:beef_stew", "farmersdelight:fish_stew", "farmersdelight:fried_rice", "bakery:croissant", "bakery:strawberry_cake", "bakery:bread_with_jam",
-    "farm_and_charm:barley_soup", "farm_and_charm:oatmeal_with_strawberries"], [("coins", 512)]))
+    "farm_and_charm:barley_soup", "farm_and_charm:oatmeal_with_strawberries"],
+    [("item", "sophisticatedbackpacks:advanced_feeding_upgrade", 1), ("item", "farmersdelight:skillet", 1), ("item", "minecraft:golden_apple", 4), ("coins", 512)],
+    "Reward: an advanced feeding upgrade so your backpack keeps you fed with your best food."))
 done.append(collection("col_drinks", 3, "Drinks", "vinery:red_wine", ["vinery:red_wine", "vinery:cherry_wine", "vinery:chenet_wine", "vinery:bolvar_wine",
-    "brewery:beer_wheat", "brewery:beer_barley", "brewery:beer_hops", "brewery:whiskey_jojannik", "minecraft:honey_bottle"], [("coins", 768)]))
+    "brewery:beer_wheat", "brewery:beer_barley", "brewery:beer_hops", "brewery:whiskey_jojannik", "minecraft:honey_bottle"],
+    [("item", "brewery:netherite_brewingstation", 1), ("item", "brewery:beer_mug", 4), ("coins", 768)],
+    "Reward: the netherite brewing station, the best one there is."))
 done.append(collection("col_plushies", 4, "Plushies", "plushie_buddies:plushie_cat", ["plushie_buddies:plushie_cat", "plushie_buddies:plushie_cow", "plushie_buddies:plushie_chicken",
     "plushie_buddies:plushie_donkey", "plushie_buddies:plushie_allay", "plushie_buddies:plushie_axolotl", "plushie_buddies:plushie_bee", "plushie_buddies:plushie_camel",
-    "plushie_buddies:plushie_dolphin", "plushie_buddies:plushie_armadillo", "plushie_buddies:plushie_bat", "plushie_buddies:plushie_creeper"], [("coins", 512)]))
+    "plushie_buddies:plushie_dolphin", "plushie_buddies:plushie_armadillo", "plushie_buddies:plushie_bat", "plushie_buddies:plushie_creeper"],
+    [("item", "plushie_buddies:plushie_enderdragon", 1), ("item", "plushie_buddies:plushie_warden", 1), ("item", "plushie_buddies:plushie_horse", 1), ("coins", 512)],
+    "Reward: three rare plushies - Ender Dragon, Warden and Horse."))
 done.append(collection("col_tack", 5, "Tack", "swem:western_saddle_brown", ["swem:western_saddle_brown", "swem:western_bridle_brown", "swem:western_blanket_brown",
     "swem:english_saddle_brown", "swem:english_bridle_brown", "swem:english_blanket_brown", "swem:english_breast_collar_brown", "swem:english_girth_strap_brown",
-    "swem:english_leg_wraps_brown", "swem:adventure_saddle", "swem:adventure_bridle", "swem:adventure_blanket"], [("coins", 512)]))
+    "swem:english_leg_wraps_brown", "swem:adventure_saddle", "swem:adventure_bridle", "swem:adventure_blanket"],
+    [("item", "swem:horse_armor_diamond", 1), ("item", "swem:adventure_saddle_elven", 1), ("item", "swem:all_xp_potion", 4), ("coins", 512)],
+    "Reward: diamond horse armor and the Elven adventure saddle."))
 done.append(collection("col_minerals", 6, "Minerals", "minecraft:diamond", ["minecraft:coal", "minecraft:raw_iron", "minecraft:raw_copper", "minecraft:raw_gold",
     "minecraft:redstone", "minecraft:lapis_lazuli", "minecraft:diamond", "minecraft:emerald", "minecraft:amethyst_shard", "minecraft:quartz",
-    "create:zinc_ingot", "mekanism:raw_osmium", "ae2:certus_quartz_crystal"], [("coins", 512)]))
+    "create:zinc_ingot", "mekanism:raw_osmium", "ae2:certus_quartz_crystal"],
+    [("item", "sophisticatedbackpacks:diamond_backpack", 1), ("item", "sophisticatedbackpacks:advanced_magnet_upgrade", 1), ("item", "minecraft:diamond_pickaxe", 1), ("coins", 512)],
+    "Reward: a diamond backpack with an advanced magnet upgrade."))
 CH.append(chapter("col_perfection", "Perfection", "minecraft:nether_star", G["collection"], 7, [
     dict(key="perfect", title="Perfection", sub="Finish every collection", deps=done, pos=(0, 0), size=3.0, shape="gear", icon="minecraft:nether_star",
-         tasks=[("check",)], desc=["You collected everything the valley has to offer."], rewards=[("item", "numismatics:sun", 4), ("item", "plushie_buddies:plushie_allay", 1)]),
+         tasks=[("check",)], desc=["You collected everything the valley has to offer.", "", "Reward: an Elytra, a Totem, the Wither plushie and 4 Suns."],
+         rewards=[("item", "minecraft:elytra", 1), ("item", "minecraft:totem_of_undying", 1), ("item", "plushie_buddies:plushie_wither", 1), ("item", "numismatics:sun", 4), ("xp", 2000)]),
 ]))
 
 # =====================================================================================

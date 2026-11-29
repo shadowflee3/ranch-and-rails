@@ -13,7 +13,13 @@
 	quests: [
 		{
 			id: "27B4349A81703020"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "792DC32EA0FE62BD"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -30,7 +36,13 @@
 		}
 		{
 			id: "55527FE1F909995F"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "43CCF56207719210"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -48,7 +60,22 @@
 		}
 		{
 			id: "577C1D2F91702E4A"
-			rewards: [ ]
+			rewards: [
+				{
+					count: 2
+					id: "0565F5DA81EEE81D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "432E479CF1EFB11E"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -66,7 +93,21 @@
 		}
 		{
 			id: "36BBD979C7D12DAF"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "409C810779CA7D25"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5464439FA7B9444D"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -84,7 +125,22 @@
 		}
 		{
 			id: "569708711E2BF141"
-			rewards: [ ]
+			rewards: [
+				{
+					count: 3
+					id: "284C84E77B257923"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "60AF8A638CDEED57"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -102,7 +158,21 @@
 		}
 		{
 			id: "5534B95EC1065ED4"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "066034E83767331E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5D8FA1E5A93A190A"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -127,7 +197,32 @@
 			id: "62ED26DCECDF9B5C"
 			rewards: [
 				{
+					count: 4
 					id: "2AD917FED0B02588"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "07DF4253429070AF"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "5663C8B15D4C9AF2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "181B8C047CE9C29F"
 					item: {
 						count: 1
 						id: "plushie_buddies:plushie_allay"
@@ -135,13 +230,9 @@
 					type: "item"
 				}
 				{
-					count: 3
-					id: "07DF4253429070AF"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					id: "423DA412F715FDBA"
+					type: "xp"
+					xp: 250
 				}
 			]
 			shape: "gear"

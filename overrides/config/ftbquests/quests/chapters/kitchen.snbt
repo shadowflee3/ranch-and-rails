@@ -22,6 +22,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "268E4DE679BA60BF"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -57,6 +62,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "254E251B5FAD6BC3"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -84,6 +94,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "7F1356998F0D8D9B"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -110,6 +125,11 @@
 						id: "bakery:cake_stand"
 					}
 					type: "item"
+				}
+				{
+					id: "7A3455B149B0EB4D"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -145,6 +165,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "17E44D07DE423777"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -171,6 +196,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "2C813D38D85275D8"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -215,6 +245,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "3FAD68FCC74B9587"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -243,6 +278,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "5983E0DC3D78B4F5"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -268,6 +308,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "68FEA21A23936F07"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -296,6 +341,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "57723554494023D0"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d

@@ -22,6 +22,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "369318A92E9EF677"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -47,6 +52,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "6A28E1AAFCAAA4CD"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -74,6 +84,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "03E1731AA620E68A"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -111,6 +126,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "7A2D288E4D96703B"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -147,6 +167,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "59B50EEECB83C76F"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -174,6 +199,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "33A7D7ADFD8E61D0"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -221,6 +251,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "29D58FFFAAAF0C7B"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -263,6 +298,11 @@
 						id: "plushie_buddies:plushie_cat"
 					}
 					type: "item"
+				}
+				{
+					id: "0583F3174DF3AA59"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d

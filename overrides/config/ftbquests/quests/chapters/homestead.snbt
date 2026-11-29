@@ -23,6 +23,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "67BEBA888423BC66"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -51,6 +56,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "33451290538658A6"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -77,6 +87,11 @@
 						id: "minecraft:bone_meal"
 					}
 					type: "item"
+				}
+				{
+					id: "522C3D195D8EB28F"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -113,6 +128,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "3C1E3CFC98D7C00E"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -139,6 +159,11 @@
 						id: "minecraft:raw_copper"
 					}
 					type: "item"
+				}
+				{
+					id: "540C6A1421651ACB"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -172,6 +197,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "5971886CEA5053FE"
+					type: "xp"
+					xp: 25
+				}
 			]
 			size: 1.25d
 			tasks: [
@@ -198,6 +228,11 @@
 						id: "swem:western_blanket_brown"
 					}
 					type: "item"
+				}
+				{
+					id: "2FD47D7A34D27D4A"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -234,6 +269,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "17317F3C2EC81ECB"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -256,9 +296,22 @@
 					id: "00FC7C507509FBED"
 					item: {
 						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "4299E00C635D784F"
+					item: {
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "4DCC42DC4E3A4B37"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -290,8 +343,24 @@
 					type: "stage"
 				}
 				{
-					count: 2
 					id: "0C8354084C00468C"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "521FF4255C40C871"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4CCF4291FCA3C37D"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -299,7 +368,7 @@
 					type: "item"
 				}
 				{
-					id: "521FF4255C40C871"
+					id: "37BB64A5C5E11A8C"
 					type: "xp"
 					xp: 100
 				}

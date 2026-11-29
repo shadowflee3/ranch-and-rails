@@ -17,7 +17,21 @@
 				id: "minecraft:coal"
 			}
 			id: "5E7D29E56CE9A61B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3A4D74D85898E193"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "176504976BC05258"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7A13F55ADAB8A9C7"
@@ -37,7 +51,21 @@
 				id: "minecraft:raw_iron"
 			}
 			id: "0B81EC1DB84D482C"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1FB136FDD878DA30"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0C594EF52738829D"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3E4DF4D027079E7E"
@@ -57,7 +85,21 @@
 				id: "minecraft:raw_copper"
 			}
 			id: "523FED9809F97177"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "4CFBCA9C15295782"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4D0DDFCE197B92F5"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "66EF44A1832E6436"
@@ -77,7 +119,21 @@
 				id: "minecraft:raw_gold"
 			}
 			id: "7F3CCEC57097057B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0DF55BB048EFDEB1"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2E72C32B2E51A667"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "12D1C4438FA6E682"
@@ -97,7 +153,21 @@
 				id: "minecraft:redstone"
 			}
 			id: "0B1B4E91FFB4F9A3"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "29AAA22A75C2F3FF"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "657E72DB256EB718"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0754A214F12C7F91"
@@ -117,7 +187,21 @@
 				id: "minecraft:lapis_lazuli"
 			}
 			id: "0902716C5F87F385"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7E20DA6C151E3C8C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "74E84B954D23E451"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "31B8F0CD89F3956E"
@@ -137,7 +221,21 @@
 				id: "minecraft:diamond"
 			}
 			id: "75B2C77AD7693456"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "13B6D37F7BABF8ED"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6423559C98F6B9CA"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "76DCF5676E3C75A1"
@@ -157,7 +255,21 @@
 				id: "minecraft:emerald"
 			}
 			id: "57D62B5DE9EC1228"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6D0792342C9AC1BB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7091CACF0941622C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "59861C9E34AD85C0"
@@ -177,7 +289,21 @@
 				id: "minecraft:amethyst_shard"
 			}
 			id: "42A29399D0A7236D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "370B14595E45F2BA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "1F817962F529DA7E"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3F0F5707B2A85FA5"
@@ -197,7 +323,21 @@
 				id: "minecraft:quartz"
 			}
 			id: "368D28CF6708D02A"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "616DC3DD75433B0C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6593A6362BEF80FF"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "2E93F53709C8B62D"
@@ -217,7 +357,21 @@
 				id: "create:zinc_ingot"
 			}
 			id: "2185230F92B9818D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "226A29BC3E9B163D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "17333AD2EEEFA7B4"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "099BF0D779903C7F"
@@ -237,7 +391,21 @@
 				id: "mekanism:raw_osmium"
 			}
 			id: "585126CEDFA0747E"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "17ED7076E6FFD8CC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "56E534F15C67AA94"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7AC824DCED62BD8D"
@@ -257,7 +425,21 @@
 				id: "ae2:certus_quartz_crystal"
 			}
 			id: "0033437B70B4F338"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6F3A5E64A1CAA237"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "784A0FAD1FAB28A4"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6F81A2B72682439D"
@@ -283,9 +465,38 @@
 					id: "156FF51277985D45"
 					item: {
 						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "678C53AFA613FFF2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "0EFFCDCA99496718"
+					item: {
+						count: 1
+						id: "minecraft:diamond_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "0AE53A0835CD636E"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
+				}
+				{
+					id: "13E58C4731C0B294"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

@@ -59,7 +59,7 @@
 	quest.01C8BE422E823DCF.title: "Chicken Plushie"
 	quest.0293F61339607C92.quest_desc: ["Press M for the map. Claim land there so it's safe."]
 	quest.0293F61339607C92.title: "Map and minimap"
-	quest.044848536A0C9C01.quest_desc: ["Spare parts for the machine shop.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.044848536A0C9C01.quest_desc: ["Spare parts for the machine shop. Reward: a Blaze Burner and a magnet upgrade for your backpack.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.044848536A0C9C01.quest_subtitle: "Fill every slot"
 	quest.044848536A0C9C01.title: "Workshop Bundle"
 	quest.0644B737552D214E.quest_desc: ["Hold the backtick key (`) while you mine to break a whole vein or tree."]
@@ -71,12 +71,14 @@
 	quest.08A70AFAA608D7F9.quest_desc: ["A brushed horse is a happy horse."]
 	quest.08A70AFAA608D7F9.title: "Grooming"
 	quest.0902716C5F87F385.title: "Lapis Lazuli"
+	quest.090284B864D6016E.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.090284B864D6016E.title: "Golden Carrot"
 	quest.0924D56A1EA41218.quest_desc: ["Build your ship, then use a Physics Assembler to make it move."]
 	quest.0924D56A1EA41218.title: "Assembling"
 	quest.098B26997BFA6715.quest_desc: ["Chipped benches turn one block into dozens of styles."]
 	quest.098B26997BFA6715.title: "Carpenter's Table"
 	quest.09B272B592EC9568.title: "Propellers"
+	quest.0AFF978E039364A3.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.0AFF978E039364A3.title: "Apple"
 	quest.0B1B4E91FFB4F9A3.title: "Redstone"
 	quest.0B81EC1DB84D482C.title: "Raw Iron"
@@ -98,10 +100,11 @@
 	quest.0FFAB941AD4F9FCE.title: "A new foal"
 	quest.100030737564AEE7.quest_desc: ["Press iron into sheets for better machines."]
 	quest.100030737564AEE7.title: "Mechanical Press"
-	quest.1020E02549F325E4.quest_desc: ["A full pantry for the winter.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.1020E02549F325E4.quest_desc: ["A full pantry for the winter. Reward: a stove, a diamond knife and a backpack that feeds you.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.1020E02549F325E4.quest_subtitle: "Fill every slot"
 	quest.1020E02549F325E4.title: "Pantry Bundle"
 	quest.1039D9B3BF75BC3F.title: "Bread"
+	quest.10413388FB43002B.quest_desc: ["Reward: a diamond rod and hook, and a Heart of the Sea."]
 	quest.10413388FB43002B.quest_subtitle: "Collect them all"
 	quest.10413388FB43002B.title: "Fish complete"
 	quest.104D686CD123B885.quest_desc: ["Mixers make dough, alloys and horse feed in bulk."]
@@ -111,14 +114,17 @@
 	quest.1121E429F302393F.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.1121E429F302393F.title: "32 Clay"
 	quest.11DC9F418A32221F.title: "Hops"
+	quest.1209CDCFFD877793.quest_desc: ["Reward: a diamond backpack with an advanced magnet upgrade."]
 	quest.1209CDCFFD877793.quest_subtitle: "Collect them all"
 	quest.1209CDCFFD877793.title: "Minerals complete"
+	quest.13682EE01E2B6C19.quest_desc: ["Reward: three rare plushies - Ender Dragon, Warden and Horse."]
 	quest.13682EE01E2B6C19.quest_subtitle: "Collect them all"
 	quest.13682EE01E2B6C19.title: "Plushies complete"
 	quest.13A5211BBBB75269.quest_desc: ["Engineer's Goggles show how much power a machine needs."]
 	quest.13A5211BBBB75269.title: "See the stress"
 	quest.13D95F8B96A9A72D.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.13D95F8B96A9A72D.title: "4 Quality Bales"
+	quest.13FE73D5940C67BC.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.13FE73D5940C67BC.title: "Flour"
 	quest.13FFE22EAC82E7E3.title: "First aid"
 	quest.147C303872978848.title: "Bee Plushie"
@@ -139,12 +145,14 @@
 	quest.198767A26CC7D451.title: "Gate: The Mechanical Age"
 	quest.1A1E95683B54B16D.quest_desc: ["Saddle, bridle and blanket. Tre's Tack Shop adds many more colors."]
 	quest.1A1E95683B54B16D.title: "Tack"
+	quest.1B1F02870B2834EC.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.1B1F02870B2834EC.title: "Bread"
 	quest.1C7B4041D27C4D6D.quest_desc: ["Money is Numismatics coins.", "Small to big: Spur, Bevel (8), Sprocket (16), Cog (64), Crown (512), Sun (4096).", "", "Sell food and goods in a &6Shipping Bin&r.", "Right-click it while holding a stack.", "You get paid at sunrise.", "", "Cooked food and drinks pay much more than raw crops."]
 	quest.1C7B4041D27C4D6D.quest_subtitle: "Coins and the shipping bin"
 	quest.1C7B4041D27C4D6D.title: "How money works"
 	quest.1CE5876A731092CE.quest_desc: ["Set up cones and practice turns."]
 	quest.1CE5876A731092CE.title: "Practice course"
+	quest.1D28EFB1495DF9E9.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.1D28EFB1495DF9E9.title: "Beef Stew"
 	quest.1D860141D1C729E6.quest_desc: ["Mix copper and zinc with heat."]
 	quest.1D860141D1C729E6.title: "Brass"
@@ -157,9 +165,11 @@
 	quest.20637B112FE11ED2.title: "Cake"
 	quest.209FD86716E46C16.quest_desc: ["Cooked meals fill you up and sell for more."]
 	quest.209FD86716E46C16.title: "Cooking Pot"
+	quest.211E819DC442D764.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.211E819DC442D764.title: "Hops"
 	quest.2185230F92B9818D.title: "Zinc Ingot"
 	quest.230886FFD8D0F83D.title: "Fast travel"
+	quest.23859477CA7BACAC.quest_desc: ["Reward: diamond horse armor and the Elven adventure saddle."]
 	quest.23859477CA7BACAC.quest_subtitle: "Collect them all"
 	quest.23859477CA7BACAC.title: "Tack complete"
 	quest.2450DC28DE7F67E8.title: "Lights and lamps"
@@ -167,21 +177,25 @@
 	quest.24AFA5182271FE2F.title: "Horses and airships"
 	quest.24E5867D5BD75D8C.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.24E5867D5BD75D8C.title: "Western Saddle"
+	quest.2563B285CAF9EF86.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.2563B285CAF9EF86.title: "Shaft"
 	quest.25E65CC1A1D1D342.title: "Organic compost"
 	quest.26911773CE55FEE9.title: "Rice"
+	quest.26FC477D1F8C1A12.quest_desc: ["Hand in 2. You get paid for it right away."]
 	quest.26FC477D1F8C1A12.title: "Wheat Beer"
 	quest.27632AF11A7C93FF.title: "Open a bank account"
+	quest.27B4349A81703020.quest_desc: ["Hand in 1. You get paid for it right away."]
 	quest.27B4349A81703020.title: "Crown"
-	quest.27D88B9E75BEC097.quest_desc: ["You collected everything the valley has to offer."]
+	quest.27D88B9E75BEC097.quest_desc: ["You collected everything the valley has to offer.", "", "Reward: an Elytra, a Totem, the Wither plushie and 4 Suns."]
 	quest.27D88B9E75BEC097.quest_subtitle: "Finish every collection"
 	quest.27D88B9E75BEC097.title: "Perfection"
 	quest.2847B6408C4CDEF9.title: "Cabbage"
 	quest.286969CB1A559072.title: "Energy Cube"
+	quest.29111FB0FC09580F.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.29111FB0FC09580F.title: "Honey Bottle"
 	quest.2917F246403FB11B.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.2917F246403FB11B.title: "64 Sand"
-	quest.2AE37B693CE5FEDF.quest_desc: ["Everything a well-fed stable needs.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.2AE37B693CE5FEDF.quest_desc: ["Everything a well-fed stable needs. Reward: iron horse armor and training potions.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.2AE37B693CE5FEDF.quest_subtitle: "Fill every slot"
 	quest.2AE37B693CE5FEDF.title: "Stable Bundle"
 	quest.2AEDBCEDADCE5F01.title: "Salmon"
@@ -206,7 +220,9 @@
 	quest.360B09C5E01137DD.title: "Brown English Leg Wraps"
 	quest.362244022FF49863.title: "Hot air"
 	quest.368D28CF6708D02A.title: "Quartz"
+	quest.36BBD979C7D12DAF.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.36BBD979C7D12DAF.title: "Diamond"
+	quest.36CC82D756B35160.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.36CC82D756B35160.title: "Carrot"
 	quest.36DA9BDF13A521B4.quest_desc: ["A Blaze Burner heats the mixer hot enough for brass.", "", "Bring one to unlock &6brass, trains and Crafts & Additions&r."]
 	quest.36DA9BDF13A521B4.quest_subtitle: "Unlocks brass and trains"
@@ -216,6 +232,7 @@
 	quest.37B089C10E3FD9E0.title: "16 Lanterns"
 	quest.37C9D6653E51C38A.title: "Jump training"
 	quest.37FFD906E6A53934.title: "Cookie"
+	quest.382B70C60309F0E2.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.382B70C60309F0E2.title: "Zinc Ingot"
 	quest.385C7839E32DCE63.quest_desc: ["Crafts & Additions turns power into rotation and back."]
 	quest.385C7839E32DCE63.title: "Electric Motor"
@@ -255,6 +272,7 @@
 	quest.4373E348EAB65184.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.4373E348EAB65184.title: "32 Oat Bushels"
 	quest.43D7D7E397533251.title: "Mason's Table"
+	quest.442115B95B37396D.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.442115B95B37396D.title: "Copper Ingot"
 	quest.444BDCFA6665ABE9.quest_subtitle: "A full year of farming"
 	quest.444BDCFA6665ABE9.title: "Harvest festival"
@@ -273,6 +291,7 @@
 	quest.46976AF8FC92FA49.title: "Cross-country course"
 	quest.46CF4F8905867150.title: "Bread with Jam"
 	quest.46DADF77F202CA5C.title: "Processors"
+	quest.46F7E5EF760CB500.quest_desc: ["Reward: a big stack of every fertilizer and rich soil for a top-tier farm."]
 	quest.46F7E5EF760CB500.quest_subtitle: "Collect them all"
 	quest.46F7E5EF760CB500.title: "Crops complete"
 	quest.471C6DEC4A8A1132.quest_desc: ["Find iron and smelt it."]
@@ -304,7 +323,7 @@
 	quest.4D951B0AD8A2E83A.title: "Treated wood"
 	quest.4EE342E6525EF360.quest_desc: ["Hold W over a Create item to watch a short tutorial."]
 	quest.4EE342E6525EF360.title: "Ponder"
-	quest.4F3AFBA1D9F85624.quest_desc: ["The finest drinks in the valley.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.4F3AFBA1D9F85624.quest_desc: ["The finest drinks in the valley. Reward: a copper brewing station and a brewfest hat.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.4F3AFBA1D9F85624.quest_subtitle: "Fill every slot"
 	quest.4F3AFBA1D9F85624.title: "Brewery Bundle"
 	quest.4F75CF7B5E5B8DE2.title: "Hops Beer"
@@ -317,27 +336,35 @@
 	quest.520AA7A9177CAEDC.quest_desc: ["Steel goes into almost everything from here on."]
 	quest.520AA7A9177CAEDC.title: "Steel"
 	quest.523FED9809F97177.title: "Raw Copper"
+	quest.52E2D9415D7AB042.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.52E2D9415D7AB042.title: "Andesite Alloy"
 	quest.533DD6B5F2515804.quest_desc: ["Grind wheat into flour for bread and baking."]
 	quest.533DD6B5F2515804.title: "Millstone"
 	quest.53E8A6CCF84AC72B.title: "White Grape"
+	quest.5435BF27F53DF70B.quest_desc: ["Hand in 2. You get paid for it right away."]
 	quest.5435BF27F53DF70B.title: "Tropical Fish"
 	quest.543F7CE24B2A3927.quest_desc: ["Every ranch starts with wood."]
 	quest.543F7CE24B2A3927.title: "Punch a tree"
 	quest.546CCF3C6F556AF2.title: "Clean power"
+	quest.5534B95EC1065ED4.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.5534B95EC1065ED4.title: "Amethyst Shard"
+	quest.55527FE1F909995F.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.55527FE1F909995F.title: "Cog"
 	quest.55D5E09146BD4865.title: "Honey Bottle"
 	quest.55F5F6742824E6F8.quest_desc: ["Make a team with &e/ftbteams party create&r.", "Your team shares quest progress and unlocks.", "Claim land on the map (press M) so nobody breaks your stuff."]
 	quest.55F5F6742824E6F8.quest_subtitle: "Teams share quests"
 	quest.55F5F6742824E6F8.title: "Play together"
 	quest.562517D4D850860B.title: "Armadillo Plushie"
+	quest.563044B550E550E9.quest_desc: ["Hand in 2. You get paid for it right away."]
 	quest.563044B550E550E9.title: "Catfish"
+	quest.569708711E2BF141.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.569708711E2BF141.title: "Gold Ingot"
 	quest.570CC23FB3C8D68C.title: "Axolotl Plushie"
 	quest.5722D266F85DE85F.quest_desc: ["Wine sells for a lot in the shipping bin."]
 	quest.5722D266F85DE85F.title: "First vintage"
+	quest.5749F65AA60B1C4F.quest_desc: ["Hand in 8. You get paid for it right away."]
 	quest.5749F65AA60B1C4F.title: "Salmon"
+	quest.577C1D2F91702E4A.quest_desc: ["Hand in 8. You get paid for it right away."]
 	quest.577C1D2F91702E4A.title: "Emerald"
 	quest.57D62B5DE9EC1228.title: "Emerald"
 	quest.585126CEDFA0747E.title: "Raw Osmium"
@@ -346,6 +373,7 @@
 	quest.59770A18F7BC53FE.title: "Bat Plushie"
 	quest.5A75B9347C69AF23.quest_desc: ["Magic floating rock. Lift without a balloon."]
 	quest.5A75B9347C69AF23.title: "Levitite"
+	quest.5BBB20CEDC65BF62.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.5BBB20CEDC65BF62.title: "Timothy Bale"
 	quest.5C8EC6AFCF0A896C.title: "Backpack"
 	quest.5D588A707E51D355.quest_desc: ["Spend coins in the Building Shop and Feed Shop chapters, or open a Vendor."]
@@ -355,13 +383,18 @@
 	quest.5E7D29E56CE9A61B.title: "Coal"
 	quest.5E7F2AE7EA219D54.quest_desc: ["Make FE power from Create rotation.", "Later machines run on FE."]
 	quest.5E7F2AE7EA219D54.title: "Alternator"
+	quest.5E8F83AD21EF6DB5.quest_desc: ["Hand in 8. You get paid for it right away."]
 	quest.5E8F83AD21EF6DB5.title: "Cod"
 	quest.5F2B110AFFD3B443.quest_desc: ["Earn 4096 spurs."]
 	quest.5F2B110AFFD3B443.quest_subtitle: "Rich rancher"
 	quest.5F2B110AFFD3B443.title: "A Sun"
+	quest.5F503F5F7B9FDF99.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.5F503F5F7B9FDF99.title: "Smallmouth Bass"
+	quest.5F6DE8C24E7AD996.quest_desc: ["Hand in 8. You get paid for it right away."]
 	quest.5F6DE8C24E7AD996.title: "Hibiscus"
+	quest.5FB00648A3CBDB54.quest_desc: ["Hand in 2. You get paid for it right away."]
 	quest.5FB00648A3CBDB54.title: "Red Wine"
+	quest.5FDD2E2673D4B848.quest_desc: ["Hand in 4. You get paid for it right away."]
 	quest.5FDD2E2673D4B848.title: "Brown Trout"
 	quest.6021C73FD3C4A490.title: "Potato"
 	quest.6023F627ECE0F3BA.quest_desc: ["The best feed for a growing foal."]
@@ -378,20 +411,22 @@
 	quest.61CC5C2B5009CDAC.title: "Tack up"
 	quest.61E1374AAB841B73.title: "Pufferfish"
 	quest.620DFACA2E478F5E.title: "Tea time"
-	quest.62ED26DCECDF9B5C.quest_desc: ["Invest now, get more back.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.62ED26DCECDF9B5C.quest_desc: ["An investment. Put in about 2 Crowns of value, get 4 Crowns back plus a gold backpack and a Totem.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.62ED26DCECDF9B5C.quest_subtitle: "Fill every slot"
 	quest.62ED26DCECDF9B5C.title: "Vault Bundle"
 	quest.6319F9B3264DEE21.quest_desc: ["Glass roofs let you grow out of season."]
 	quest.6319F9B3264DEE21.title: "Greenhouses"
 	quest.633F503FB21AC050.title: "Cow Plushie"
 	quest.643E423077BC1B48.title: "Bake a cake"
+	quest.652AF01C9C263AB6.quest_desc: ["Hand in 8. You get paid for it right away."]
 	quest.652AF01C9C263AB6.title: "Croissant"
 	quest.6578D9879800C2BE.title: "Jellyfish"
 	quest.65A6C1685CA7C4D5.quest_desc: ["Plan a line from your ranch to your mine."]
 	quest.65A6C1685CA7C4D5.title: "Lay track"
-	quest.660415D66A8D1AEF.quest_desc: ["Fish from every river and sea.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.660415D66A8D1AEF.quest_desc: ["Fish from every river and sea. Reward: the Neptunium rod, the best in the game.", "", "Hand in every item around this bundle to claim the big reward."]
 	quest.660415D66A8D1AEF.quest_subtitle: "Fill every slot"
 	quest.660415D66A8D1AEF.title: "Fish Tank Bundle"
+	quest.688AD8BD38D215FF.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.688AD8BD38D215FF.title: "Iron Ingot"
 	quest.68917E7954873CF6.title: "Good hay"
 	quest.68A654B463F77D90.quest_desc: ["Each machine uses stress. Goggles show how much you have."]
@@ -414,7 +449,9 @@
 	quest.6D1437BF43118D07.title: "Wheat"
 	quest.6D7A0A726E31E394.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.6D7A0A726E31E394.title: "Horse Heal Potion"
+	quest.6DD1519C90905875.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.6DD1519C90905875.title: "Egg"
+	quest.6F53A1FF0F03CE45.quest_desc: ["Hand in 1. You get paid for it right away."]
 	quest.6F53A1FF0F03CE45.title: "Milk Bucket"
 	quest.6FB305A3F246C92F.quest_desc: ["Store enough power to run real machines.", "", "Unlocks &6Mekanism&r and &6Applied Energistics 2&r."]
 	quest.6FB305A3F246C92F.quest_subtitle: "Unlocks Mekanism and AE2"
@@ -438,8 +475,10 @@
 	quest.7263E68FE94A57FB.title: "16 Timothy Bales"
 	quest.72808329309C2637.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.72808329309C2637.title: "64 Glass"
+	quest.72C289C9EAEC34E5.quest_desc: ["Hand in 32. You get paid for it right away."]
 	quest.72C289C9EAEC34E5.title: "Red Grape"
 	quest.72CD6DFD2511F894.title: "Cherry Wine"
+	quest.73761EA912652182.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.73761EA912652182.title: "Alfalfa Bale"
 	quest.73B7978A002BBB75.title: "Melon"
 	quest.74092B103C9BCDF8.title: "Brown Western Saddle"
@@ -450,14 +489,17 @@
 	quest.75B2C77AD7693456.title: "Diamond"
 	quest.767C99CD3EB86D22.title: "Beetroot"
 	quest.768336A611390011.title: "JoJannik Select"
+	quest.76EA16B286334B6A.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.76EA16B286334B6A.title: "Cogwheel"
 	quest.772F028C4C127A42.title: "Power lines"
 	quest.77B3994CEA377840.title: "Electron Tube"
+	quest.77C31C6AC096694C.quest_desc: ["Reward: an advanced feeding upgrade so your backpack keeps you fed with your best food."]
 	quest.77C31C6AC096694C.quest_subtitle: "Collect them all"
 	quest.77C31C6AC096694C.title: "Foods complete"
 	quest.77CC4E37B6295369.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
 	quest.77CC4E37B6295369.title: "16 Alfalfa Bales"
 	quest.77D817160909BF18.title: "Grain field"
+	quest.78AEBAA513F9D3A9.quest_desc: ["Hand in 16. You get paid for it right away."]
 	quest.78AEBAA513F9D3A9.title: "Oat Bushel"
 	quest.791AAC18B84BB3DF.title: "Aviator's Goggles"
 	quest.79AB85D7D9D5FC8B.title: "Cat Plushie"
@@ -466,6 +508,7 @@
 	quest.7ADAD63ED9B04823.quest_desc: ["Build a steam engine to show you're ready for heavy industry.", "", "Unlocks &6Immersive Engineering&r."]
 	quest.7ADAD63ED9B04823.quest_subtitle: "Unlocks Immersive Engineering"
 	quest.7ADAD63ED9B04823.title: "Gate: Steam and Steel"
+	quest.7B01A1B1C64DD4FE.quest_desc: ["Reward: the netherite brewing station, the best one there is."]
 	quest.7B01A1B1C64DD4FE.quest_subtitle: "Collect them all"
 	quest.7B01A1B1C64DD4FE.title: "Drinks complete"
 	quest.7B3A2018B0087C28.title: "Fried Rice"

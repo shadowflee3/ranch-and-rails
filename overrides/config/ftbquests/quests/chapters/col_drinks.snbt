@@ -17,7 +17,21 @@
 				id: "vinery:red_wine"
 			}
 			id: "180E20062C845EB7"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5C53101C17EF4B79"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0350CBD7C4AE2059"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0BB12E0D107E3644"
@@ -37,7 +51,21 @@
 				id: "vinery:cherry_wine"
 			}
 			id: "72CD6DFD2511F894"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "14AE803C49386E31"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "713D04FBF3666A8F"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "394871BF43F101BF"
@@ -57,7 +85,21 @@
 				id: "vinery:chenet_wine"
 			}
 			id: "718F852923CB21DD"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "110BE3C7E533F14E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6379B4A86850D24F"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7773861CE842EC9C"
@@ -77,7 +119,21 @@
 				id: "vinery:bolvar_wine"
 			}
 			id: "47F69E7EADED4CF7"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "7DA55DF1A4FD7C78"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5D11A97D3ACE5E9F"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1BD20A2D3ACFFC8C"
@@ -97,7 +153,21 @@
 				id: "brewery:beer_wheat"
 			}
 			id: "336212114CEFA290"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2765BFBFBF11C7BB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3DBE32F23D6220"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6602455A6B79F77F"
@@ -117,7 +187,21 @@
 				id: "brewery:beer_barley"
 			}
 			id: "7038125B196866ED"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2B88E5BF5ECD2B87"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "780FEEEEA2F1A5E9"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "34C71644A047B2FC"
@@ -137,7 +221,21 @@
 				id: "brewery:beer_hops"
 			}
 			id: "4F75CF7B5E5B8DE2"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "74E10B2C6C5AC5F6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5AC1E5D1A5F9CF63"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6BC5E368BFE27C7C"
@@ -157,7 +255,21 @@
 				id: "brewery:whiskey_jojannik"
 			}
 			id: "768336A611390011"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1D57CCFAC8D76D4A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0F9BBF5144E10618"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7CF222C60D3D3AF6"
@@ -177,7 +289,21 @@
 				id: "minecraft:honey_bottle"
 			}
 			id: "55D5E09146BD4865"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "504C3E7CAABE4A8D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5BD021990377EF39"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "598A36E894699F60"
@@ -203,7 +329,7 @@
 					id: "3F753504D4E1EE86"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "brewery:netherite_brewingstation"
 					}
 					type: "item"
 				}
@@ -212,9 +338,31 @@
 					id: "1EF4DE3A1EE7034D"
 					item: {
 						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+				}
+				{
+					id: "1207DD4EB777C591"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "61A1E5056714FCA2"
+					item: {
+						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "551137C259831389"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

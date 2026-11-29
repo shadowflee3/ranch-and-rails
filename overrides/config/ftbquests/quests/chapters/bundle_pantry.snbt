@@ -13,7 +13,21 @@
 	quests: [
 		{
 			id: "1B1F02870B2834EC"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5E9B98ED571241C1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "634ECDDD5A6FC606"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -31,7 +45,21 @@
 		}
 		{
 			id: "1D28EFB1495DF9E9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "769EBF417D767D99"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3BC002E04A5F51C5"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -49,7 +77,21 @@
 		}
 		{
 			id: "652AF01C9C263AB6"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0B10E0F6A1360E1F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7225B68F2BACF1AC"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -67,7 +109,22 @@
 		}
 		{
 			id: "13FE73D5940C67BC"
-			rewards: [ ]
+			rewards: [
+				{
+					count: 2
+					id: "6AAD26584738CA77"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1788EE0133370261"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -85,7 +142,21 @@
 		}
 		{
 			id: "6DD1519C90905875"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3A2046A85109BEA3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "253AF5C380B87BFF"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -103,7 +174,21 @@
 		}
 		{
 			id: "6F53A1FF0F03CE45"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1AFECD9C0071D3FB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0B09D4E459F29C75"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					consume_items: true
@@ -135,13 +220,34 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "5A22DC11F8091F76"
+					item: {
+						count: 1
+						id: "farmersdelight:diamond_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "00EA23DE9ECFF61C"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3C88BEAC2507F255"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "4038787F2166C190"
+					type: "xp"
+					xp: 250
 				}
 			]
 			shape: "gear"

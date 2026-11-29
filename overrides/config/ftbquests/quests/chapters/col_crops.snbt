@@ -17,7 +17,21 @@
 				id: "minecraft:wheat"
 			}
 			id: "6D1437BF43118D07"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "30FBE0898EA43BEB"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "25145FDBA7E931EA"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "206480B6238BC3A4"
@@ -37,7 +51,21 @@
 				id: "minecraft:carrot"
 			}
 			id: "17855EE0F3FB28C5"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5463BC8DAB447703"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "1F2E26B38775008B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6896667450A23D4C"
@@ -57,7 +85,21 @@
 				id: "minecraft:potato"
 			}
 			id: "6021C73FD3C4A490"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "33CC92EE12B7EEE0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "3333400CC26E973A"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "53185DC31A7ABA34"
@@ -77,7 +119,21 @@
 				id: "minecraft:beetroot"
 			}
 			id: "767C99CD3EB86D22"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "0160750C6BCDEB73"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "52011598B6D7D220"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0F66B0BC090E9A58"
@@ -97,7 +153,21 @@
 				id: "minecraft:pumpkin"
 			}
 			id: "4AC52F2862FEE9D5"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3AD7875AD4AA4738"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "77F2A547D0828E5A"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "607CF1F20DFD6A80"
@@ -117,7 +187,21 @@
 				id: "minecraft:melon"
 			}
 			id: "73B7978A002BBB75"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6675165422ED2957"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "220D6EFB8AE9A5C5"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0A56702E3FAD2274"
@@ -137,7 +221,21 @@
 				id: "farmersdelight:tomato"
 			}
 			id: "61B910BA88B10029"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "1FB1D5D3F7E451CE"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0B23176C7A371D02"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "47526467260B1367"
@@ -157,7 +255,21 @@
 				id: "farmersdelight:cabbage"
 			}
 			id: "2847B6408C4CDEF9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "73DF9900969BD71D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B5D4FDA06431322"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "5439ADC84E185158"
@@ -177,7 +289,21 @@
 				id: "farmersdelight:onion"
 			}
 			id: "089092E7AE981B2C"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6E92D48010720CE8"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "73253B144E4F1D01"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "50D07DC33ACFECA7"
@@ -197,7 +323,21 @@
 				id: "farmersdelight:rice"
 			}
 			id: "26911773CE55FEE9"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3D249A85C34B6437"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "76B4888BC624843A"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "28F74C76C2C2BF16"
@@ -217,7 +357,21 @@
 				id: "farm_and_charm:barley"
 			}
 			id: "1DABB67093DCA760"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "43E93C1ADD0ED555"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0DD0C079F6E045B1"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7B19151AF36F1C3B"
@@ -237,7 +391,21 @@
 				id: "farm_and_charm:oat"
 			}
 			id: "0F7062B58A7492D0"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "72C72251A3871361"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "31B1319A9DE9BE0E"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "58ED5F994E0AE5B5"
@@ -257,7 +425,21 @@
 				id: "farm_and_charm:corn"
 			}
 			id: "47D5572175972352"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "61612753A0519300"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "51143198B2769A6B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "40050CB2CC8EE3F7"
@@ -277,7 +459,21 @@
 				id: "farm_and_charm:lettuce"
 			}
 			id: "50423DCACE16D276"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "27164286E55C5450"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "655746FF8BBBE26C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0CB974B7DA6D199B"
@@ -297,7 +493,21 @@
 				id: "vinery:red_grape"
 			}
 			id: "60D338ED86AF4D66"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "05078C6003D5B5EA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5ADAA56C6ADB334C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "7F09A8EA897516EC"
@@ -317,7 +527,21 @@
 				id: "vinery:white_grape"
 			}
 			id: "53E8A6CCF84AC72B"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "22D460C19696D6F4"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "1C168882598E246A"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0AD86626ACE77587"
@@ -337,7 +561,21 @@
 				id: "brewery:hops"
 			}
 			id: "11DC9F418A32221F"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5735368DE31052F1"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "450FA151C89107ED"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "775ECB2E908CF01F"
@@ -357,7 +595,21 @@
 				id: "herbalbrews:green_tea_leaf"
 			}
 			id: "6A1CF7493679FAAB"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "77FF3340002DEE7C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "63B7EFEBBAA72795"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "2CB2B73E73F39C7B"
@@ -380,12 +632,53 @@
 			id: "46F7E5EF760CB500"
 			rewards: [
 				{
+					count: 32
 					id: "174749FBCC30FC2C"
+					item: {
+						count: 1
+						id: "farmingforblockheads:green_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "55BC743D5CF51AA9"
+					item: {
+						count: 1
+						id: "farmingforblockheads:red_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3B9CA09D4DB287DD"
+					item: {
+						count: 1
+						id: "farmingforblockheads:yellow_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "362B204235E28FAF"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "351EE8EBE403A42C"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
+				}
+				{
+					id: "321DE262774EC24A"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

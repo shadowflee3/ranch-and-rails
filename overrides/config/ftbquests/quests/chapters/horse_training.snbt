@@ -22,6 +22,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "1EDB004EE30B1B55"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -56,6 +61,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "7F5B3284A9F3D585"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -84,6 +94,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "36395460B3F2C4FC"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -111,6 +126,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "541FC88FC782D603"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -136,6 +156,11 @@
 						id: "waystones:waystone"
 					}
 					type: "item"
+				}
+				{
+					id: "282CB99003ABC84E"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -172,6 +197,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "2434E14200F7E993"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d

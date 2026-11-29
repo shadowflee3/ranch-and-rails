@@ -24,6 +24,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "76DA9A5783F76B49"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -50,6 +55,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "5A575966C6C70A8F"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -79,6 +89,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4C0BBBDBB8E6FD33"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -106,6 +121,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "341C5CF9D254EF9B"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -132,6 +152,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "7BC1FF4467C10F56"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -168,6 +193,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "478202BEBCA93527"
+					type: "xp"
+					xp: 25
+				}
 			]
 			size: 1.5d
 			tasks: [
@@ -199,6 +229,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "31E436CA72FADC77"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -245,6 +280,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "2F7905588A31D264"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -272,6 +312,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "5AAA66CA56D4E9DB"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d
@@ -302,12 +347,28 @@
 					id: "660C96C9C1A955FC"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "minecraft:elytra"
 					}
 					type: "item"
 				}
 				{
 					id: "7E6B8D80AE887E24"
+					item: {
+						count: 1
+						id: "swem:horse_armor_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5FE9B6CAC968366B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "6583DD5E9C9104C6"
 					type: "xp"
 					xp: 500
 				}

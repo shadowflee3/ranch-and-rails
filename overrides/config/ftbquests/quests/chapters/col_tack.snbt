@@ -17,7 +17,21 @@
 				id: "swem:western_saddle_brown"
 			}
 			id: "74092B103C9BCDF8"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "28AFE43351EBAF0A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "21202840B8DEEAEC"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "4B137E1957FD5B7B"
@@ -37,7 +51,21 @@
 				id: "swem:western_bridle_brown"
 			}
 			id: "4142A616D0056AE1"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6D51F4B9B2D7167A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "704D0270304296E6"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "79908070F11711A9"
@@ -57,7 +85,21 @@
 				id: "swem:western_blanket_brown"
 			}
 			id: "6BAE1EAAE10ECAB3"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "6728D34A9AC8146C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0EF900B322E7E08F"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "18332DB563831811"
@@ -77,7 +119,21 @@
 				id: "swem:english_saddle_brown"
 			}
 			id: "74D28A2253885AE5"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "14B128532132794F"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0664AA6C6250B8FC"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "5E1839312B5B983D"
@@ -97,7 +153,21 @@
 				id: "swem:english_bridle_brown"
 			}
 			id: "3AD530954D08734D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "45AB6A9D3C89AED1"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0D23BBE4C5FB8622"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "4CC315C201496E07"
@@ -117,7 +187,21 @@
 				id: "swem:english_blanket_brown"
 			}
 			id: "6C7A0A953ED72A42"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "243D58F514F6A754"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B0E6CDD7BE0C51E"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "217EEFABB3500DFB"
@@ -137,7 +221,21 @@
 				id: "swem:english_breast_collar_brown"
 			}
 			id: "0E4E6D4E0B301E8E"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "3F64CE924E2DB7B2"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "269CD917BAABB70B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "62929F5FE61F4019"
@@ -157,7 +255,21 @@
 				id: "swem:english_girth_strap_brown"
 			}
 			id: "2B303091EBC1860F"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5F3671CF41DB64CC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "07E193D5C92DC4D8"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "65335A282F88B06D"
@@ -177,7 +289,21 @@
 				id: "swem:english_leg_wraps_brown"
 			}
 			id: "360B09C5E01137DD"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "04D998CE7EE18124"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7B753CFE286FC400"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "394E5C0DF764D92D"
@@ -197,7 +323,21 @@
 				id: "swem:adventure_saddle"
 			}
 			id: "15EE4ECCD8B9175D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "33E48D299C47DBBD"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5F508273320C4EA7"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3DF05289790D7459"
@@ -217,7 +357,21 @@
 				id: "swem:adventure_bridle"
 			}
 			id: "2C018F0A5FC5BB86"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2AF3266973274145"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "068D90C07A1177DA"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "30316160B15C0314"
@@ -237,7 +391,21 @@
 				id: "swem:adventure_blanket"
 			}
 			id: "0BD138C9D5E4B93C"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5759F8FBAA73EF8A"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "18E6C1A20DDC905E"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "00BF38ED99246955"
@@ -263,9 +431,39 @@
 					id: "5823D84C675E228C"
 					item: {
 						count: 1
+						id: "swem:horse_armor_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "78C05F01C628D22B"
+					item: {
+						count: 1
+						id: "swem:adventure_saddle_elven"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67EB9AE9092D3C1D"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "339827C160D5DE36"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
+				}
+				{
+					id: "2FC88F0CCA73C7BE"
+					type: "xp"
+					xp: 500
 				}
 			]
 			shape: "gear"

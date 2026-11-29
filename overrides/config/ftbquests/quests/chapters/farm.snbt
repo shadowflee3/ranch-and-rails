@@ -23,6 +23,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "1303C1168AB84011"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -50,6 +55,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "4FBD4FA33D122A0A"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -97,6 +107,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "322672023313BA5C"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -134,6 +149,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "01AA9E144354F67B"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -161,6 +181,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "38CA7F46985DD9D9"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -185,6 +210,11 @@
 						id: "aquaculture:iron_hook"
 					}
 					type: "item"
+				}
+				{
+					id: "7EE8308621594565"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -212,6 +242,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "5E402ADD9010C62E"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -259,6 +294,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "10581252D6F0C2AA"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -285,6 +325,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "3B489AA308ADAC2B"
+					type: "xp"
+					xp: 25
 				}
 			]
 			size: 1.5d

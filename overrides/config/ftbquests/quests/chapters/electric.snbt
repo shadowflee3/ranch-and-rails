@@ -24,6 +24,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "45A010DCC26E8AB4"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -52,6 +57,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "70CCBF5ADD9925BD"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -77,6 +87,11 @@
 						id: "numismatics:cog"
 					}
 					type: "item"
+				}
+				{
+					id: "163C6C6AA30FA94C"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -104,6 +119,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "21EE7CE257D370B1"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -140,6 +160,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "089F1A8CF7CD5402"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -168,6 +193,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "38D8804B9DB5F6AF"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -195,6 +225,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "17E3A334E60124D2"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -230,6 +265,11 @@
 						id: "numismatics:sprocket"
 					}
 					type: "item"
+				}
+				{
+					id: "5EF6D199261A2366"
+					type: "xp"
+					xp: 25
 				}
 			]
 			tasks: [
@@ -277,6 +317,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "2A9D7366E0DAA285"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -322,8 +367,25 @@
 					type: "stage"
 				}
 				{
-					count: 2
 					id: "30B7CC3E68FC6C3A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0F4759FA8C7B66EA"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1C6D953BDE4127EF"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -331,7 +393,7 @@
 					type: "item"
 				}
 				{
-					id: "0F4759FA8C7B66EA"
+					id: "56DF0A44D048DD24"
 					type: "xp"
 					xp: 800
 				}

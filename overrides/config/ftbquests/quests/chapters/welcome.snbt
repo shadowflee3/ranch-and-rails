@@ -39,6 +39,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "6249485D8A2F0652"
+					type: "xp"
+					xp: 25
+				}
 			]
 			shape: "gear"
 			size: 2.0d
@@ -58,7 +63,21 @@
 				id: "numismatics:cog"
 			}
 			id: "1C7B4041D27C4D6D"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "2F0399C958430FED"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "78FEBDA9330C21E9"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "3C5C9F88F0DF5627"
@@ -81,6 +100,11 @@
 					}
 					type: "item"
 				}
+				{
+					id: "4A9D42DCF28D45A9"
+					type: "xp"
+					xp: 25
+				}
 			]
 			tasks: [
 				{
@@ -102,7 +126,21 @@
 				id: "create:cogwheel"
 			}
 			id: "4CF36F7DE4B0AA35"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "5916C838E0454040"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "40FB69BE88742136"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "14E56C12A5B475C6"
@@ -119,7 +157,29 @@
 				id: "minecraft:white_bed"
 			}
 			id: "55F5F6742824E6F8"
-			rewards: [ ]
+			rewards: [
+				{
+					id: "40F24526117644E1"
+					item: {
+						count: 1
+						id: "minecraft:white_bed"
+					}
+					type: "item"
+				}
+				{
+					id: "4786247F6477C574"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3719A58078E81051"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "1D39F91EAAEB2175"
