@@ -1,0 +1,229 @@
+{
+ "name": "bundle_workshop",
+ "title": "Workshop",
+ "icon": "create:cogwheel",
+ "group": "bundles",
+ "order": 2,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Andesite Alloy",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "create:andesite_alloy",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Cogwheel",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "create:cogwheel",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Shaft",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "create:shaft",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Iron Ingot",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:iron_ingot",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Copper Ingot",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:copper_ingot",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Zinc Ingot",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "create:zinc_ingot",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Workshop Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "create:cogwheel",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Spare parts for the machine shop. Reward: a Blaze Burner and a magnet upgrade for your backpack.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:magnet_upgrade",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

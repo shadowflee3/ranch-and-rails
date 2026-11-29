@@ -1,0 +1,168 @@
+{
+ "name": "horse_training",
+ "title": "Horse Training and Shows",
+ "icon": "swem:jump_xc_gold",
+ "group": "side",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "brush",
+   "title": "Grooming",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:brush",
+     1
+    ]
+   ],
+   "desc": [
+    "A brushed horse is a happy horse."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "cones",
+   "title": "Practice course",
+   "deps": [
+    "brush"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Set up cones and practice turns."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "speed",
+   "title": "Speed training",
+   "deps": [
+    "cones"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:speed_xp_potion",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "jump",
+   "title": "Jump training",
+   "deps": [
+    "cones"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:jump_xp_potion",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "xc",
+   "title": "Cross-country course",
+   "deps": [
+    "speed",
+    "jump"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:jump_xc_bronze",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "show",
+   "title": "Host a horse show",
+   "sub": "Invite your friends",
+   "deps": [
+    "xc"
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "item",
+     "swem:jump_xc_gold",
+     4
+    ]
+   ],
+   "desc": [
+    "Build a show ring and hold an event."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ],
+    [
+     "coins",
+     256
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "name": "col_plushies",
+ "title": "Plushies",
+ "icon": "plushie_buddies:plushie_cat",
+ "group": "collection",
+ "order": 4,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Cat Plushie",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_cat",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_cat",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Cow Plushie",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_cow",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_cow",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Chicken Plushie",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_chicken",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_chicken",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Donkey Plushie",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_donkey",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_donkey",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Allay Plushie",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_allay",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Axolotl Plushie",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_axolotl",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_axolotl",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Bee Plushie",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_bee",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_bee",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Camel Plushie",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_camel",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_camel",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Dolphin Plushie",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_dolphin",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_dolphin",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Armadillo Plushie",
+   "pos": [
+    3.75,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_armadillo",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_armadillo",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Bat Plushie",
+   "pos": [
+    5.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_bat",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_bat",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Creeper Plushie",
+   "pos": [
+    6.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_creeper",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_creeper",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Plushies complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "plushie_buddies:plushie_cat",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: three rare plushies - Ender Dragon, Warden and Horse."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_enderdragon",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_warden",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

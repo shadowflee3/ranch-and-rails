@@ -1,0 +1,234 @@
+{
+ "name": "ranch_building",
+ "title": "Ranch Building",
+ "icon": "mcwroofs:oak_roof",
+ "group": "side",
+ "order": 4,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "chipped",
+   "title": "Carpenter's Table",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "chipped:carpenters_table",
+     1
+    ]
+   ],
+   "desc": [
+    "Chipped benches turn one block into dozens of styles."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "mason",
+   "title": "Mason's Table",
+   "deps": [
+    "chipped"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "chipped:mason_table",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "kitchen",
+   "title": "Kitchen",
+   "deps": [
+    "chipped"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_cabinet",
+     4
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_sink",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "living",
+   "title": "Living room",
+   "deps": [
+    "kitchen"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "another_furniture:oak_chair",
+     4
+    ],
+    [
+     "item",
+     "another_furniture:oak_table",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "lights",
+   "title": "Lights and lamps",
+   "deps": [
+    "living"
+   ],
+   "pos": [
+    6,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mcwlights:bell_lantern",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "decor",
+   "title": "Little touches",
+   "deps": [
+    "mason"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:flower_box",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:jar",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:globe",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "bed",
+   "title": "Cozy bedroom",
+   "deps": [
+    "decor"
+   ],
+   "pos": [
+    6,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "comforts:hammock_white",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "home",
+   "title": "Dream home",
+   "sub": "Show it off",
+   "deps": [
+    "lights",
+    "bed"
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_cat",
+     1
+    ]
+   ]
+  }
+ ]
+}

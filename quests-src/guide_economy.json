@@ -1,0 +1,91 @@
+{
+ "name": "guide_economy",
+ "title": "Economy",
+ "icon": "numismatics:cog",
+ "group": "guides",
+ "order": 3,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Coins",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Spur 1, Bevel 8, Sprocket 16, Cog 64, Crown 512, Sun 4096."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Shipping",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Right-click a Shipping Bin with a stack to sell it.",
+    "You're paid at sunrise.",
+    "Each item has a daily limit, so sell a mix of goods."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Best prices",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Raw crops pay little. Cooked meals, wine, beer and whiskey pay a lot."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p3",
+   "title": "Shops",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "Spend coins in the Building Shop and Feed Shop chapters, or open a Vendor."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

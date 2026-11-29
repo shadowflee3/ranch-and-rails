@@ -1,0 +1,219 @@
+{
+ "name": "building_shop",
+ "title": "Building Shop",
+ "icon": "minecraft:bricks",
+ "group": "shop",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": true,
+ "quests": [
+  {
+   "key": "logs",
+   "title": "64 Oak Logs",
+   "pos": [
+    0,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_log",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "bricks",
+   "title": "64 Bricks",
+   "pos": [
+    1.5,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bricks",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "stone",
+   "title": "64 Stone Bricks",
+   "pos": [
+    3,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:stone_bricks",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "glass",
+   "title": "64 Glass",
+   "pos": [
+    4.5,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glass",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "lantern",
+   "title": "16 Lanterns",
+   "pos": [
+    0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "treated",
+   "title": "64 Treated Wood",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:treated_wood_horizontal",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "sand",
+   "title": "64 Sand",
+   "pos": [
+    3,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sand",
+     64
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "clay",
+   "title": "32 Clay",
+   "pos": [
+    4.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:clay_ball",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  }
+ ]
+}

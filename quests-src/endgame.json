@@ -1,0 +1,139 @@
+{
+ "name": "endgame",
+ "title": "7 · Endgame",
+ "icon": "mekanismgenerators:fusion_reactor_controller",
+ "group": "main",
+ "order": 6,
+ "subtitle": "Fusion power, big automation, the final builds",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "fusion",
+   "title": "Fusion reactor",
+   "deps": [
+    "electric.gate"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:fusion_reactor_controller",
+     1
+    ]
+   ],
+   "desc": [
+    "The biggest power source in the pack."
+   ],
+   "rewards": [
+    [
+     "coins",
+     1024
+    ]
+   ]
+  },
+  {
+   "key": "suit",
+   "title": "MekaSuit",
+   "deps": [
+    "fusion"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:mekasuit_helmet",
+     1
+    ],
+    [
+     "item",
+     "mekanism:mekasuit_bodyarmor",
+     1
+    ],
+    [
+     "item",
+     "mekanism:mekasuit_pants",
+     1
+    ],
+    [
+     "item",
+     "mekanism:mekasuit_boots",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     2048
+    ]
+   ]
+  },
+  {
+   "key": "sps",
+   "title": "Antimatter",
+   "deps": [
+    "fusion"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:sps_casing",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     2048
+    ]
+   ]
+  },
+  {
+   "key": "town",
+   "title": "A finished ranch town",
+   "sub": "The last quest",
+   "deps": [
+    "suit",
+    "sps"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "swem:western_saddle_brown",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Barns, a train line, an airship port, shops and happy horses.",
+    "",
+    "Tick this when your town feels done. Congratulations!"
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:sun",
+     2
+    ],
+    [
+     "xp",
+     2000
+    ]
+   ]
+  }
+ ]
+}

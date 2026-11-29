@@ -1,0 +1,409 @@
+{
+ "name": "col_minerals",
+ "title": "Minerals",
+ "icon": "minecraft:diamond",
+ "group": "collection",
+ "order": 6,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Coal",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:coal",
+     1
+    ]
+   ],
+   "icon": "minecraft:coal",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Raw Iron",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:raw_iron",
+     1
+    ]
+   ],
+   "icon": "minecraft:raw_iron",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Raw Copper",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:raw_copper",
+     1
+    ]
+   ],
+   "icon": "minecraft:raw_copper",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Raw Gold",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:raw_gold",
+     1
+    ]
+   ],
+   "icon": "minecraft:raw_gold",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Redstone",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:redstone",
+     1
+    ]
+   ],
+   "icon": "minecraft:redstone",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Lapis Lazuli",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:lapis_lazuli",
+     1
+    ]
+   ],
+   "icon": "minecraft:lapis_lazuli",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Diamond",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:diamond",
+     1
+    ]
+   ],
+   "icon": "minecraft:diamond",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Emerald",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:emerald",
+     1
+    ]
+   ],
+   "icon": "minecraft:emerald",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Amethyst Shard",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:amethyst_shard",
+     1
+    ]
+   ],
+   "icon": "minecraft:amethyst_shard",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Quartz",
+   "pos": [
+    3.75,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:quartz",
+     1
+    ]
+   ],
+   "icon": "minecraft:quartz",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Zinc Ingot",
+   "pos": [
+    5.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:zinc_ingot",
+     1
+    ]
+   ],
+   "icon": "create:zinc_ingot",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Raw Osmium",
+   "pos": [
+    6.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:raw_osmium",
+     1
+    ]
+   ],
+   "icon": "mekanism:raw_osmium",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Certus Quartz Crystal",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     1
+    ]
+   ],
+   "icon": "ae2:certus_quartz_crystal",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Minerals complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "minecraft:diamond",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: a diamond backpack with an advanced magnet upgrade."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     1
+    ],
+    [
+     "item",
+     "minecraft:diamond_pickaxe",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

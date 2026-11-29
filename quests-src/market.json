@@ -1,0 +1,144 @@
+{
+ "name": "market",
+ "title": "Market and Trade",
+ "icon": "numismatics:vendor",
+ "group": "side",
+ "order": 5,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "ship",
+   "title": "First shipment",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "kubejs:shipping_bin",
+     1
+    ]
+   ],
+   "desc": [
+    "Sell anything you grow or cook."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "cog",
+   "title": "Your first Cog",
+   "deps": [
+    "ship"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "desc": [
+    "Earn 64 spurs from shipping."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "crown",
+   "title": "A Crown",
+   "deps": [
+    "cog"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "desc": [
+    "Earn 512 spurs."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "sun",
+   "title": "A Sun",
+   "sub": "Rich rancher",
+   "deps": [
+    "crown"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "item",
+     "numismatics:sun",
+     1
+    ]
+   ],
+   "desc": [
+    "Earn 4096 spurs."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "bank",
+   "title": "Open a bank account",
+   "deps": [
+    "cog"
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:bank_terminal",
+     1
+    ]
+   ],
+   "optional": true,
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  }
+ ]
+}

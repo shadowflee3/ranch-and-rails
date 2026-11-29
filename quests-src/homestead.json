@@ -1,0 +1,321 @@
+{
+ "name": "homestead",
+ "title": "1 · Homestead",
+ "icon": "swem:western_saddle_brown",
+ "group": "main",
+ "order": 0,
+ "subtitle": "Hand tools, a first horse, a barn and a paddock",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "wood",
+   "title": "Punch a tree",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:oak_log",
+     16
+    ]
+   ],
+   "desc": [
+    "Every ranch starts with wood."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:apple",
+     4
+    ]
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "Stone tools",
+   "deps": [
+    "wood"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:stone_pickaxe",
+     1
+    ]
+   ],
+   "desc": [
+    "Make a stone pickaxe."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:torch",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "farm",
+   "title": "First field",
+   "deps": [
+    "tools"
+   ],
+   "pos": [
+    4,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:wheat",
+     16
+    ]
+   ],
+   "desc": [
+    "Plant wheat seeds near water.",
+    "Crops grow faster in the right season."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "pot",
+   "title": "Cooking Pot",
+   "deps": [
+    "farm"
+   ],
+   "pos": [
+    6,
+    -2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ]
+   ],
+   "desc": [
+    "Cooked meals fill you up and sell for more."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "iron",
+   "title": "Iron age",
+   "deps": [
+    "tools"
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     16
+    ]
+   ],
+   "desc": [
+    "Find iron and smelt it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:raw_copper",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "horse",
+   "title": "Find a horse",
+   "deps": [
+    "tools"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "size": 1.25,
+   "icon": "swem:halter_brown",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "SWEM horses spawn in plains and savannas.",
+    "Make a halter so you can lead one home.",
+    "Look in EMI for how to tame and care for them."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_bushel",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "saddle",
+   "title": "Tack up",
+   "deps": [
+    "horse",
+    "iron"
+   ],
+   "pos": [
+    6,
+    0.5
+   ],
+   "tasks": [
+    [
+     "check"
+    ],
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "A horse needs a saddle and a bridle before you can ride.",
+    "Western tack is a good place to start."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_blanket_brown",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "water",
+   "title": "Water trough",
+   "deps": [
+    "horse"
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:water_trough",
+     1
+    ]
+   ],
+   "desc": [
+    "Horses get thirsty. Keep a trough by the stable."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:oat_bushel",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "stall",
+   "title": "A barn of your own",
+   "deps": [
+    "saddle",
+    "water"
+   ],
+   "pos": [
+    8,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:oak_stall_horse",
+     4
+    ]
+   ],
+   "desc": [
+    "Build a barn with a few stalls.",
+    "Put hay and water in each one."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: The Mechanical Age",
+   "sub": "Unlocks Create",
+   "deps": [
+    "stall",
+    "pot"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "create:cogwheel",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Your homestead is up and running.",
+    "",
+    "Claim this to unlock &6Create&r for your whole team."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:mechanical"
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     100
+    ]
+   ]
+  }
+ ]
+}

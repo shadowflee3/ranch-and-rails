@@ -1,0 +1,69 @@
+{
+ "name": "guide_travel",
+ "title": "Travel",
+ "icon": "waystones:waystone",
+ "group": "guides",
+ "order": 5,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Waystones",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Activate a waystone to teleport back to it later."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Trains",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Create trains carry you and your cargo on a schedule."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Horses and airships",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Ride for short trips, fly for long ones."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

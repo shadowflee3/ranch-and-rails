@@ -1,0 +1,274 @@
+{
+ "name": "col_fish",
+ "title": "Fish",
+ "icon": "aquaculture:smallmouth_bass",
+ "group": "collection",
+ "order": 1,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Cod",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cod",
+     1
+    ]
+   ],
+   "icon": "minecraft:cod",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Salmon",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:salmon",
+     1
+    ]
+   ],
+   "icon": "minecraft:salmon",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Tropical Fish",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:tropical_fish",
+     1
+    ]
+   ],
+   "icon": "minecraft:tropical_fish",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Pufferfish",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:pufferfish",
+     1
+    ]
+   ],
+   "icon": "minecraft:pufferfish",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Smallmouth Bass",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:smallmouth_bass",
+     1
+    ]
+   ],
+   "icon": "aquaculture:smallmouth_bass",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Brown Trout",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:brown_trout",
+     1
+    ]
+   ],
+   "icon": "aquaculture:brown_trout",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Catfish",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:catfish",
+     1
+    ]
+   ],
+   "icon": "aquaculture:catfish",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Jellyfish",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:jellyfish",
+     1
+    ]
+   ],
+   "icon": "aquaculture:jellyfish",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Fish complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "aquaculture:smallmouth_bass",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: a diamond rod and hook, and a Heart of the Sea."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:diamond_fishing_rod",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:diamond_hook",
+     1
+    ],
+    [
+     "item",
+     "minecraft:heart_of_the_sea",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

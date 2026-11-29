@@ -1,0 +1,68 @@
+{
+ "name": "col_perfection",
+ "title": "Perfection",
+ "icon": "minecraft:nether_star",
+ "group": "collection",
+ "order": 7,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "perfect",
+   "title": "Perfection",
+   "sub": "Finish every collection",
+   "deps": [
+    "col_crops.done",
+    "col_fish.done",
+    "col_foods.done",
+    "col_drinks.done",
+    "col_plushies.done",
+    "col_tack.done",
+    "col_minerals.done"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 3.0,
+   "shape": "gear",
+   "icon": "minecraft:nether_star",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "You collected everything the valley has to offer.",
+    "",
+    "Reward: an Elytra, a Totem, the Wither plushie and 4 Suns."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ],
+    [
+     "item",
+     "minecraft:totem_of_undying",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_wither",
+     1
+    ],
+    [
+     "item",
+     "numismatics:sun",
+     4
+    ],
+    [
+     "xp",
+     2000
+    ]
+   ]
+  }
+ ]
+}

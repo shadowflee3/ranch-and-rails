@@ -1,0 +1,160 @@
+{
+ "name": "horse_care",
+ "title": "Breeding and Horse Care",
+ "icon": "swem:booster_health",
+ "group": "side",
+ "order": 1,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "feeder",
+   "title": "Grain feeder",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:oat_bushel",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "hay",
+   "title": "Good hay",
+   "deps": [
+    "feeder"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:alfalfa_bale",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "quality",
+   "title": "Quality bale",
+   "deps": [
+    "hay"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:quality_bale",
+     4
+    ]
+   ],
+   "desc": [
+    "The best feed for a growing foal."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "heal",
+   "title": "First aid",
+   "pos": [
+    0,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:booster_health",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "tack_box",
+   "title": "Tack room",
+   "deps": [
+    "feeder"
+   ],
+   "pos": [
+    2,
+    -2
+   ],
+   "tasks": [
+    [
+     "check"
+    ],
+    [
+     "item",
+     "swem:saddle_rack",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "breed",
+   "title": "A new foal",
+   "sub": "Breed two horses",
+   "deps": [
+    "quality",
+    "heal"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_donkey",
+     1
+    ]
+   ]
+  }
+ ]
+}

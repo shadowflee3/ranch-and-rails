@@ -1,0 +1,290 @@
+{
+ "name": "mechanical",
+ "title": "2 · Mechanical Age",
+ "icon": "create:water_wheel",
+ "group": "main",
+ "order": 1,
+ "subtitle": "Create basics: water wheels, auto feed and water",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "alloy",
+   "title": "Andesite Alloy",
+   "deps": [
+    "homestead.gate"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:andesite_alloy",
+     16
+    ]
+   ],
+   "desc": [
+    "The base of every early Create machine.",
+    "Mix andesite with iron nuggets."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:cogwheel",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "wheel",
+   "title": "Water power",
+   "deps": [
+    "alloy"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:water_wheel",
+     1
+    ]
+   ],
+   "desc": [
+    "Water wheels turn flowing water into rotation."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:shaft",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "goggles",
+   "title": "See the stress",
+   "deps": [
+    "alloy"
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:goggles",
+     1
+    ]
+   ],
+   "desc": [
+    "Engineer's Goggles show how much power a machine needs."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "mill",
+   "title": "Millstone",
+   "deps": [
+    "wheel"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:millstone",
+     1
+    ]
+   ],
+   "desc": [
+    "Grind wheat into flour for bread and baking."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:wheat",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "press",
+   "title": "Mechanical Press",
+   "deps": [
+    "wheel"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_press",
+     1
+    ]
+   ],
+   "desc": [
+    "Press iron into sheets for better machines."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "harvest",
+   "title": "Auto harvest",
+   "deps": [
+    "mill"
+   ],
+   "pos": [
+    6,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     2
+    ]
+   ],
+   "desc": [
+    "Put harvesters on a moving frame to farm for you."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "mixer",
+   "title": "Mixer and basin",
+   "deps": [
+    "press"
+   ],
+   "pos": [
+    6,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_mixer",
+     1
+    ],
+    [
+     "item",
+     "create:basin",
+     1
+    ]
+   ],
+   "desc": [
+    "Mixers make dough, alloys and horse feed in bulk."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:zinc_ingot",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "feed",
+   "title": "Automatic feed",
+   "deps": [
+    "harvest",
+    "mixer"
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:timothy_bale",
+     16
+    ]
+   ],
+   "desc": [
+    "Set up a farm that keeps the barn full of hay."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: Brass and Rail",
+   "sub": "Unlocks brass and trains",
+   "deps": [
+    "feed"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "create:brass_ingot",
+   "tasks": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "A Blaze Burner heats the mixer hot enough for brass.",
+    "",
+    "Bring one to unlock &6brass, trains and Crafts & Additions&r."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:brass"
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ],
+    [
+     "coins",
+     192
+    ],
+    [
+     "xp",
+     200
+    ]
+   ]
+  }
+ ]
+}

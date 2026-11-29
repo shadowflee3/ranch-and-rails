@@ -1,0 +1,70 @@
+{
+ "name": "guide_create",
+ "title": "Create Basics",
+ "icon": "create:cogwheel",
+ "group": "guides",
+ "order": 1,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Rotation",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Create machines run on rotation, not electricity.",
+    "Water wheels and windmills make rotation."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Stress",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Each machine uses stress. Goggles show how much you have."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Ponder",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Hold W over a Create item to watch a short tutorial."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

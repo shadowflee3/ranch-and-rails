@@ -1,0 +1,50 @@
+{
+ "name": "guide_seasons",
+ "title": "Seasons",
+ "icon": "sereneseasons:calendar",
+ "group": "guides",
+ "order": 4,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Four seasons",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Each season lasts a few weeks in game.",
+    "Crops only grow in their seasons."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Greenhouses",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Glass roofs let you grow out of season."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "name": "bundle_stable",
+ "title": "Stable",
+ "icon": "swem:timothy_bale",
+ "group": "bundles",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Timothy Bale",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:timothy_bale",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Alfalfa Bale",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:alfalfa_bale",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Oat Bushel",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:oat_bushel",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Carrot",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:carrot",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Apple",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:apple",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Golden Carrot",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:golden_carrot",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Stable Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "swem:timothy_bale",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Everything a well-fed stable needs. Reward: iron horse armor and training potions.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:horse_armor_iron",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     16
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

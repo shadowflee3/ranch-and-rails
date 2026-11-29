@@ -1,0 +1,234 @@
+{
+ "name": "bundle_fish",
+ "title": "Fish Tank",
+ "icon": "aquaculture:smallmouth_bass",
+ "group": "bundles",
+ "order": 3,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Smallmouth Bass",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:smallmouth_bass",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Brown Trout",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:brown_trout",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Catfish",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:catfish",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Salmon",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:salmon",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Cod",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:cod",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Tropical Fish",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:tropical_fish",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Fish Tank Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "aquaculture:smallmouth_bass",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Fish from every river and sea. Reward: the Neptunium rod, the best in the game.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:neptunium_fishing_rod",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:tackle_box",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:double_hook",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

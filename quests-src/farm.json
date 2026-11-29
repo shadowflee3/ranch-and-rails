@@ -1,0 +1,256 @@
+{
+ "name": "farm",
+ "title": "Farm, Garden and Fishing",
+ "icon": "farmersdelight:rich_soil",
+ "group": "side",
+ "order": 3,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "compost",
+   "title": "Organic compost",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:organic_compost",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "veg",
+   "title": "Vegetable patch",
+   "deps": [
+    "compost"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:tomato",
+     16
+    ],
+    [
+     "item",
+     "farmersdelight:cabbage",
+     16
+    ],
+    [
+     "item",
+     "farmersdelight:onion",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "grains",
+   "title": "Grain field",
+   "deps": [
+    "compost"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:barley",
+     32
+    ],
+    [
+     "item",
+     "farm_and_charm:oat",
+     32
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "grapes",
+   "title": "Vineyard",
+   "deps": [
+    "veg"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:red_grape",
+     32
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "market",
+   "title": "Seed market",
+   "deps": [
+    "grains"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmingforblockheads:market",
+     1
+    ]
+   ],
+   "desc": [
+    "Buy seeds and saplings you can't find."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "rod",
+   "title": "Better rod",
+   "pos": [
+    0,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:iron_fishing_rod",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_hook",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "catch",
+   "title": "River catch",
+   "deps": [
+    "rod"
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:smallmouth_bass",
+     4
+    ],
+    [
+     "item",
+     "aquaculture:brown_trout",
+     4
+    ],
+    [
+     "item",
+     "aquaculture:catfish",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "neptune",
+   "title": "Neptune's Bounty",
+   "deps": [
+    "catch"
+   ],
+   "pos": [
+    4,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:neptunes_bounty",
+     1
+    ]
+   ],
+   "desc": [
+    "A rare treasure chest from the sea."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "harvest",
+   "title": "Harvest festival",
+   "sub": "A full year of farming",
+   "deps": [
+    "grapes",
+    "market",
+    "neptune"
+   ],
+   "pos": [
+    6,
+    1
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "name": "bundle_vault",
+ "title": "Vault",
+ "icon": "numismatics:crown",
+ "group": "bundles",
+ "order": 5,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Crown",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     0
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Cog",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     0
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Emerald",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:emerald",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Diamond",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:diamond",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Gold Ingot",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:gold_ingot",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Amethyst Shard",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:amethyst_shard",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Vault Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "numismatics:crown",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "An investment. Put in about 2 Crowns of value, get 4 Crowns back plus a gold backpack and a Totem.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:crown",
+     4
+    ],
+    [
+     "item",
+     "minecraft:totem_of_undying",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

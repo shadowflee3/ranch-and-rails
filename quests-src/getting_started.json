@@ -1,0 +1,118 @@
+{
+ "name": "getting_started",
+ "title": "Getting Started (QoL tips)",
+ "icon": "minecraft:compass",
+ "group": "side",
+ "order": 6,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "emi",
+   "title": "Look things up",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Press R on any item to see how to make it.",
+    "Press U to see what it's used for."
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "map",
+   "title": "Map and minimap",
+   "deps": [
+    "emi"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "Press M for the map. Claim land there so it's safe."
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "bag",
+   "title": "Backpack",
+   "deps": [
+    "map"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "ultimine",
+   "title": "Mine a whole vein",
+   "deps": [
+    "bag"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "desc": [
+    "Hold the backtick key (`) while you mine to break a whole vein or tree."
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "waystone",
+   "title": "Fast travel",
+   "deps": [
+    "ultimine"
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ]
+   ]
+  }
+ ]
+}

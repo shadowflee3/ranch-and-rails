@@ -1,0 +1,234 @@
+{
+ "name": "bundle_pantry",
+ "title": "Pantry",
+ "icon": "minecraft:bread",
+ "group": "bundles",
+ "order": 1,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Bread",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:bread",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Beef Stew",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:beef_stew",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Croissant",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:croissant",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Flour",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "farm_and_charm:flour",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Egg",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:egg",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Milk Bucket",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:milk_bucket",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Pantry Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "minecraft:bread",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "A full pantry for the winter. Reward: a stove, a diamond knife and a backpack that feeds you.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:stove",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:diamond_knife",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

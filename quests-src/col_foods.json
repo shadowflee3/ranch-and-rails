@@ -1,0 +1,382 @@
+{
+ "name": "col_foods",
+ "title": "Foods",
+ "icon": "farmersdelight:beef_stew",
+ "group": "collection",
+ "order": 2,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Bread",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:bread",
+     1
+    ]
+   ],
+   "icon": "minecraft:bread",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Cake",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cake",
+     1
+    ]
+   ],
+   "icon": "minecraft:cake",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Pumpkin Pie",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:pumpkin_pie",
+     1
+    ]
+   ],
+   "icon": "minecraft:pumpkin_pie",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Cookie",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cookie",
+     1
+    ]
+   ],
+   "icon": "minecraft:cookie",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Beef Stew",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:beef_stew",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:beef_stew",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Fish Stew",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:fish_stew",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:fish_stew",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Fried Rice",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:fried_rice",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:fried_rice",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Croissant",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:croissant",
+     1
+    ]
+   ],
+   "icon": "bakery:croissant",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Strawberry Cake",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:strawberry_cake",
+     1
+    ]
+   ],
+   "icon": "bakery:strawberry_cake",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Bread with Jam",
+   "pos": [
+    3.75,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:bread_with_jam",
+     1
+    ]
+   ],
+   "icon": "bakery:bread_with_jam",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Barley Soup",
+   "pos": [
+    5.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:barley_soup",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:barley_soup",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Oatmeal with Strawberries",
+   "pos": [
+    6.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:oatmeal_with_strawberries",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:oatmeal_with_strawberries",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Foods complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "farmersdelight:beef_stew",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: an advanced feeding upgrade so your backpack keeps you fed with your best food."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:golden_apple",
+     4
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

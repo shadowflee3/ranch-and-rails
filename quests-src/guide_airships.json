@@ -1,0 +1,69 @@
+{
+ "name": "guide_airships",
+ "title": "Airships",
+ "icon": "aeronautics:white_envelope",
+ "group": "guides",
+ "order": 2,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Lift",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Hot air in envelopes or Levitite makes lift."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Assembling",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Build your ship, then use a Physics Assembler to make it move."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Safety",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Land before you log off. Leave room for horses to turn around."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

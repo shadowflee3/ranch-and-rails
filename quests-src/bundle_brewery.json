@@ -1,0 +1,234 @@
+{
+ "name": "bundle_brewery",
+ "title": "Brewery",
+ "icon": "vinery:red_wine",
+ "group": "bundles",
+ "order": 4,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Red Wine",
+   "pos": [
+    -1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "vinery:red_wine",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Wheat Beer",
+   "pos": [
+    0.0,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "brewery:beer_wheat",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Hibiscus",
+   "pos": [
+    1.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "give",
+     "herbalbrews:hibiscus",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Hops",
+   "pos": [
+    -1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "brewery:hops",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Red Grape",
+   "pos": [
+    0.0,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "vinery:red_grape",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Honey Bottle",
+   "pos": [
+    1.5,
+    2
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:honey_bottle",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4. You get paid for it right away."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Brewery Bundle",
+   "sub": "Fill every slot",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "vinery:red_wine",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "The finest drinks in the valley. Reward: a copper brewing station and a brewfest hat.",
+    "",
+    "Hand in every item around this bundle to claim the big reward."
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:copper_brewingstation",
+     1
+    ],
+    [
+     "item",
+     "brewery:brewfest_hat",
+     1
+    ],
+    [
+     "item",
+     "vinery:oak_wine_rack_big",
+     2
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     250
+    ]
+   ]
+  }
+ ]
+}

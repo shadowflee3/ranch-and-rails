@@ -1,0 +1,92 @@
+{
+ "name": "guide_horses",
+ "title": "Horses",
+ "icon": "swem:halter_brown",
+ "group": "guides",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Finding a horse",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "SWEM horses spawn in grassy biomes.",
+    "Lead one home with a halter."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Care",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Horses need hay, water and grooming.",
+    "A hungry or thirsty horse won't train well."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Levels",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Horses gain XP as you ride.",
+    "Higher levels unlock faster gaits and higher jumps."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p3",
+   "title": "Tack",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "Saddle, bridle and blanket. Tre's Tack Shop adds many more colors."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

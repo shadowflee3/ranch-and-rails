@@ -1,0 +1,311 @@
+{
+ "name": "electric",
+ "title": "6 · Electric Age",
+ "icon": "mekanism:metallurgic_infuser",
+ "group": "main",
+ "order": 5,
+ "subtitle": "Mekanism power and ore doubling, AE2 storage",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "osmium",
+   "title": "Osmium",
+   "deps": [
+    "flight.gate"
+   ],
+   "pos": [
+    0,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:ingot_osmium",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "infuser",
+   "title": "Metallurgic Infuser",
+   "deps": [
+    "osmium"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:metallurgic_infuser",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "enrich",
+   "title": "Ore doubling",
+   "deps": [
+    "infuser"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:enrichment_chamber",
+     1
+    ]
+   ],
+   "desc": [
+    "Two ingots from every ore."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "cube",
+   "title": "Energy Cube",
+   "deps": [
+    "infuser"
+   ],
+   "pos": [
+    4,
+    -2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_energy_cube",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "gen",
+   "title": "Clean power",
+   "deps": [
+    "cube"
+   ],
+   "pos": [
+    6,
+    -2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:wind_generator",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "certus",
+   "title": "Certus Quartz",
+   "deps": [
+    "flight.gate"
+   ],
+   "pos": [
+    0,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     16
+    ]
+   ],
+   "desc": [
+    "Find meteorites with a Meteorite Compass."
+   ],
+   "rewards": [
+    [
+     "item",
+     "ae2:charged_certus_quartz_crystal",
+     4
+    ]
+   ]
+  },
+  {
+   "key": "inscriber",
+   "title": "Inscriber",
+   "deps": [
+    "certus"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:inscriber",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "processors",
+   "title": "Processors",
+   "deps": [
+    "inscriber"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:logic_processor",
+     4
+    ],
+    [
+     "item",
+     "ae2:calculation_processor",
+     4
+    ],
+    [
+     "item",
+     "ae2:engineering_processor",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "me",
+   "title": "ME network",
+   "deps": [
+    "processors"
+   ],
+   "pos": [
+    6,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:controller",
+     1
+    ],
+    [
+     "item",
+     "ae2:drive",
+     1
+    ],
+    [
+     "item",
+     "ae2:crafting_terminal",
+     1
+    ]
+   ],
+   "desc": [
+    "All your items in one searchable screen."
+   ],
+   "rewards": [
+    [
+     "item",
+     "ae2:item_storage_cell_1k",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: Endgame",
+   "sub": "Unlocks fusion and the MekaSuit",
+   "deps": [
+    "enrich",
+    "gen",
+    "me"
+   ],
+   "pos": [
+    9,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "mekanismgenerators:fusion_reactor_controller",
+   "tasks": [
+    [
+     "item",
+     "mekanism:digital_miner",
+     1
+    ]
+   ],
+   "desc": [
+    "A Digital Miner proves your factory is ready.",
+    "",
+    "Unlocks the &6Endgame&r."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:endgame"
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     4
+    ],
+    [
+     "coins",
+     1024
+    ],
+    [
+     "xp",
+     800
+    ]
+   ]
+  }
+ ]
+}

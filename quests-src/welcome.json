@@ -1,0 +1,161 @@
+{
+ "name": "welcome",
+ "title": "Welcome",
+ "icon": "minecraft:book",
+ "group": "",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "start",
+   "title": "Welcome to Ranch & Rails",
+   "sub": "Start here",
+   "size": 2.0,
+   "shape": "gear",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "You start with nothing but a field and a dream.",
+    "",
+    "Raise horses, grow food, and build a ranch town.",
+    "Then build machines, trains and airships.",
+    "",
+    "The &6Main Path&r unlocks new mods one chapter at a time.",
+    "The &aSide Chapters&r are open any time. Their rewards help a lot.",
+    "",
+    "Tick the box to get a few things to start."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bread",
+     8
+    ],
+    [
+     "item",
+     "minecraft:oak_log",
+     16
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "money",
+   "title": "How money works",
+   "sub": "Coins and the shipping bin",
+   "deps": [
+    "start"
+   ],
+   "pos": [
+    2.5,
+    -1
+   ],
+   "icon": "numismatics:cog",
+   "desc": [
+    "Money is Numismatics coins.",
+    "Small to big: Spur, Bevel (8), Sprocket (16), Cog (64), Crown (512), Sun (4096).",
+    "",
+    "Sell food and goods in a &6Shipping Bin&r.",
+    "Right-click it while holding a stack.",
+    "You get paid at sunrise.",
+    "",
+    "Cooked food and drinks pay much more than raw crops."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "bin",
+   "title": "Build a Shipping Bin",
+   "deps": [
+    "money"
+   ],
+   "pos": [
+    5,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "kubejs:shipping_bin",
+     1
+    ]
+   ],
+   "desc": [
+    "Make a Shipping Bin from planks, slabs and a chest.",
+    "Put it near your house."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "stages",
+   "title": "Locked items",
+   "sub": "Why some items have a lock",
+   "deps": [
+    "start"
+   ],
+   "pos": [
+    2.5,
+    1
+   ],
+   "icon": "create:cogwheel",
+   "desc": [
+    "Some mods start locked.",
+    "Finish a chapter on the Main Path to unlock the next set of mods.",
+    "Locked items show a lock in EMI and can't be crafted yet.",
+    "",
+    "Type &e/stage&r to see the progression map."
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "team",
+   "title": "Play together",
+   "sub": "Teams share quests",
+   "deps": [
+    "start"
+   ],
+   "pos": [
+    0,
+    2.5
+   ],
+   "icon": "minecraft:white_bed",
+   "desc": [
+    "Make a team with &e/ftbteams party create&r.",
+    "Your team shares quest progress and unlocks.",
+    "Claim land on the map (press M) so nobody breaks your stuff."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:white_bed",
+     1
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "name": "col_drinks",
+ "title": "Drinks",
+ "icon": "vinery:red_wine",
+ "group": "collection",
+ "order": 3,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Red Wine",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:red_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:red_wine",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Cherry Wine",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:cherry_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:cherry_wine",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Chenet Wine",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:chenet_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:chenet_wine",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Bolvar Wine",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:bolvar_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:bolvar_wine",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Wheat Beer",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_wheat",
+     1
+    ]
+   ],
+   "icon": "brewery:beer_wheat",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Barley Beer",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_barley",
+     1
+    ]
+   ],
+   "icon": "brewery:beer_barley",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Hops Beer",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_hops",
+     1
+    ]
+   ],
+   "icon": "brewery:beer_hops",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "JoJannik Select",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:whiskey_jojannik",
+     1
+    ]
+   ],
+   "icon": "brewery:whiskey_jojannik",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Honey Bottle",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:honey_bottle",
+     1
+    ]
+   ],
+   "icon": "minecraft:honey_bottle",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Drinks complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "vinery:red_wine",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: the netherite brewing station, the best one there is."
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:netherite_brewingstation",
+     1
+    ],
+    [
+     "item",
+     "brewery:beer_mug",
+     4
+    ],
+    [
+     "coins",
+     768
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

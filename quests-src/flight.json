@@ -1,0 +1,306 @@
+{
+ "name": "flight",
+ "title": "5 · Flight",
+ "icon": "aeronautics:white_envelope",
+ "group": "main",
+ "order": 4,
+ "subtitle": "Aeronautics airships, including horse transport",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "goggles",
+   "title": "Aviator's Goggles",
+   "deps": [
+    "steel.gate"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:aviators_goggles",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "envelope",
+   "title": "Balloon envelope",
+   "deps": [
+    "goggles"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:white_envelope",
+     32
+    ]
+   ],
+   "desc": [
+    "Envelopes hold hot air. More envelope means more lift."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "burner",
+   "title": "Hot air",
+   "deps": [
+    "envelope"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:adjustable_burner",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "assembler",
+   "title": "Physics Assembler",
+   "deps": [
+    "goggles"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "simulated:physics_assembler",
+     1
+    ]
+   ],
+   "desc": [
+    "Turns a build into a moving vehicle."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "wheel",
+   "title": "Take the helm",
+   "deps": [
+    "assembler"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "simulated:steering_wheel",
+     1
+    ],
+    [
+     "item",
+     "simulated:throttle_lever",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "balloon",
+   "title": "First balloon",
+   "sub": "Get off the ground",
+   "deps": [
+    "burner",
+    "wheel"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Build a small balloon and fly it over your ranch."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "prop",
+   "title": "Propellers",
+   "deps": [
+    "balloon"
+   ],
+   "pos": [
+    8,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:propeller_bearing",
+     2
+    ],
+    [
+     "item",
+     "aeronautics:andesite_propeller",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "levitite",
+   "title": "Levitite",
+   "deps": [
+    "balloon"
+   ],
+   "pos": [
+    8,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:levitite",
+     8
+    ]
+   ],
+   "desc": [
+    "Magic floating rock. Lift without a balloon."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "horsebox",
+   "title": "Flying horse box",
+   "sub": "Fly your horses between towns",
+   "deps": [
+    "prop",
+    "levitite"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Build an airship with a stall big enough for a horse.",
+    "Fly it to another town and back."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: Electric Age",
+   "sub": "Unlocks Mekanism and AE2",
+   "deps": [
+    "horsebox"
+   ],
+   "pos": [
+    12,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "mekanism:metallurgic_infuser",
+   "tasks": [
+    [
+     "item",
+     "createaddition:modular_accumulator",
+     4
+    ]
+   ],
+   "desc": [
+    "Store enough power to run real machines.",
+    "",
+    "Unlocks &6Mekanism&r and &6Applied Energistics 2&r."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:electric"
+    ],
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ],
+    [
+     "item",
+     "swem:horse_armor_diamond",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

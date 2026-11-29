@@ -1,0 +1,382 @@
+{
+ "name": "col_tack",
+ "title": "Tack",
+ "icon": "swem:western_saddle_brown",
+ "group": "collection",
+ "order": 5,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Brown Western Saddle",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:western_saddle_brown",
+     1
+    ]
+   ],
+   "icon": "swem:western_saddle_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Brown Western Bridle",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:western_bridle_brown",
+     1
+    ]
+   ],
+   "icon": "swem:western_bridle_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Brown Western Blanket",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:western_blanket_brown",
+     1
+    ]
+   ],
+   "icon": "swem:western_blanket_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Brown English Saddle",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_saddle_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_saddle_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Brown English Bridle",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_bridle_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_bridle_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Brown English Blanket",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_blanket_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_blanket_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Brown English Breast Collar",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_breast_collar_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_breast_collar_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Brown English Girth Strap",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_girth_strap_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_girth_strap_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Brown English Leg Wraps",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:english_leg_wraps_brown",
+     1
+    ]
+   ],
+   "icon": "swem:english_leg_wraps_brown",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Adventure Saddle",
+   "pos": [
+    3.75,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_saddle",
+     1
+    ]
+   ],
+   "icon": "swem:adventure_saddle",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Adventure Bridle",
+   "pos": [
+    5.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_bridle",
+     1
+    ]
+   ],
+   "icon": "swem:adventure_bridle",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Adventure Blanket",
+   "pos": [
+    6.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_blanket",
+     1
+    ]
+   ],
+   "icon": "swem:adventure_blanket",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Tack complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "swem:western_saddle_brown",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: diamond horse armor and the Elven adventure saddle."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:horse_armor_diamond",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_saddle_elven",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     4
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

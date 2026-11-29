@@ -1,0 +1,287 @@
+{
+ "name": "brass",
+ "title": "3 · Brass and Rail",
+ "icon": "create:track",
+ "group": "main",
+ "order": 2,
+ "subtitle": "Brass, trains, Create power turned into FE",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "brass",
+   "title": "Brass",
+   "deps": [
+    "mechanical.gate"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:brass_ingot",
+     32
+    ]
+   ],
+   "desc": [
+    "Mix copper and zinc with heat."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:brass_casing",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "tube",
+   "title": "Electron Tube",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:electron_tube",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "precision",
+   "title": "Precision Mechanism",
+   "deps": [
+    "tube"
+   ],
+   "pos": [
+    4,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:precision_mechanism",
+     2
+    ]
+   ],
+   "desc": [
+    "Made on a belt with deployers. Take your time."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "track",
+   "title": "Lay track",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:track",
+     64
+    ]
+   ],
+   "desc": [
+    "Plan a line from your ranch to your mine."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "station",
+   "title": "Train station",
+   "deps": [
+    "track"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:track_station",
+     2
+    ],
+    [
+     "item",
+     "create:controls",
+     1
+    ]
+   ],
+   "desc": [
+    "Two stations and a set of controls make a train line."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:schedule",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "motor",
+   "title": "Electric Motor",
+   "deps": [
+    "precision"
+   ],
+   "pos": [
+    6,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:electric_motor",
+     1
+    ]
+   ],
+   "desc": [
+    "Crafts & Additions turns power into rotation and back."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:copper_wire",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "alt",
+   "title": "Alternator",
+   "deps": [
+    "motor"
+   ],
+   "pos": [
+    8,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:alternator",
+     1
+    ]
+   ],
+   "desc": [
+    "Make FE power from Create rotation.",
+    "Later machines run on FE."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "vendor",
+   "title": "Open a shop",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:vendor",
+     1
+    ]
+   ],
+   "optional": true,
+   "desc": [
+    "A Vendor sells your goods to other players for coins."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: Steam and Steel",
+   "sub": "Unlocks Immersive Engineering",
+   "deps": [
+    "alt",
+    "station"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "immersiveengineering:ingot_steel",
+   "tasks": [
+    [
+     "item",
+     "create:steam_engine",
+     1
+    ]
+   ],
+   "desc": [
+    "Build a steam engine to show you're ready for heavy industry.",
+    "",
+    "Unlocks &6Immersive Engineering&r."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:steel"
+    ],
+    [
+     "item",
+     "swem:horse_armor_gold",
+     1
+    ],
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

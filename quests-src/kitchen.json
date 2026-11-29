@@ -1,0 +1,264 @@
+{
+ "name": "kitchen",
+ "title": "Kitchen and Brewing",
+ "icon": "farmersdelight:cooking_pot",
+ "group": "side",
+ "order": 2,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "board",
+   "title": "Cutting board",
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cutting_board",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:iron_knife",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "stew",
+   "title": "Beef stew",
+   "deps": [
+    "board"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:beef_stew",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "dough",
+   "title": "Dough",
+   "deps": [
+    "board"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:dough",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "bakery",
+   "title": "Bake a cake",
+   "deps": [
+    "dough"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:strawberry_cake",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:cake_stand",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "tea",
+   "title": "Tea time",
+   "deps": [
+    "board"
+   ],
+   "pos": [
+    2,
+    -2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:tea_kettle",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "wine",
+   "title": "Wine press",
+   "deps": [
+    "stew"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:apple_press",
+     1
+    ],
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "vintage",
+   "title": "First vintage",
+   "deps": [
+    "wine"
+   ],
+   "pos": [
+    6,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:red_wine",
+     4
+    ]
+   ],
+   "desc": [
+    "Wine sells for a lot in the shipping bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "beer",
+   "title": "Brewhouse",
+   "deps": [
+    "dough"
+   ],
+   "pos": [
+    4,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:copper_brewingstation",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "pint",
+   "title": "A cold one",
+   "deps": [
+    "beer"
+   ],
+   "pos": [
+    6,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_wheat",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "feast",
+   "title": "Ranch feast",
+   "sub": "Cook for the whole town",
+   "deps": [
+    "vintage",
+    "bakery",
+    "pint"
+   ],
+   "pos": [
+    8,
+    0.5
+   ],
+   "size": 1.5,
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ]
+   ]
+  }
+ ]
+}

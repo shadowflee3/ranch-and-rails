@@ -29,11 +29,14 @@ iron_block gold_block diamond_block emerald_block copper_block nether_star drago
 """.split())
 
 problems = []
+for _a in sys.argv:
+    if _a.startswith("--only="):
+        pass
 
 
 def iid(item):
     if item not in REGISTERED:
-        problems.append(f"not a registered item: {item}")
+        prob(f"not a registered item: {item}")
     return item
 
 
@@ -100,6 +103,8 @@ def build_task(qid, i, t):
             d["consume_items"] = True
         return d
     if t[0] == "check":
+        if len(t) > 1 and t[1]:
+            lang[f"task.{tid}.title"] = t[1]
         return {"id": tid, "type": "checkmark"}
     raise ValueError(t)
 
@@ -134,7 +139,62 @@ def build_rewards(qid, rewards):
     return out
 
 
+SRC = os.path.join(ROOT, "quests-src")
+SEEN = set()
+ONLY = next((set(a[7:].split(",")) for a in sys.argv if a.startswith("--only=")), None)
+CUR = [None]
+
+
+def prob(msg):
+    if ONLY is None or CUR[0] in ONLY:
+        problems.append(f"[{CUR[0]}] {msg}")
+
+
+def _load_src(name):
+    path = os.path.join(SRC, name + ".json")
+    if not os.path.exists(path):
+        return None
+    try:
+        return json.load(open(path))
+    except Exception as e:
+        CUR[0] = name
+        prob(f"JSON does not parse: {e}")
+        return None
+
+
 def chapter(name, title, icon, group, order, quests, subtitle=None, repeatable=False):
+    CUR[0] = name
+    SEEN.add(name)
+    src = _load_src(name)
+    if src:
+        title, icon, order = src["title"], src["icon"], src.get("order", order)
+        subtitle, repeatable = src.get("subtitle"), src.get("repeatable", repeatable)
+        group = G[src["group"]] if src.get("group") else ""
+        quests = [dict(q) for q in src["quests"]]
+    elif os.environ.get("RR_EXPORT"):
+        os.makedirs(SRC, exist_ok=True)
+        gk = next((k for k, v in G.items() if v == group), "")
+        json.dump({"name": name, "title": title, "icon": icon, "group": gk, "order": order, "subtitle": subtitle,
+                   "repeatable": repeatable, "quests": quests}, open(os.path.join(SRC, name + ".json"), "w"), indent=1, ensure_ascii=False)
+    # structural checks
+    keys = [q.get("key") for q in quests]
+    for k in set(keys):
+        if keys.count(k) > 1:
+            prob(f"duplicate quest key {k}")
+    spots = {}
+    for q in quests:
+        for f in ("key", "title", "pos"):
+            if f not in q:
+                prob(f"quest {q.get('key')} is missing '{f}'")
+        if "pos" in q:
+            for k2, (x2, y2) in spots.items():
+                if abs(q["pos"][0] - x2) < 1.0 and abs(q["pos"][1] - y2) < 1.0:
+                    prob(f"quests {q['key']} and {k2} overlap (positions closer than 1.0)")
+            spots[q.get("key")] = tuple(q["pos"])
+        for line in ([q.get("title", ""), q.get("sub", "")] + list(q.get("desc", []))):
+            if len(line) > 140:
+                prob(f"quest {q.get('key')}: a text line is over 140 characters")
+    quests = [q for q in quests if "key" in q and "title" in q and "pos" in q]
     cid = hid("chapter", name)
     lang[f"chapter.{cid}.title"] = title
     if subtitle:
@@ -151,7 +211,7 @@ def chapter(name, title, icon, group, order, quests, subtitle=None, repeatable=F
             lang[f"quest.{qid}.quest_desc"] = q["desc"]
         rw = list(q.get("rewards", []))
         if not rw:
-            problems.append(f"quest with no reward: {name}.{q['key']} ({q['title']})")
+            prob(f"quest with no reward: {q['key']} ({q['title']})")
         if not any(r[0] == "xp" for r in rw) and not (repeatable or q.get("repeat")):
             rw.append(("xp", 25))
         q["rewards"] = rw
@@ -598,11 +658,29 @@ CH.append(chapter("col_perfection", "Perfection", "minecraft:nether_star", G["co
 # =====================================================================================
 # WRITE
 # =====================================================================================
+for fn in sorted(os.listdir(SRC)) if os.path.isdir(SRC) else []:
+    if fn.endswith(".json") and fn[:-5] not in SEEN:
+        src = _load_src(fn[:-5])
+        if src:
+            CH.append(chapter(fn[:-5], src["title"], src["icon"], "", src.get("order", 99), []))
+
+for c in CH:
+    CUR[0] = c["name"]
+    for q in c["quests"]:
+        for d in q.get("_deps", []):
+            if d not in quest_ids:
+                prob(f"dependency on a quest that does not exist: {d}")
+        q["_deps"] = [d for d in q.get("_deps", []) if d in quest_ids]
+
 if problems:
-    print("ITEM PROBLEMS:")
+    print("PROBLEMS:")
     for p in sorted(set(problems)):
         print("  ", p)
     sys.exit(1)
+
+if "--check" in sys.argv:
+    print(f"check OK: {len(CH)} chapters, {sum(len(c['quests']) for c in CH)} quests")
+    sys.exit(0)
 
 if os.path.exists(OUT):
     shutil.rmtree(OUT)

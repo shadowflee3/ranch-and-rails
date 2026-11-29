@@ -1,0 +1,549 @@
+{
+ "name": "col_crops",
+ "title": "Crops",
+ "icon": "minecraft:wheat",
+ "group": "collection",
+ "order": 0,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Wheat",
+   "pos": [
+    0.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:wheat",
+     1
+    ]
+   ],
+   "icon": "minecraft:wheat",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Carrot",
+   "pos": [
+    1.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:carrot",
+     1
+    ]
+   ],
+   "icon": "minecraft:carrot",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Potato",
+   "pos": [
+    2.5,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:potato",
+     1
+    ]
+   ],
+   "icon": "minecraft:potato",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Beetroot",
+   "pos": [
+    3.75,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:beetroot",
+     1
+    ]
+   ],
+   "icon": "minecraft:beetroot",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Pumpkin",
+   "pos": [
+    5.0,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:pumpkin",
+     1
+    ]
+   ],
+   "icon": "minecraft:pumpkin",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Melon",
+   "pos": [
+    6.25,
+    2.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:melon",
+     1
+    ]
+   ],
+   "icon": "minecraft:melon",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Tomato",
+   "pos": [
+    0.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:tomato",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:tomato",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Cabbage",
+   "pos": [
+    1.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cabbage",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:cabbage",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Onion",
+   "pos": [
+    2.5,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:onion",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:onion",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Rice",
+   "pos": [
+    3.75,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:rice",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:rice",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Barley",
+   "pos": [
+    5.0,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:barley",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:barley",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Oat",
+   "pos": [
+    6.25,
+    3.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:oat",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:oat",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Corn",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:corn",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:corn",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Lettuce",
+   "pos": [
+    1.25,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:lettuce",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:lettuce",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Red Grape",
+   "pos": [
+    2.5,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:red_grape",
+     1
+    ]
+   ],
+   "icon": "vinery:red_grape",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "White Grape",
+   "pos": [
+    3.75,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:white_grape",
+     1
+    ]
+   ],
+   "icon": "vinery:white_grape",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Hops",
+   "pos": [
+    5.0,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:hops",
+     1
+    ]
+   ],
+   "icon": "brewery:hops",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Green Tea Leaf",
+   "pos": [
+    6.25,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:green_tea_leaf",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:green_tea_leaf",
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Crops complete",
+   "sub": "Collect them all",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17"
+   ],
+   "pos": [
+    3.125,
+    0
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "minecraft:wheat",
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "desc": [
+    "Reward: a big stack of every fertilizer and rich soil for a top-tier farm."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmingforblockheads:green_fertilizer",
+     32
+    ],
+    [
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     32
+    ],
+    [
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     32
+    ],
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     32
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

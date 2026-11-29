@@ -1,0 +1,307 @@
+{
+ "name": "steel",
+ "title": "4 · Steam and Steel",
+ "icon": "immersiveengineering:ingot_steel",
+ "group": "main",
+ "order": 3,
+ "subtitle": "Immersive Engineering: steel, steam, multiblocks",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "manual",
+   "title": "Engineer's Manual",
+   "deps": [
+    "brass.gate"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:manual",
+     1
+    ]
+   ],
+   "desc": [
+    "The manual shows how to build every multiblock."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:hammer",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "coke",
+   "title": "Coke oven",
+   "deps": [
+    "manual"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:cokebrick",
+     27
+    ]
+   ],
+   "desc": [
+    "Build a 3x3x3 coke oven and hit it with the hammer."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "cokefuel",
+   "title": "Coal coke",
+   "deps": [
+    "coke"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:coal_coke",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "blast",
+   "title": "Blast furnace",
+   "deps": [
+    "cokefuel"
+   ],
+   "pos": [
+    6,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:blastbrick",
+     27
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "steel",
+   "title": "Steel",
+   "deps": [
+    "blast"
+   ],
+   "pos": [
+    8,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:ingot_steel",
+     32
+    ]
+   ],
+   "desc": [
+    "Steel goes into almost everything from here on."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "wood",
+   "title": "Treated wood",
+   "deps": [
+    "manual"
+   ],
+   "pos": [
+    2,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:treated_wood_horizontal",
+     32
+    ]
+   ],
+   "desc": [
+    "Treated wood looks great on barns and fences too."
+   ],
+   "rewards": [
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "wire",
+   "title": "Power lines",
+   "deps": [
+    "wood"
+   ],
+   "pos": [
+    4,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:wirecoil_copper",
+     8
+    ],
+    [
+     "item",
+     "immersiveengineering:connector_lv",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:capacitor_lv",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "windmill",
+   "title": "Windmill",
+   "deps": [
+    "wire"
+   ],
+   "pos": [
+    6,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:windmill",
+     1
+    ]
+   ],
+   "desc": [
+    "Free power on any windy hill."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "light",
+   "title": "Engineering blocks",
+   "deps": [
+    "steel",
+    "windmill"
+   ],
+   "pos": [
+    8,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:light_engineering",
+     16
+    ],
+    [
+     "item",
+     "immersiveengineering:heavy_engineering",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Gate: Flight",
+   "sub": "Unlocks Create Aeronautics",
+   "deps": [
+    "light"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "aeronautics:propeller_bearing",
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:plate_steel",
+     16
+    ]
+   ],
+   "desc": [
+    "Steel plates for a strong airframe.",
+    "",
+    "Unlocks &6Create Aeronautics&r."
+   ],
+   "rewards": [
+    [
+     "stage",
+     "rr:flight"
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:magnet_upgrade",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     400
+    ]
+   ]
+  }
+ ]
+}

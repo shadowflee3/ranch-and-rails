@@ -1,0 +1,219 @@
+{
+ "name": "feed_shop",
+ "title": "Feed and Tack Shop",
+ "icon": "swem:timothy_bale",
+ "group": "shop",
+ "order": 1,
+ "subtitle": null,
+ "repeatable": true,
+ "quests": [
+  {
+   "key": "timothy",
+   "title": "16 Timothy Bales",
+   "pos": [
+    0,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_bale",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "alfalfa",
+   "title": "16 Alfalfa Bales",
+   "pos": [
+    1.5,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:alfalfa_bale",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "oats",
+   "title": "32 Oat Bushels",
+   "pos": [
+    3,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:oat_bushel",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "quality",
+   "title": "4 Quality Bales",
+   "pos": [
+    4.5,
+    0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:quality_bale",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "heal",
+   "title": "Horse Heal Potion",
+   "pos": [
+    0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:booster_health",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "saddle",
+   "title": "Western Saddle",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_saddle_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "bridle",
+   "title": "Western Bridle",
+   "pos": [
+    3,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_bridle_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  },
+  {
+   "key": "halter",
+   "title": "Halter",
+   "pos": [
+    4.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:halter_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in coins, get goods. You can do this as many times as you like."
+   ]
+  }
+ ]
+}
