@@ -237,10 +237,10 @@ main_ch("homestead", 0, "1 · Homestead", "swem:western_saddle_brown", "Hand too
     dict(key="iron", title="Iron age", deps=["tools"], pos=(4, 1.5), tasks=[("item", "minecraft:iron_ingot", 16)],
          desc=["Find iron and smelt it."], rewards=[("item", "minecraft:raw_copper", 8)]),
     dict(key="horse", title="Find a horse", deps=["tools"], pos=(4, 0), size=1.25, icon="swem:halter_brown",
-         tasks=[("item", "swem:halter_brown", 1)],
+         tasks=[("check",)],
          desc=["SWEM horses spawn in plains and savannas.", "Make a halter so you can lead one home.",
                "Look in EMI for how to tame and care for them."], rewards=[("item", "swem:timothy_bushel", 8)]),
-    dict(key="saddle", title="Tack up", deps=["horse", "iron"], pos=(6, 0.5), tasks=[("item", "swem:western_saddle_brown", 1), ("item", "swem:western_bridle_brown", 1)],
+    dict(key="saddle", title="Tack up", deps=["horse", "iron"], pos=(6, 0.5), tasks=[("check",), ("check",)],
          desc=["A horse needs a saddle and a bridle before you can ride.", "Western tack is a good place to start."],
          rewards=[("item", "swem:western_blanket_brown", 1)]),
     dict(key="water", title="Water trough", deps=["horse"], pos=(6, 2), tasks=[("item", "swem:water_trough", 1)],
@@ -379,7 +379,7 @@ def side_ch(name, order, title, icon, quests, sub=None):
 
 side_ch("horse_training", 0, "Horse Training and Shows", "swem:jump_xc_gold", [
     dict(key="brush", title="Grooming", pos=(0, 0), tasks=[("item", "swem:brush", 1)], desc=["A brushed horse is a happy horse."], rewards=[("coins", 16)]),
-    dict(key="cones", title="Practice course", deps=["brush"], pos=(2, 0), tasks=[("item", "swem:orange_cone", 8)], desc=["Set up cones and practice turns."], rewards=[("coins", 24)]),
+    dict(key="cones", title="Practice course", deps=["brush"], pos=(2, 0), tasks=[("check",)], desc=["Set up cones and practice turns."], rewards=[("coins", 24)]),
     dict(key="speed", title="Speed training", deps=["cones"], pos=(4, -1), tasks=[("item", "swem:speed_xp_potion", 1)], rewards=[("coins", 48)]),
     dict(key="jump", title="Jump training", deps=["cones"], pos=(4, 1), tasks=[("item", "swem:jump_xp_potion", 1)], rewards=[("coins", 48)]),
     dict(key="xc", title="Cross-country course", deps=["speed", "jump"], pos=(6, 0), tasks=[("item", "swem:jump_xc_bronze", 4)], rewards=[("item", "waystones:waystone", 1)]),
@@ -387,11 +387,11 @@ side_ch("horse_training", 0, "Horse Training and Shows", "swem:jump_xc_gold", [
          desc=["Build a show ring and hold an event."], rewards=[("item", "sophisticatedbackpacks:iron_backpack", 1), ("coins", 256)]),
 ])
 side_ch("horse_care", 1, "Breeding and Horse Care", "swem:booster_health", [
-    dict(key="feeder", title="Grain feeder", pos=(0, 0), tasks=[("item", "swem:grain_feeder_brown", 1)], rewards=[("item", "swem:oat_bushel", 16)]),
+    dict(key="feeder", title="Grain feeder", pos=(0, 0), tasks=[("check",)], rewards=[("item", "swem:oat_bushel", 16)]),
     dict(key="hay", title="Good hay", deps=["feeder"], pos=(2, 0), tasks=[("item", "swem:alfalfa_bale", 8)], rewards=[("coins", 32)]),
     dict(key="quality", title="Quality bale", deps=["hay"], pos=(4, 0), tasks=[("item", "swem:quality_bale", 4)], desc=["The best feed for a growing foal."], rewards=[("coins", 64)]),
     dict(key="heal", title="First aid", pos=(0, 2), tasks=[("item", "swem:booster_health", 2)], rewards=[("coins", 32)]),
-    dict(key="tack_box", title="Tack room", deps=["feeder"], pos=(2, -2), tasks=[("item", "swem:tack_box_brown", 1), ("item", "swem:saddle_rack", 2)], rewards=[("coins", 48)]),
+    dict(key="tack_box", title="Tack room", deps=["feeder"], pos=(2, -2), tasks=[("check",), ("item", "swem:saddle_rack", 2)], rewards=[("coins", 48)]),
     dict(key="breed", title="A new foal", sub="Breed two horses", deps=["quality", "heal"], pos=(6, 0), size=1.5, tasks=[("check",)], rewards=[("coins", 256), ("item", "plushie_buddies:plushie_donkey", 1)]),
 ])
 side_ch("kitchen", 2, "Kitchen and Brewing", "farmersdelight:cooking_pot", [

@@ -32,11 +32,7 @@
 			tasks: [
 				{
 					id: "599E988D57352F8F"
-					item: {
-						count: 1
-						id: "swem:grain_feeder_brown"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 0.0d
@@ -161,11 +157,7 @@
 			tasks: [
 				{
 					id: "7F1595C8C186AE29"
-					item: {
-						count: 1
-						id: "swem:tack_box_brown"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 				{
 					count: 2L

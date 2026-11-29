@@ -207,11 +207,7 @@
 			tasks: [
 				{
 					id: "3428BE158E554F91"
-					item: {
-						count: 1
-						id: "swem:halter_brown"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 4.0d
@@ -238,19 +234,11 @@
 			tasks: [
 				{
 					id: "5B4718473B777858"
-					item: {
-						count: 1
-						id: "swem:western_saddle_brown"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 				{
 					id: "7A2F649E0445221D"
-					item: {
-						count: 1
-						id: "swem:western_bridle_brown"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 6.0d

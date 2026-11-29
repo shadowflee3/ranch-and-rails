@@ -69,13 +69,8 @@
 			]
 			tasks: [
 				{
-					count: 8L
 					id: "681142080795AC0F"
-					item: {
-						count: 1
-						id: "swem:orange_cone"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 2.0d
