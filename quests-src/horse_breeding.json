@@ -3,7 +3,7 @@
  "title": "Horse Breeding",
  "icon": "swem:feed_rose",
  "group": "side",
- "order": 7,
+ "order": 3,
  "subtitle": "Mares, stallions, foals and coat colours",
  "repeatable": false,
  "quests": [

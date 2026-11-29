@@ -11,9 +11,7 @@
    "key": "alloys",
    "title": "Top tier parts",
    "sub": "The Endgame starts here",
-   "deps": [
-    "electric.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     0
@@ -825,9 +823,7 @@
    "key": "bigcraft",
    "title": "Big autocrafting",
    "sub": "AE2 endgame",
-   "deps": [
-    "electric.gate"
-   ],
+   "deps": [],
    "pos": [
     2,
     6.5

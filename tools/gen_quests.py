@@ -711,7 +711,7 @@ open(os.path.join(OUT, "data.snbt"), "w").write(snbt({
     "version": 13, "default_reward_team": False, "default_consume_items": False, "default_autoclaim_rewards": "disabled",
     "default_quest_shape": "circle", "default_quest_disable_jei": False, "detection_delay": 20, "drop_loot_crates": False,
     "icon": {"id": "swem:western_saddle_brown", "count": 1}, "disable_gui": False, "grid_scale": 0.5,
-    "pause_game": False, "progression_mode": "linear", "lock_message": "", "drop_book_on_death": False}) + "\n")
+    "pause_game": False, "progression_mode": "flexible", "lock_message": "", "drop_book_on_death": False}) + "\n")
 # FTB Quests reads & as a colour code; a literal "& " must be written as "\\& "
 def _esc(v):
     if isinstance(v, list):

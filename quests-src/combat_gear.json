@@ -3,7 +3,7 @@
  "title": "Gear and Protection",
  "icon": "minecraft:shield",
  "group": "side",
- "order": 16,
+ "order": 17,
  "subtitle": "A gentle guide to staying alive.",
  "repeatable": false,
  "quests": [

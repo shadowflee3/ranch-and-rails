@@ -3,7 +3,7 @@
  "title": "Exploring the Valley",
  "icon": "minecraft:spyglass",
  "group": "side",
- "order": 15,
+ "order": 16,
  "subtitle": "Maps, waystones and places worth the ride.",
  "repeatable": false,
  "quests": [

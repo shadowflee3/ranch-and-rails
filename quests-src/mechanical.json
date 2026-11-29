@@ -10,9 +10,7 @@
   {
    "key": "alloy",
    "title": "Andesite Alloy",
-   "deps": [
-    "homestead.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     0

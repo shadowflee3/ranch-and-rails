@@ -3,7 +3,7 @@
  "title": "Stable and Arena",
  "icon": "swem:saddle_rack",
  "group": "side",
- "order": 8,
+ "order": 4,
  "subtitle": "Build stalls, a tack room, a paddock and an arena",
  "repeatable": false,
  "quests": [

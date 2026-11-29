@@ -3,7 +3,7 @@
  "title": "Market and Trade",
  "icon": "numismatics:vendor",
  "group": "side",
- "order": 5,
+ "order": 14,
  "subtitle": "Earn coins, change them, bank them and open your own shop",
  "repeatable": false,
  "quests": [

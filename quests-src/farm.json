@@ -3,7 +3,7 @@
  "title": "Farm and Garden",
  "icon": "farmersdelight:rich_soil",
  "group": "side",
- "order": 3,
+ "order": 7,
  "subtitle": "Crops, soil, fertilizer and seasons. Then cook it before you sell it",
  "repeatable": false,
  "quests": [

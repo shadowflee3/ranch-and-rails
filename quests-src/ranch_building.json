@@ -3,7 +3,7 @@
  "title": "Ranch Building",
  "icon": "mcwroofs:oak_roof",
  "group": "side",
- "order": 4,
+ "order": 11,
  "subtitle": "Build your ranch house: walls, roof, windows, rooms and yard",
  "repeatable": false,
  "quests": [

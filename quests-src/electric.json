@@ -11,9 +11,7 @@
    "key": "osmium",
    "title": "Osmium",
    "sub": "Mekanism starts here",
-   "deps": [
-    "flight.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     -3
@@ -995,9 +993,7 @@
    "key": "compass",
    "title": "Find a meteorite",
    "sub": "AE2 starts here",
-   "deps": [
-    "flight.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     3

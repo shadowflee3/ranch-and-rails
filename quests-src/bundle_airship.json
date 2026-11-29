@@ -67,7 +67,7 @@
   },
   {
    "key": "s2",
-   "title": "Levitite",
+   "title": "Levitite Blend",
    "pos": [
     1.5,
     -4.75
@@ -75,18 +75,23 @@
    "tasks": [
     [
      "give",
-     "aeronautics:levitite",
-     4
+     "aeronautics:levitite_blend_bucket",
+     2
     ]
    ],
    "desc": [
-    "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "Hand in 2 buckets of Levitite Blend.",
+    "You get the empty buckets back, and you are paid right away."
    ],
    "rewards": [
     [
      "coins",
-     96
+     128
+    ],
+    [
+     "item",
+     "minecraft:bucket",
+     2
     ],
     [
      "xp",

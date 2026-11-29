@@ -114,7 +114,9 @@ BlockEvents.rightClicked('kubejs:shipping_bin', event => {
   data.sold[stack.id] = sold + count
   data.pending += value
   rrSave(player, data)
+  const soldId = stack.id
   stack.shrink(count)
+  if (soldId === 'minecraft:milk_bucket') player.give(Item.of('minecraft:bucket', count))
   player.tell(Text.of(`Shipped ${count} for ${value} spurs (paid at sunrise).`).green())
   event.cancel()
 })

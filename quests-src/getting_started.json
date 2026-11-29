@@ -3,7 +3,7 @@
  "title": "Getting Started (keys and tips)",
  "icon": "minecraft:compass",
  "group": "side",
- "order": 6,
+ "order": 0,
  "subtitle": "Handy keys and helper mods",
  "repeatable": false,
  "quests": [

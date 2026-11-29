@@ -3,7 +3,7 @@
  "title": "Winery and Brewery",
  "icon": "vinery:red_wine",
  "group": "side",
- "order": 9,
+ "order": 10,
  "subtitle": "Wine 12, beer 8, whiskey 20, tea 5 spurs: drinks are good money",
  "repeatable": false,
  "quests": [

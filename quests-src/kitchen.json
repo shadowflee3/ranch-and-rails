@@ -3,7 +3,7 @@
  "title": "Kitchen and Bakery",
  "icon": "farmersdelight:cooking_pot",
  "group": "side",
- "order": 2,
+ "order": 6,
  "subtitle": "Cook, bake and sell: cooked food pays far more than raw crops",
  "repeatable": false,
  "quests": [

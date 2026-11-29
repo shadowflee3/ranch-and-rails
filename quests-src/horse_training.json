@@ -3,7 +3,7 @@
  "title": "Horse Training and Shows",
  "icon": "swem:jump_xc_gold",
  "group": "side",
- "order": 0,
+ "order": 2,
  "subtitle": "Bond with your horse, level it up and build a course",
  "repeatable": false,
  "quests": [

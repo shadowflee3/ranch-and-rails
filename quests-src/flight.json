@@ -11,9 +11,7 @@
    "key": "goggles",
    "title": "Aviator's Goggles",
    "sub": "Start here",
-   "deps": [
-    "steel.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     0

@@ -3,7 +3,7 @@
  "title": "Farm Animals",
  "icon": "farm_and_charm:chicken_coop",
  "group": "side",
- "order": 11,
+ "order": 8,
  "subtitle": "Troughs, coops, milk, eggs, wool and honey",
  "repeatable": false,
  "quests": [

@@ -11,9 +11,7 @@
    "key": "manual",
    "title": "Engineer's Manual",
    "sub": "Start here",
-   "deps": [
-    "brass.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     0

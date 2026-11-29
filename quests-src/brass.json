@@ -10,9 +10,7 @@
   {
    "key": "brass",
    "title": "Brass",
-   "deps": [
-    "mechanical.gate"
-   ],
+   "deps": [],
    "pos": [
     0,
     0

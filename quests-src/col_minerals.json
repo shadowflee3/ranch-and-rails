@@ -1317,7 +1317,7 @@
   },
   {
    "key": "c38",
-   "title": "Levitite",
+   "title": "Levitite Blend",
    "pos": [
     7.5,
     5.0
@@ -1325,11 +1325,11 @@
    "tasks": [
     [
      "item",
-     "aeronautics:levitite",
+     "aeronautics:levitite_blend_bucket",
      1
     ]
    ],
-   "icon": "aeronautics:levitite",
+   "icon": "aeronautics:levitite_blend_bucket",
    "rewards": [
     [
      "coins",
