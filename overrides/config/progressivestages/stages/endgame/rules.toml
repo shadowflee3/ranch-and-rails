@@ -1,0 +1,31 @@
+[items]
+locked = [
+    "mekanismgenerators:fusion_reactor_controller",
+    "mekanismgenerators:fusion_reactor_frame",
+    "mekanismgenerators:fusion_reactor_port",
+    "mekanismgenerators:fusion_reactor_logic_adapter",
+    "mekanism:sps_casing",
+    "mekanism:sps_port",
+    "mekanism:antiprotonic_nucleosynthesizer",
+    "name:mekasuit",
+    "mekanism:meka_tool",
+    "name:quantum"
+]
+always_unlocked = [
+    
+]
+
+[recipes]
+locked_outputs = [
+    "mekanismgenerators:fusion_reactor_controller",
+    "mekanismgenerators:fusion_reactor_frame",
+    "mekanismgenerators:fusion_reactor_port",
+    "mekanismgenerators:fusion_reactor_logic_adapter",
+    "mekanism:sps_casing",
+    "mekanism:sps_port",
+    "mekanism:antiprotonic_nucleosynthesizer",
+    "name:mekasuit",
+    "mekanism:meka_tool",
+    "name:quantum"
+]
+

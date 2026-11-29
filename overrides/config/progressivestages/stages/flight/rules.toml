@@ -1,0 +1,17 @@
+[items]
+locked = [
+    "mod:aeronautics",
+    "mod:simulated",
+    "mod:offroad"
+]
+always_unlocked = [
+    
+]
+
+[recipes]
+locked_outputs = [
+    "mod:aeronautics",
+    "mod:simulated",
+    "mod:offroad"
+]
+

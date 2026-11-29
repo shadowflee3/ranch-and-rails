@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_perfection"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "minecraft:nether_star"
+	}
+	id: "7B4C71A7663A1BF4"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46F7E5EF760CB500", "10413388FB43002B", "77C31C6AC096694C", "7B01A1B1C64DD4FE", "13682EE01E2B6C19", "23859477CA7BACAC", "1209CDCFFD877793"]
+			icon: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			id: "27D88B9E75BEC097"
+			rewards: [
+				{
+					count: 4
+					id: "6D957A86B89D4517"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7FD46596F03F88"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_allay"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "36CA43DA8B4F83BF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

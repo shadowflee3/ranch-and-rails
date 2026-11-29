@@ -1,0 +1,252 @@
+# Ranch & Rails
+
+A Minecraft 1.21.1 (NeoForge 21.1.268) modpack: SWEM horses, Create and Create Aeronautics, heavy tech
+(Immersive Engineering, Mekanism, AE2), cozy farming, cooking and home decor, a coin economy with a
+shipping bin, and a gated FTB Quests book.
+
+The world is a normal world. Dirt, wood and stone are just there. The challenge comes from the quest gates.
+
+## What's in the box
+
+| Path | What it is |
+| --- | --- |
+| `pack/mods.json` | The mod list you edit: name, source (Modrinth slug or CurseForge id), side |
+| `pack/mods.lock.json` | Exact files the build uses: version, date, download URL, SHA-1 |
+| `pack/registered-items.json` | Every item id registered on the test server. Used to check quests, stages and scripts |
+| `pack/item-index.json` | English item names read from the mod jars (used for quest titles) |
+| `overrides/config/progressivestages/stages/` | The six main-path stage locks (generated) |
+| `overrides/config/ftbquests/quests/` | The questbook (generated) |
+| `overrides/kubejs/` | Shipping bin block, selling script, recipes, textures |
+| `tools/` | Build, check, generate and export scripts |
+
+## Install
+
+**Players (CurseForge app):** Create → Import → pick `RanchAndRails-<ver>-curseforge.zip`.
+
+**Players (Prism Launcher or Modrinth app):** import `RanchAndRails-<ver>.mrpack`. Some mod links point at
+CurseForge's file server. Prism accepts that; if the Modrinth app refuses, use Prism or the CurseForge zip.
+
+**Server:** unzip `RanchAndRails-<ver>-server.zip`, accept the Minecraft EULA in `eula.txt`, run `./start.sh`.
+The first run installs NeoForge. Give it at least 8 GB of RAM (`user_jvm_args.txt`). `allow-flight=true` is set
+on purpose so airship passengers don't get kicked for flying.
+
+These zips bundle third-party mod jars. They're for our private server group only. Don't post them publicly.
+
+## Rebuild after changing the mod list
+
+```sh
+python3 tools/build.py resolve     # pick exact 1.21.1 NeoForge files (+ required libraries) -> mods.lock.json
+python3 tools/build.py download    # fetch into cache/ and verify hashes
+python3 tools/build.py check       # open every jar, confirm every required dependency is present
+python3 tools/items.py             # rebuild pack/item-index.json
+python3 tools/gen_stages.py        # regenerate stage locks
+python3 tools/gen_quests.py        # regenerate the questbook (fails if any item id isn't registered)
+tools/testboot.sh cmds.txt         # boot a test server, run console commands from cmds.txt, stop
+python3 tools/export.py 1.0.1      # write dist/ zips
+```
+
+`registered-items.json` comes from a test-only KubeJS script on the test server
+(`kubejs/server_scripts/zz_test_dump_items.js`, not shipped). Re-export it after adding mods.
+
+## How the pack works
+
+### Main path and stage locks
+
+Each main chapter ends with a gate quest. Its reward is a ProgressiveStages stage for the whole team.
+
+| Stage | Granted by | Unlocks |
+| --- | --- | --- |
+| `rr:mechanical` | Homestead gate | Create, Create Central Kitchen, Create Dragons Plus |
+| `rr:brass` | Mechanical Age gate (bring a Blaze Burner) | Brass, trains, Crafts & Additions |
+| `rr:steel` | Brass and Rail gate (bring a Steam Engine) | Immersive Engineering |
+| `rr:flight` | Steam and Steel gate (16 steel plates) | Create Aeronautics (aeronautics, simulated, offroad) |
+| `rr:electric` | Flight gate (4 modular accumulators) | Mekanism, Mekanism Generators, AE2 |
+| `rr:endgame` | Electric Age gate (a Digital Miner) | Fusion reactor, SPS, MekaSuit, quantum items |
+
+Ores and raw metals from IE and Mekanism stay unlocked (exact ids listed in each `rules.toml`), so players can
+mine and keep them early. Numismatics coins are never locked. Type `/stage` in game to see the map.
+
+Stage files are split the way ProgressiveStages 3.1 requires: `stage.toml` (id, name, dependencies, display),
+`rules.toml` (`[items]` and `[recipes]` locks), `progression.toml` (`[unlock]` toast and sound).
+`always_unlocked` only accepts exact item ids, not tags.
+
+### Shipping bin and economy
+
+* Craft: slabs on top, planks around a chest.
+* Right-click with a stack to sell it. You're paid in Numismatics coins at the next sunrise (or next login).
+* Prices: raw crops 0.25 spurs, cooked food by nutrition and saturation, wine 12, beer 8, whiskey 20, tea 5.
+* Daily cap per item: 512 for crops and seeds, 128 for everything else. Stops Create farms flooding the economy.
+* Coins: Spur 1, Bevel 8, Sprocket 16, Cog 64, Crown 512, Sun 4096.
+* Admin check: `/rrship price <item id>` prints the price and cap.
+
+### Questbook layout
+
+37 chapters, 285 quests, in folders like the Society: Sunlit Valley book:
+
+| Folder | Chapters |
+| --- | --- |
+| (top) | Welcome |
+| Shop | Building Shop, Feed and Tack Shop (repeatable: coins in, goods out) |
+| Main Path | Homestead, Mechanical Age, Brass and Rail, Steam and Steel, Flight, Electric Age, Endgame |
+| Side Chapters | Horse Training and Shows, Breeding and Horse Care, Kitchen and Brewing, Farm Garden and Fishing, Ranch Building, Market and Trade, Getting Started |
+| Bundles | Stable, Pantry, Workshop, Fish Tank, Brewery, Vault |
+| Guides | Horses, Create Basics, Airships, Economy, Seasons, Travel |
+| Collection | Crops, Fish, Foods, Drinks, Plushies, Tack, Minerals, Perfection |
+
+Quest text lives in `quests/lang/en_us.snbt` (FTB Quests 2101 keeps text in translation files).
+Edit in game with FTB Quests' editor, then copy the saved files back into `overrides/`, or edit
+`tools/gen_quests.py` and regenerate (regenerating overwrites in-game edits).
+
+## Tested
+
+On a sandbox NeoForge 21.1.268 server, 2026-11-29:
+
+* All 76 files load; every required dependency present (server and client sides checked from jar metadata).
+* All 6 stage files pass `progressivestages validate`.
+* FTB Quests loads 7 chapter groups, 37 chapters, 285 quests. Every quest item id is a registered item.
+* KubeJS: 2 startup and 3 server scripts load with 0 errors; the payout tick runs without errors across a day change.
+* Server ready in about 48 seconds after the first boot.
+
+## Not tested yet (needs a real client)
+
+* Client-only mods (Sodium, Iris, Iris Veil Compat, SwemCull, Mouse Tweaks) and the shipping bin texture.
+* Right-click selling and the sunrise payout with a real player.
+* Whether Create machines can make a locked item (press, mixer, deployer). If they can, remove those recipes in KubeJS or switch to Restage.
+* Claiming gate rewards and seeing the stage unlock in game.
+* Airships flying over FTB Chunks claims.
+* Server RAM with a full stable of SWEM horses.
+
+## Known issues
+
+* Tre's Tack Shop 5.2.1 logs about 90 errors at boot: some of its own recipes and loot tables point at items
+  it doesn't register. Those few recipes just don't load. It's a bug in that mod, not the pack.
+* Tre's Tack Shop's Modrinth page lists SWEM's old Modrinth project as a requirement. We get SWEM 1.6.14 from
+  CurseForge instead, which is the build that has 1.21.1 files.
+
+## Mod list
+
+### Horses
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| SWEM | swem-1.21.1-1.6.14.jar | 2026-10-13 | both | curseforge |
+| Tre's Tack Shop | 5.2.1--1.21.1 | 2026-10-19 | both | modrinth |
+| SwemCull | swemcull-1.21.1-1.1.0.jar | 2026-10-14 | client | curseforge |
+| GeckoLib | 4.9.5 | 2026-11-27 | both | modrinth |
+| PlayerAnimator | 2.0.4+1.21.1-forge | 2025-12-28 | both | modrinth |
+
+### Create and flight
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Create | 6.0.10+mc1.21.1 | 2026-04-21 | both | modrinth |
+| Create Aeronautics | 1.3.3+mc1.21.1 | 2026-11-20 | both | modrinth |
+| Sable | 2.0.6+mc1.21.1 | 2026-10-03 | both | modrinth |
+| Create Crafts & Additions | neoforge-1.21.1-1.7.2 | 2026-10-01 | both | modrinth |
+| Create Central Kitchen | 2.6.2b | 2026-10-09 | both | modrinth |
+
+### Heavy tech
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Immersive Engineering | 12.4.2-194 | 2025-07-05 | both | modrinth |
+| Mekanism | 10.7.19.85 | 2026-04-10 | both | modrinth |
+| Mekanism Generators | 10.7.19.85 | 2026-04-10 | both | modrinth |
+| Applied Energistics 2 | 19.2.20 | 2026-11-18 | both | modrinth |
+
+### Quests and gating
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| FTB Quests | ftb-quests-neoforge-2101.1.39.jar | 2026-11-16 | both | curseforge |
+| FTB Library | ftb-library-neoforge-2101.1.40.jar | 2026-11-16 | both | curseforge |
+| FTB Teams | ftb-teams-neoforge-2101.1.12.jar | 2026-11-04 | both | curseforge |
+| ProgressiveStages | 3.1.1 | 2026-10-21 | both | modrinth |
+| KubeJS | 2101.7.2-build.381 | 2026-11-01 | both | modrinth |
+
+### Ranch, building and cozy
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Farmer's Delight | 1.21.1-1.3.4 | 2026-08-29 | both | modrinth |
+| Let's Do Farm & Charm | 1.1.30 | 2026-11-22 | both | modrinth |
+| Let's Do Vinery | 1.5.6 | 2026-10-16 | both | modrinth |
+| Let's Do Brewery | 2.1.14 | 2026-11-22 | both | modrinth |
+| Let's Do Bakery | 2.1.12 | 2026-11-22 | both | modrinth |
+| Let's Do HerbalBrews | 1.1.4 | 2026-09-19 | both | modrinth |
+| Handcrafted | 4.0.3 | 2025-03-22 | both | modrinth |
+| Macaw's Furniture | 3.4.1 | 2025-11-24 | both | modrinth |
+| Macaw's Roofs | 2.3.2 | 2025-05-04 | both | modrinth |
+| Supplementaries | 1.21.1-4.1.4 | 2026-11-20 | both | modrinth |
+| Comforts | 9.0.5+1.21.1 | 2026-01-24 | both | modrinth |
+| Plushie Buddies | 1.0.1-neofroge-1.21.1 | 2026-06-01 | both | modrinth |
+| Serene Seasons | 10.1.0.9 | 2026-09-05 | both | modrinth |
+
+### Home decor
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Another Furniture | 4.0.3 | 2026-09-23 | both | modrinth |
+| Macaw's Lights and Lamps | 1.1.5 | 2025-12-07 | both | modrinth |
+| Macaw's Windows | 2.4.2 | 2025-12-10 | both | modrinth |
+| Macaw's Doors | 1.1.5 | 2026-02-13 | both | modrinth |
+| Macaw's Paintings | 1.1.0 | 2026-03-30 | both | modrinth |
+| Macaw's Trapdoors | 1.1.5 | 2025-11-24 | both | modrinth |
+| Chipped | 4.0.2 | 2024-10-15 | both | modrinth |
+| Amendments | 1.21-2.3.1 | 2026-11-26 | both | modrinth |
+| Every Compat | 1.21-2.11.62 | 2026-11-25 | both | modrinth |
+
+### Market and fishing
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Create Numismatics | 1.1.0+neoforge-mc1.21.1 | 2026-08-27 | both | modrinth |
+| Farming for Blockheads | 21.1.14+neoforge-1.21.1 | 2026-09-25 | both | modrinth |
+| Aquaculture | 2.7.22 | 2026-11-03 | both | modrinth |
+
+### Quality of life
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| EMI | 1.1.24+1.21.1+neoforge | 2026-05-13 | both | modrinth |
+| Jade | 15.10.6+neoforge | 2026-08-06 | both | modrinth |
+| FTB Chunks | ftb-chunks-neoforge-2101.1.24.jar | 2026-11-13 | both | curseforge |
+| Waystones | 21.1.47+neoforge-1.21.1 | 2026-11-15 | both | modrinth |
+| Sophisticated Backpacks | 1.21.1-3.26.23.2263 | 2026-11-22 | both | modrinth |
+| Sophisticated Storage | 1.21.1-1.6.23.2253 | 2026-11-29 | both | modrinth |
+| FTB Ultimine | ftb-ultimine-neoforge-2101.1.15.jar | 2026-06-11 | both | curseforge |
+| Mouse Tweaks | 1.21-2.26.1-neoforge | 2024-08-17 | client | modrinth |
+| AppleSkin | 3.0.9+mc1.21 | 2026-04-01 | both | modrinth |
+| Carry On | 2.2.6 | 2026-07-26 | both | modrinth |
+| GraveStone | neoforge-1.21.1-1.0.40 | 2026-08-17 | both | modrinth |
+| Polymorph | 1.1.0+1.21.1 | 2025-07-21 | both | modrinth |
+| Clumps | 19.0.0.1 | 2024-08-13 | both | modrinth |
+| Simple Voice Chat | neoforge-1.21.1-2.6.22 | 2026-08-08 | both | modrinth |
+
+### Performance and visuals
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| ModernFix | 5.28.0+mc1.21.1 | 2026-11-28 | both | modrinth |
+| FerriteCore | 7.0.3-neoforge | 2026-01-25 | both | modrinth |
+| Sodium | mc1.21.1-0.8.13-neoforge | 2026-08-28 | client | modrinth |
+| Iris | 1.8.14-beta.1+1.21.1-neoforge | 2026-06-13 | client | modrinth |
+| Iris Veil Compat | 1.21.1+0.3.0-beta | 2026-06-19 | client | modrinth |
+
+### Libraries
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Filters API | 1.1.0+1.21.1 | 2026-06-29 | both | modrinth |
+| Create: Dragons Plus | 1.11.9 | 2026-09-17 | both | modrinth |
+| GuideME | 21.1.22 | 2026-10-29 | both | modrinth |
+| Better Advanced Tooltips | 2101.1.0-build.5 | 2026-08-04 | both | modrinth |
+| Rhino | 2101.2.7-build.85+Rhino-1.21 | 2026-06-08 | both | modrinth |
+| Architectury API | 13.0.12+neoforge | 2026-11-14 | both | modrinth |
+| [Let's Do] Foundation | 1.1.0-neoforge | 2026-11-21 | both | modrinth |
+| Resourceful Lib | 3.0.12 | 2024-12-08 | both | modrinth |
+| Moonlight Lib | 1.21.1-3.8.5 | 2026-11-23 | both | modrinth |
+| GlitchCore | 2.1.0.2 | 2026-05-18 | both | modrinth |
+| Athena | 4.0.6 | 2026-05-09 | both | modrinth |
+| Balm | 21.0.67+neoforge-1.21.1 | 2026-11-02 | both | modrinth |
+| Sophisticated Core | 1.21.1-1.5.44.2506 | 2026-11-29 | both | modrinth |

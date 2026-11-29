@@ -1,0 +1,283 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_plushies"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "plushie_buddies:plushie_cat"
+	}
+	id: "4CAE2AAF11CB75BE"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cat"
+			}
+			id: "79AB85D7D9D5FC8B"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "150864668306A61B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_cat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cow"
+			}
+			id: "633F503FB21AC050"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1D8DA582E8E52147"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_cow"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_chicken"
+			}
+			id: "01C8BE422E823DCF"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "36D0C82F19A550C7"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_donkey"
+			}
+			id: "6BF09CB7632AAAD0"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "02970A4F5FED1D87"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_donkey"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_allay"
+			}
+			id: "6C968798FA9B1BF9"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "17DC8D0DEA06D40A"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_allay"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_axolotl"
+			}
+			id: "570CC23FB3C8D68C"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "6E7D658BAED12FDA"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_axolotl"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_bee"
+			}
+			id: "147C303872978848"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1C81CA3EFCC37887"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_bee"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_camel"
+			}
+			id: "3359C46BC70316DF"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1239936DDE267662"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_camel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_dolphin"
+			}
+			id: "3747ACA7D5AEED44"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "2D300F8D3C74C107"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_dolphin"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_armadillo"
+			}
+			id: "562517D4D850860B"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "07451AC9D85E24B7"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_armadillo"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_bat"
+			}
+			id: "59770A18F7BC53FE"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "78C32522F8D69205"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_bat"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_creeper"
+			}
+			id: "606B6022C2F5D277"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "0B03FBE6B1CD1D70"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_creeper"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["79AB85D7D9D5FC8B", "633F503FB21AC050", "01C8BE422E823DCF", "6BF09CB7632AAAD0", "6C968798FA9B1BF9", "570CC23FB3C8D68C", "147C303872978848", "3359C46BC70316DF", "3747ACA7D5AEED44", "562517D4D850860B", "59770A18F7BC53FE", "606B6022C2F5D277"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cat"
+			}
+			id: "13682EE01E2B6C19"
+			rewards: [
+				{
+					id: "56C9FED707E411E4"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "33191C96F713BAA5"
+					type: "checkmark"
+				}
+			]
+			x: 3.125d
+			y: 0.0d
+		}
+	]
+}

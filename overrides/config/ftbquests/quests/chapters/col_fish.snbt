@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_fish"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "aquaculture:smallmouth_bass"
+	}
+	id: "33B48EEBA816CDC4"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			id: "45EFECBE058D87C2"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "0CEE821B94E9009B"
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:salmon"
+			}
+			id: "2AEDBCEDADCE5F01"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1F02FD446AEACE22"
+					item: {
+						count: 1
+						id: "minecraft:salmon"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:tropical_fish"
+			}
+			id: "7A6E894907E2AF33"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "0748EBCC8821D1B6"
+					item: {
+						count: 1
+						id: "minecraft:tropical_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pufferfish"
+			}
+			id: "61E1374AAB841B73"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "4DD70EDFD823867F"
+					item: {
+						count: 1
+						id: "minecraft:pufferfish"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:smallmouth_bass"
+			}
+			id: "3F368C7D378597AA"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3553937E97322C1A"
+					item: {
+						count: 1
+						id: "aquaculture:smallmouth_bass"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:brown_trout"
+			}
+			id: "7C90298A46A2BD8E"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "026509F391C4570A"
+					item: {
+						count: 1
+						id: "aquaculture:brown_trout"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:catfish"
+			}
+			id: "506DB20644C68CF9"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "57A9BBB53B2A59C6"
+					item: {
+						count: 1
+						id: "aquaculture:catfish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:jellyfish"
+			}
+			id: "6578D9879800C2BE"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "498F0A309FE51B95"
+					item: {
+						count: 1
+						id: "aquaculture:jellyfish"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["45EFECBE058D87C2", "2AEDBCEDADCE5F01", "7A6E894907E2AF33", "61E1374AAB841B73", "3F368C7D378597AA", "7C90298A46A2BD8E", "506DB20644C68CF9", "6578D9879800C2BE"]
+			icon: {
+				count: 1
+				id: "aquaculture:smallmouth_bass"
+			}
+			id: "10413388FB43002B"
+			rewards: [
+				{
+					count: 6
+					id: "58D94A05D5C2AEF7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1DC53AE3A84FED98"
+					type: "checkmark"
+				}
+			]
+			x: 3.125d
+			y: 0.0d
+		}
+	]
+}

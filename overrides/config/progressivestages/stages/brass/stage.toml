@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:brass"
+display_name = "Brass and Rail"
+description = "Brass, trains and turning Create motion into power."
+icon = "create:brass_ingot"
+dependencies = ["rr:mechanical"]
+dependency_mode = "all"
+category = "Main Path"
+color = "#e0b84c"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 20
+

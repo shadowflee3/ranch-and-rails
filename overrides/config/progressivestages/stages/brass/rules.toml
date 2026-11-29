@@ -1,0 +1,35 @@
+[items]
+locked = [
+    "create:brass_ingot",
+    "create:brass_sheet",
+    "create:brass_casing",
+    "create:brass_block",
+    "create:electron_tube",
+    "create:precision_mechanism",
+    "create:track",
+    "create:track_station",
+    "create:controls",
+    "create:schedule",
+    "create:mechanical_crafter",
+    "mod:createaddition"
+]
+always_unlocked = [
+    
+]
+
+[recipes]
+locked_outputs = [
+    "create:brass_ingot",
+    "create:brass_sheet",
+    "create:brass_casing",
+    "create:brass_block",
+    "create:electron_tube",
+    "create:precision_mechanism",
+    "create:track",
+    "create:track_station",
+    "create:controls",
+    "create:schedule",
+    "create:mechanical_crafter",
+    "mod:createaddition"
+]
+

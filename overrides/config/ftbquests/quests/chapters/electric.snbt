@@ -1,0 +1,355 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "electric"
+	group: "4EAE695AD1F489F7"
+	icon: {
+		count: 1
+		id: "mekanism:metallurgic_infuser"
+	}
+	id: "2F52CD82AB27404F"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6FB305A3F246C92F"]
+			id: "4564E571A4FD519E"
+			rewards: [
+				{
+					count: 2
+					id: "09CD2D2AB1281C3C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "6C1744286B696C8E"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4564E571A4FD519E"]
+			id: "0024EB507FEF3373"
+			rewards: [
+				{
+					count: 3
+					id: "77EC3A826443CA3C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5A927E7FCDEDB168"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0024EB507FEF3373"]
+			id: "0DAC234298D63D85"
+			rewards: [
+				{
+					id: "5A76F0695EC61D09"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "45F73C5C24C10D84"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0024EB507FEF3373"]
+			id: "286969CB1A559072"
+			rewards: [
+				{
+					count: 3
+					id: "65AE03503AE0374B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1E72EE34080D3045"
+					item: {
+						count: 1
+						id: "mekanism:basic_energy_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["286969CB1A559072"]
+			id: "546CCF3C6F556AF2"
+			rewards: [
+				{
+					id: "3A9751D6619DF500"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "529FB6696D8EF444"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1D419E69652384C3"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6FB305A3F246C92F"]
+			id: "4D2CBFEAF151E5D6"
+			rewards: [
+				{
+					count: 4
+					id: "224A93D4774366E2"
+					item: {
+						count: 1
+						id: "ae2:charged_certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "18B6265537869816"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4D2CBFEAF151E5D6"]
+			id: "355EE22E3FAC074C"
+			rewards: [
+				{
+					count: 3
+					id: "113BC0C3DC63535F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B2F050F5653BEE3"
+					item: {
+						count: 1
+						id: "ae2:inscriber"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["355EE22E3FAC074C"]
+			id: "46DADF77F202CA5C"
+			rewards: [
+				{
+					id: "7121176BB3FCBA71"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "14D441289070E492"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "368BE1D8549A6DF5"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6903BC26707743DF"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "60F12F66C167FAA2"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["46DADF77F202CA5C"]
+			id: "43230B52F450A9D0"
+			rewards: [
+				{
+					count: 2
+					id: "5296DAF1E9F51AB7"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2BDF0FE3F6715714"
+					item: {
+						count: 1
+						id: "ae2:controller"
+					}
+					type: "item"
+				}
+				{
+					id: "287E38A1193B6B5C"
+					item: {
+						count: 1
+						id: "ae2:drive"
+					}
+					type: "item"
+				}
+				{
+					id: "2A033F72D445DF0D"
+					item: {
+						count: 1
+						id: "ae2:crafting_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0DAC234298D63D85", "546CCF3C6F556AF2", "43230B52F450A9D0"]
+			icon: {
+				count: 1
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "3FBD01ADAD6E257A"
+			rewards: [
+				{
+					id: "60004E131F2A466E"
+					stage: "rr:endgame"
+					team_reward: true
+					type: "stage"
+				}
+				{
+					count: 2
+					id: "30B7CC3E68FC6C3A"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "0F4759FA8C7B66EA"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4A154AE0E289B3CC"
+					item: {
+						count: 1
+						id: "mekanism:digital_miner"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}

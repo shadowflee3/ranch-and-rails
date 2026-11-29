@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_pantry"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "minecraft:bread"
+	}
+	id: "351320B0094F292A"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1B1F02870B2834EC"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "52AF3C46EF40C842"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "1D28EFB1495DF9E9"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "0070E49AB943D303"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "652AF01C9C263AB6"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "5836FF6D41FA6359"
+					item: {
+						count: 1
+						id: "bakery:croissant"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "13FE73D5940C67BC"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6FF4DE74C60B83A9"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "6DD1519C90905875"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "2EA567AFDC1991A1"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "6F53A1FF0F03CE45"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					id: "2914353D5DB0CA46"
+					item: {
+						count: 1
+						id: "minecraft:milk_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B1F02870B2834EC", "1D28EFB1495DF9E9", "652AF01C9C263AB6", "13FE73D5940C67BC", "6DD1519C90905875", "6F53A1FF0F03CE45"]
+			icon: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			id: "1020E02549F325E4"
+			rewards: [
+				{
+					id: "71E17819C3698B9F"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5A22DC11F8091F76"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "0DD85CBF880D6A93"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

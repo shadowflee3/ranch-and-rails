@@ -1,0 +1,148 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "market"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "numismatics:vendor"
+	}
+	id: "626DAEA7D2B3D01A"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3DBC924AD40E50F0"
+			rewards: [
+				{
+					id: "6155F7D968543988"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3CBC3C5E0B6B2A4B"
+					item: {
+						count: 1
+						id: "kubejs:shipping_bin"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DBC924AD40E50F0"]
+			id: "3A30CDAFFF56AA5A"
+			rewards: [
+				{
+					count: 2
+					id: "208F4DF03EA697F9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "556CEDFF1604EF19"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A30CDAFFF56AA5A"]
+			id: "68D1B8D4F4F20637"
+			rewards: [
+				{
+					count: 2
+					id: "7830F416032CB972"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DC4409522C0F012"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68D1B8D4F4F20637"]
+			id: "5F2B110AFFD3B443"
+			rewards: [
+				{
+					id: "78590154A611C882"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_allay"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "61EC6F866A835404"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A30CDAFFF56AA5A"]
+			id: "27632AF11A7C93FF"
+			optional: true
+			rewards: [
+				{
+					id: "6068E0FA0BF112B9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "28B5BC2F72E2513D"
+					item: {
+						count: 1
+						id: "numismatics:bank_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+}

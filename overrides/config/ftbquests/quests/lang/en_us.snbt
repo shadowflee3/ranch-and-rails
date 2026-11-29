@@ -1,0 +1,478 @@
+{
+	chapter.01B29647535B406C.chapter_subtitle: ["Fusion power, big automation, the final builds"]
+	chapter.01B29647535B406C.title: "7 · Endgame"
+	chapter.02EABB917D5DD0C9.title: "Workshop"
+	chapter.05FFDE7BDB2B0E5E.title: "Create Basics"
+	chapter.0A41226327D71249.chapter_subtitle: ["Aeronautics airships, including horse transport"]
+	chapter.0A41226327D71249.title: "5 · Flight"
+	chapter.0FA72D774C8ACF99.chapter_subtitle: ["Immersive Engineering: steel, steam, multiblocks"]
+	chapter.0FA72D774C8ACF99.title: "4 · Steam and Steel"
+	chapter.155BD2B23DC78726.title: "Building Shop"
+	chapter.180919A86ED885E2.title: "Kitchen and Brewing"
+	chapter.1A590AC910697B86.title: "Brewery"
+	chapter.1C5D57442849DB3E.title: "Foods"
+	chapter.1F448800824252C7.title: "Tack"
+	chapter.2358291379D180AD.title: "Welcome"
+	chapter.238E6E10A1B78981.chapter_subtitle: ["Create basics: water wheels, auto feed and water"]
+	chapter.238E6E10A1B78981.title: "2 · Mechanical Age"
+	chapter.2DED2F41D67DFCDC.title: "Drinks"
+	chapter.2F52CD82AB27404F.chapter_subtitle: ["Mekanism power and ore doubling, AE2 storage"]
+	chapter.2F52CD82AB27404F.title: "6 · Electric Age"
+	chapter.33B48EEBA816CDC4.title: "Fish"
+	chapter.351320B0094F292A.title: "Pantry"
+	chapter.3A88DE9F6B147ECA.title: "Farm, Garden and Fishing"
+	chapter.3E359B7DD13F804D.title: "Ranch Building"
+	chapter.3FC6C46DC4E275F0.title: "Fish Tank"
+	chapter.46627E7181E94CC3.title: "Stable"
+	chapter.467D949F4B3150EC.title: "Economy"
+	chapter.46971225B6B6E5AC.title: "Airships"
+	chapter.47BB513579ABFBC9.title: "Crops"
+	chapter.49E20DC2D23104E1.chapter_subtitle: ["Brass, trains, Create power turned into FE"]
+	chapter.49E20DC2D23104E1.title: "3 · Brass and Rail"
+	chapter.4BE2D526AE51F5DB.title: "Seasons"
+	chapter.4CAE2AAF11CB75BE.title: "Plushies"
+	chapter.519DB7030DDE1ABB.title: "Feed and Tack Shop"
+	chapter.55C8A5326CD1D080.title: "Horses"
+	chapter.60E7758E1B6C22AE.title: "Travel"
+	chapter.621E0F5EDC8D2113.title: "Minerals"
+	chapter.623ACB0760DA1B59.title: "Vault"
+	chapter.626DAEA7D2B3D01A.title: "Market and Trade"
+	chapter.6BEC02E2B6CCD6C8.title: "Horse Training and Shows"
+	chapter.71D256C281755108.title: "Breeding and Horse Care"
+	chapter.724B618D44BF7A87.title: "Getting Started (QoL tips)"
+	chapter.727695FA0143BB67.chapter_subtitle: ["Hand tools, a first horse, a barn and a paddock"]
+	chapter.727695FA0143BB67.title: "1 · Homestead"
+	chapter.7B4C71A7663A1BF4.title: "Perfection"
+	chapter_group.163DE572F1755FB3.title: "Shop"
+	chapter_group.20B76C3F12ED49E1.title: "Collection"
+	chapter_group.3C304D7725174FD3.title: "Guides"
+	chapter_group.4EAE695AD1F489F7.title: "Main Path"
+	chapter_group.6C692513DC16BD2C.title: "Side Chapters"
+	chapter_group.6CB0DA2A0180314A.title: "Bundles"
+	file.0000000000000001.title: "Ranch & Rails"
+	quest.0024EB507FEF3373.title: "Metallurgic Infuser"
+	quest.0033437B70B4F338.title: "Certus Quartz Crystal"
+	quest.0039A77CCB43A842.title: "Pumpkin Pie"
+	quest.011AECB08656AD9A.title: "Coal coke"
+	quest.0142603B7FD7EA34.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.0142603B7FD7EA34.title: "64 Bricks"
+	quest.01C8BE422E823DCF.title: "Chicken Plushie"
+	quest.0293F61339607C92.quest_desc: ["Press M for the map. Claim land there so it's safe."]
+	quest.0293F61339607C92.title: "Map and minimap"
+	quest.044848536A0C9C01.quest_desc: ["Spare parts for the machine shop.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.044848536A0C9C01.quest_subtitle: "Fill every slot"
+	quest.044848536A0C9C01.title: "Workshop Bundle"
+	quest.0644B737552D214E.quest_desc: ["Hold the backtick key (`) while you mine to break a whole vein or tree."]
+	quest.0644B737552D214E.title: "Mine a whole vein"
+	quest.07AA2D694EE4E8B9.quest_desc: ["Put harvesters on a moving frame to farm for you."]
+	quest.07AA2D694EE4E8B9.title: "Auto harvest"
+	quest.089092E7AE981B2C.title: "Onion"
+	quest.089DCA253F724E43.title: "Beef stew"
+	quest.08A70AFAA608D7F9.quest_desc: ["A brushed horse is a happy horse."]
+	quest.08A70AFAA608D7F9.title: "Grooming"
+	quest.0902716C5F87F385.title: "Lapis Lazuli"
+	quest.090284B864D6016E.title: "Golden Carrot"
+	quest.0924D56A1EA41218.quest_desc: ["Build your ship, then use a Physics Assembler to make it move."]
+	quest.0924D56A1EA41218.title: "Assembling"
+	quest.098B26997BFA6715.quest_desc: ["Chipped benches turn one block into dozens of styles."]
+	quest.098B26997BFA6715.title: "Carpenter's Table"
+	quest.09B272B592EC9568.title: "Propellers"
+	quest.0AFF978E039364A3.title: "Apple"
+	quest.0B1B4E91FFB4F9A3.title: "Redstone"
+	quest.0B81EC1DB84D482C.title: "Raw Iron"
+	quest.0BD138C9D5E4B93C.title: "Adventure Blanket"
+	quest.0D7B9FE12A11BF13.quest_desc: ["Right-click a Shipping Bin with a stack to sell it.", "You're paid at sunrise.", "Each item has a daily limit, so sell a mix of goods."]
+	quest.0D7B9FE12A11BF13.title: "Shipping"
+	quest.0DAC234298D63D85.quest_desc: ["Two ingots from every ore."]
+	quest.0DAC234298D63D85.title: "Ore doubling"
+	quest.0DEAE06257E9E31B.quest_desc: ["The manual shows how to build every multiblock."]
+	quest.0DEAE06257E9E31B.title: "Engineer's Manual"
+	quest.0E3A1DB32FB471D4.quest_desc: ["Build a show ring and hold an event."]
+	quest.0E3A1DB32FB471D4.quest_subtitle: "Invite your friends"
+	quest.0E3A1DB32FB471D4.title: "Host a horse show"
+	quest.0E4E6D4E0B301E8E.title: "Brown English Breast Collar"
+	quest.0F7062B58A7492D0.title: "Oat"
+	quest.0FBE8C683DBBA57C.quest_desc: ["Make a Shipping Bin from planks, slabs and a chest.", "Put it near your house."]
+	quest.0FBE8C683DBBA57C.title: "Build a Shipping Bin"
+	quest.0FFAB941AD4F9FCE.quest_subtitle: "Breed two horses"
+	quest.0FFAB941AD4F9FCE.title: "A new foal"
+	quest.100030737564AEE7.quest_desc: ["Press iron into sheets for better machines."]
+	quest.100030737564AEE7.title: "Mechanical Press"
+	quest.1020E02549F325E4.quest_desc: ["A full pantry for the winter.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.1020E02549F325E4.quest_subtitle: "Fill every slot"
+	quest.1020E02549F325E4.title: "Pantry Bundle"
+	quest.1039D9B3BF75BC3F.title: "Bread"
+	quest.10413388FB43002B.quest_subtitle: "Collect them all"
+	quest.10413388FB43002B.title: "Fish complete"
+	quest.104D686CD123B885.quest_desc: ["Mixers make dough, alloys and horse feed in bulk."]
+	quest.104D686CD123B885.title: "Mixer and basin"
+	quest.10ECD6620D613109.quest_desc: ["The base of every early Create machine.", "Mix andesite with iron nuggets."]
+	quest.10ECD6620D613109.title: "Andesite Alloy"
+	quest.1121E429F302393F.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.1121E429F302393F.title: "32 Clay"
+	quest.11DC9F418A32221F.title: "Hops"
+	quest.1209CDCFFD877793.quest_subtitle: "Collect them all"
+	quest.1209CDCFFD877793.title: "Minerals complete"
+	quest.13682EE01E2B6C19.quest_subtitle: "Collect them all"
+	quest.13682EE01E2B6C19.title: "Plushies complete"
+	quest.13A5211BBBB75269.quest_desc: ["Engineer's Goggles show how much power a machine needs."]
+	quest.13A5211BBBB75269.title: "See the stress"
+	quest.13D95F8B96A9A72D.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.13D95F8B96A9A72D.title: "4 Quality Bales"
+	quest.13FE73D5940C67BC.title: "Flour"
+	quest.13FFE22EAC82E7E3.title: "First aid"
+	quest.147C303872978848.title: "Bee Plushie"
+	quest.147CF0AC62495CE8.title: "A cold one"
+	quest.147E28433A906076.title: "Living room"
+	quest.14AC005C5FE7FC41.title: "Engineering blocks"
+	quest.1554CCDBD28B6B65.quest_desc: ["Barns, a train line, an airship port, shops and happy horses.", "", "Tick this when your town feels done. Congratulations!"]
+	quest.1554CCDBD28B6B65.quest_subtitle: "The last quest"
+	quest.1554CCDBD28B6B65.title: "A finished ranch town"
+	quest.15EE4ECCD8B9175D.title: "Adventure Saddle"
+	quest.17855EE0F3FB28C5.title: "Carrot"
+	quest.17C1233C0D404D1F.title: "Wine press"
+	quest.180E20062C845EB7.title: "Red Wine"
+	quest.18D1226882869E35.quest_desc: ["Raw crops pay little. Cooked meals, wine, beer and whiskey pay a lot."]
+	quest.18D1226882869E35.title: "Best prices"
+	quest.198767A26CC7D451.quest_desc: ["Your homestead is up and running.", "", "Claim this to unlock &6Create&r for your whole team."]
+	quest.198767A26CC7D451.quest_subtitle: "Unlocks Create"
+	quest.198767A26CC7D451.title: "Gate: The Mechanical Age"
+	quest.1A1E95683B54B16D.quest_desc: ["Saddle, bridle and blanket. Tre's Tack Shop adds many more colors."]
+	quest.1A1E95683B54B16D.title: "Tack"
+	quest.1B1F02870B2834EC.title: "Bread"
+	quest.1C7B4041D27C4D6D.quest_desc: ["Money is Numismatics coins.", "Small to big: Spur, Bevel (8), Sprocket (16), Cog (64), Crown (512), Sun (4096).", "", "Sell food and goods in a &6Shipping Bin&r.", "Right-click it while holding a stack.", "You get paid at sunrise.", "", "Cooked food and drinks pay much more than raw crops."]
+	quest.1C7B4041D27C4D6D.quest_subtitle: "Coins and the shipping bin"
+	quest.1C7B4041D27C4D6D.title: "How money works"
+	quest.1CE5876A731092CE.quest_desc: ["Set up cones and practice turns."]
+	quest.1CE5876A731092CE.title: "Practice course"
+	quest.1D28EFB1495DF9E9.title: "Beef Stew"
+	quest.1D860141D1C729E6.quest_desc: ["Mix copper and zinc with heat."]
+	quest.1D860141D1C729E6.title: "Brass"
+	quest.1DABB67093DCA760.title: "Barley"
+	quest.1E8A2CF9A0ED97E1.quest_desc: ["Set up a farm that keeps the barn full of hay."]
+	quest.1E8A2CF9A0ED97E1.title: "Automatic feed"
+	quest.20421A649527E734.quest_desc: ["Press R on any item to see how to make it.", "Press U to see what it's used for."]
+	quest.20421A649527E734.title: "Look things up"
+	quest.20432CA2614093DE.title: "Beef Stew"
+	quest.20637B112FE11ED2.title: "Cake"
+	quest.209FD86716E46C16.quest_desc: ["Cooked meals fill you up and sell for more."]
+	quest.209FD86716E46C16.title: "Cooking Pot"
+	quest.211E819DC442D764.title: "Hops"
+	quest.2185230F92B9818D.title: "Zinc Ingot"
+	quest.230886FFD8D0F83D.title: "Fast travel"
+	quest.23859477CA7BACAC.quest_subtitle: "Collect them all"
+	quest.23859477CA7BACAC.title: "Tack complete"
+	quest.2450DC28DE7F67E8.title: "Lights and lamps"
+	quest.24AFA5182271FE2F.quest_desc: ["Ride for short trips, fly for long ones."]
+	quest.24AFA5182271FE2F.title: "Horses and airships"
+	quest.24E5867D5BD75D8C.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.24E5867D5BD75D8C.title: "Western Saddle"
+	quest.2563B285CAF9EF86.title: "Shaft"
+	quest.25E65CC1A1D1D342.title: "Organic compost"
+	quest.26911773CE55FEE9.title: "Rice"
+	quest.26FC477D1F8C1A12.title: "Wheat Beer"
+	quest.27632AF11A7C93FF.title: "Open a bank account"
+	quest.27B4349A81703020.title: "Crown"
+	quest.27D88B9E75BEC097.quest_desc: ["You collected everything the valley has to offer."]
+	quest.27D88B9E75BEC097.quest_subtitle: "Finish every collection"
+	quest.27D88B9E75BEC097.title: "Perfection"
+	quest.2847B6408C4CDEF9.title: "Cabbage"
+	quest.286969CB1A559072.title: "Energy Cube"
+	quest.29111FB0FC09580F.title: "Honey Bottle"
+	quest.2917F246403FB11B.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.2917F246403FB11B.title: "64 Sand"
+	quest.2AE37B693CE5FEDF.quest_desc: ["Everything a well-fed stable needs.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.2AE37B693CE5FEDF.quest_subtitle: "Fill every slot"
+	quest.2AE37B693CE5FEDF.title: "Stable Bundle"
+	quest.2AEDBCEDADCE5F01.title: "Salmon"
+	quest.2B25C8139D20D080.quest_subtitle: "Show it off"
+	quest.2B25C8139D20D080.title: "Dream home"
+	quest.2B303091EBC1860F.title: "Brown English Girth Strap"
+	quest.2C018F0A5FC5BB86.title: "Adventure Bridle"
+	quest.2C8503173496B254.quest_desc: ["Build a barn with a few stalls.", "Put hay and water in each one."]
+	quest.2C8503173496B254.title: "A barn of your own"
+	quest.31910EC807F5DEDE.quest_desc: ["Free power on any windy hill."]
+	quest.31910EC807F5DEDE.title: "Windmill"
+	quest.3359C46BC70316DF.title: "Camel Plushie"
+	quest.336212114CEFA290.title: "Wheat Beer"
+	quest.3442A8CDFF4EF38D.quest_desc: ["Plant wheat seeds near water.", "Crops grow faster in the right season."]
+	quest.3442A8CDFF4EF38D.title: "First field"
+	quest.34B9AB90D51A034E.quest_desc: ["Activate a waystone to teleport back to it later."]
+	quest.34B9AB90D51A034E.title: "Waystones"
+	quest.3507268AE70C8C4A.quest_desc: ["A Vendor sells your goods to other players for coins."]
+	quest.3507268AE70C8C4A.title: "Open a shop"
+	quest.355EE22E3FAC074C.title: "Inscriber"
+	quest.358FFD155AC25AC6.title: "Brewhouse"
+	quest.360B09C5E01137DD.title: "Brown English Leg Wraps"
+	quest.362244022FF49863.title: "Hot air"
+	quest.368D28CF6708D02A.title: "Quartz"
+	quest.36BBD979C7D12DAF.title: "Diamond"
+	quest.36CC82D756B35160.title: "Carrot"
+	quest.36DA9BDF13A521B4.quest_desc: ["A Blaze Burner heats the mixer hot enough for brass.", "", "Bring one to unlock &6brass, trains and Crafts & Additions&r."]
+	quest.36DA9BDF13A521B4.quest_subtitle: "Unlocks brass and trains"
+	quest.36DA9BDF13A521B4.title: "Gate: Brass and Rail"
+	quest.3747ACA7D5AEED44.title: "Dolphin Plushie"
+	quest.37B089C10E3FD9E0.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.37B089C10E3FD9E0.title: "16 Lanterns"
+	quest.37C9D6653E51C38A.title: "Jump training"
+	quest.37FFD906E6A53934.title: "Cookie"
+	quest.382B70C60309F0E2.title: "Zinc Ingot"
+	quest.385C7839E32DCE63.quest_desc: ["Crafts & Additions turns power into rotation and back."]
+	quest.385C7839E32DCE63.title: "Electric Motor"
+	quest.3889065702191823.quest_desc: ["Create trains carry you and your cargo on a schedule."]
+	quest.3889065702191823.title: "Trains"
+	quest.39921D1D4E9A67D6.title: "Cutting board"
+	quest.3A30CDAFFF56AA5A.quest_desc: ["Earn 64 spurs from shipping."]
+	quest.3A30CDAFFF56AA5A.title: "Your first Cog"
+	quest.3AA143AA17707A35.title: "Cozy bedroom"
+	quest.3AA9838A956DEC51.quest_desc: ["Horses need hay, water and grooming.", "A hungry or thirsty horse won't train well."]
+	quest.3AA9838A956DEC51.title: "Care"
+	quest.3AD530954D08734D.title: "Brown English Bridle"
+	quest.3C19405FEE59B743.quest_desc: ["Horses get thirsty. Keep a trough by the stable."]
+	quest.3C19405FEE59B743.title: "Water trough"
+	quest.3DBC924AD40E50F0.quest_desc: ["Sell anything you grow or cook."]
+	quest.3DBC924AD40E50F0.title: "First shipment"
+	quest.3E977416FCD61180.quest_desc: ["Two stations and a set of controls make a train line."]
+	quest.3E977416FCD61180.title: "Train station"
+	quest.3E9AE659D53E8D59.quest_subtitle: "Cook for the whole town"
+	quest.3E9AE659D53E8D59.title: "Ranch feast"
+	quest.3F368C7D378597AA.title: "Smallmouth Bass"
+	quest.3F4659FF7B97D00E.title: "Tack room"
+	quest.3FBD01ADAD6E257A.quest_desc: ["A Digital Miner proves your factory is ready.", "", "Unlocks the &6Endgame&r."]
+	quest.3FBD01ADAD6E257A.quest_subtitle: "Unlocks fusion and the MekaSuit"
+	quest.3FBD01ADAD6E257A.title: "Gate: Endgame"
+	quest.3FD37BA0DA2E16B1.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.3FD37BA0DA2E16B1.title: "64 Oak Logs"
+	quest.402C33492F758396.title: "River catch"
+	quest.4142A616D0056AE1.title: "Brown Western Bridle"
+	quest.42A29399D0A7236D.title: "Amethyst Shard"
+	quest.42C58385704EF2CB.quest_desc: ["Build an airship with a stall big enough for a horse.", "Fly it to another town and back."]
+	quest.42C58385704EF2CB.quest_subtitle: "Fly your horses between towns"
+	quest.42C58385704EF2CB.title: "Flying horse box"
+	quest.42F652931E57CF10.title: "Strawberry Cake"
+	quest.43230B52F450A9D0.quest_desc: ["All your items in one searchable screen."]
+	quest.43230B52F450A9D0.title: "ME network"
+	quest.4373E348EAB65184.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.4373E348EAB65184.title: "32 Oat Bushels"
+	quest.43D7D7E397533251.title: "Mason's Table"
+	quest.442115B95B37396D.title: "Copper Ingot"
+	quest.444BDCFA6665ABE9.quest_subtitle: "A full year of farming"
+	quest.444BDCFA6665ABE9.title: "Harvest festival"
+	quest.44A534B9DE113E3F.quest_desc: ["Envelopes hold hot air. More envelope means more lift."]
+	quest.44A534B9DE113E3F.title: "Balloon envelope"
+	quest.450D63B3131E9463.title: "Oatmeal with Strawberries"
+	quest.4564E571A4FD519E.title: "Osmium"
+	quest.457EFD40DFAF94DB.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.457EFD40DFAF94DB.title: "64 Stone Bricks"
+	quest.459397C0DBC88008.quest_desc: ["Steel plates for a strong airframe.", "", "Unlocks &6Create Aeronautics&r."]
+	quest.459397C0DBC88008.quest_subtitle: "Unlocks Create Aeronautics"
+	quest.459397C0DBC88008.title: "Gate: Flight"
+	quest.45EFECBE058D87C2.title: "Cod"
+	quest.462B318B8C288F75.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.462B318B8C288F75.title: "Western Bridle"
+	quest.46976AF8FC92FA49.title: "Cross-country course"
+	quest.46CF4F8905867150.title: "Bread with Jam"
+	quest.46DADF77F202CA5C.title: "Processors"
+	quest.46F7E5EF760CB500.quest_subtitle: "Collect them all"
+	quest.46F7E5EF760CB500.title: "Crops complete"
+	quest.471C6DEC4A8A1132.quest_desc: ["Find iron and smelt it."]
+	quest.471C6DEC4A8A1132.title: "Iron age"
+	quest.47D5572175972352.title: "Corn"
+	quest.47F69E7EADED4CF7.title: "Bolvar Wine"
+	quest.484D7F978D2F3E36.quest_desc: ["Turns a build into a moving vehicle."]
+	quest.484D7F978D2F3E36.title: "Physics Assembler"
+	quest.48753D5F6307FE79.quest_desc: ["SWEM horses spawn in plains and savannas.", "Make a halter so you can lead one home.", "Look in EMI for how to tame and care for them."]
+	quest.48753D5F6307FE79.title: "Find a horse"
+	quest.48CF97282437FB80.title: "Croissant"
+	quest.4937937F754F8855.title: "Grain feeder"
+	quest.4946451CE53CB24F.title: "Take the helm"
+	quest.498EDCA3C22CDFB4.title: "MekaSuit"
+	quest.49B6FC4A9377DC48.quest_desc: ["The biggest power source in the pack."]
+	quest.49B6FC4A9377DC48.title: "Fusion reactor"
+	quest.4A9502AD6BB92240.quest_desc: ["Make a stone pickaxe."]
+	quest.4A9502AD6BB92240.title: "Stone tools"
+	quest.4AC4E77081615973.quest_desc: ["Create machines run on rotation, not electricity.", "Water wheels and windmills make rotation."]
+	quest.4AC4E77081615973.title: "Rotation"
+	quest.4AC52F2862FEE9D5.title: "Pumpkin"
+	quest.4C80D254A8E82462.title: "Blast furnace"
+	quest.4CF36F7DE4B0AA35.quest_desc: ["Some mods start locked.", "Finish a chapter on the Main Path to unlock the next set of mods.", "Locked items show a lock in EMI and can't be crafted yet.", "", "Type &e/stage&r to see the progression map."]
+	quest.4CF36F7DE4B0AA35.quest_subtitle: "Why some items have a lock"
+	quest.4CF36F7DE4B0AA35.title: "Locked items"
+	quest.4D2CBFEAF151E5D6.quest_desc: ["Find meteorites with a Meteorite Compass."]
+	quest.4D2CBFEAF151E5D6.title: "Certus Quartz"
+	quest.4D951B0AD8A2E83A.quest_desc: ["Treated wood looks great on barns and fences too."]
+	quest.4D951B0AD8A2E83A.title: "Treated wood"
+	quest.4EE342E6525EF360.quest_desc: ["Hold W over a Create item to watch a short tutorial."]
+	quest.4EE342E6525EF360.title: "Ponder"
+	quest.4F3AFBA1D9F85624.quest_desc: ["The finest drinks in the valley.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.4F3AFBA1D9F85624.quest_subtitle: "Fill every slot"
+	quest.4F3AFBA1D9F85624.title: "Brewery Bundle"
+	quest.4F75CF7B5E5B8DE2.title: "Hops Beer"
+	quest.50423DCACE16D276.title: "Lettuce"
+	quest.506DB20644C68CF9.title: "Catfish"
+	quest.507DCD077B472485.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.507DCD077B472485.title: "64 Treated Wood"
+	quest.51370BF0C2320A62.title: "Speed training"
+	quest.5202DA3986A60700.title: "Vineyard"
+	quest.520AA7A9177CAEDC.quest_desc: ["Steel goes into almost everything from here on."]
+	quest.520AA7A9177CAEDC.title: "Steel"
+	quest.523FED9809F97177.title: "Raw Copper"
+	quest.52E2D9415D7AB042.title: "Andesite Alloy"
+	quest.533DD6B5F2515804.quest_desc: ["Grind wheat into flour for bread and baking."]
+	quest.533DD6B5F2515804.title: "Millstone"
+	quest.53E8A6CCF84AC72B.title: "White Grape"
+	quest.5435BF27F53DF70B.title: "Tropical Fish"
+	quest.543F7CE24B2A3927.quest_desc: ["Every ranch starts with wood."]
+	quest.543F7CE24B2A3927.title: "Punch a tree"
+	quest.546CCF3C6F556AF2.title: "Clean power"
+	quest.5534B95EC1065ED4.title: "Amethyst Shard"
+	quest.55527FE1F909995F.title: "Cog"
+	quest.55D5E09146BD4865.title: "Honey Bottle"
+	quest.55F5F6742824E6F8.quest_desc: ["Make a team with &e/ftbteams party create&r.", "Your team shares quest progress and unlocks.", "Claim land on the map (press M) so nobody breaks your stuff."]
+	quest.55F5F6742824E6F8.quest_subtitle: "Teams share quests"
+	quest.55F5F6742824E6F8.title: "Play together"
+	quest.562517D4D850860B.title: "Armadillo Plushie"
+	quest.563044B550E550E9.title: "Catfish"
+	quest.569708711E2BF141.title: "Gold Ingot"
+	quest.570CC23FB3C8D68C.title: "Axolotl Plushie"
+	quest.5722D266F85DE85F.quest_desc: ["Wine sells for a lot in the shipping bin."]
+	quest.5722D266F85DE85F.title: "First vintage"
+	quest.5749F65AA60B1C4F.title: "Salmon"
+	quest.577C1D2F91702E4A.title: "Emerald"
+	quest.57D62B5DE9EC1228.title: "Emerald"
+	quest.585126CEDFA0747E.title: "Raw Osmium"
+	quest.58CFA60E6A326C96.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.58CFA60E6A326C96.title: "Halter"
+	quest.59770A18F7BC53FE.title: "Bat Plushie"
+	quest.5A75B9347C69AF23.quest_desc: ["Magic floating rock. Lift without a balloon."]
+	quest.5A75B9347C69AF23.title: "Levitite"
+	quest.5BBB20CEDC65BF62.title: "Timothy Bale"
+	quest.5C8EC6AFCF0A896C.title: "Backpack"
+	quest.5D588A707E51D355.quest_desc: ["Spend coins in the Building Shop and Feed Shop chapters, or open a Vendor."]
+	quest.5D588A707E51D355.title: "Shops"
+	quest.5DCA1AD17C0C37DB.quest_desc: ["Water wheels turn flowing water into rotation."]
+	quest.5DCA1AD17C0C37DB.title: "Water power"
+	quest.5E7D29E56CE9A61B.title: "Coal"
+	quest.5E7F2AE7EA219D54.quest_desc: ["Make FE power from Create rotation.", "Later machines run on FE."]
+	quest.5E7F2AE7EA219D54.title: "Alternator"
+	quest.5E8F83AD21EF6DB5.title: "Cod"
+	quest.5F2B110AFFD3B443.quest_desc: ["Earn 4096 spurs."]
+	quest.5F2B110AFFD3B443.quest_subtitle: "Rich rancher"
+	quest.5F2B110AFFD3B443.title: "A Sun"
+	quest.5F503F5F7B9FDF99.title: "Smallmouth Bass"
+	quest.5F6DE8C24E7AD996.title: "Hibiscus"
+	quest.5FB00648A3CBDB54.title: "Red Wine"
+	quest.5FDD2E2673D4B848.title: "Brown Trout"
+	quest.6021C73FD3C4A490.title: "Potato"
+	quest.6023F627ECE0F3BA.quest_desc: ["The best feed for a growing foal."]
+	quest.6023F627ECE0F3BA.title: "Quality bale"
+	quest.606B6022C2F5D277.title: "Creeper Plushie"
+	quest.60D338ED86AF4D66.title: "Red Grape"
+	quest.60E9EA8B8C26C48B.title: "Antimatter"
+	quest.611A330344D9A805.title: "Dough"
+	quest.614717A1ECF426CF.quest_desc: ["Spur 1, Bevel 8, Sprocket 16, Cog 64, Crown 512, Sun 4096."]
+	quest.614717A1ECF426CF.title: "Coins"
+	quest.61579A36C6A68F57.title: "Kitchen"
+	quest.61B910BA88B10029.title: "Tomato"
+	quest.61CC5C2B5009CDAC.quest_desc: ["A horse needs a saddle and a bridle before you can ride.", "Western tack is a good place to start."]
+	quest.61CC5C2B5009CDAC.title: "Tack up"
+	quest.61E1374AAB841B73.title: "Pufferfish"
+	quest.620DFACA2E478F5E.title: "Tea time"
+	quest.62ED26DCECDF9B5C.quest_desc: ["Invest now, get more back.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.62ED26DCECDF9B5C.quest_subtitle: "Fill every slot"
+	quest.62ED26DCECDF9B5C.title: "Vault Bundle"
+	quest.6319F9B3264DEE21.quest_desc: ["Glass roofs let you grow out of season."]
+	quest.6319F9B3264DEE21.title: "Greenhouses"
+	quest.633F503FB21AC050.title: "Cow Plushie"
+	quest.643E423077BC1B48.title: "Bake a cake"
+	quest.652AF01C9C263AB6.title: "Croissant"
+	quest.6578D9879800C2BE.title: "Jellyfish"
+	quest.65A6C1685CA7C4D5.quest_desc: ["Plan a line from your ranch to your mine."]
+	quest.65A6C1685CA7C4D5.title: "Lay track"
+	quest.660415D66A8D1AEF.quest_desc: ["Fish from every river and sea.", "", "Hand in every item around this bundle to claim the reward."]
+	quest.660415D66A8D1AEF.quest_subtitle: "Fill every slot"
+	quest.660415D66A8D1AEF.title: "Fish Tank Bundle"
+	quest.688AD8BD38D215FF.title: "Iron Ingot"
+	quest.68917E7954873CF6.title: "Good hay"
+	quest.68A654B463F77D90.quest_desc: ["Each machine uses stress. Goggles show how much you have."]
+	quest.68A654B463F77D90.title: "Stress"
+	quest.68D1B8D4F4F20637.quest_desc: ["Earn 512 spurs."]
+	quest.68D1B8D4F4F20637.title: "A Crown"
+	quest.6A1CF7493679FAAB.title: "Green Tea Leaf"
+	quest.6A5E014E4EDFDC0C.title: "Little touches"
+	quest.6AFF971EA70FD72B.quest_desc: ["Build a small balloon and fly it over your ranch."]
+	quest.6AFF971EA70FD72B.quest_subtitle: "Get off the ground"
+	quest.6AFF971EA70FD72B.title: "First balloon"
+	quest.6BAE1EAAE10ECAB3.title: "Brown Western Blanket"
+	quest.6BF09CB7632AAAD0.title: "Donkey Plushie"
+	quest.6BF33842B94DFE1B.title: "Fish Stew"
+	quest.6C08677DAA5E2DF5.quest_desc: ["Build a 3x3x3 coke oven and hit it with the hammer."]
+	quest.6C08677DAA5E2DF5.title: "Coke oven"
+	quest.6C2BCC6910003548.title: "Better rod"
+	quest.6C7A0A953ED72A42.title: "Brown English Blanket"
+	quest.6C968798FA9B1BF9.title: "Allay Plushie"
+	quest.6D1437BF43118D07.title: "Wheat"
+	quest.6D7A0A726E31E394.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.6D7A0A726E31E394.title: "Horse Heal Potion"
+	quest.6DD1519C90905875.title: "Egg"
+	quest.6F53A1FF0F03CE45.title: "Milk Bucket"
+	quest.6FB305A3F246C92F.quest_desc: ["Store enough power to run real machines.", "", "Unlocks &6Mekanism&r and &6Applied Energistics 2&r."]
+	quest.6FB305A3F246C92F.quest_subtitle: "Unlocks Mekanism and AE2"
+	quest.6FB305A3F246C92F.title: "Gate: Electric Age"
+	quest.6FD788128882ED4A.quest_desc: ["You start with nothing but a field and a dream.", "", "Raise horses, grow food, and build a ranch town.", "Then build machines, trains and airships.", "", "The &6Main Path&r unlocks new mods one chapter at a time.", "The &aSide Chapters&r are open any time. Their rewards help a lot.", "", "Tick the box to get a few things to start."]
+	quest.6FD788128882ED4A.quest_subtitle: "Start here"
+	quest.6FD788128882ED4A.title: "Welcome to Ranch & Rails"
+	quest.7038125B196866ED.title: "Barley Beer"
+	quest.7062F6478418F1F0.quest_desc: ["Made on a belt with deployers. Take your time."]
+	quest.7062F6478418F1F0.title: "Precision Mechanism"
+	quest.718F852923CB21DD.title: "Chenet Wine"
+	quest.71A2453A152C5807.quest_desc: ["Land before you log off. Leave room for horses to turn around."]
+	quest.71A2453A152C5807.title: "Safety"
+	quest.71B64BEE6DFD52E9.quest_desc: ["Hot air in envelopes or Levitite makes lift."]
+	quest.71B64BEE6DFD52E9.title: "Lift"
+	quest.71B669D7D6236568.quest_desc: ["Horses gain XP as you ride.", "Higher levels unlock faster gaits and higher jumps."]
+	quest.71B669D7D6236568.title: "Levels"
+	quest.72167FB55B1B16E1.quest_desc: ["Buy seeds and saplings you can't find."]
+	quest.72167FB55B1B16E1.title: "Seed market"
+	quest.7263E68FE94A57FB.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.7263E68FE94A57FB.title: "16 Timothy Bales"
+	quest.72808329309C2637.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.72808329309C2637.title: "64 Glass"
+	quest.72C289C9EAEC34E5.title: "Red Grape"
+	quest.72CD6DFD2511F894.title: "Cherry Wine"
+	quest.73761EA912652182.title: "Alfalfa Bale"
+	quest.73B7978A002BBB75.title: "Melon"
+	quest.74092B103C9BCDF8.title: "Brown Western Saddle"
+	quest.7488B812FD579244.title: "Barley Soup"
+	quest.74B6727D19407FE9.quest_desc: ["A rare treasure chest from the sea."]
+	quest.74B6727D19407FE9.title: "Neptune's Bounty"
+	quest.74D28A2253885AE5.title: "Brown English Saddle"
+	quest.75B2C77AD7693456.title: "Diamond"
+	quest.767C99CD3EB86D22.title: "Beetroot"
+	quest.768336A611390011.title: "JoJannik Select"
+	quest.76EA16B286334B6A.title: "Cogwheel"
+	quest.772F028C4C127A42.title: "Power lines"
+	quest.77B3994CEA377840.title: "Electron Tube"
+	quest.77C31C6AC096694C.quest_subtitle: "Collect them all"
+	quest.77C31C6AC096694C.title: "Foods complete"
+	quest.77CC4E37B6295369.quest_desc: ["Hand in coins, get goods. You can do this as many times as you like."]
+	quest.77CC4E37B6295369.title: "16 Alfalfa Bales"
+	quest.77D817160909BF18.title: "Grain field"
+	quest.78AEBAA513F9D3A9.title: "Oat Bushel"
+	quest.791AAC18B84BB3DF.title: "Aviator's Goggles"
+	quest.79AB85D7D9D5FC8B.title: "Cat Plushie"
+	quest.79B7421D322427B2.title: "Vegetable patch"
+	quest.7A6E894907E2AF33.title: "Tropical Fish"
+	quest.7ADAD63ED9B04823.quest_desc: ["Build a steam engine to show you're ready for heavy industry.", "", "Unlocks &6Immersive Engineering&r."]
+	quest.7ADAD63ED9B04823.quest_subtitle: "Unlocks Immersive Engineering"
+	quest.7ADAD63ED9B04823.title: "Gate: Steam and Steel"
+	quest.7B01A1B1C64DD4FE.quest_subtitle: "Collect them all"
+	quest.7B01A1B1C64DD4FE.title: "Drinks complete"
+	quest.7B3A2018B0087C28.title: "Fried Rice"
+	quest.7B3CCF5BEBF61141.quest_desc: ["Each season lasts a few weeks in game.", "Crops only grow in their seasons."]
+	quest.7B3CCF5BEBF61141.title: "Four seasons"
+	quest.7C367EF5ABB70BC9.quest_desc: ["SWEM horses spawn in grassy biomes.", "Lead one home with a halter."]
+	quest.7C367EF5ABB70BC9.title: "Finding a horse"
+	quest.7C90298A46A2BD8E.title: "Brown Trout"
+	quest.7F3CCEC57097057B.title: "Raw Gold"
+}

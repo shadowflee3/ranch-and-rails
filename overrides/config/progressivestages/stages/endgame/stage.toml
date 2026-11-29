@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:endgame"
+display_name = "Endgame"
+description = "Fusion power, the SPS and the MekaSuit."
+icon = "mekanismgenerators:fusion_reactor_controller"
+dependencies = ["rr:electric"]
+dependency_mode = "all"
+category = "Main Path"
+color = "#bb6bd9"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 60
+

@@ -1,0 +1,161 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_stable"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "swem:timothy_bale"
+	}
+	id: "46627E7181E94CC3"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5BBB20CEDC65BF62"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "11095F49806B6D03"
+					item: {
+						count: 1
+						id: "swem:timothy_bale"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "73761EA912652182"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "5D575B58BBEE7AE8"
+					item: {
+						count: 1
+						id: "swem:alfalfa_bale"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "78AEBAA513F9D3A9"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "0968C41232FE85AB"
+					item: {
+						count: 1
+						id: "swem:oat_bushel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "36CC82D756B35160"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "578C310633605D11"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "0AFF978E039364A3"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "4DA4D1F22529F87F"
+					item: {
+						count: 1
+						id: "minecraft:apple"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "090284B864D6016E"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "40F6D1693086E276"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BBB20CEDC65BF62", "73761EA912652182", "78AEBAA513F9D3A9", "36CC82D756B35160", "0AFF978E039364A3", "090284B864D6016E"]
+			icon: {
+				count: 1
+				id: "swem:timothy_bale"
+			}
+			id: "2AE37B693CE5FEDF"
+			rewards: [
+				{
+					count: 16
+					id: "7AD6A5B1C9383A78"
+					item: {
+						count: 1
+						id: "swem:quality_bale"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "621F10FABA11E94F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "74AE09F35C4122BD"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

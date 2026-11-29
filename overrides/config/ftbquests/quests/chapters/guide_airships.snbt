@@ -1,0 +1,71 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_airships"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "aeronautics:white_envelope"
+	}
+	id: "46971225B6B6E5AC"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "71B64BEE6DFD52E9"
+			rewards: [
+				{
+					id: "61A5A76FBDE85CFE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "052BFC2416F6F5E2"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71B64BEE6DFD52E9"]
+			id: "0924D56A1EA41218"
+			rewards: [
+				{
+					id: "166E8C848B199F06"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3C6299566D4778CB"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0924D56A1EA41218"]
+			id: "71A2453A152C5807"
+			rewards: [
+				{
+					id: "66DF72553655751F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "30FB1E574F88EC51"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

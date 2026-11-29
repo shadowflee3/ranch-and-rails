@@ -1,0 +1,283 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_tack"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "swem:western_saddle_brown"
+	}
+	id: "1F448800824252C7"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "74092B103C9BCDF8"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "4B137E1957FD5B7B"
+					item: {
+						count: 1
+						id: "swem:western_saddle_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:western_bridle_brown"
+			}
+			id: "4142A616D0056AE1"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "79908070F11711A9"
+					item: {
+						count: 1
+						id: "swem:western_bridle_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:western_blanket_brown"
+			}
+			id: "6BAE1EAAE10ECAB3"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "18332DB563831811"
+					item: {
+						count: 1
+						id: "swem:western_blanket_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_saddle_brown"
+			}
+			id: "74D28A2253885AE5"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "5E1839312B5B983D"
+					item: {
+						count: 1
+						id: "swem:english_saddle_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_bridle_brown"
+			}
+			id: "3AD530954D08734D"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "4CC315C201496E07"
+					item: {
+						count: 1
+						id: "swem:english_bridle_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_blanket_brown"
+			}
+			id: "6C7A0A953ED72A42"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "217EEFABB3500DFB"
+					item: {
+						count: 1
+						id: "swem:english_blanket_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_breast_collar_brown"
+			}
+			id: "0E4E6D4E0B301E8E"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "62929F5FE61F4019"
+					item: {
+						count: 1
+						id: "swem:english_breast_collar_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_girth_strap_brown"
+			}
+			id: "2B303091EBC1860F"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "65335A282F88B06D"
+					item: {
+						count: 1
+						id: "swem:english_girth_strap_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_leg_wraps_brown"
+			}
+			id: "360B09C5E01137DD"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "394E5C0DF764D92D"
+					item: {
+						count: 1
+						id: "swem:english_leg_wraps_brown"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_saddle"
+			}
+			id: "15EE4ECCD8B9175D"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3DF05289790D7459"
+					item: {
+						count: 1
+						id: "swem:adventure_saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_bridle"
+			}
+			id: "2C018F0A5FC5BB86"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "30316160B15C0314"
+					item: {
+						count: 1
+						id: "swem:adventure_bridle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_blanket"
+			}
+			id: "0BD138C9D5E4B93C"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "00BF38ED99246955"
+					item: {
+						count: 1
+						id: "swem:adventure_blanket"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["74092B103C9BCDF8", "4142A616D0056AE1", "6BAE1EAAE10ECAB3", "74D28A2253885AE5", "3AD530954D08734D", "6C7A0A953ED72A42", "0E4E6D4E0B301E8E", "2B303091EBC1860F", "360B09C5E01137DD", "15EE4ECCD8B9175D", "2C018F0A5FC5BB86", "0BD138C9D5E4B93C"]
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "23859477CA7BACAC"
+			rewards: [
+				{
+					id: "5823D84C675E228C"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2C2F42CDA764CFB4"
+					type: "checkmark"
+				}
+			]
+			x: 3.125d
+			y: 0.0d
+		}
+	]
+}

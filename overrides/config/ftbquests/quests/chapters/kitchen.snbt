@@ -1,0 +1,312 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kitchen"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "180919A86ED885E2"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "39921D1D4E9A67D6"
+			rewards: [
+				{
+					id: "32448C892134E7D8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F81998907F6D2A7"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "5938C2D2825D7935"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39921D1D4E9A67D6"]
+			id: "089DCA253F724E43"
+			rewards: [
+				{
+					count: 2
+					id: "32982B85C35E2420"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "16EEC8780EFF0BF3"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["39921D1D4E9A67D6"]
+			id: "611A330344D9A805"
+			rewards: [
+				{
+					id: "1D9AEED60FCEFD58"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "36C1D3E91CB93F1E"
+					item: {
+						count: 1
+						id: "farm_and_charm:dough"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["611A330344D9A805"]
+			id: "643E423077BC1B48"
+			rewards: [
+				{
+					id: "269E45B8890A261A"
+					item: {
+						count: 1
+						id: "bakery:cake_stand"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "726C2181A2542B1C"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["39921D1D4E9A67D6"]
+			id: "620DFACA2E478F5E"
+			rewards: [
+				{
+					id: "42314FE346841B17"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "13E3B94497DA2C70"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4DB7A3E5A56949D0"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_kettle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["089DCA253F724E43"]
+			id: "17C1233C0D404D1F"
+			rewards: [
+				{
+					count: 3
+					id: "5E26CB4A2BDA2AE0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5F657EC3E8FFBD3A"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					type: "item"
+				}
+				{
+					id: "5F174DDFD8D2882A"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["17C1233C0D404D1F"]
+			id: "5722D266F85DE85F"
+			rewards: [
+				{
+					id: "3920630108D0A58A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "154D6F74F307571A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "76396754081B6E7D"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["611A330344D9A805"]
+			id: "358FFD155AC25AC6"
+			rewards: [
+				{
+					count: 3
+					id: "5EC7ECA00FC0DD3B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E7639DAF897E977"
+					item: {
+						count: 1
+						id: "brewery:copper_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["358FFD155AC25AC6"]
+			id: "147CF0AC62495CE8"
+			rewards: [
+				{
+					id: "62673FD419A562C3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "17AA01B73709E78B"
+					item: {
+						count: 1
+						id: "brewery:beer_wheat"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5722D266F85DE85F", "643E423077BC1B48", "147CF0AC62495CE8"]
+			id: "3E9AE659D53E8D59"
+			rewards: [
+				{
+					count: 4
+					id: "1DD8A169CAD91C50"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "0CF577A6B1DA6933"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.5d
+		}
+	]
+}

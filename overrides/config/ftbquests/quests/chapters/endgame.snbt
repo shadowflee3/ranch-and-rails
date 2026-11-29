@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "endgame"
+	group: "4EAE695AD1F489F7"
+	icon: {
+		count: 1
+		id: "mekanismgenerators:fusion_reactor_controller"
+	}
+	id: "01B29647535B406C"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3FBD01ADAD6E257A"]
+			id: "49B6FC4A9377DC48"
+			rewards: [
+				{
+					count: 2
+					id: "1DF89743F4F502DB"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "404BF5B4341258CA"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49B6FC4A9377DC48"]
+			id: "498EDCA3C22CDFB4"
+			rewards: [
+				{
+					count: 4
+					id: "02C15DF3E5DBE6F2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17BEA39DDB92A5F4"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "57855E3FF4A1E838"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+					type: "item"
+				}
+				{
+					id: "17B9163D1960C785"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "08A2A05813533961"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["49B6FC4A9377DC48"]
+			id: "60E9EA8B8C26C48B"
+			rewards: [
+				{
+					count: 4
+					id: "535F380B607B850B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3B5DB536E9CD44B3"
+					item: {
+						count: 1
+						id: "mekanism:sps_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["498EDCA3C22CDFB4", "60E9EA8B8C26C48B"]
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "1554CCDBD28B6B65"
+			rewards: [
+				{
+					count: 2
+					id: "79E02FFAD59941FD"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "30F3B1F64C43F9F8"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "1CA989977563A764"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,71 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_create"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "create:cogwheel"
+	}
+	id: "05FFDE7BDB2B0E5E"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4AC4E77081615973"
+			rewards: [
+				{
+					id: "1E13C11388657571"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "71D43B091D994E0D"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AC4E77081615973"]
+			id: "68A654B463F77D90"
+			rewards: [
+				{
+					id: "212F37CEBE907E73"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "43540A535752C1B0"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68A654B463F77D90"]
+			id: "4EE342E6525EF360"
+			rewards: [
+				{
+					id: "0BC78A3286F2DC18"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "6A3834784F30EA07"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

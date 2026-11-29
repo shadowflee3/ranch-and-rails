@@ -1,0 +1,303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_minerals"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "minecraft:diamond"
+	}
+	id: "621E0F5EDC8D2113"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			id: "5E7D29E56CE9A61B"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "7A13F55ADAB8A9C7"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:raw_iron"
+			}
+			id: "0B81EC1DB84D482C"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3E4DF4D027079E7E"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:raw_copper"
+			}
+			id: "523FED9809F97177"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "66EF44A1832E6436"
+					item: {
+						count: 1
+						id: "minecraft:raw_copper"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:raw_gold"
+			}
+			id: "7F3CCEC57097057B"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "12D1C4438FA6E682"
+					item: {
+						count: 1
+						id: "minecraft:raw_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			id: "0B1B4E91FFB4F9A3"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "0754A214F12C7F91"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			id: "0902716C5F87F385"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "31B8F0CD89F3956E"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			id: "75B2C77AD7693456"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "76DCF5676E3C75A1"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			id: "57D62B5DE9EC1228"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "59861C9E34AD85C0"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			id: "42A29399D0A7236D"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3F0F5707B2A85FA5"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+			id: "368D28CF6708D02A"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "2E93F53709C8B62D"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			id: "2185230F92B9818D"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "099BF0D779903C7F"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:raw_osmium"
+			}
+			id: "585126CEDFA0747E"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "7AC824DCED62BD8D"
+					item: {
+						count: 1
+						id: "mekanism:raw_osmium"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "0033437B70B4F338"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "6F81A2B72682439D"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5E7D29E56CE9A61B", "0B81EC1DB84D482C", "523FED9809F97177", "7F3CCEC57097057B", "0B1B4E91FFB4F9A3", "0902716C5F87F385", "75B2C77AD7693456", "57D62B5DE9EC1228", "42A29399D0A7236D", "368D28CF6708D02A", "2185230F92B9818D", "585126CEDFA0747E", "0033437B70B4F338"]
+			icon: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			id: "1209CDCFFD877793"
+			rewards: [
+				{
+					id: "156FF51277985D45"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "66C49A936E7A61AB"
+					type: "checkmark"
+				}
+			]
+			x: 3.125d
+			y: 0.0d
+		}
+	]
+}

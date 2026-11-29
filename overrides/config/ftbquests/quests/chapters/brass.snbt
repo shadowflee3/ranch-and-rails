@@ -1,0 +1,295 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "brass"
+	group: "4EAE695AD1F489F7"
+	icon: {
+		count: 1
+		id: "create:track"
+	}
+	id: "49E20DC2D23104E1"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["36DA9BDF13A521B4"]
+			id: "1D860141D1C729E6"
+			rewards: [
+				{
+					count: 8
+					id: "14BD68DDC5D09BCE"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "773CA486D7CA1BB4"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D860141D1C729E6"]
+			id: "77B3994CEA377840"
+			rewards: [
+				{
+					count: 2
+					id: "5DF954145EFF1CD9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3BB509A29EEBBDB8"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["77B3994CEA377840"]
+			id: "7062F6478418F1F0"
+			rewards: [
+				{
+					id: "6369E781F3E5C4CA"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4B69C25456C36157"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D860141D1C729E6"]
+			id: "65A6C1685CA7C4D5"
+			rewards: [
+				{
+					count: 16
+					id: "1539DD9D86FCED7E"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "755C0FC4C5B25E80"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["65A6C1685CA7C4D5"]
+			id: "3E977416FCD61180"
+			rewards: [
+				{
+					count: 2
+					id: "7537EEA714D2F0A2"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "72175B3ADA5982E2"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+				{
+					id: "3721B09704043E9E"
+					item: {
+						count: 1
+						id: "create:controls"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7062F6478418F1F0"]
+			id: "385C7839E32DCE63"
+			rewards: [
+				{
+					count: 16
+					id: "13D1F454934A1C83"
+					item: {
+						count: 1
+						id: "createaddition:copper_wire"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5EED8A85493628D9"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["385C7839E32DCE63"]
+			id: "5E7F2AE7EA219D54"
+			rewards: [
+				{
+					id: "715CF9B22AD808BB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "208DC63452B5988E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "797685560815A353"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1D860141D1C729E6"]
+			id: "3507268AE70C8C4A"
+			optional: true
+			rewards: [
+				{
+					id: "5E1F00CFEFA34432"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0D81898114721B9A"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5E7F2AE7EA219D54", "3E977416FCD61180"]
+			icon: {
+				count: 1
+				id: "immersiveengineering:ingot_steel"
+			}
+			id: "7ADAD63ED9B04823"
+			rewards: [
+				{
+					id: "7CD5565A81D09352"
+					stage: "rr:steel"
+					team_reward: true
+					type: "stage"
+				}
+				{
+					count: 4
+					id: "459047836646BD71"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7B8D34CD6F270B72"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "618EE69C884D070E"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

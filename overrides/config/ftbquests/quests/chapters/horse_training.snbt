@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "horse_training"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "swem:jump_xc_gold"
+	}
+	id: "6BEC02E2B6CCD6C8"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "08A70AFAA608D7F9"
+			rewards: [
+				{
+					id: "0A2CA3884A072E41"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7E889897AE36CDD6"
+					item: {
+						count: 1
+						id: "swem:brush"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08A70AFAA608D7F9"]
+			id: "1CE5876A731092CE"
+			rewards: [
+				{
+					id: "059AA129206035EE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "76F281CB588173A5"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "681142080795AC0F"
+					item: {
+						count: 1
+						id: "swem:orange_cone"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1CE5876A731092CE"]
+			id: "51370BF0C2320A62"
+			rewards: [
+				{
+					count: 3
+					id: "1B74B2B72D0278DF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A6A30EFEF3D5D2A"
+					item: {
+						count: 1
+						id: "swem:speed_xp_potion"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1CE5876A731092CE"]
+			id: "37C9D6653E51C38A"
+			rewards: [
+				{
+					count: 3
+					id: "49BEDF4B9AA5540C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0A543C69A2072C7D"
+					item: {
+						count: 1
+						id: "swem:jump_xp_potion"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["51370BF0C2320A62", "37C9D6653E51C38A"]
+			id: "46976AF8FC92FA49"
+			rewards: [
+				{
+					id: "65F1E5FC52F4BBC4"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7CF0F674C4422496"
+					item: {
+						count: 1
+						id: "swem:jump_xc_bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46976AF8FC92FA49"]
+			id: "0E3A1DB32FB471D4"
+			rewards: [
+				{
+					id: "32C2F584C0674DFA"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "46FC2BB819C3DC8C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 4L
+					id: "1A4C263697453567"
+					item: {
+						count: 1
+						id: "swem:jump_xc_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

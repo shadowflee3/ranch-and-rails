@@ -1,0 +1,90 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_economy"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "numismatics:cog"
+	}
+	id: "467D949F4B3150EC"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "614717A1ECF426CF"
+			rewards: [
+				{
+					id: "2CB434DBB6CB6D6D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7B48F98529A6BE12"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["614717A1ECF426CF"]
+			id: "0D7B9FE12A11BF13"
+			rewards: [
+				{
+					id: "17E0220193FD15BC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5B25015B67C5EBB3"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D7B9FE12A11BF13"]
+			id: "18D1226882869E35"
+			rewards: [
+				{
+					id: "3B597C1DB8D794DC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4265A8C54B37A0C6"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18D1226882869E35"]
+			id: "5D588A707E51D355"
+			rewards: [
+				{
+					id: "21FBC8ADCF9E877B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "35CE656704C8B928"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,283 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_foods"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "farmersdelight:beef_stew"
+	}
+	id: "1C5D57442849DB3E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			id: "1039D9B3BF75BC3F"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "671B1C04DAA5A378"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			id: "20637B112FE11ED2"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "4878BC946D671347"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			id: "0039A77CCB43A842"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "38485EEE10A8AB7D"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cookie"
+			}
+			id: "37FFD906E6A53934"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "5F8A96EAEC41FCC8"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			id: "20432CA2614093DE"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1259C6FDBEBC280E"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:fish_stew"
+			}
+			id: "6BF33842B94DFE1B"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "16D09345EAA3C8E9"
+					item: {
+						count: 1
+						id: "farmersdelight:fish_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:fried_rice"
+			}
+			id: "7B3A2018B0087C28"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "59BDEED80FB9BADE"
+					item: {
+						count: 1
+						id: "farmersdelight:fried_rice"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:croissant"
+			}
+			id: "48CF97282437FB80"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "05EF462D1D0F0F9B"
+					item: {
+						count: 1
+						id: "bakery:croissant"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:strawberry_cake"
+			}
+			id: "42F652931E57CF10"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "653A13513EF9318C"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:bread_with_jam"
+			}
+			id: "46CF4F8905867150"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "414DB565384C0A1C"
+					item: {
+						count: 1
+						id: "bakery:bread_with_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:barley_soup"
+			}
+			id: "7488B812FD579244"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3F0F751F95521ED9"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:oatmeal_with_strawberries"
+			}
+			id: "450D63B3131E9463"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "6FE7C6A9C9684026"
+					item: {
+						count: 1
+						id: "farm_and_charm:oatmeal_with_strawberries"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1039D9B3BF75BC3F", "20637B112FE11ED2", "0039A77CCB43A842", "37FFD906E6A53934", "20432CA2614093DE", "6BF33842B94DFE1B", "7B3A2018B0087C28", "48CF97282437FB80", "42F652931E57CF10", "46CF4F8905867150", "7488B812FD579244", "450D63B3131E9463"]
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			id: "77C31C6AC096694C"
+			rewards: [
+				{
+					id: "3891F677D06214C2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "28C1C78AADFED6D9"
+					type: "checkmark"
+				}
+			]
+			x: 3.125d
+			y: 0.0d
+		}
+	]
+}

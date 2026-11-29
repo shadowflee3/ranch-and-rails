@@ -1,0 +1,90 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_horses"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "swem:halter_brown"
+	}
+	id: "55C8A5326CD1D080"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7C367EF5ABB70BC9"
+			rewards: [
+				{
+					id: "3AD191E24D0C1967"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4DD9930C711AA7D6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C367EF5ABB70BC9"]
+			id: "3AA9838A956DEC51"
+			rewards: [
+				{
+					id: "31B56960F30FDA28"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "551957109C5A28EE"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AA9838A956DEC51"]
+			id: "71B669D7D6236568"
+			rewards: [
+				{
+					id: "5024ECFE9A38EC65"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "122C6A4903162562"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71B669D7D6236568"]
+			id: "1A1E95683B54B16D"
+			rewards: [
+				{
+					id: "7EE33804559CAFD1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5E1D6F71EFDD712D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

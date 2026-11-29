@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:electric"
+display_name = "Electric Age"
+description = "Mekanism ore processing and power, and AE2 digital storage."
+icon = "mekanism:metallurgic_infuser"
+dependencies = ["rr:flight"]
+dependency_mode = "all"
+category = "Main Path"
+color = "#6fcf97"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 50
+

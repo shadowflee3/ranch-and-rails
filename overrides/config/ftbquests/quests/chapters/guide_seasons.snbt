@@ -1,0 +1,52 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_seasons"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "sereneseasons:calendar"
+	}
+	id: "4BE2D526AE51F5DB"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7B3CCF5BEBF61141"
+			rewards: [
+				{
+					id: "01DD499B0AC61511"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "630AF0B00B186413"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B3CCF5BEBF61141"]
+			id: "6319F9B3264DEE21"
+			rewards: [
+				{
+					id: "7E773393CAC27588"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1E3FFA73D0F56913"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_brewery"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "vinery:red_wine"
+	}
+	id: "1A590AC910697B86"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5FB00648A3CBDB54"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5429BE4DB33F66E4"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "26FC477D1F8C1A12"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "09FB21A82E91601F"
+					item: {
+						count: 1
+						id: "brewery:beer_wheat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "5F6DE8C24E7AD996"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "026A6D12F331E794"
+					item: {
+						count: 1
+						id: "herbalbrews:hibiscus"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "211E819DC442D764"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "719FADDD3B6780DB"
+					item: {
+						count: 1
+						id: "brewery:hops"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "72C289C9EAEC34E5"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "67D199CC9D95185C"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "29111FB0FC09580F"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "7EF61E6866347361"
+					item: {
+						count: 1
+						id: "minecraft:honey_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5FB00648A3CBDB54", "26FC477D1F8C1A12", "5F6DE8C24E7AD996", "211E819DC442D764", "72C289C9EAEC34E5", "29111FB0FC09580F"]
+			icon: {
+				count: 1
+				id: "vinery:red_wine"
+			}
+			id: "4F3AFBA1D9F85624"
+			rewards: [
+				{
+					id: "55A31F4FFE0F5984"
+					item: {
+						count: 1
+						id: "brewery:copper_brewingstation"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "67A29A9714003641"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "6F1701BD5F85FFB8"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

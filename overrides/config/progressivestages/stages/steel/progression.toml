@@ -1,0 +1,3 @@
+[unlock]
+toast = "Steam and Steel unlocked!"
+sound = "minecraft:ui.toast.challenge_complete"

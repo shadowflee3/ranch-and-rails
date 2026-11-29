@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_vault"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "numismatics:crown"
+	}
+	id: "623ACB0760DA1B59"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "27B4349A81703020"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					id: "60F4C0AACE94364D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "55527FE1F909995F"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "2FB87C895DA43957"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "577C1D2F91702E4A"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "01AC08EA8FFE7180"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "36BBD979C7D12DAF"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "0470936E4B9B723C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "569708711E2BF141"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "227B59DE7C49EFB6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "5534B95EC1065ED4"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "0676FE786E668688"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["27B4349A81703020", "55527FE1F909995F", "577C1D2F91702E4A", "36BBD979C7D12DAF", "569708711E2BF141", "5534B95EC1065ED4"]
+			icon: {
+				count: 1
+				id: "numismatics:crown"
+			}
+			id: "62ED26DCECDF9B5C"
+			rewards: [
+				{
+					id: "2AD917FED0B02588"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_allay"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "07DF4253429070AF"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "7E9BE7F422FD194F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,3 @@
+[unlock]
+toast = "The skies are open!"
+sound = "minecraft:ui.toast.challenge_complete"

@@ -1,0 +1,133 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	icon: {
+		count: 1
+		id: "minecraft:book"
+	}
+	id: "2358291379D180AD"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6FD788128882ED4A"
+			rewards: [
+				{
+					count: 8
+					id: "135F7AAEC237A158"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "191C6BF6AF88181A"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "02A235F733824778"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1909EDFF46E7CA6B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6FD788128882ED4A"]
+			icon: {
+				count: 1
+				id: "numismatics:cog"
+			}
+			id: "1C7B4041D27C4D6D"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "3C5C9F88F0DF5627"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1C7B4041D27C4D6D"]
+			id: "0FBE8C683DBBA57C"
+			rewards: [
+				{
+					count: 2
+					id: "018AB486A2BF0269"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "519FBE2F23AB56E1"
+					item: {
+						count: 1
+						id: "kubejs:shipping_bin"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6FD788128882ED4A"]
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			id: "4CF36F7DE4B0AA35"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "14E56C12A5B475C6"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FD788128882ED4A"]
+			icon: {
+				count: 1
+				id: "minecraft:white_bed"
+			}
+			id: "55F5F6742824E6F8"
+			rewards: [ ]
+			tasks: [
+				{
+					id: "1D39F91EAAEB2175"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+}

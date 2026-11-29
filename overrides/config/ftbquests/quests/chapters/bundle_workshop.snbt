@@ -1,0 +1,160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_workshop"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "create:cogwheel"
+	}
+	id: "02EABB917D5DD0C9"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "52E2D9415D7AB042"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "4E8FCE5B821B132E"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "76EA16B286334B6A"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "65F24FF6649004CC"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "2563B285CAF9EF86"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "089EEDDE0905380A"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			id: "688AD8BD38D215FF"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "6804472D5D8565D1"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "442115B95B37396D"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "550DFBEF757C09EB"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "382B70C60309F0E2"
+			rewards: [ ]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "504FCF3435CA758B"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["52E2D9415D7AB042", "76EA16B286334B6A", "2563B285CAF9EF86", "688AD8BD38D215FF", "442115B95B37396D", "382B70C60309F0E2"]
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			id: "044848536A0C9C01"
+			rewards: [
+				{
+					id: "4252303071C82D63"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "79B4608B2A8CA3D8"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "60F9AB29E3E2B426"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

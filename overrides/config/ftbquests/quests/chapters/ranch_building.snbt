@@ -1,0 +1,279 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ranch_building"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "mcwroofs:oak_roof"
+	}
+	id: "3E359B7DD13F804D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "098B26997BFA6715"
+			rewards: [
+				{
+					id: "7EA0453A59C77F3E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2D5BD22D0C9BF9B3"
+					item: {
+						count: 1
+						id: "chipped:carpenters_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["098B26997BFA6715"]
+			id: "43D7D7E397533251"
+			rewards: [
+				{
+					id: "013031E7BB89B77C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4A5222F662D089DE"
+					item: {
+						count: 1
+						id: "chipped:mason_table"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["098B26997BFA6715"]
+			id: "61579A36C6A68F57"
+			rewards: [
+				{
+					count: 2
+					id: "6E7A83947777DA14"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0FCFCECB545A958A"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_kitchen_cabinet"
+					}
+					type: "item"
+				}
+				{
+					id: "3C238CC9B6796A22"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_kitchen_sink"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["61579A36C6A68F57"]
+			id: "147E28433A906076"
+			rewards: [
+				{
+					count: 2
+					id: "416D30EFB2F234C7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5A48A3986EA87C61"
+					item: {
+						count: 1
+						id: "another_furniture:oak_chair"
+					}
+					type: "item"
+				}
+				{
+					id: "710B47D3D7C5B41E"
+					item: {
+						count: 1
+						id: "another_furniture:oak_table"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["147E28433A906076"]
+			id: "2450DC28DE7F67E8"
+			rewards: [
+				{
+					count: 2
+					id: "3CE1E513EC090EDE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0BE5C6DAAE479874"
+					item: {
+						count: 1
+						id: "mcwlights:bell_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["43D7D7E397533251"]
+			id: "6A5E014E4EDFDC0C"
+			rewards: [
+				{
+					count: 2
+					id: "7DBDC92272F8E49A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "34A3DB21F9CB9673"
+					item: {
+						count: 1
+						id: "supplementaries:flower_box"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "162CC1CE49EDD5B0"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1B9282DD54106E97"
+					item: {
+						count: 1
+						id: "supplementaries:globe"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6A5E014E4EDFDC0C"]
+			id: "3AA143AA17707A35"
+			rewards: [
+				{
+					count: 2
+					id: "2DA4CA83395C80D4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "60D7876D4BE8AE3B"
+					item: {
+						count: 1
+						id: "comforts:hammock_white"
+					}
+					type: "item"
+				}
+				{
+					id: "420C265B609309EA"
+					item: {
+						count: 1
+						id: "handcrafted:white_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2450DC28DE7F67E8", "3AA143AA17707A35"]
+			id: "2B25C8139D20D080"
+			rewards: [
+				{
+					count: 4
+					id: "5C800A774EF2202D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "141A16D961BFBEF6"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_cat"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B399E1AD2838CA9"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

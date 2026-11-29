@@ -1,0 +1,132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "minecraft:compass"
+	}
+	id: "724B618D44BF7A87"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20421A649527E734"
+			rewards: [
+				{
+					id: "3AB54E11ABD7C199"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1ACC80D52C6813B4"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20421A649527E734"]
+			id: "0293F61339607C92"
+			rewards: [
+				{
+					id: "41282D2F1270C566"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0EC8D0AE45C0A696"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0293F61339607C92"]
+			id: "5C8EC6AFCF0A896C"
+			rewards: [
+				{
+					id: "4BA0183BE6289A11"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6F8439386A0BA4C3"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C8EC6AFCF0A896C"]
+			id: "0644B737552D214E"
+			rewards: [
+				{
+					id: "5CC98430025BA5FA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6FDC3E1D34CB3C0E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0644B737552D214E"]
+			id: "230886FFD8D0F83D"
+			rewards: [
+				{
+					id: "585AF49C50FEC8F7"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00A05B5BDD6D1AB8"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}
