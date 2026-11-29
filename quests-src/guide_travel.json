@@ -4,7 +4,7 @@
  "icon": "waystones:waystone",
  "group": "guides",
  "order": 5,
- "subtitle": null,
+ "subtitle": "Waystones, scrolls, the map, trains, horses and airships",
  "repeatable": false,
  "quests": [
   {
@@ -16,7 +16,11 @@
    ],
    "deps": [],
    "desc": [
-    "Activate a waystone to teleport back to it later."
+    "A Waystone is a teleport point.",
+    "Right-click one to turn it on for you.",
+    "Then right-click any waystone to jump to another one you have used.",
+    "A jump can cost some experience. The list shows the cost.",
+    "You can craft more. The recipe needs a Warp Stone."
    ],
    "rewards": [
     [
@@ -36,14 +40,19 @@
     "p0"
    ],
    "desc": [
-    "Create trains carry you and your cargo on a schedule."
+    "Create trains carry you and your cargo.",
+    "Lay track, place a Train Station and build the train on it.",
+    "Drive with Train Controls.",
+    "Or give a conductor a Schedule to run it for you.",
+    "See the Brass and Rail chapter."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "create:track"
   },
   {
    "key": "p2",
@@ -56,14 +65,119 @@
     "p1"
    ],
    "desc": [
-    "Ride for short trips, fly for long ones."
+    "A horse is the fastest way around the ranch.",
+    "Ride for short trips. No fuel needed.",
+    "Airships cross seas and mountains.",
+    "A big airship can carry a horse.",
+    "See the horse chapters and the Flight chapter."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "swem:western_saddle_brown"
+  },
+  {
+   "key": "p3",
+   "title": "Warp Stone and scrolls",
+   "pos": [
+    0,
+    2
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Warp Stone: jump to any waystone you have used.",
+    "It is never used up. It has a cooldown.",
+    "Warp Scroll: the same, but one use.",
+    "Return Scroll: one use. It takes you back to a waystone.",
+    "Use a Blank Scroll on a waystone to bind it to that one."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "waystones:warp_stone"
+  },
+  {
+   "key": "p4",
+   "title": "Warp Plates and more",
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "p3"
+   ],
+   "desc": [
+    "Warp Plates link two spots. Step on one to go to the other.",
+    "Put a Dormant Shard in a plate to attune it.",
+    "Then put that shard in the other plate.",
+    "Sharestones of the same color link to each other.",
+    "A Portstone only sends you out. You cannot arrive at one."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "waystones:warp_plate"
+  },
+  {
+   "key": "p5",
+   "title": "Map and claims",
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "p4"
+   ],
+   "desc": [
+    "Press &eM&r for the big map.",
+    "Right-click the map for a menu to add a waypoint.",
+    "Press &eC&r on the map to open the claim screen.",
+    "Drag with left click to claim. Drag with right click to unclaim.",
+    "Shift and left drag keeps chunks loaded while you are away."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "minecraft:map"
+  },
+  {
+   "key": "p6",
+   "title": "Camping",
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "p5"
+   ],
+   "desc": [
+    "A Comforts Sleeping Bag is a bed you carry with you.",
+    "Use it to sleep where you stand.",
+    "Sneak and use it to place it on the ground.",
+    "A hammock lets you sleep through the day instead.",
+    "Carry a Return Scroll for the trip home."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "comforts:sleeping_bag_white"
   }
  ]
 }

@@ -4,7 +4,7 @@
  "icon": "minecraft:diamond",
  "group": "collection",
  "order": 6,
- "subtitle": null,
+ "subtitle": "Dig up every ore, gem and metal",
  "repeatable": false,
  "quests": [
   {
@@ -12,7 +12,7 @@
    "title": "Coal",
    "pos": [
     0.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -25,12 +25,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -38,7 +41,7 @@
    "title": "Raw Iron",
    "pos": [
     1.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -51,12 +54,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -64,7 +70,7 @@
    "title": "Raw Copper",
    "pos": [
     2.5,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -77,12 +83,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -90,7 +99,7 @@
    "title": "Raw Gold",
    "pos": [
     3.75,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -103,20 +112,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c4",
-   "title": "Redstone",
+   "title": "Redstone Dust",
    "pos": [
     5.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -129,12 +141,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -142,7 +157,7 @@
    "title": "Lapis Lazuli",
    "pos": [
     6.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -155,20 +170,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c6",
    "title": "Diamond",
    "pos": [
-    0.0,
-    3.25
+    7.5,
+    0.0
    ],
    "tasks": [
     [
@@ -181,20 +199,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c7",
    "title": "Emerald",
    "pos": [
-    1.25,
-    3.25
+    8.75,
+    0.0
    ],
    "tasks": [
     [
@@ -207,11 +228,66 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Common Ores",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "minecraft:iron_pickaxe",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Found in caves and mines.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:torch",
+     64
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -219,8 +295,8 @@
    "key": "c8",
    "title": "Amethyst Shard",
    "pos": [
-    2.5,
-    3.25
+    0.0,
+    1.25
    ],
    "tasks": [
     [
@@ -233,20 +309,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c9",
-   "title": "Quartz",
+   "title": "Nether Quartz",
    "pos": [
-    3.75,
-    3.25
+    1.25,
+    1.25
    ],
    "tasks": [
     [
@@ -259,72 +338,110 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
-   "key": "c10",
-   "title": "Zinc Ingot",
+   "key": "c13",
+   "title": "Flint",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:flint",
+     1
+    ]
+   ],
+   "icon": "minecraft:flint",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Obsidian",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:obsidian",
+     1
+    ]
+   ],
+   "icon": "minecraft:obsidian",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Glowstone Dust",
    "pos": [
     5.0,
-    3.25
+    1.25
    ],
    "tasks": [
     [
      "item",
-     "create:zinc_ingot",
+     "minecraft:glowstone_dust",
      1
     ]
    ],
-   "icon": "create:zinc_ingot",
+   "icon": "minecraft:glowstone_dust",
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c11",
-   "title": "Raw Osmium",
-   "pos": [
-    6.25,
-    3.25
-   ],
-   "tasks": [
-    [
-     "item",
-     "mekanism:raw_osmium",
-     1
+     25
     ]
    ],
-   "icon": "mekanism:raw_osmium",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c12",
    "title": "Certus Quartz Crystal",
    "pos": [
-    0.0,
-    4.5
+    6.25,
+    1.25
    ],
    "tasks": [
     [
@@ -337,47 +454,1007 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Charged Certus Quartz Crystal",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:charged_certus_quartz_crystal",
+     1
+    ]
+   ],
+   "icon": "ae2:charged_certus_quartz_crystal",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Fluix Crystal",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:fluix_crystal",
+     1
+    ]
+   ],
+   "icon": "ae2:fluix_crystal",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Crystals and Stone",
+   "sub": "Row reward",
+   "deps": [
+    "c8",
+    "c9",
+    "c13",
+    "c14",
+    "c15",
+    "c12",
+    "c16",
+    "c17"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "ae2:certus_quartz_crystal",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Gems, crystals and useful rocks.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     16
+    ],
+    [
+     "item",
+     "minecraft:amethyst_shard",
+     16
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Raw Zinc",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:raw_zinc",
+     1
+    ]
+   ],
+   "icon": "create:raw_zinc",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Zinc Ingot",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:zinc_ingot",
+     1
+    ]
+   ],
+   "icon": "create:zinc_ingot",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Raw Osmium",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:raw_osmium",
+     1
+    ]
+   ],
+   "icon": "mekanism:raw_osmium",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Raw Tin",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:raw_tin",
+     1
+    ]
+   ],
+   "icon": "mekanism:raw_tin",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Fluorite",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:fluorite_gem",
+     1
+    ]
+   ],
+   "icon": "mekanism:fluorite_gem",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Raw Silver",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:raw_silver",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:raw_silver",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Raw Nickel",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:raw_nickel",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:raw_nickel",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Raw Bauxite",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:raw_aluminum",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:raw_aluminum",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "This is bauxite ore.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Mod Ores",
+   "sub": "Row reward",
+   "deps": [
+    "c18",
+    "c10",
+    "c11",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "create:crushing_wheel",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Ores added by Create, Mekanism and Immersive Engineering.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:crushing_wheel",
+     2
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Andesite Alloy",
+   "pos": [
+    0.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:andesite_alloy",
+     1
+    ]
+   ],
+   "icon": "create:andesite_alloy",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Brass Ingot",
+   "pos": [
+    1.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:brass_ingot",
+     1
+    ]
+   ],
+   "icon": "create:brass_ingot",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Rose Quartz",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:rose_quartz",
+     1
+    ]
+   ],
+   "icon": "create:rose_quartz",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Constantan Ingot",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:ingot_constantan",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:ingot_constantan",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Bronze Ingot",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:ingot_bronze",
+     1
+    ]
+   ],
+   "icon": "mekanism:ingot_bronze",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Refined Obsidian Ingot",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:ingot_refined_obsidian",
+     1
+    ]
+   ],
+   "icon": "mekanism:ingot_refined_obsidian",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Refined Glowstone Ingot",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:ingot_refined_glowstone",
+     1
+    ]
+   ],
+   "icon": "mekanism:ingot_refined_glowstone",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "Netherite Ingot",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     1
+    ]
+   ],
+   "icon": "minecraft:netherite_ingot",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Alloys",
+   "sub": "Row reward",
+   "deps": [
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "create:brass_ingot",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Metals you mix yourself.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:brass_ingot",
+     16
+    ],
+    [
+     "item",
+     "immersiveengineering:ingot_steel",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Cantazarite",
+   "pos": [
+    0.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:cantazarite",
+     1
+    ]
+   ],
+   "icon": "swem:cantazarite",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "An ore from the SWEM horse mod.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Neptunium Ingot",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:neptunium_ingot",
+     1
+    ]
+   ],
+   "icon": "aquaculture:neptunium_ingot",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "From Neptune's Bounty chests. You fish those up.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Sky Stone",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:sky_stone_block",
+     1
+    ]
+   ],
+   "icon": "ae2:sky_stone_block",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "Silicon",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:silicon",
+     1
+    ]
+   ],
+   "icon": "ae2:silicon",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "Salt",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:salt",
+     1
+    ]
+   ],
+   "icon": "mekanism:salt",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "Coal Coke",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:coal_coke",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:coal_coke",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Levitite",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:levitite",
+     1
+    ]
+   ],
+   "icon": "aeronautics:levitite",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "The floating rock from Create Aeronautics.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Prismarine Crystals",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:prismarine_crystals",
+     1
+    ]
+   ],
+   "icon": "minecraft:prismarine_crystals",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Rare Finds",
+   "sub": "Row reward",
+   "deps": [
+    "c32",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    11.0,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "minecraft:diamond",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Hard to find. Worth the trip.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:diamond",
+     8
+    ],
+    [
+     "item",
+     "minecraft:netherite_scrap",
+     1
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
   {
    "key": "done",
    "title": "Minerals complete",
-   "sub": "Collect them all",
+   "sub": "Finish every row",
    "deps": [
-    "c0",
-    "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8",
-    "c9",
-    "c10",
-    "c11",
-    "c12"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
    ],
    "pos": [
-    3.125,
-    0
+    13.75,
+    2.5
    ],
-   "size": 2.0,
+   "size": 2.5,
    "shape": "gear",
    "icon": "minecraft:diamond",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "desc": [
-    "Reward: a diamond backpack with an advanced magnet upgrade."
+    "You found everything under the valley.",
+    "",
+    "Prize: a &6Diamond Backpack&r and a &6Netherite Pickaxe&r.",
+    "Also an Advanced Magnet Upgrade. It pulls drops into your backpack."
    ],
    "rewards": [
     [
@@ -387,17 +1464,17 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     "minecraft:netherite_pickaxe",
      1
     ],
     [
      "item",
-     "minecraft:diamond_pickaxe",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
      1
     ],
     [
      "coins",
-     512
+     1024
     ],
     [
      "xp",

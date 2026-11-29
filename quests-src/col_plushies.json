@@ -4,7 +4,7 @@
  "icon": "plushie_buddies:plushie_cat",
  "group": "collection",
  "order": 4,
- "subtitle": null,
+ "subtitle": "Sew a shelf full of plushies",
  "repeatable": false,
  "quests": [
   {
@@ -12,7 +12,7 @@
    "title": "Cat Plushie",
    "pos": [
     0.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -25,12 +25,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -38,7 +41,7 @@
    "title": "Cow Plushie",
    "pos": [
     1.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -51,12 +54,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -64,7 +70,7 @@
    "title": "Chicken Plushie",
    "pos": [
     2.5,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -77,12 +83,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -90,7 +99,7 @@
    "title": "Donkey Plushie",
    "pos": [
     3.75,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -103,98 +112,284 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
-   "key": "c4",
-   "title": "Allay Plushie",
+   "key": "c12",
+   "title": "Pig Plushie",
    "pos": [
     5.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
      "item",
-     "plushie_buddies:plushie_allay",
+     "plushie_buddies:plushie_pig",
      1
     ]
    ],
-   "icon": "plushie_buddies:plushie_allay",
+   "icon": "plushie_buddies:plushie_pig",
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
-   "key": "c5",
-   "title": "Axolotl Plushie",
+   "key": "c13",
+   "title": "Sheep Plushie",
    "pos": [
     6.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
      "item",
-     "plushie_buddies:plushie_axolotl",
+     "plushie_buddies:plushie_sheep",
      1
     ]
    ],
-   "icon": "plushie_buddies:plushie_axolotl",
+   "icon": "plushie_buddies:plushie_sheep",
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Rabbit Plushie",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_rabbit",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_rabbit",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Goat Plushie",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_goat",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_goat",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Farm Friends",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Plushies are sewn at the plushie Workbench.",
+    "Each one needs fabric, stuffing, thread and a sewing needle.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
   {
-   "key": "c6",
-   "title": "Bee Plushie",
+   "key": "c16",
+   "title": "Horse Plushie",
    "pos": [
     0.0,
-    3.25
+    1.25
    ],
    "tasks": [
     [
      "item",
-     "plushie_buddies:plushie_bee",
+     "plushie_buddies:plushie_horse",
      1
     ]
    ],
-   "icon": "plushie_buddies:plushie_bee",
+   "icon": "plushie_buddies:plushie_horse",
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Mule Plushie",
+   "pos": [
+    1.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_mule",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_mule",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Llama Plushie",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_llama",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_llama",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c7",
    "title": "Camel Plushie",
    "pos": [
-    1.25,
-    3.25
+    3.75,
+    1.25
    ],
    "tasks": [
     [
@@ -207,12 +402,246 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Wolf Plushie",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_wolf",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_wolf",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Fox Plushie",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_fox",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_fox",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Bee Plushie",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_bee",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_bee",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Parrot Plushie",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_parrot",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_parrot",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Ranch and Road",
+   "sub": "Row reward",
+   "deps": [
+    "c16",
+    "c17",
+    "c18",
+    "c7",
+    "c19",
+    "c20",
+    "c6",
+    "c21"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Animals you ride, lead or keep at your side.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Allay Plushie",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_allay",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Axolotl Plushie",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_axolotl",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_axolotl",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -220,7 +649,7 @@
    "title": "Dolphin Plushie",
    "pos": [
     2.5,
-    3.25
+    2.5
    ],
    "tasks": [
     [
@@ -233,12 +662,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -246,7 +678,7 @@
    "title": "Armadillo Plushie",
    "pos": [
     3.75,
-    3.25
+    2.5
    ],
    "tasks": [
     [
@@ -259,12 +691,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -272,7 +707,7 @@
    "title": "Bat Plushie",
    "pos": [
     5.0,
-    3.25
+    2.5
    ],
    "tasks": [
     [
@@ -285,11 +720,447 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Panda Plushie",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_panda",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_panda",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Polar Bear Plushie",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_polar_bear",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_polar_bear",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Frog Plushie",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_frog",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_frog",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Wild Places",
+   "sub": "Row reward",
+   "deps": [
+    "c4",
+    "c5",
+    "c8",
+    "c9",
+    "c10",
+    "c22",
+    "c23",
+    "c24"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Animals from far away.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Turtle Plushie",
+   "pos": [
+    0.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_turtle",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_turtle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Squid Plushie",
+   "pos": [
+    1.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_squid",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_squid",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Glow Squid Plushie",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_glow_squid",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_glow_squid",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Pufferfish Plushie",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_pufferfish",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_pufferfish",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Sniffer Plushie",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_sniffer",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_sniffer",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Mooshroom Plushie",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_mooshroom",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_mooshroom",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "Villager Plushie",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_villager",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_villager",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Iron Golem Plushie",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_iron_golem",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_iron_golem",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Water and Village",
+   "sub": "Row reward",
+   "deps": [
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31",
+    "c32"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Sea creatures and village folk.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -297,8 +1168,8 @@
    "key": "c11",
    "title": "Creeper Plushie",
    "pos": [
-    6.25,
-    3.25
+    0.0,
+    5.0
    ],
    "tasks": [
     [
@@ -311,46 +1182,306 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Zombie Plushie",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_zombie",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_zombie",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Skeleton Plushie",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_skeleton",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_skeleton",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "Spider Plushie",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_spider",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_spider",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "Enderman Plushie",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_enderman",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_enderman",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "Witch Plushie",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_witch",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_witch",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Slime Plushie",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_slime",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_slime",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Phantom Plushie",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:plushie_phantom",
+     1
+    ]
+   ],
+   "icon": "plushie_buddies:plushie_phantom",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Night Shift",
+   "sub": "Row reward",
+   "deps": [
+    "c11",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    11.0,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "The monsters are much nicer as plushies.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
   {
    "key": "done",
    "title": "Plushies complete",
-   "sub": "Collect them all",
+   "sub": "Finish every row",
    "deps": [
-    "c0",
-    "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8",
-    "c9",
-    "c10",
-    "c11"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
    ],
    "pos": [
-    3.125,
-    0
+    13.75,
+    2.5
    ],
-   "size": 2.0,
+   "size": 2.5,
    "shape": "gear",
    "icon": "plushie_buddies:plushie_cat",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "desc": [
-    "Reward: three rare plushies - Ender Dragon, Warden and Horse."
+    "Your shelf is full of friends.",
+    "",
+    "Prize: three rare plushies. The &6Ender Dragon&r, the &6Warden&r and the Elder Guardian.",
+    "Also enough fabric, stuffing and thread to sew many more."
    ],
    "rewards": [
     [
@@ -365,12 +1496,27 @@
     ],
     [
      "item",
-     "plushie_buddies:plushie_horse",
+     "plushie_buddies:plushie_elder_guardian",
      1
     ],
     [
+     "item",
+     "plushie_buddies:fabric",
+     32
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     32
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     32
+    ],
+    [
      "coins",
-     512
+     1024
     ],
     [
      "xp",

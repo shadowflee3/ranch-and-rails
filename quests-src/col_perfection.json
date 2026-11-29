@@ -3,8 +3,8 @@
  "title": "Perfection",
  "icon": "minecraft:nether_star",
  "group": "collection",
- "order": 7,
- "subtitle": null,
+ "order": 10,
+ "subtitle": "Finish every collection",
  "repeatable": false,
  "quests": [
   {
@@ -18,7 +18,10 @@
     "col_drinks.done",
     "col_plushies.done",
     "col_tack.done",
-    "col_minerals.done"
+    "col_minerals.done",
+    "col_seeds.done",
+    "col_horse.done",
+    "col_machines.done"
    ],
    "pos": [
     0,
@@ -29,13 +32,17 @@
    "icon": "minecraft:nether_star",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the grand prize"
     ]
    ],
    "desc": [
     "You collected everything the valley has to offer.",
+    "That is all ten collections. Crops, Seeds, Fish, Foods, Drinks,",
+    "Plushies, Tack, Horse Care, Minerals and Machines.",
     "",
-    "Reward: an Elytra, a Totem, the Wither plushie and 4 Suns."
+    "Grand prize: an &6Elytra&r, a &6Netherite Backpack&r and a &6Beacon&r.",
+    "Also Netherite Horse Armor, 2 Totems, the Wither plushie and 8 Suns."
    ],
    "rewards": [
     [
@@ -45,8 +52,28 @@
     ],
     [
      "item",
-     "minecraft:totem_of_undying",
+     "sophisticatedbackpacks:netherite_backpack",
      1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
+     1
+    ],
+    [
+     "item",
+     "minecraft:beacon",
+     1
+    ],
+    [
+     "item",
+     "swem:horse_armor_netherite",
+     1
+    ],
+    [
+     "item",
+     "minecraft:totem_of_undying",
+     2
     ],
     [
      "item",
@@ -56,11 +83,11 @@
     [
      "item",
      "numismatics:sun",
-     4
+     8
     ],
     [
      "xp",
-     2000
+     3000
     ]
    ]
   }

@@ -1,0 +1,619 @@
+{
+ "name": "animals",
+ "title": "Farm Animals",
+ "icon": "farm_and_charm:chicken_coop",
+ "group": "side",
+ "order": 11,
+ "subtitle": "Troughs, coops, milk, eggs, wool and honey",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "breed",
+   "title": "Start a herd",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Cows, sheep, pigs and chickens give milk, wool, meat and eggs.",
+    "Feed two adults to breed them.",
+    "Wheat for cows and sheep. Seeds for chickens. Carrots for pigs.",
+    "Animal goods sell in the Shipping Bin.",
+    "Cooked, they sell for more."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Breed two farm animals"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:wheat",
+     16
+    ],
+    [
+     "item",
+     "minecraft:wheat_seeds",
+     16
+    ],
+    [
+     "item",
+     "minecraft:carrot",
+     8
+    ],
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "icon": "minecraft:wheat",
+   "sub": "Start here"
+  },
+  {
+   "key": "water",
+   "title": "Water Trough",
+   "pos": [
+    2,
+    -1.5
+   ],
+   "desc": [
+    "Farm animals drink from a Water Trough.",
+    "Drinking shortens the wait before they can breed again.",
+    "Craft it from planks and slabs. Keep it filled with water."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:water_trough",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bucket",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "breed"
+   ]
+  },
+  {
+   "key": "well",
+   "title": "Timber Well",
+   "pos": [
+    4,
+    -1.5
+   ],
+   "desc": [
+    "Right-click the Timber Well with an empty hand to pump water.",
+    "It needs a water source somewhere below it.",
+    "It also fills slowly in the rain.",
+    "Animals can drink from it, like from a trough."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:timber_well",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:water_trough",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "water"
+   ]
+  },
+  {
+   "key": "grid",
+   "title": "Cattle Grid",
+   "pos": [
+    6,
+    -1.5
+   ],
+   "desc": [
+    "A Cattle Grid lets you walk through but stops livestock.",
+    "Use it in place of a gate.",
+    "No more animals slipping out behind you."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:cattlegrid",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_nugget",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "water"
+   ]
+  },
+  {
+   "key": "milk",
+   "title": "Milk and butter",
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "Right-click a cow with a bucket.",
+    "A bucket of milk sells for 2 spurs.",
+    "Stir milk in the Crafting Bowl to get 4 &eButter&r.",
+    "Every Roaster meal needs Butter."
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:milk_bucket",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:butter",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bucket",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "breed"
+   ]
+  },
+  {
+   "key": "wool",
+   "title": "Wool",
+   "pos": [
+    4,
+    0
+   ],
+   "desc": [
+    "Use shears on a sheep for wool. Any color is fine.",
+    "White wool sells for half a spur.",
+    "Chop wool on the Farm & Charm Cutting Board for 4 string."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Shear a sheep"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:shears",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "milk"
+   ],
+   "icon": "minecraft:shears"
+  },
+  {
+   "key": "bees",
+   "title": "Bees and honey",
+   "pos": [
+    6,
+    0
+   ],
+   "desc": [
+    "Find a bee nest or craft a Beehive. Plant flowers near it.",
+    "Put a campfire under the hive so the bees stay calm.",
+    "When honey drips, use a glass bottle for honey.",
+    "Or use shears for Honeycomb.",
+    "A Honey Bottle sells for 2 spurs. Honeycomb sells for 1.5.",
+    "Honey also goes into Mead and many wines."
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:honey_bottle",
+     3
+    ],
+    [
+     "item",
+     "minecraft:honeycomb",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:beehive",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "wool"
+   ]
+  },
+  {
+   "key": "fctrough",
+   "title": "Feeding Trough",
+   "pos": [
+    2,
+    1.5
+   ],
+   "desc": [
+    "Fill the Farm & Charm Feeding Trough with seeds.",
+    "Animals nearby walk over and eat from it.",
+    "",
+    "Reward: Dungarees.",
+    "Wear them to see how well fed your animals are.",
+    "They also stop you from trampling farmland."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:feeding_trough",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:dungarees",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "breed"
+   ]
+  },
+  {
+   "key": "autofeed",
+   "title": "Self-growing herd",
+   "pos": [
+    4,
+    1.5
+   ],
+   "desc": [
+    "This Feeding Trough is from Farming for Blockheads.",
+    "Put breeding food in it.",
+    "It feeds nearby animals that are ready to breed.",
+    "It stops when there are enough animals of that kind.",
+    "Recipe: planks, a hay bale and a golden carrot."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmingforblockheads:feeding_trough",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:hay_block",
+     4
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "fctrough"
+   ]
+  },
+  {
+   "key": "pets",
+   "title": "Pet Bowl",
+   "pos": [
+    6,
+    1.5
+   ],
+   "desc": [
+    "Put food in a Pet Bowl to feed your pets.",
+    "Tamed dogs and cats come to it around noon and in the evening.",
+    "Dog Food and Cat Food are put together on the Cutting Board.",
+    "Dog Food makes a wolf stronger for 3 minutes."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:pet_bowl",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:name_tag",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_cat",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "autofeed"
+   ],
+   "optional": true
+  },
+  {
+   "key": "nest",
+   "title": "Chicken Nest",
+   "pos": [
+    2,
+    3
+   ],
+   "desc": [
+    "The Chicken Nest picks up eggs that chickens lay nearby.",
+    "Right-click it to take the eggs.",
+    "No more eggs lost in the grass.",
+    "Recipe: planks and a hay bale."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmingforblockheads:chicken_nest",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:egg",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "breed"
+   ]
+  },
+  {
+   "key": "coop",
+   "title": "Chicken Coop",
+   "pos": [
+    4,
+    3
+   ],
+   "desc": [
+    "The Chicken Coop houses chickens and stores their eggs.",
+    "Look at it to see how many chickens and eggs are inside.",
+    "A hopper below it can pull the eggs out.",
+    "Recipe: iron, slabs and a Farm & Charm Chicken Nest.",
+    "That nest is made from wheat."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:chicken_coop",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:chicken_fence",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "nest"
+   ]
+  },
+  {
+   "key": "feed",
+   "title": "Chicken Feed",
+   "pos": [
+    6,
+    3
+   ],
+   "desc": [
+    "Put wheat, a carrot and wheat seeds on the Farm & Charm Cutting Board.",
+    "No knife on the board. Right-click with an empty hand.",
+    "Feed it to chickens.",
+    "They lay eggs and drop feathers more often for a while."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:chicken_feed",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:chicken_feed",
+     9
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "coop"
+   ]
+  },
+  {
+   "key": "eggs",
+   "title": "Egg money",
+   "pos": [
+    8,
+    3
+   ],
+   "desc": [
+    "A raw egg sells for half a spur.",
+    "Fried eggs, sandwiches and cakes sell for much more.",
+    "Eggs also go into Cake Dough and Sweet Dough."
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:egg",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sugar",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "feed"
+   ]
+  },
+  {
+   "key": "barn",
+   "title": "A full barn",
+   "pos": [
+    10,
+    0.5
+   ],
+   "desc": [
+    "Cows, sheep, pigs and chickens, all fed and watered.",
+    "Bring eggs, milk and honey.",
+    "Tick the box when all four animals live on your ranch.",
+    "",
+    "Your barn now pays for itself."
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:egg",
+     32
+    ],
+    [
+     "item",
+     "minecraft:milk_bucket",
+     1
+    ],
+    [
+     "item",
+     "minecraft:honey_bottle",
+     4
+    ],
+    [
+     "check",
+     "Keep cows, sheep, pigs and chickens"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_cow",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_sheep",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_chicken",
+     1
+    ],
+    [
+     "item",
+     "farmingforblockheads:feeding_trough",
+     2
+    ],
+    [
+     "item",
+     "minecraft:name_tag",
+     2
+    ],
+    [
+     "coins",
+     320
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "deps": [
+    "bees",
+    "eggs",
+    "autofeed",
+    "well"
+   ],
+   "size": 2.25,
+   "shape": "hexagon",
+   "sub": "Chapter capstone",
+   "icon": "minecraft:hay_block"
+  }
+ ]
+}

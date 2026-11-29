@@ -1,0 +1,571 @@
+{
+ "name": "bundle_engineer",
+ "title": "Engineer",
+ "icon": "immersiveengineering:hammer",
+ "group": "bundles",
+ "order": 8,
+ "subtitle": "Steel, wire and parts for Immersive Engineering",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Coal Coke",
+   "pos": [
+    -2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:coal_coke",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Steel Ingot",
+   "pos": [
+    -0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:ingot_steel",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Iron Plate",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:plate_iron",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Hit an ingot with the Engineer's Hammer in the crafting grid."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Steel Plate",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:plate_steel",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Foundry",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "immersiveengineering:coal_coke",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Coal coke comes from a Coke Oven.",
+    "Steel comes from a Blast Furnace.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:ingot_steel",
+     16
+    ],
+    [
+     "item",
+     "immersiveengineering:coal_coke",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Copper Wire",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:wire_copper",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "LV Wire Coil",
+   "pos": [
+    -0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:wirecoil_copper",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Copper Coil Block",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:coil_lv",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "LV Wire Connector",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:connector_lv",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Wiring",
+   "sub": "Set bonus",
+   "deps": [
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "immersiveengineering:wire_copper",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Wires carry power between connectors.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:wirecutter",
+     1
+    ],
+    [
+     "item",
+     "immersiveengineering:voltmeter",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Treated Wood Planks",
+   "pos": [
+    -6.25,
+    -2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:treated_wood_horizontal",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Industrial Hemp Fiber",
+   "pos": [
+    -6.25,
+    -0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:hemp_fiber",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Grow Industrial Hemp. The seeds drop when you break grass."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Iron Mechanical Component",
+   "pos": [
+    -6.25,
+    0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:component_iron",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s11",
+   "title": "Steel Mechanical Component",
+   "pos": [
+    -6.25,
+    2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "immersiveengineering:component_steel",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Shop Floor",
+   "sub": "Set bonus",
+   "deps": [
+    "s8",
+    "s9",
+    "s10",
+    "s11"
+   ],
+   "pos": [
+    -3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "immersiveengineering:treated_wood_horizontal",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Wood, hemp and machine parts.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:toolbox",
+     1
+    ],
+    [
+     "item",
+     "immersiveengineering:treated_wood_horizontal",
+     32
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Engineer Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "immersiveengineering:hammer",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "You know your way around a hammer.",
+    "",
+    "Prize: a &6Mining Drill&r with a steel drill head.",
+    "The Engineer's Manual shows how to fuel it.",
+    "Also 2 Garden Cloches and a power capacitor."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:drill",
+     1
+    ],
+    [
+     "item",
+     "immersiveengineering:drillhead_steel",
+     1
+    ],
+    [
+     "item",
+     "immersiveengineering:cloche",
+     2
+    ],
+    [
+     "item",
+     "immersiveengineering:capacitor_mv",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

@@ -22,14 +22,14 @@
 					id: "5C53101C17EF4B79"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "0350CBD7C4AE2059"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -43,7 +43,7 @@
 				}
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -56,14 +56,14 @@
 					id: "14AE803C49386E31"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "713D04FBF3666A8F"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -77,7 +77,261 @@
 				}
 			]
 			x: 1.25d
-			y: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:noir_wine"
+			}
+			id: "020BBE1948D5E238"
+			rewards: [
+				{
+					id: "02CF2406D10CC38D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "11287A2757665C35"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "34303190EBC3F4D9"
+					item: {
+						count: 1
+						id: "vinery:noir_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:apple_wine"
+			}
+			id: "62D46C76F050CE5C"
+			rewards: [
+				{
+					id: "26DB60215D183453"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7DD6A6D18792A9C7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "532C975368EA4DCC"
+					item: {
+						count: 1
+						id: "vinery:apple_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:mead"
+			}
+			id: "0F0F26C253D6E013"
+			rewards: [
+				{
+					id: "29DF93B10A7DFAA8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "491AB99C0FACCA5C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "573782EAC7EA93A4"
+					item: {
+						count: 1
+						id: "vinery:mead"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:solaris_wine"
+			}
+			id: "31A26E40755EDFBA"
+			rewards: [
+				{
+					id: "5B1923E90D792F04"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "407A33A1086D3233"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2BCBFD2BFB487B6E"
+					item: {
+						count: 1
+						id: "vinery:solaris_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:glowing_wine"
+			}
+			id: "57C069AFD18EB389"
+			rewards: [
+				{
+					id: "72EA7220DA47616B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2D28E66C14ECA01C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "15192B30226A98BA"
+					item: {
+						count: 1
+						id: "vinery:glowing_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:strad_wine"
+			}
+			id: "1CCB153D561259FB"
+			rewards: [
+				{
+					id: "1DCAE306F7986D78"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "10AA0D2A23C9C23B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "46FDA3E472FED487"
+					item: {
+						count: 1
+						id: "vinery:strad_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["180E20062C845EB7", "72CD6DFD2511F894", "020BBE1948D5E238", "62D46C76F050CE5C", "0F0F26C253D6E013", "31A26E40755EDFBA", "57C069AFD18EB389", "1CCB153D561259FB"]
+			icon: {
+				count: 1
+				id: "vinery:wine_bottle"
+			}
+			id: "180153D3D19974FF"
+			rewards: [
+				{
+					count: 16
+					id: "1A5F3E2BFA5179F2"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4037F6C163F6BD7B"
+					item: {
+						count: 1
+						id: "vinery:oak_wine_rack_mid"
+					}
+					type: "item"
+				}
+				{
+					id: "3DF63BA87EBE0841"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "726F199C4CC2E793"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0F5BD560C3FE536A"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -90,14 +344,14 @@
 					id: "110BE3C7E533F14E"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "6379B4A86850D24F"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -110,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 2.0d
+			x: 0.0d
+			y: 1.25d
 		}
 		{
 			icon: {
@@ -124,14 +378,14 @@
 					id: "7DA55DF1A4FD7C78"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5D11A97D3ACE5E9F"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -144,8 +398,599 @@
 					type: "item"
 				}
 			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:eiswein"
+			}
+			id: "5D155C56C1309A8F"
+			rewards: [
+				{
+					id: "7C14F6A54D5FFD27"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "65F0A9CF85D3CF35"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "424CE62303656C59"
+					item: {
+						count: 1
+						id: "vinery:eiswein"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:clark_wine"
+			}
+			id: "27CE8B04A8791DBB"
+			rewards: [
+				{
+					id: "52B2F93BB3EFE656"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "05E1A0CC0237F759"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "26FC46135928BB68"
+					item: {
+						count: 1
+						id: "vinery:clark_wine"
+					}
+					type: "item"
+				}
+			]
 			x: 3.75d
-			y: 2.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:lilitu_wine"
+			}
+			id: "12AE948076D84944"
+			rewards: [
+				{
+					id: "57AB40FD7E82C391"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "154C90CDB381E91D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "18534A1B9C0BD905"
+					item: {
+						count: 1
+						id: "vinery:lilitu_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:magnetic_wine"
+			}
+			id: "65427947FF8295BA"
+			rewards: [
+				{
+					id: "7B843D6ECB110A0F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "24ECAE03456E1D33"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7597329EC1515454"
+					item: {
+						count: 1
+						id: "vinery:magnetic_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:aegis_wine"
+			}
+			id: "632FC3B99A760439"
+			rewards: [
+				{
+					id: "1BF3940B9A0F5201"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "572FE0BDA31CECAE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "66EE73784757249B"
+					item: {
+						count: 1
+						id: "vinery:aegis_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:stal_wine"
+			}
+			id: "10E995B3550EF0F3"
+			rewards: [
+				{
+					id: "1938651EA6722C49"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2D997D62873C9AAC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5A97A7B7C3CBF90D"
+					item: {
+						count: 1
+						id: "vinery:stal_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["718F852923CB21DD", "47F69E7EADED4CF7", "5D155C56C1309A8F", "27CE8B04A8791DBB", "12AE948076D84944", "65427947FF8295BA", "632FC3B99A760439", "10E995B3550EF0F3"]
+			icon: {
+				count: 1
+				id: "vinery:wine_box"
+			}
+			id: "316C7130C31C3283"
+			rewards: [
+				{
+					id: "6B328589D9204C23"
+					item: {
+						count: 1
+						id: "vinery:wine_box"
+					}
+					type: "item"
+				}
+				{
+					id: "6E25C82E26F499FE"
+					item: {
+						count: 1
+						id: "vinery:straw_hat"
+					}
+					type: "item"
+				}
+				{
+					id: "0112DD5DD9F1D318"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "57001C1529D3DFD8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "000DF00D485F314B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "768EFC9DE2265A84"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:creepers_crush"
+			}
+			id: "5C679772CD155E93"
+			rewards: [
+				{
+					id: "1FD7289F3E7EBB6B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "06E7ED71E6484AA0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5F7229AF5C09A525"
+					item: {
+						count: 1
+						id: "vinery:creepers_crush"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:villagers_fright"
+			}
+			id: "66A4A6EF6975C163"
+			rewards: [
+				{
+					id: "4F69301E281057D1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "033AE5E715EDB0A1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "59C6B38F329BA8D4"
+					item: {
+						count: 1
+						id: "vinery:villagers_fright"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:jo_special_mixture"
+			}
+			id: "2F6123A465658DC8"
+			rewards: [
+				{
+					id: "3609DA9A9448CA50"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7E1561978723DFE8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2573EFD649627606"
+					item: {
+						count: 1
+						id: "vinery:jo_special_mixture"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:mellohi_wine"
+			}
+			id: "2906DB9CE0B6468A"
+			rewards: [
+				{
+					id: "53FCCFC3A490E2D0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "68CE18AB9E6F1182"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3B80810A6BB83224"
+					item: {
+						count: 1
+						id: "vinery:mellohi_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:kelp_cider"
+			}
+			id: "6ECFF77FC56A6868"
+			rewards: [
+				{
+					id: "7E0290A9D9A10684"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "06E78BB6B6C7A5BC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4AB27054D6471308"
+					item: {
+						count: 1
+						id: "vinery:kelp_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:apple_cider"
+			}
+			id: "5E9F2728AEEDEE20"
+			rewards: [
+				{
+					id: "13040F698C13873A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F4251155164869A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7D40F43C7281A6F0"
+					item: {
+						count: 1
+						id: "vinery:apple_cider"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:cristel_wine"
+			}
+			id: "1FBB224CF5AE2FDA"
+			rewards: [
+				{
+					id: "512F6BE016340343"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "27548686A6FD0786"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "69A175D41B5FEA2B"
+					item: {
+						count: 1
+						id: "vinery:cristel_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:jellie_wine"
+			}
+			id: "438F4F164E74B3C9"
+			rewards: [
+				{
+					id: "581FF61630C857DA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "618DAA72CD56E4F9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "72ECFBDE02C69F1B"
+					item: {
+						count: 1
+						id: "vinery:jellie_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5C679772CD155E93", "66A4A6EF6975C163", "2F6123A465658DC8", "2906DB9CE0B6468A", "6ECFF77FC56A6868", "5E9F2728AEEDEE20", "1FBB224CF5AE2FDA", "438F4F164E74B3C9"]
+			icon: {
+				count: 1
+				id: "vinery:oak_wine_rack_big"
+			}
+			id: "39B05BB2C7E8664A"
+			rewards: [
+				{
+					count: 2
+					id: "2F98B5E59C5201D8"
+					item: {
+						count: 1
+						id: "vinery:oak_wine_rack_big"
+					}
+					type: "item"
+				}
+				{
+					id: "48909577779276D6"
+					item: {
+						count: 1
+						id: "vinery:winemaker_apron"
+					}
+					type: "item"
+				}
+				{
+					id: "2136BAC4457B969C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "51A3700ABDD4B061"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3004EC0ED29455C2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "04045235D15A8464"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
 		}
 		{
 			icon: {
@@ -158,14 +1003,14 @@
 					id: "2765BFBFBF11C7BB"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "4D3DBE32F23D6220"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -178,8 +1023,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 2.0d
+			x: 0.0d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -192,14 +1037,14 @@
 					id: "2B88E5BF5ECD2B87"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "780FEEEEA2F1A5E9"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -212,8 +1057,8 @@
 					type: "item"
 				}
 			]
-			x: 6.25d
-			y: 2.0d
+			x: 1.25d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -226,14 +1071,14 @@
 					id: "74E10B2C6C5AC5F6"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5AC1E5D1A5F9CF63"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -246,8 +1091,76 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.25d
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "brewery:beer_oat"
+			}
+			id: "17D504EF45B69419"
+			rewards: [
+				{
+					id: "6A29AAC15CFCD339"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1AE92EF21CE3D826"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1C1B293BBCC61E53"
+					item: {
+						count: 1
+						id: "brewery:beer_oat"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "brewery:beer_nettle"
+			}
+			id: "1A20A50258268F0D"
+			rewards: [
+				{
+					id: "18FC5019C96E61B2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1D52317A1053FD16"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "52F4209CCDC89218"
+					item: {
+						count: 1
+						id: "brewery:beer_nettle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -260,14 +1173,14 @@
 					id: "1D57CCFAC8D76D4A"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "0F9BBF5144E10618"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -280,8 +1193,134 @@
 					type: "item"
 				}
 			]
-			x: 1.25d
-			y: 3.25d
+			x: 6.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "brewery:whiskey_maggoallan"
+			}
+			id: "4CA2D58294301465"
+			rewards: [
+				{
+					id: "4FCCB622597BCEE8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5DFF834A1EB18710"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2A7B023B28D0018C"
+					item: {
+						count: 1
+						id: "brewery:whiskey_maggoallan"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "brewery:whiskey_lilitusinglemalt"
+			}
+			id: "6437E6A42E927870"
+			rewards: [
+				{
+					id: "7099478A05CB09C7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "769ED409856E40AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1713E8C2BAEEE688"
+					item: {
+						count: 1
+						id: "brewery:whiskey_lilitusinglemalt"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["336212114CEFA290", "7038125B196866ED", "4F75CF7B5E5B8DE2", "17D504EF45B69419", "1A20A50258268F0D", "768336A611390011", "4CA2D58294301465", "6437E6A42E927870"]
+			icon: {
+				count: 1
+				id: "brewery:beer_mug"
+			}
+			id: "675008E4579730E8"
+			rewards: [
+				{
+					count: 4
+					id: "13E3270864B12556"
+					item: {
+						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+				}
+				{
+					id: "45B8EE04DA780BB0"
+					item: {
+						count: 1
+						id: "brewery:brewfest_hat_red"
+					}
+					type: "item"
+				}
+				{
+					id: "5E1B9E6A5C6247C1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22F2F81C7328F238"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2B4E1C8CA1C4F8D9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2947873E3583B76F"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -294,14 +1333,14 @@
 					id: "504C3E7CAABE4A8D"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5BD021990377EF39"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -314,11 +1353,297 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.25d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["180E20062C845EB7", "72CD6DFD2511F894", "718F852923CB21DD", "47F69E7EADED4CF7", "336212114CEFA290", "7038125B196866ED", "4F75CF7B5E5B8DE2", "768336A611390011", "55D5E09146BD4865"]
+			icon: {
+				count: 1
+				id: "herbalbrews:green_tea"
+			}
+			id: "46E50E0E18A74CD0"
+			rewards: [
+				{
+					id: "77BA3512799590EA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5D98BCBE088234D6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5D56FF458FFFCEE7"
+					item: {
+						count: 1
+						id: "herbalbrews:green_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:black_tea"
+			}
+			id: "593B7A5996CB7CC4"
+			rewards: [
+				{
+					id: "54D84B935AC4AA13"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7CFD8C0879A8DDE9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0A107FA0BB33392B"
+					item: {
+						count: 1
+						id: "herbalbrews:black_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:hibiscus_tea"
+			}
+			id: "1EB5E9D0F96EF157"
+			rewards: [
+				{
+					id: "46B2755490019F8F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "69C4564CE809E2F5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "717B70C6EAD38790"
+					item: {
+						count: 1
+						id: "herbalbrews:hibiscus_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:lavender_tea"
+			}
+			id: "0A57F3C4C2378CFD"
+			rewards: [
+				{
+					id: "1CF9312F43D85FB5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "51F9E18F83F0C0C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "71580CEC618940BB"
+					item: {
+						count: 1
+						id: "herbalbrews:lavender_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:rooibos_tea"
+			}
+			id: "08B39C2AFD27FE11"
+			rewards: [
+				{
+					id: "710C17508763D9E5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "137F14045C25BB1A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "329596C26A51EA39"
+					item: {
+						count: 1
+						id: "herbalbrews:rooibos_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:yerba_mate_tea"
+			}
+			id: "3E3054122DE28C02"
+			rewards: [
+				{
+					id: "2A653256B00DA54C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1BBFAD22872F3533"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "341D43C82E84F1F8"
+					item: {
+						count: 1
+						id: "herbalbrews:yerba_mate_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "herbalbrews:coffee"
+			}
+			id: "38CD3AC90ADF112E"
+			rewards: [
+				{
+					id: "41CF245AEB1D9B17"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6E029F2A39AA1F9F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "03DB5E0EF891F575"
+					item: {
+						count: 1
+						id: "herbalbrews:coffee"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["55D5E09146BD4865", "46E50E0E18A74CD0", "593B7A5996CB7CC4", "1EB5E9D0F96EF157", "0A57F3C4C2378CFD", "08B39C2AFD27FE11", "3E3054122DE28C02", "38CD3AC90ADF112E"]
+			icon: {
+				count: 1
+				id: "herbalbrews:copper_tea_kettle"
+			}
+			id: "0660B46AB7F90852"
+			rewards: [
+				{
+					id: "6AF539E758C01587"
+					item: {
+						count: 1
+						id: "herbalbrews:copper_tea_kettle"
+					}
+					type: "item"
+				}
+				{
+					id: "627E4FE6C07DB221"
+					item: {
+						count: 1
+						id: "herbalbrews:jug"
+					}
+					type: "item"
+				}
+				{
+					id: "292FCC1F2B870177"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2749D7E533D9509F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "64EB80B3CF98BB5C"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["180153D3D19974FF", "316C7130C31C3283", "39B05BB2C7E8664A", "675008E4579730E8", "0660B46AB7F90852"]
 			icon: {
 				count: 1
 				id: "vinery:red_wine"
@@ -334,11 +1659,10 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "1EF4DE3A1EE7034D"
 					item: {
 						count: 1
-						id: "brewery:beer_mug"
+						id: "brewery:brewfest_regalia"
 					}
 					type: "item"
 				}
@@ -346,35 +1670,52 @@
 					id: "1207DD4EB777C591"
 					item: {
 						count: 1
+						id: "brewery:brewfest_trousers"
+					}
+					type: "item"
+				}
+				{
+					id: "61A1E5056714FCA2"
+					item: {
+						count: 1
+						id: "brewery:brewfest_boots"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "551137C259831389"
+					item: {
+						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "325D91E2BE5AA8AA"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
 				}
 				{
-					count: 4
-					id: "61A1E5056714FCA2"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					id: "551137C259831389"
+					id: "550E61B8477B911B"
 					type: "xp"
 					xp: 500
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 2.5d
 			tasks: [
 				{
 					id: "6D3467F0A8BAF492"
 					type: "checkmark"
 				}
 			]
-			x: 3.125d
-			y: 0.0d
+			x: 13.75d
+			y: 2.5d
 		}
 	]
 }

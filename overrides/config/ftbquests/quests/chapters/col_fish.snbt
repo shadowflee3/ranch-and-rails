@@ -22,14 +22,14 @@
 					id: "73F5E12A74B0A897"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "29E32076CD31EF55"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -43,7 +43,7 @@
 				}
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -56,14 +56,14 @@
 					id: "374689AF038CA7D0"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "0DAC51844685AA3C"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -77,7 +77,7 @@
 				}
 			]
 			x: 1.25d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -90,14 +90,14 @@
 					id: "573A3860DA20C46E"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "333760E7275F5530"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -111,7 +111,7 @@
 				}
 			]
 			x: 2.5d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -124,14 +124,14 @@
 					id: "16D577FF9AF30FFC"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "281757E187644395"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -145,109 +145,7 @@
 				}
 			]
 			x: 3.75d
-			y: 2.0d
-		}
-		{
-			icon: {
-				count: 1
-				id: "aquaculture:smallmouth_bass"
-			}
-			id: "3F368C7D378597AA"
-			rewards: [
-				{
-					id: "5901C477A28904AD"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "49BF75A94A17539C"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "3553937E97322C1A"
-					item: {
-						count: 1
-						id: "aquaculture:smallmouth_bass"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 2.0d
-		}
-		{
-			icon: {
-				count: 1
-				id: "aquaculture:brown_trout"
-			}
-			id: "7C90298A46A2BD8E"
-			rewards: [
-				{
-					id: "4A0EC58B73D0D0E7"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "313372C075597F76"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "026509F391C4570A"
-					item: {
-						count: 1
-						id: "aquaculture:brown_trout"
-					}
-					type: "item"
-				}
-			]
-			x: 6.25d
-			y: 2.0d
-		}
-		{
-			icon: {
-				count: 1
-				id: "aquaculture:catfish"
-			}
-			id: "506DB20644C68CF9"
-			rewards: [
-				{
-					id: "475450AC20F2B5C7"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "38AEFEBD98B42CEB"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "57A9BBB53B2A59C6"
-					item: {
-						count: 1
-						id: "aquaculture:catfish"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 3.25d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -260,14 +158,14 @@
 					id: "4F936D761772F7D5"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "65B77D39D6CEAC97"
 					type: "xp"
-					xp: 20
+					xp: 25
 				}
 			]
 			tasks: [
@@ -280,11 +178,1581 @@
 					type: "item"
 				}
 			]
-			x: 1.25d
-			y: 3.25d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["45EFECBE058D87C2", "2AEDBCEDADCE5F01", "7A6E894907E2AF33", "61E1374AAB841B73", "3F368C7D378597AA", "7C90298A46A2BD8E", "506DB20644C68CF9", "6578D9879800C2BE"]
+			icon: {
+				count: 1
+				id: "aquaculture:red_grouper"
+			}
+			id: "63A63EE282996C00"
+			rewards: [
+				{
+					id: "51901603BBCDB837"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "25D9918C2C97C7EA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "05FB8B2D4A0AD02A"
+					item: {
+						count: 1
+						id: "aquaculture:red_grouper"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:tuna"
+			}
+			id: "14C436F314541937"
+			rewards: [
+				{
+					id: "49929C1ABC04CC63"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "62FB4C39DFF22B96"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1D64D408474DE563"
+					item: {
+						count: 1
+						id: "aquaculture:tuna"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:atlantic_herring"
+			}
+			id: "76C0E548C9B75031"
+			rewards: [
+				{
+					id: "4F3170F9C7BC6E5C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "31F563BB36806D57"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "539B32C8CA28F7BA"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_herring"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45EFECBE058D87C2", "2AEDBCEDADCE5F01", "7A6E894907E2AF33", "61E1374AAB841B73", "6578D9879800C2BE", "63A63EE282996C00", "14C436F314541937", "76C0E548C9B75031"]
+			icon: {
+				count: 1
+				id: "aquaculture:iron_fishing_rod"
+			}
+			id: "2AFE9A49CA52345C"
+			rewards: [
+				{
+					id: "5F305AB3D223BD25"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "39288B243A113D03"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "00B67CEE9C017839"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "063A4C5D25C98362"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4CB9C264314E76CD"
+					type: "checkmark"
+				}
+			]
+			x: 12.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:smallmouth_bass"
+			}
+			id: "3F368C7D378597AA"
+			rewards: [
+				{
+					id: "5901C477A28904AD"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "49BF75A94A17539C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3553937E97322C1A"
+					item: {
+						count: 1
+						id: "aquaculture:smallmouth_bass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:brown_trout"
+			}
+			id: "7C90298A46A2BD8E"
+			rewards: [
+				{
+					id: "4A0EC58B73D0D0E7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "313372C075597F76"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "026509F391C4570A"
+					item: {
+						count: 1
+						id: "aquaculture:brown_trout"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:catfish"
+			}
+			id: "506DB20644C68CF9"
+			rewards: [
+				{
+					id: "475450AC20F2B5C7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "38AEFEBD98B42CEB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "57A9BBB53B2A59C6"
+					item: {
+						count: 1
+						id: "aquaculture:catfish"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:bluegill"
+			}
+			id: "08C4297B03F51368"
+			rewards: [
+				{
+					id: "75AA132CE5E448DC"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0315BF019523D362"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1EE516610E37C733"
+					item: {
+						count: 1
+						id: "aquaculture:bluegill"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:carp"
+			}
+			id: "0757B519B6F78EC2"
+			rewards: [
+				{
+					id: "526D686D47A746F4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6B7A873A466FF8EB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0E2FB2E3B32E4DB2"
+					item: {
+						count: 1
+						id: "aquaculture:carp"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:perch"
+			}
+			id: "18C985B85C5BC0BA"
+			rewards: [
+				{
+					id: "6C85407D849CDFD7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "25036C84685B9D33"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6517BB1EAD19C430"
+					item: {
+						count: 1
+						id: "aquaculture:perch"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:minnow"
+			}
+			id: "1263D17F44E220D8"
+			rewards: [
+				{
+					id: "15F9615E195F0A1A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1C7379E70596B3FB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "72C9BE40B076350B"
+					item: {
+						count: 1
+						id: "aquaculture:minnow"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:gar"
+			}
+			id: "43AF553188392E9C"
+			rewards: [
+				{
+					id: "1E28421BB2DC13E9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5805EB927D890472"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7A26A3B919697A03"
+					item: {
+						count: 1
+						id: "aquaculture:gar"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:muskellunge"
+			}
+			id: "40751ECA802998F8"
+			rewards: [
+				{
+					id: "2B17E4054169CE03"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6EDCBD2401B2E64B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "068A2F7A2EF7909E"
+					item: {
+						count: 1
+						id: "aquaculture:muskellunge"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3F368C7D378597AA", "7C90298A46A2BD8E", "506DB20644C68CF9", "08C4297B03F51368", "0757B519B6F78EC2", "18C985B85C5BC0BA", "1263D17F44E220D8", "43AF553188392E9C", "40751ECA802998F8"]
+			icon: {
+				count: 1
+				id: "aquaculture:worm_farm"
+			}
+			id: "479CAF59100D1B7F"
+			rewards: [
+				{
+					id: "70290A360E2063DF"
+					item: {
+						count: 1
+						id: "aquaculture:worm_farm"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "205AB2ED401492D5"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+				{
+					id: "147BD71BC2939A4B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5B3CB8999527F12C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D5C6B948B095D37"
+					type: "checkmark"
+				}
+			]
+			x: 12.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:atlantic_cod"
+			}
+			id: "79BC4AB83023B053"
+			rewards: [
+				{
+					id: "45824B2A329DED9A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4A335F36A4674D0C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5C7651DCFCD2411C"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_cod"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:blackfish"
+			}
+			id: "239FB44CA674F9F3"
+			rewards: [
+				{
+					id: "5B8E599EB9ADAD97"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7643003161877847"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7CDA7324AB9D105C"
+					item: {
+						count: 1
+						id: "aquaculture:blackfish"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:pacific_halibut"
+			}
+			id: "78FE5E41AB595B3C"
+			rewards: [
+				{
+					id: "4AA23367568EFA03"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "67DFC3D4FD332A68"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "50C2FB16B9B9A603"
+					item: {
+						count: 1
+						id: "aquaculture:pacific_halibut"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:pollock"
+			}
+			id: "4CC77EB58B0C5115"
+			rewards: [
+				{
+					id: "5DD20F4478129BDF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1559D806629A1823"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "65C55B6AE20E728E"
+					item: {
+						count: 1
+						id: "aquaculture:pollock"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:rainbow_trout"
+			}
+			id: "1E11744D4951C187"
+			rewards: [
+				{
+					id: "6B90B950236CC8B5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "25F401BFFACF0743"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3C45BD65C9FD8010"
+					item: {
+						count: 1
+						id: "aquaculture:rainbow_trout"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:pink_salmon"
+			}
+			id: "758C54837E13A39B"
+			rewards: [
+				{
+					id: "180690BDD2BC7ACF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "58A7556057D6BBAF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6D018CF66B28D6B0"
+					item: {
+						count: 1
+						id: "aquaculture:pink_salmon"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:atlantic_halibut"
+			}
+			id: "6C70A233273F8197"
+			rewards: [
+				{
+					id: "3818841C8E1A3184"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "477AB3E57FAB84F2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "222197E29969B5E8"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_halibut"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["79BC4AB83023B053", "239FB44CA674F9F3", "78FE5E41AB595B3C", "4CC77EB58B0C5115", "1E11744D4951C187", "758C54837E13A39B", "6C70A233273F8197"]
+			icon: {
+				count: 1
+				id: "aquaculture:gold_fishing_rod"
+			}
+			id: "2FEB6CA0565D90FB"
+			rewards: [
+				{
+					id: "34D00E24B9F0CEE1"
+					item: {
+						count: 1
+						id: "aquaculture:gold_fishing_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "539A51F8459AEB85"
+					item: {
+						count: 1
+						id: "aquaculture:gold_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "1B7324F473B35EA9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "080C2CDE137109B9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7BA19475D04251"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5AD0415387522DB6"
+					type: "checkmark"
+				}
+			]
+			x: 12.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:arapaima"
+			}
+			id: "30504ECD2596F3AE"
+			rewards: [
+				{
+					id: "3FA18048DF125197"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1D07EA754394A361"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "225C54E563002709"
+					item: {
+						count: 1
+						id: "aquaculture:arapaima"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:piranha"
+			}
+			id: "551B289F86EAD72A"
+			rewards: [
+				{
+					id: "078F4DCAD03707B5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "39A55CBCA757D199"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1B23DFAA62F945F1"
+					item: {
+						count: 1
+						id: "aquaculture:piranha"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:tambaqui"
+			}
+			id: "5D8A446478E1EF4A"
+			rewards: [
+				{
+					id: "57F8EC4DC5E0ED32"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5DF6158AD8A020C9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1335ED29A19630D8"
+					item: {
+						count: 1
+						id: "aquaculture:tambaqui"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:bayad"
+			}
+			id: "7E1D2FAB642CADA6"
+			rewards: [
+				{
+					id: "3ABD6A6B646A6462"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1361B5C35B29F785"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "214AF86209CC737B"
+					item: {
+						count: 1
+						id: "aquaculture:bayad"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:boulti"
+			}
+			id: "5A6E5FA2AF181765"
+			rewards: [
+				{
+					id: "5A419711DCDD3905"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "768602D4E95FAEA9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4FD6E85E83D6757D"
+					item: {
+						count: 1
+						id: "aquaculture:boulti"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:capitaine"
+			}
+			id: "586F5C4E78B070C6"
+			rewards: [
+				{
+					id: "24792BBE7455BC7F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2011DC3D39822697"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4833E5D7FB9580EB"
+					item: {
+						count: 1
+						id: "aquaculture:capitaine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:synodontis"
+			}
+			id: "513E08FF2819330B"
+			rewards: [
+				{
+					id: "2C282E87E09BCFBF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7265193747BC1ABE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5106881C260E0955"
+					item: {
+						count: 1
+						id: "aquaculture:synodontis"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:leech"
+			}
+			id: "6131047A7D7E025E"
+			rewards: [
+				{
+					id: "3648F26BB87C2482"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1D91338CF10E1EBA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "69336AFBE842FD4B"
+					item: {
+						count: 1
+						id: "aquaculture:leech"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["30504ECD2596F3AE", "551B289F86EAD72A", "5D8A446478E1EF4A", "7E1D2FAB642CADA6", "5A6E5FA2AF181765", "586F5C4E78B070C6", "513E08FF2819330B", "6131047A7D7E025E"]
+			icon: {
+				count: 1
+				id: "aquaculture:tackle_box"
+			}
+			id: "137F9F092E128391"
+			rewards: [
+				{
+					id: "7E124FAF3A4F0E63"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+					type: "item"
+				}
+				{
+					id: "2710079A837535AC"
+					item: {
+						count: 1
+						id: "aquaculture:heavy_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "19809A0BF9BE9C3B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5D6AF50F8533C301"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4E8C15408EF4B76C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3572253EAFDF969B"
+					type: "checkmark"
+				}
+			]
+			x: 12.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:goldfish"
+			}
+			id: "175E873D871B8EC4"
+			rewards: [
+				{
+					id: "586956700A9A4D8D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2D180EB84FF3A607"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2FA1FE8176FD6CCE"
+					item: {
+						count: 1
+						id: "aquaculture:goldfish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:tin_can"
+			}
+			id: "73E7A2E3253EEC89"
+			rewards: [
+				{
+					id: "3D0DD143E0029EB3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "649D2739D01111CF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4C48E9A4DF7C29D2"
+					item: {
+						count: 1
+						id: "aquaculture:tin_can"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:driftwood"
+			}
+			id: "4B9DD2098DDDFBD8"
+			rewards: [
+				{
+					id: "6250CFE25A1F136B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0529652E3D00CEC5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7F2EB5B43577E368"
+					item: {
+						count: 1
+						id: "aquaculture:driftwood"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:algae"
+			}
+			id: "73AC8B4A07BB93A5"
+			rewards: [
+				{
+					id: "62A2AF23586F8D43"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "560F7FFEE1D1B586"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "686FA1E7E022B60A"
+					item: {
+						count: 1
+						id: "aquaculture:algae"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:fish_bones"
+			}
+			id: "2AA635FD42EE6BD4"
+			rewards: [
+				{
+					id: "242056EA42F1E62F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0EE5DB97D65220D4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4425A9FA1D458804"
+					item: {
+						count: 1
+						id: "aquaculture:fish_bones"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:message_in_a_bottle"
+			}
+			id: "354CFF3DF74F1102"
+			rewards: [
+				{
+					id: "77F1EE642A044001"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "34E2CD9ABD0566DF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "53FFA77E130870BF"
+					item: {
+						count: 1
+						id: "aquaculture:message_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:box"
+			}
+			id: "25AF09D8DD7C2081"
+			rewards: [
+				{
+					id: "3FA97AF665350C57"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "088FCCB34E5CD635"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7CC135850D424B88"
+					item: {
+						count: 1
+						id: "aquaculture:box"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:treasure_chest"
+			}
+			id: "3BBD759A6B60445C"
+			rewards: [
+				{
+					id: "073B3A410127D67E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5F2404FEEBF9592E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0CDC065CC3445102"
+					item: {
+						count: 1
+						id: "aquaculture:treasure_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["175E873D871B8EC4", "73E7A2E3253EEC89", "4B9DD2098DDDFBD8", "73AC8B4A07BB93A5", "2AA635FD42EE6BD4", "354CFF3DF74F1102", "25AF09D8DD7C2081", "3BBD759A6B60445C"]
+			icon: {
+				count: 1
+				id: "aquaculture:diamond_hook"
+			}
+			id: "77966EE184CCC47F"
+			rewards: [
+				{
+					id: "4FAB8B9DB126A43C"
+					item: {
+						count: 1
+						id: "aquaculture:diamond_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "53E91F461406AEA6"
+					item: {
+						count: 1
+						id: "aquaculture:fishing_line"
+					}
+					type: "item"
+				}
+				{
+					id: "39511263526B84F6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A4E5438BFF1531E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "06B5AC3905292615"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7719DC269DBA5912"
+					type: "checkmark"
+				}
+			]
+			x: 12.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:brown_shrooma"
+			}
+			id: "15E4E05E4DE766EE"
+			optional: true
+			rewards: [
+				{
+					id: "25D7000EF3F90020"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "18A21558124F7D0F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "32CE69C0D74DC6BF"
+					item: {
+						count: 1
+						id: "aquaculture:brown_shrooma"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:red_shrooma"
+			}
+			id: "228F35FD357B8D2C"
+			optional: true
+			rewards: [
+				{
+					id: "0A6845EAE3A768BD"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3D26099A0AF11ABF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4C9BBECC6AF53065"
+					item: {
+						count: 1
+						id: "aquaculture:red_shrooma"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["15E4E05E4DE766EE", "228F35FD357B8D2C"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_mooshroom"
+			}
+			id: "5B220034AE040427"
+			optional: true
+			rewards: [
+				{
+					id: "5FD928A54AE30FBB"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_mooshroom"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "61C644A3C76C4247"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2D37770858767C8E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1F94653A32C82643"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2AFE9A49CA52345C", "479CAF59100D1B7F", "2FEB6CA0565D90FB", "137F9F092E128391", "77966EE184CCC47F"]
 			icon: {
 				count: 1
 				id: "aquaculture:smallmouth_bass"
@@ -292,10 +1760,11 @@
 			id: "10413388FB43002B"
 			rewards: [
 				{
+					count: 3
 					id: "58D94A05D5C2AEF7"
 					item: {
 						count: 1
-						id: "aquaculture:diamond_fishing_rod"
+						id: "aquaculture:neptunes_bounty"
 					}
 					type: "item"
 				}
@@ -303,7 +1772,7 @@
 					id: "11F9DC8CD95507C8"
 					item: {
 						count: 1
-						id: "aquaculture:diamond_hook"
+						id: "aquaculture:nether_star_hook"
 					}
 					type: "item"
 				}
@@ -316,11 +1785,11 @@
 					type: "item"
 				}
 				{
-					count: 6
+					count: 2
 					id: "595278F9FFDFF433"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:crown"
 					}
 					type: "item"
 				}
@@ -331,15 +1800,15 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 2.5d
 			tasks: [
 				{
 					id: "1DC53AE3A84FED98"
 					type: "checkmark"
 				}
 			]
-			x: 3.125d
-			y: 0.0d
+			x: 15.0d
+			y: 2.5d
 		}
 	]
 }

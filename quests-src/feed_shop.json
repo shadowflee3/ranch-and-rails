@@ -4,15 +4,15 @@
  "icon": "swem:timothy_bale",
  "group": "shop",
  "order": 1,
- "subtitle": null,
+ "subtitle": "Hay, feed, bedding and tack for your horses",
  "repeatable": true,
  "quests": [
   {
    "key": "timothy",
    "title": "16 Timothy Bales",
    "pos": [
-    0,
-    0
+    0.0,
+    0.0
    ],
    "repeat": true,
    "tasks": [
@@ -30,15 +30,18 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:timothy_bale"
   },
   {
    "key": "alfalfa",
    "title": "16 Alfalfa Bales",
    "pos": [
     1.5,
-    0
+    0.0
    ],
    "repeat": true,
    "tasks": [
@@ -56,15 +59,18 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 3 Sprockets (48 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:alfalfa_bale"
   },
   {
    "key": "oats",
    "title": "32 Oat Bushels",
    "pos": [
-    3,
-    0
+    3.0,
+    0.0
    ],
    "repeat": true,
    "tasks": [
@@ -82,15 +88,18 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:oat_bushel"
   },
   {
    "key": "quality",
    "title": "4 Quality Bales",
    "pos": [
     4.5,
-    0
+    0.0
    ],
    "repeat": true,
    "tasks": [
@@ -108,14 +117,111 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 1 Cog (64 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:quality_bale"
+  },
+  {
+   "key": "sweet",
+   "title": "4 bags of Sweet Feed",
+   "pos": [
+    0.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:sweet_feed"
+  },
+  {
+   "key": "shavings",
+   "title": "8 bags of Shavings",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:light_shavings",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Bedding for the stall floor.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:light_shavings"
+  },
+  {
+   "key": "salt",
+   "title": "Salt Lick and Jolly Ball",
+   "pos": [
+    3.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:toy_lick_salt",
+     1
+    ],
+    [
+     "item",
+     "swem:toy_jolly_ball",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Toys for the stall.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:toy_lick_salt"
   },
   {
    "key": "heal",
-   "title": "Horse Heal Potion",
+   "title": "Health Booster",
    "pos": [
-    0,
+    4.5,
     1.5
    ],
    "repeat": true,
@@ -134,67 +240,18 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
-  },
-  {
-   "key": "saddle",
-   "title": "Western Saddle",
-   "pos": [
-    1.5,
-    1.5
+    "Price: 3 Sprockets (48 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
    ],
-   "repeat": true,
-   "tasks": [
-    [
-     "give",
-     "numismatics:cog",
-     2
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "swem:western_saddle_brown",
-     1
-    ]
-   ],
-   "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
-  },
-  {
-   "key": "bridle",
-   "title": "Western Bridle",
-   "pos": [
-    3,
-    1.5
-   ],
-   "repeat": true,
-   "tasks": [
-    [
-     "give",
-     "numismatics:cog",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "swem:western_bridle_brown",
-     1
-    ]
-   ],
-   "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+   "icon": "swem:booster_health"
   },
   {
    "key": "halter",
    "title": "Halter",
    "pos": [
-    4.5,
-    1.5
+    0.0,
+    3.0
    ],
    "repeat": true,
    "tasks": [
@@ -212,8 +269,261 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:halter_brown"
+  },
+  {
+   "key": "saddle",
+   "title": "Western Saddle",
+   "pos": [
+    1.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_saddle_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:western_saddle_brown"
+  },
+  {
+   "key": "bridle",
+   "title": "Western Bridle",
+   "pos": [
+    3.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_bridle_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:western_bridle_brown"
+  },
+  {
+   "key": "western_set",
+   "title": "Full Western tack set",
+   "pos": [
+    4.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_saddle_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:western_bridle_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:western_blanket_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:western_girth_strap_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Cogs (256 Spurs).",
+    "Saddle, bridle, blanket and girth strap. Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:western_saddle_brown"
+  },
+  {
+   "key": "english_set",
+   "title": "Full English tack set",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:english_saddle_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:english_bridle_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:english_blanket_brown",
+     1
+    ],
+    [
+     "item",
+     "swem:english_girth_strap_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Cogs (256 Spurs).",
+    "Saddle, bridle, blanket and girth strap. Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:english_saddle_brown"
+  },
+  {
+   "key": "bags",
+   "title": "Saddle Bag",
+   "pos": [
+    1.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:saddle_bag_brown",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Brown.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:saddle_bag_brown"
+  },
+  {
+   "key": "racks",
+   "title": "Tack room kit",
+   "pos": [
+    3.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:saddle_rack",
+     2
+    ],
+    [
+     "item",
+     "swem:bridle_rack",
+     2
+    ],
+    [
+     "item",
+     "swem:brush",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "2 saddle racks, 2 bridle racks and a brush.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:saddle_rack"
+  },
+  {
+   "key": "armor",
+   "title": "Iron Horse Armor",
+   "pos": [
+    4.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:horse_armor_iron",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Cogs (256 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:horse_armor_iron"
   }
  ]
 }

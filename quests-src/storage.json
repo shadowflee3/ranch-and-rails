@@ -1,0 +1,1118 @@
+{
+ "name": "storage",
+ "title": "Storage and Backpacks",
+ "icon": "sophisticatedbackpacks:backpack",
+ "group": "side",
+ "order": 14,
+ "subtitle": "Carry more. Sort more. Lose nothing.",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "backpack",
+   "title": "Your first backpack",
+   "sub": "Start here",
+   "desc": [
+    "A backpack is a chest you carry.",
+    "Craft it from leather, string and a wooden chest.",
+    "Sneak and right-click the ground to place it.",
+    "The Open Backpack key opens it while you carry it. Find the key in Controls.",
+    "Tip: upgrades go in the small slots on the side of the backpack screen."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "shape": "square",
+   "size": 1.5
+  },
+  {
+   "key": "copper_pack",
+   "title": "Copper backpack",
+   "desc": [
+    "A cheap first step up. It has more slots.",
+    "Craft it with your backpack and 8 copper ingots.",
+    "Your items stay inside when you upgrade."
+   ],
+   "pos": [
+    2,
+    1.5
+   ],
+   "deps": [
+    "backpack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:copper_backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_starter_tier",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "iron_pack",
+   "title": "Iron backpack",
+   "desc": [
+    "More slots, and more room for upgrades.",
+    "Craft it with your backpack and 8 iron ingots.",
+    "Tip: you can skip copper and go straight to iron."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "backpack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "gold_pack",
+   "title": "Gold backpack",
+   "desc": [
+    "Bigger again.",
+    "Craft it with an iron backpack and 8 gold ingots."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "iron_pack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "diamond_pack",
+   "title": "Diamond backpack",
+   "desc": [
+    "A huge bag with many upgrade slots.",
+    "Craft it with a gold backpack and 8 diamonds."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "gold_pack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_2",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "base",
+   "title": "Upgrade Base",
+   "desc": [
+    "Every backpack upgrade starts from this.",
+    "Craft it from leather, 4 iron ingots and 4 string.",
+    "Put a finished upgrade in a side slot of the backpack.",
+    "Tip: click the upgrade's tab to change its settings."
+   ],
+   "pos": [
+    2,
+    -2
+   ],
+   "deps": [
+    "backpack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:leather",
+     4
+    ],
+    [
+     "item",
+     "minecraft:string",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "pickup",
+   "title": "Pickup Upgrade",
+   "desc": [
+    "Items you pick up go into the backpack.",
+    "Set a filter to choose which items.",
+    "Tip: great for seeds and cobblestone while you work."
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "magnet",
+   "title": "Magnet Upgrade",
+   "desc": [
+    "Pulls nearby items into the backpack from a distance.",
+    "Craft it from a Pickup Upgrade, ender pearls, iron, redstone and lapis.",
+    "The Advanced Magnet reaches further."
+   ],
+   "pos": [
+    6,
+    -2
+   ],
+   "deps": [
+    "pickup"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:magnet_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:void_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "feeding",
+   "title": "Feeding Upgrade",
+   "desc": [
+    "Feeds you with food from the backpack.",
+    "You never need to stop and eat.",
+    "It needs a golden apple, a golden carrot and a glistering melon slice.",
+    "Tip: fill the bag with cooked meals before a long trip."
+   ],
+   "pos": [
+    8,
+    -2
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:beef_stew",
+     4
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "refill",
+   "title": "Refill, Restock, Deposit",
+   "desc": [
+    "&eRefill&r keeps a stack in your hotbar topped up from the backpack.",
+    "&eRestock&r fills the backpack from a chest. Sneak and right-click the chest.",
+    "&eDeposit&r empties the backpack into a chest the same way.",
+    "Make any one of them to finish this quest."
+   ],
+   "pos": [
+    10,
+    -2
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Made a Refill, Restock or Deposit Upgrade"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     2
+    ],
+    [
+     "item",
+     "minecraft:torch",
+     64
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "sophisticatedbackpacks:refill_upgrade"
+  },
+  {
+   "key": "stack",
+   "title": "Stack Upgrade",
+   "desc": [
+    "Lets each slot hold more than one stack.",
+    "Starter tier: 1.5 times. Needs 8 copper blocks.",
+    "Tier 1: 2 times. Needs 8 iron blocks.",
+    "Higher tiers go up to 16 times."
+   ],
+   "pos": [
+    4,
+    -4
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_block",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "crafting",
+   "title": "Workshop on your back",
+   "desc": [
+    "&eCrafting Upgrade&r: a crafting table in a backpack tab.",
+    "&eSmelting Upgrade&r: a furnace in a backpack tab.",
+    "There are also Smoking, Blasting, Stonecutter and Anvil upgrades.",
+    "Tip: smelt ore while you are still down in the mine."
+   ],
+   "pos": [
+    6,
+    -4
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:crafting_upgrade",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:smelting_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:smoking_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "compact",
+   "title": "Compacting and Void",
+   "desc": [
+    "&eCompacting&r presses items into their packed form.",
+    "The basic one only does 2x2 recipes.",
+    "Advanced also does 3x3, like ingots into blocks.",
+    "&eVoid&r destroys the items you pick in its filter.",
+    "&6Careful:&r voided items are gone for good."
+   ],
+   "pos": [
+    8,
+    -4
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:compacting_upgrade",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:void_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_compacting_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "jukebox",
+   "title": "Jukebox Upgrade",
+   "desc": [
+    "A portable jukebox.",
+    "Put a music disc in and take your music with you."
+   ],
+   "pos": [
+    10,
+    -4
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:jukebox_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:music_disc_cat",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_wait",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "tank",
+   "title": "Tank and Battery",
+   "desc": [
+    "&eTank Upgrade&r swaps part of the backpack for fluid storage.",
+    "&eBattery Upgrade&r swaps part of it for energy storage.",
+    "Both use up some item slots.",
+    "Make either one to finish this quest."
+   ],
+   "pos": [
+    12,
+    -4
+   ],
+   "deps": [
+    "base"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Made a Tank or Battery Upgrade"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bucket",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true,
+   "icon": "sophisticatedbackpacks:tank_upgrade"
+  },
+  {
+   "key": "late_upgrades",
+   "title": "Everlasting and Inception",
+   "desc": [
+    "Two late upgrades. Both need a Nether Star.",
+    "&eEverlasting&r: the backpack cannot be destroyed, despawn or fall into the void.",
+    "&eInception&r: lets you put backpacks inside this backpack.",
+    "Make either one to finish this quest."
+   ],
+   "pos": [
+    12,
+    -2
+   ],
+   "deps": [
+    "refill"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Made an Everlasting or Inception Upgrade"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
+     1
+    ],
+    [
+     "coins",
+     256
+    ]
+   ],
+   "optional": true,
+   "icon": "sophisticatedbackpacks:everlasting_upgrade"
+  },
+  {
+   "key": "chest",
+   "title": "A better chest",
+   "sub": "Start here for the storage room",
+   "desc": [
+    "Sophisticated Storage chests take upgrades, like backpacks do.",
+    "Craft one from 8 planks and a lever.",
+    "Or craft a normal chest with a lever.",
+    "Any wood works. The chest keeps the look of its wood."
+   ],
+   "pos": [
+    0,
+    3
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:chest",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:upgrade_base",
+     2
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "shape": "square",
+   "size": 1.5
+  },
+  {
+   "key": "barrel",
+   "title": "Barrels",
+   "desc": [
+    "A barrel works like the chest and takes the same upgrades.",
+    "Craft one from planks, 2 slabs and a lever."
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "deps": [
+    "chest"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:barrel",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:pickup_upgrade",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "limited",
+   "title": "Limited barrels",
+   "desc": [
+    "A limited barrel has only 1 to 4 slots.",
+    "Each slot holds a very large pile of one item.",
+    "The item shows on the front, so you can see what is inside.",
+    "Tip: use them for crops, cobblestone and other bulk items."
+   ],
+   "pos": [
+    4,
+    3
+   ],
+   "deps": [
+    "barrel"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:limited_barrel_1",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:limited_barrel_2",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedstorage:limited_barrel_4",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "tier_up",
+   "title": "Tier upgrades",
+   "desc": [
+    "Tier upgrades make a placed chest or barrel bigger.",
+    "Use one on the block. The items stay inside.",
+    "&eBasic to Iron&r: 8 iron ingots and a lever.",
+    "The &eBasic Tier Upgrade&r turns a vanilla chest into a sophisticated one.",
+    "Have any Basic to Iron upgrade to finish this quest."
+   ],
+   "pos": [
+    6,
+    3
+   ],
+   "deps": [
+    "limited"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:basic_to_iron_tier_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:basic_to_iron_tier_upgrade",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedstorage:iron_to_gold_tier_upgrade",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "controller",
+   "title": "Storage Controller",
+   "desc": [
+    "The controller joins your chests and barrels into one group.",
+    "Place it so it touches them. Blocks that touch each other join in.",
+    "Hoppers and pipes on the controller reach every block in the group.",
+    "You can also drop items off at the controller."
+   ],
+   "pos": [
+    8,
+    3
+   ],
+   "deps": [
+    "tier_up"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:controller",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:storage_link",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedstorage:stack_upgrade_tier_1",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "size": 1.5
+  },
+  {
+   "key": "link",
+   "title": "Storage Link",
+   "desc": [
+    "A Storage Link joins a far-away group to the controller.",
+    "Place it against the other group.",
+    "Then link it to the controller with the &eStorage Tool&r.",
+    "A &eStorage Connector&r bridges a small gap between blocks."
+   ],
+   "pos": [
+    10,
+    3
+   ],
+   "deps": [
+    "controller"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:storage_link",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:storage_tool",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:oak_storage_connector",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "io",
+   "title": "Input and Output",
+   "desc": [
+    "These go in the storage group, like the controller.",
+    "&eStorage Input&r: pipes can only put items in.",
+    "&eStorage Output&r: pipes can only take items out.",
+    "Tip: use them to keep a sorting line going one way."
+   ],
+   "pos": [
+    10,
+    5
+   ],
+   "deps": [
+    "controller"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:storage_input",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:storage_output",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:hopper_upgrade",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "paint",
+   "title": "Paintbrush",
+   "desc": [
+    "Change the look of chests and barrels.",
+    "Pick colours or materials at the &eDecoration Table&r.",
+    "Then use the paintbrush on storage blocks in the world.",
+    "Tip: colour your barrels by what they hold."
+   ],
+   "pos": [
+    4,
+    5
+   ],
+   "deps": [
+    "barrel"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:paintbrush",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:decoration_table",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:red_dye",
+     8
+    ],
+    [
+     "item",
+     "minecraft:blue_dye",
+     8
+    ],
+    [
+     "item",
+     "minecraft:yellow_dye",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "tape",
+   "title": "Packing Tape",
+   "desc": [
+    "Moving house? Use packing tape on a chest or barrel.",
+    "Then break it. It keeps its items inside.",
+    "Place it again in the new spot.",
+    "Craft the tape from a slime ball and paper."
+   ],
+   "pos": [
+    6,
+    5
+   ],
+   "deps": [
+    "barrel"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:packing_tape",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:packing_tape",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "shulker",
+   "title": "Shulker boxes",
+   "desc": [
+    "A sophisticated shulker box takes upgrades too.",
+    "It keeps its items when you break it.",
+    "Craft it from a sophisticated chest and 2 shulker shells.",
+    "Shulker shells come from the End, so this is a late goal."
+   ],
+   "pos": [
+    2,
+    5
+   ],
+   "deps": [
+    "chest"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedstorage:shulker_box",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:shulker_shell",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "capstone",
+   "title": "Packed for Anything",
+   "sub": "Chapter capstone",
+   "desc": [
+    "A diamond backpack on your back.",
+    "A storage room run by a controller.",
+    "You will never run out of room again.",
+    "&6Reward:&r Advanced Magnet, Advanced Feeding, a Tier 3 Stack Upgrade and more.",
+    "The smithing template is for your netherite backpack."
+   ],
+   "pos": [
+    12.5,
+    0.5
+   ],
+   "deps": [
+    "diamond_pack",
+    "controller",
+    "magnet",
+    "feeding"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:controller",
+     1
+    ],
+    [
+     "check",
+     "My storage room is sorted"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_upgrade_smithing_template",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+     2
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "size": 2.5,
+   "shape": "hexagon",
+   "icon": "sophisticatedbackpacks:netherite_backpack"
+  },
+  {
+   "key": "netherite_pack",
+   "title": "Netherite backpack",
+   "desc": [
+    "The biggest backpack.",
+    "Make it at a smithing table.",
+    "You need a diamond backpack, a netherite upgrade template and a netherite ingot."
+   ],
+   "pos": [
+    15,
+    0.5
+   ],
+   "deps": [
+    "capstone"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:netherite_backpack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_4",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_enderman",
+     1
+    ],
+    [
+     "coins",
+     512
+    ]
+   ],
+   "optional": true,
+   "size": 1.5
+  }
+ ]
+}

@@ -1,23 +1,30 @@
 {
  "name": "guide_horses",
  "title": "Horses",
- "icon": "swem:halter_brown",
+ "icon": "swem:brush",
  "group": "guides",
  "order": 0,
- "subtitle": null,
+ "subtitle": "Short pages on how SWEM horses work",
  "repeatable": false,
  "quests": [
   {
    "key": "p0",
-   "title": "Finding a horse",
+   "title": "Finding and taming",
+   "desc": [
+    "SWEM horses spawn in herds of up to 5, all over the overworld.",
+    "Right-click a wild horse with an empty hand to get on.",
+    "It will buck you off. Keep trying until you see hearts.",
+    "Do this away from pets and other animals. Bucking can hurt them.",
+    "A vanilla horse can be changed with a Cantazarite Potion."
+   ],
    "pos": [
     0,
     0
    ],
-   "deps": [],
-   "desc": [
-    "SWEM horses spawn in grassy biomes.",
-    "Lead one home with a halter."
+   "tasks": [
+    [
+     "check"
+    ]
    ],
    "rewards": [
     [
@@ -28,17 +35,23 @@
   },
   {
    "key": "p1",
-   "title": "Care",
+   "title": "Daily care",
+   "desc": [
+    "Food: one full meal a day. One Quality Bale, or four timothy or alfalfa bales.",
+    "Grain: one serving of Sweet Feed a day keeps a horse Fully Fed.",
+    "Water: two drinks a day from a trough, half barrel or pond.",
+    "Horses find food and water on their own within 15 blocks.",
+    "A neglected horse gets slow and loses max health. Good care fixes it.",
+    "Hunger and thirst cannot kill a horse."
+   ],
    "pos": [
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
-   "desc": [
-    "Horses need hay, water and grooming.",
-    "A hungry or thirsty horse won't train well."
+   "tasks": [
+    [
+     "check"
+    ]
    ],
    "rewards": [
     [
@@ -49,17 +62,23 @@
   },
   {
    "key": "p2",
-   "title": "Levels",
+   "title": "Skills and levels",
+   "desc": [
+    "&6Speed&r: ride. More blocks covered means more XP.",
+    "&6Jump&r: jump over things.",
+    "&6Health&r: eat well every day. Each level adds hearts.",
+    "&6Affinity&r: ride, brush and give treats. It means fewer refusals.",
+    "Speed, Jump and Health go to level 5. Affinity goes higher.",
+    "An XP potion adds a big chunk of XP to one skill."
+   ],
    "pos": [
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
-   "desc": [
-    "Horses gain XP as you ride.",
-    "Higher levels unlock faster gaits and higher jumps."
+   "tasks": [
+    [
+     "check"
+    ]
    ],
    "rewards": [
     [
@@ -70,16 +89,239 @@
   },
   {
    "key": "p3",
-   "title": "Tack",
+   "title": "Tacking up",
+   "desc": [
+    "Put tack on in this order.",
+    "1. Bridle. 2. Blanket. 3. Saddle. 4. Girth strap.",
+    "The bridle lets you steer. The girth strap stops the saddle slipping off.",
+    "Breast collar, leg wraps and saddle bag are extras.",
+    "Right-click the horse with each item. Sneak + right-click swaps a piece.",
+    "English, Western and Adventure tack ride the same. You can mix them."
+   ],
    "pos": [
     6,
     0
    ],
-   "deps": [
-    "p2"
+   "tasks": [
+    [
+     "check"
+    ]
    ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p4",
+   "title": "Riding controls",
    "desc": [
-    "Saddle, bridle and blanket. Tre's Tack Shop adds many more colors."
+    "&6H&r: one gait faster. &6G&r: one gait slower.",
+    "&6S&r: back to a walk. &6Space&r: hold and let go to jump.",
+    "&6N&r: tank controls. A and D turn the horse, the mouse looks around.",
+    "&6Left Alt&r: camera lock. &6K&r: open the saddle bag while riding.",
+    "&6E&r while riding: the horse inventory.",
+    "Change any of these in Options, Controls, under SWEM."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p5",
+   "title": "Leading and finding",
+   "desc": [
+    "Halter: goes in the bridle slot. Use it for leading, not riding.",
+    "Lead: right-click the horse, then right-click a block or post to tie up.",
+    "Reins: sneak + left-click a bridled horse to lead it by the reins.",
+    "Whistle: calls the horse you paired it with.",
+    "Tracker: shows the last known spot of your horses.",
+    "A bridle stops a horse lying down to sleep. Take it off at night."
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p6",
+   "title": "Horse armor",
+   "desc": [
+    "Armor needs a full set of &6Adventure&r tack on the horse first.",
+    "Each tier is crafted from the one before it.",
+    "Leather and Cloth: basic protection. Copper: heals when badly hurt.",
+    "Iron: no damage from cactus or berry bushes. Gold: frost walk on water.",
+    "Diamond: fireproof and walks on lava. Netherite: the toughest.",
+    "Amethyst: your horse can fly."
+   ],
+   "pos": [
+    0,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p7",
+   "title": "Flying",
+   "desc": [
+    "You need a bridle, a saddle and Amethyst Horse Armor.",
+    "&6J&r: take off. &6Space&r: climb. &6Left Shift&r: go down.",
+    "W moves you forward. A and D turn. S stops and hovers.",
+    "The horse lands when it touches a block.",
+    "The &6.&r key shows or hides the wings.",
+    "Amethyst armor also gives slow falling, so a bad landing is gentle."
+   ],
+   "pos": [
+    2,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p8",
+   "title": "Potions and medicine",
+   "desc": [
+    "XP potions: Speed, Jump, Health, Affinity and All. Loot or quest rewards only.",
+    "Health Booster: Potion of Healing brewed with a golden carrot.",
+    "Fly Spray: Awkward Potion brewed with a Glistening Melon.",
+    "Cantazarite Potion: water bottle brewed with Cantazarite Dye.",
+    "Gender potions: Cantazarite Potion brewed with blue, pink or purple dye.",
+    "Infertility Potion: Cantazarite Potion brewed with gray dye."
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p9",
+   "title": "Coats and colours",
+   "desc": [
+    "SWEM has more than 100 horse coats.",
+    "Right-click your own tamed horse with lapis to step to the next coat.",
+    "Redstone steps back. Each click uses one.",
+    "Most tack can be re-dyed. Craft it with a dye.",
+    "&6Tre's Tack Shop&r adds 14 extra colours and new styles.",
+    "Look for bareback, bitless, dressage and racing tack in EMI."
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p10",
+   "title": "Two riders and water",
+   "desc": [
+    "A horse can carry two. The front rider steers.",
+    "While riding, hold Sprint and right-click a pet to lift it up behind you.",
+    "Horses swim on their own in deep water. Swimming has one slow speed.",
+    "Horses do not drown.",
+    "A fall of 9 blocks or more hurts.",
+    "Horses lie down to sleep at night if they are not wearing a bridle."
+   ],
+   "pos": [
+    8,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p11",
+   "title": "Materials",
+   "desc": [
+    "&6Refined Leather&r: 1 leather, 1 water bucket, 1 dried kelp make 4.",
+    "&6Star Worm&r: mine Star Worm Cobble underground. 4 cobble make 16 worms.",
+    "&6Shining Amethyst&r: found in amethyst geodes. Look for clusters with blue streaks.",
+    "&6Cantazarite&r: an ore found deep underground.",
+    "&6Plates&r: 4 ingots make 4. &6Rivets&r: 2 ingots make 16.",
+    "Dried kelp is in almost every recipe. Start a kelp farm."
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "tasks": [
+    [
+     "check"
+    ]
    ],
    "rewards": [
     [

@@ -12,6 +12,10 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				count: 1
+				id: "aeronautics:adjustable_burner"
+			}
 			id: "71B64BEE6DFD52E9"
 			rewards: [
 				{
@@ -31,6 +35,10 @@
 		}
 		{
 			dependencies: ["71B64BEE6DFD52E9"]
+			icon: {
+				count: 1
+				id: "simulated:physics_assembler"
+			}
 			id: "0924D56A1EA41218"
 			rewards: [
 				{
@@ -50,6 +58,10 @@
 		}
 		{
 			dependencies: ["0924D56A1EA41218"]
+			icon: {
+				count: 1
+				id: "simulated:iron_handle"
+			}
 			id: "71A2453A152C5807"
 			rewards: [
 				{
@@ -66,6 +78,167 @@
 			]
 			x: 4.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["71A2453A152C5807"]
+			icon: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+			id: "60CAB76088EEDD99"
+			rewards: [
+				{
+					id: "26D1548F213901FE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5D6B017415A489B9"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60CAB76088EEDD99"]
+			icon: {
+				count: 1
+				id: "aeronautics:levitite"
+			}
+			id: "3BA6E6519607A271"
+			rewards: [
+				{
+					id: "078D4C164A54D9CB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "16FC1F57B1123D89"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71B64BEE6DFD52E9"]
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "1A25EDEBF0093E60"
+			rewards: [
+				{
+					id: "08ADA66B4FDBE440"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "08944C48ACA3B802"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A25EDEBF0093E60"]
+			icon: {
+				count: 1
+				id: "offroad:tire"
+			}
+			id: "29CD7C6C05C724D0"
+			rewards: [
+				{
+					id: "44A6419FC162BB3D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "59A1C7CDE9F59643"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["29CD7C6C05C724D0"]
+			icon: {
+				count: 1
+				id: "simulated:rope_winch"
+			}
+			id: "24845D5288192ACF"
+			rewards: [
+				{
+					id: "71EC651CAB1846DE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "325062D0DB97D527"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["24845D5288192ACF"]
+			icon: {
+				count: 1
+				id: "simulated:altitude_sensor"
+			}
+			id: "21A871CF55DCC6AB"
+			rewards: [
+				{
+					id: "66EE07B81925C0E2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2DAC5F159E519BEF"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21A871CF55DCC6AB"]
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "5106BD3A858B46CA"
+			rewards: [
+				{
+					id: "5343C957B40EA0D4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "001F8692F085648F"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
 		}
 	]
 }

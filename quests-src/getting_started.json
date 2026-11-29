@@ -1,59 +1,321 @@
 {
  "name": "getting_started",
- "title": "Getting Started (QoL tips)",
+ "title": "Getting Started (keys and tips)",
  "icon": "minecraft:compass",
  "group": "side",
  "order": 6,
- "subtitle": null,
+ "subtitle": "Handy keys and helper mods",
  "repeatable": false,
  "quests": [
   {
    "key": "emi",
    "title": "Look things up",
+   "sub": "EMI: recipes and uses",
+   "size": 1.5,
+   "icon": "minecraft:knowledge_book",
    "pos": [
     0,
     0
    ],
+   "tasks": [
+    [
+     "check",
+     "Look up a recipe with R"
+    ]
+   ],
    "desc": [
-    "Press R on any item to see how to make it.",
-    "Press U to see what it's used for."
+    "The item list on the right of your inventory is called EMI.",
+    "Point at any item and press &eR&r to see how to make it.",
+    "Press &eU&r to see what it is used for.",
+    "Left-click and right-click an item in the list do the same.",
+    "&eBackspace&r goes back one page."
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:crafting_table",
+     1
+    ],
+    [
      "coins",
-     8
+     24
+    ]
+   ]
+  },
+  {
+   "key": "emi2",
+   "title": "Favorites and search",
+   "sub": "More EMI tricks",
+   "icon": "minecraft:name_tag",
+   "deps": [
+    "emi"
+   ],
+   "pos": [
+    2.5,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Save a favorite with A"
+    ]
+   ],
+   "desc": [
+    "Point at an item and press &eA&r to save it as a favorite.",
+    "Type in the search box to find items.",
+    "Type &e@create&r to show only items from one mod.",
+    "&eCtrl + O&r hides or shows the item list.",
+    "",
+    "Two recipes with the same shape? A small button lets you pick the result."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:paper",
+     16
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "jade",
+   "title": "What am I looking at?",
+   "sub": "Jade",
+   "icon": "minecraft:spyglass",
+   "deps": [
+    "emi2"
+   ],
+   "pos": [
+    5,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Look at a block and read the box"
+    ]
+   ],
+   "desc": [
+    "Look at any block or animal.",
+    "A small box at the top of the screen names it.",
+    "It also shows which mod it comes from.",
+    "Hold &eSneak&r to see more detail.",
+    "&eNumpad 1&r hides or shows the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:spyglass",
+     1
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "food",
+   "title": "Read your food",
+   "sub": "AppleSkin",
+   "icon": "minecraft:apple",
+   "deps": [
+    "jade"
+   ],
+   "pos": [
+    7.5,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Check a food tooltip"
+    ]
+   ],
+   "desc": [
+    "Point at any food in your inventory.",
+    "The tooltip shows how much hunger it fills.",
+    "Your hunger bar also shows a preview while you hold food.",
+    "",
+    "Cooked meals fill far more than raw crops."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:beef_stew",
+     4
+    ],
+    [
+     "coins",
+     16
     ]
    ]
   },
   {
    "key": "map",
    "title": "Map and minimap",
+   "sub": "FTB Chunks",
+   "icon": "minecraft:filled_map",
    "deps": [
     "emi"
    ],
    "pos": [
-    2,
-    0
+    2.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Open the map with M"
+    ]
    ],
    "desc": [
-    "Press M for the map. Claim land there so it's safe."
+    "Press &eM&r to open the big map.",
+    "The small map on your screen is the minimap.",
+    "The &e=&r and &e-&r keys zoom the minimap in and out.",
+    "Right-click the big map for a menu. You can add a waypoint there.",
+    "A waypoint is a saved spot you can find again."
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:compass",
+     1
+    ],
+    [
      "coins",
-     8
+     16
+    ]
+   ]
+  },
+  {
+   "key": "claim",
+   "title": "Claim and keep loaded",
+   "sub": "FTB Chunks claims",
+   "icon": "minecraft:oak_fence",
+   "deps": [
+    "map"
+   ],
+   "pos": [
+    5,
+    -2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Claim the land around your home"
+    ]
+   ],
+   "desc": [
+    "Open the map with &eM&r, then press &eC&r.",
+    "Drag with left-click to claim land for your team.",
+    "Drag with right-click to unclaim.",
+    "",
+    "&eShift + left-click&r drag force-loads land.",
+    "Force-loaded land keeps running when you are far away."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "waystone",
+   "title": "Fast travel",
+   "sub": "Waystones",
+   "icon": "waystones:waystone",
+   "deps": [
+    "claim"
+   ],
+   "pos": [
+    7.5,
+    -2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Activate a waystone"
+    ]
+   ],
+   "desc": [
+    "A waystone is a teleport point.",
+    "Recipe: 3 stone bricks, 1 warp stone, 3 obsidian.",
+    "Place it and right-click it to activate it.",
+    "Then you can teleport between waystones you have activated.",
+    "",
+    "Put one at home first."
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "warp",
+   "title": "Warp from anywhere",
+   "sub": "Warp stones and scrolls",
+   "icon": "waystones:warp_stone",
+   "deps": [
+    "waystone"
+   ],
+   "pos": [
+    10,
+    -2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Teleport with a warp stone or scroll"
+    ]
+   ],
+   "desc": [
+    "A &eWarp Stone&r teleports you to any waystone you know.",
+    "Hold right-click to use it. It never runs out.",
+    "It needs a short rest between uses.",
+    "",
+    "A &eWarp Scroll&r does the same thing once.",
+    "Keep scrolls in your pack for emergencies."
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_scroll",
+     3
+    ],
+    [
+     "coins",
+     32
     ]
    ]
   },
   {
    "key": "bag",
    "title": "Backpack",
+   "sub": "Sophisticated Backpacks",
+   "icon": "sophisticatedbackpacks:backpack",
    "deps": [
-    "map"
+    "emi"
    ],
    "pos": [
-    4,
-    0
+    2.5,
+    2
    ],
    "tasks": [
     [
@@ -62,7 +324,291 @@
      1
     ]
    ],
+   "desc": [
+    "A backpack is extra inventory you wear.",
+    "Recipe: leather, string and a wooden chest. Check EMI.",
+    "Press &eB&r to open it while you wear it.",
+    "Sneak and right-click the ground to set it down as a block.",
+    "&eMiddle-click&r inside it to sort."
+   ],
    "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "bag_up",
+   "title": "Backpack upgrades",
+   "sub": "What to make first",
+   "icon": "sophisticatedbackpacks:crafting_upgrade",
+   "deps": [
+    "bag"
+   ],
+   "pos": [
+    5,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "sophisticatedbackpacks:crafting_upgrade",
+     1
+    ]
+   ],
+   "desc": [
+    "Upgrades go in the slots on the left side of the backpack.",
+    "Most start from an &eUpgrade Base&r.",
+    "Good first picks:",
+    "&eCrafting&r: a crafting table inside your pack.",
+    "&ePickup&r: drops go straight into the pack.",
+    "&e8 copper ingots&r around the pack make it bigger."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "storage",
+   "title": "Better chests",
+   "sub": "Sophisticated Storage",
+   "icon": "sophisticatedstorage:chest",
+   "deps": [
+    "bag_up"
+   ],
+   "pos": [
+    7.5,
+    2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place a Sophisticated chest or barrel"
+    ]
+   ],
+   "desc": [
+    "Sophisticated chests and barrels work like normal ones.",
+    "But they can be upgraded and sorted.",
+    "Recipe: like a normal chest, with a lever in the middle.",
+    "Any wood works.",
+    "&eMiddle-click&r inside to sort.",
+    "A &eBasic Tier Upgrade&r turns a normal chest into one."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:basic_tier_upgrade",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "storage_up",
+   "title": "Grow your storage",
+   "sub": "Upgrades worth making first",
+   "icon": "sophisticatedstorage:iron_chest",
+   "deps": [
+    "storage"
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Upgrade a chest to a higher tier"
+    ]
+   ],
+   "desc": [
+    "Tier upgrades make a chest bigger without emptying it.",
+    "&eBasic to Iron&r: 8 iron ingots around a lever.",
+    "Right-click the placed chest with it.",
+    "",
+    "A &eStack Upgrade&r lets each slot hold more.",
+    "A &eController&r joins touching chests into one big store."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedstorage:basic_to_iron_tier_upgrade",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedstorage:stack_upgrade_tier_1",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "ultimine",
+   "title": "Mine a whole vein",
+   "sub": "FTB Ultimine",
+   "icon": "minecraft:iron_pickaxe",
+   "deps": [
+    "emi"
+   ],
+   "pos": [
+    2.5,
+    -4
+   ],
+   "tasks": [
+    [
+     "check",
+     "Chop a whole tree with the ` key"
+    ]
+   ],
+   "desc": [
+    "Hold the &e`&r key while you break a block.",
+    "It is the key under Esc.",
+    "You break the whole ore vein or tree at once.",
+    "Hold &e`&r and Sneak, then scroll, to change the shape.",
+    "With a hoe: hold &e`&r and right-click to till a wide patch.",
+    "It uses up hunger, so bring food."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_axe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:baked_potato",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "carry",
+   "title": "Carry a full chest",
+   "sub": "Carry On",
+   "icon": "minecraft:chest",
+   "deps": [
+    "ultimine"
+   ],
+   "pos": [
+    6.25,
+    -4
+   ],
+   "tasks": [
+    [
+     "check",
+     "Pick up and move a chest"
+    ]
+   ],
+   "desc": [
+    "Empty your hands.",
+    "Hold &eLeft Shift&r and right-click a chest.",
+    "You pick it up with everything still inside.",
+    "Right-click the ground to put it down.",
+    "It works on small animals too.",
+    "It does not work on Sophisticated chests."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:chest",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "mouse",
+   "title": "Faster inventory",
+   "sub": "Mouse Tweaks",
+   "icon": "minecraft:hopper",
+   "deps": [
+    "carry"
+   ],
+   "pos": [
+    10,
+    -4
+   ],
+   "tasks": [
+    [
+     "check",
+     "Try a drag or a scroll"
+    ]
+   ],
+   "desc": [
+    "These work in any chest or inventory.",
+    "Hold right-click and drag: one item into each slot.",
+    "Hold an item, left-click and drag: gather all items of that kind.",
+    "Hold Shift, left-click and drag: move many stacks fast.",
+    "Scroll the wheel over a stack: move items one at a time."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bundle",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "grave",
+   "title": "If you die",
+   "sub": "GraveStone",
+   "icon": "gravestone:gravestone",
+   "deps": [
+    "emi"
+   ],
+   "pos": [
+    2.5,
+    4
+   ],
+   "tasks": [
+    [
+     "check",
+     "Got it"
+    ]
+   ],
+   "desc": [
+    "Your items are not lost.",
+    "A grave appears where you died. It holds everything.",
+    "Break the grave to get your items back.",
+    "",
+    "You also get an Obituary note. It shows where you died.",
+    "The map marks the spot as well."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:recovery_compass",
+     1
+    ],
     [
      "coins",
      16
@@ -70,47 +616,175 @@
    ]
   },
   {
-   "key": "ultimine",
-   "title": "Mine a whole vein",
+   "key": "sleep",
+   "title": "Sleep anywhere",
+   "sub": "Comforts sleeping bag",
+   "icon": "comforts:sleeping_bag_red",
    "deps": [
-    "bag"
+    "grave"
    ],
    "pos": [
-    6,
-    0
+    6.25,
+    4
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make a sleeping bag"
+    ]
    ],
    "desc": [
-    "Hold the backtick key (`) while you mine to break a whole vein or tree."
+    "A sleeping bag is a bed you can carry.",
+    "Recipe: 3 wool of one color in a line. Any color works.",
+    "Use it to sleep on the spot.",
+    "",
+    "It does not move your spawn point.",
+    "So your real bed at home stays your home."
    ],
    "rewards": [
     [
-     "coins",
+     "item",
+     "minecraft:campfire",
+     1
+    ],
+    [
+     "item",
+     "minecraft:cooked_chicken",
      8
+    ],
+    [
+     "coins",
+     16
     ]
    ]
   },
   {
-   "key": "waystone",
-   "title": "Fast travel",
+   "key": "hammock",
+   "title": "Nap through the day",
+   "sub": "Comforts hammock",
+   "icon": "comforts:hammock_light_blue",
    "deps": [
-    "ultimine"
+    "sleep"
    ],
    "pos": [
-    8,
-    0
+    10,
+    4
    ],
    "tasks": [
     [
-     "item",
-     "waystones:waystone",
-     1
+     "check",
+     "Hang a hammock"
     ]
+   ],
+   "desc": [
+    "A hammock lets you sleep in the daytime.",
+    "You wake up at night. Handy if you like the dark.",
+    "",
+    "Recipe: wool in the middle, sticks and string around it.",
+    "It hangs between two &eRope and Nail&r pieces.",
+    "Like the sleeping bag, it does not move your spawn point."
    ],
    "rewards": [
     [
      "item",
-     "waystones:warp_stone",
+     "comforts:rope_and_nail",
+     2
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "voice",
+   "title": "Talk to each other",
+   "sub": "Simple Voice Chat",
+   "icon": "minecraft:goat_horn",
+   "deps": [
+    "emi"
+   ],
+   "pos": [
+    0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Open the voice menu with V"
+    ]
+   ],
+   "desc": [
+    "This pack has voice chat. You hear players near you.",
+    "&eV&r opens the voice menu. It helps you set up your mic.",
+    "&eG&r makes a group. Groups can talk at any distance.",
+    "",
+    "Some keys clash. &eM&r is mute and also the map.",
+    "&eG&r and &eH&r are also the horse speed keys.",
+    "Change them in Options, Controls, Key Binds."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:goat_horn",
      1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Settled in",
+   "sub": "All tips read",
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "minecraft:compass",
+   "deps": [
+    "food",
+    "warp",
+    "storage_up",
+    "mouse",
+    "hammock"
+   ],
+   "pos": [
+    12.5,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "I know my keys"
+    ]
+   ],
+   "desc": [
+    "You know the handy keys now.",
+    "",
+    "R and U: recipes. M: map. B: backpack.",
+    "` : mine a vein. V: voice chat.",
+    "",
+    "Here is some gear for the road."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_starter_tier",
+     1
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     100
     ]
    ]
   }

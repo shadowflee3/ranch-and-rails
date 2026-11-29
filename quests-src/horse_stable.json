@@ -1,0 +1,658 @@
+{
+ "name": "horse_stable",
+ "title": "Stable and Arena",
+ "icon": "swem:saddle_rack",
+ "group": "side",
+ "order": 8,
+ "subtitle": "Build stalls, a tack room, a paddock and an arena",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "plan",
+   "title": "Plan your barn",
+   "desc": [
+    "SWEM horses are big.",
+    "One is about 3 blocks long and 3 blocks tall to the ears.",
+    "A stall of 4 by 4 with a ceiling 4 high gives room to turn.",
+    "Leave an aisle wide enough to lead a horse through.",
+    "Pick a spot near water and your hay field."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Mark out a barn with at least two stalls"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_log",
+     32
+    ],
+    [
+     "item",
+     "minecraft:lantern",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "doors",
+   "title": "Stall doors",
+   "desc": [
+    "Stall doors are sized for SWEM horses.",
+    "Horse door: 2 bars and 4 planks make 2. It is 2 blocks wide.",
+    "Care door: 3 bars and 6 planks make 2. It is 3 blocks wide.",
+    "Any wood works. Iron bars or Friendly Bars both work.",
+    "Set the door between two solid pillars. Right-click to open it.",
+    "Redstone does not open these doors."
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "plan"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Hang a stall door of any wood"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_bars",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "bars",
+   "title": "Stall fronts",
+   "desc": [
+    "Friendly Bars let horses see each other.",
+    "Recipe: 4 iron ingots, 4 iron nuggets and 1 dye make 32.",
+    "White or light gray dye gives light bars. Gray gives medium. Black gives dark.",
+    "Use them for the top half of stall walls."
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "deps": [
+    "plan"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place Friendly Bars of any shade"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "floor",
+   "title": "Stall floor",
+   "desc": [
+    "Rubber mats make a tidy stall floor.",
+    "Recipe: 1 cobblestone, 1 dried kelp and 1 dye make 16.",
+    "Light gray, gray or black dye sets the shade.",
+    "Lay shavings on top for bedding.",
+    "Tip: deep shavings can help a horse hop over a low wall. Keep walls 2 high."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "doors"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Lay rubber mats in a stall"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:medium_shavings_deluxe",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "stallkit",
+   "title": "A finished stall",
+   "desc": [
+    "Every stall needs four things.",
+    "Water: a half barrel or a trough. A half barrel holds 3 buckets.",
+    "Hay: a slow feeder with a bale in it.",
+    "Grain: a grain feeder on the wall.",
+    "Bedding: shavings on the floor.",
+    "Half barrel: use shears on a vanilla barrel to get 2."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "floor"
+   ],
+   "tasks": [
+    [
+     "check",
+     "One stall has water, hay, grain and bedding"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:quality_bale",
+     4
+    ],
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "size": 1.5
+  },
+  {
+   "key": "tackroom",
+   "title": "Tack room",
+   "desc": [
+    "A tack room keeps your gear in one place.",
+    "Saddle Rack: 1 stick, 1 stone, 1 stone slab.",
+    "Bridle Rack: 1 stone and 1 stone slab.",
+    "Right-click a rack with a saddle or bridle to hang it up."
+   ],
+   "pos": [
+    4,
+    -3
+   ],
+   "deps": [
+    "plan"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:saddle_rack",
+     1
+    ],
+    [
+     "item",
+     "swem:bridle_rack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:leather_refined",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "racks",
+   "title": "More racks",
+   "desc": [
+    "There is a rack for everything.",
+    "Horse Armor Rack: 3 iron ingots, 3 stone, 3 stone slabs.",
+    "Blanket Rack: 3 sticks, 3 stone buttons, 1 stone.",
+    "Halter and Lead Rack: 1 Bridle Rack, 1 stick, 1 stone button."
+   ],
+   "pos": [
+    6,
+    -3
+   ],
+   "deps": [
+    "tackroom"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_rack",
+     1
+    ],
+    [
+     "item",
+     "swem:rack_blanket_5",
+     1
+    ],
+    [
+     "item",
+     "swem:rack_halter_lead",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:horse_armor_cloth",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "tackbox",
+   "title": "Tack box",
+   "desc": [
+    "A tack box belongs to one horse.",
+    "Right-click your tamed horse with the box to link them.",
+    "Then place it like a chest. It will not open until it is linked.",
+    "It holds three sets of tack, a halter, armor and spare items.",
+    "It also shows that horse's food, water and tracker status.",
+    "It keeps its items when you break it, so you can move it."
+   ],
+   "pos": [
+    8,
+    -3
+   ],
+   "deps": [
+    "tackroom"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Link a tack box to your horse and place it"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:brush",
+     1
+    ],
+    [
+     "item",
+     "swem:vet_check_bag",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "locker",
+   "title": "Lockers",
+   "desc": [
+    "Lockers are extra storage for the tack room.",
+    "Recipe: 4 iron nuggets and 2 chests make 2.",
+    "Each locker has a left side and a right side. One side each."
+   ],
+   "pos": [
+    8,
+    -4.5
+   ],
+   "deps": [
+    "tackbox"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:locker",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:helmet_riding",
+     1
+    ],
+    [
+     "item",
+     "swem:boots_riding_leather",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "hitch",
+   "title": "Hitching post",
+   "desc": [
+    "A place to tie up while you tack up.",
+    "English: 1 iron ingot and 2 planks make 4.",
+    "Western: 1 iron nugget and 2 logs make 4.",
+    "Pasture: 1 plank and 2 logs make 4.",
+    "Lead your horse to the post and right-click the post.",
+    "A tied horse cannot eat or drink, so do not leave it there all day."
+   ],
+   "pos": [
+    2,
+    1.5
+   ],
+   "deps": [
+    "plan"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Tie a horse to a hitching post"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:hitching_ring",
+     2
+    ],
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "washbay",
+   "title": "Wash bay",
+   "desc": [
+    "Running water makes chores quick.",
+    "Put a Block O'Water somewhere in the barn.",
+    "A spigot or hose works within 15 blocks of it.",
+    "The hose fills troughs and half barrels.",
+    "It also washes pee puddles away.",
+    "Tip: right-click a spigot with Treated Leather to make Refined Leather."
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "deps": [
+    "hitch"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:hose",
+     1
+    ],
+    [
+     "item",
+     "swem:spigot",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:metal_grate",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "paddock",
+   "title": "Paddock",
+   "desc": [
+    "Horses like time outside.",
+    "SWEM has Pasture, Western and English fences in many woods.",
+    "Horses graze on grass blocks. A full day of grazing takes a lot of grass.",
+    "Put a paddock feeder and a trough out there too.",
+    "Rain slowly refills an open trough."
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "deps": [
+    "hitch"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Fence a paddock with grass, hay and water"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:paddock_feeder",
+     1
+    ],
+    [
+     "item",
+     "swem:water_trough",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "toys",
+   "title": "Horse toys",
+   "desc": [
+    "Toys are decoration for stalls and paddocks.",
+    "Salt Lick: 4 diorite and 2 dried kelp.",
+    "Jolly Ball: 4 dried kelp and any dye.",
+    "Scratchy Pole: 6 brushes and 3 sticks.",
+    "Right-click a wall to hang a toy, or the ground to set it down."
+   ],
+   "pos": [
+    4,
+    3
+   ],
+   "deps": [
+    "paddock"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:toy_lick_salt",
+     1
+    ],
+    [
+     "item",
+     "swem:toy_jolly_ball",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:toy_jolly_apple_snack",
+     1
+    ],
+    [
+     "item",
+     "swem:toy_string_treats",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "arena",
+   "title": "Riding arena",
+   "desc": [
+    "An arena is a flat fenced ring for training.",
+    "About 20 by 40 blocks is a good size.",
+    "Sand makes a nice floor.",
+    "Leave room for show jumps. Each one needs a gap of 5 blocks between its posts.",
+    "For an indoor arena, make the roof at least 11 blocks high."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "stallkit"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a fenced riding arena"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:measurement_tool",
+     1
+    ],
+    [
+     "item",
+     "swem:western_barrel",
+     3
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "bleachers",
+   "title": "Bleachers",
+   "desc": [
+    "Seats for the crowd.",
+    "Recipe: 2 iron bars and 2 heavy weighted pressure plates make 16.",
+    "Stack them in rows beside the arena."
+   ],
+   "pos": [
+    10,
+    1.5
+   ],
+   "deps": [
+    "arena"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:bleacher",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:trophy_silver",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "opening",
+   "title": "Grand opening",
+   "sub": "Your own equestrian centre",
+   "desc": [
+    "Stalls, a tack room, a paddock and an arena.",
+    "That is a proper equestrian centre.",
+    "Hang a sign with its name over the door.",
+    "Then go for a ride. You have earned it."
+   ],
+   "pos": [
+    10,
+    -1.5
+   ],
+   "deps": [
+    "stallkit",
+    "tackbox",
+    "paddock",
+    "arena"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Barn, tack room, paddock and arena are all built"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     2
+    ],
+    [
+     "coins",
+     512
+    ]
+   ],
+   "size": 2,
+   "shape": "gear"
+  }
+ ]
+}

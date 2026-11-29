@@ -1,0 +1,553 @@
+{
+ "name": "bundle_decor",
+ "title": "Decor",
+ "icon": "minecraft:flower_pot",
+ "group": "bundles",
+ "order": 10,
+ "subtitle": "Make the ranch house a home",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Lantern",
+   "pos": [
+    -2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:lantern",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Candle",
+   "pos": [
+    -0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:candle",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Flower Pot",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:flower_pot",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Campfire",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:campfire",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Cosy Lights",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:lantern",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Warm light makes a house feel lived in.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:sconce",
+     8
+    ],
+    [
+     "item",
+     "minecraft:candle",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Painting",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:painting",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Item Frame",
+   "pos": [
+    -0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:item_frame",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Bookshelf",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:bookshelf",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Clock",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:clock",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Walls and Shelves",
+   "sub": "Set bonus",
+   "deps": [
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:painting",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Things to hang up and show off.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:fancy_painting",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:pedestal",
+     4
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Fabric",
+   "pos": [
+    -6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "plushie_buddies:fabric",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Stuffing",
+   "pos": [
+    -6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "plushie_buddies:stuffing",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Stuffing also needs white wool."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Thread",
+   "pos": [
+    -6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "plushie_buddies:thread",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Sewing Basket",
+   "sub": "Set bonus",
+   "deps": [
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    -3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "plushie_buddies:fabric",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Plushies are sewn from these at the plushie Workbench.",
+    "All three are crafted from string.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:sewing_needle",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_fox",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Decor Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "minecraft:flower_pot",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "The house looks lovely.",
+    "",
+    "Prize: a plushie &6Workbench&r and a Panda and a Cat plushie to start your shelf.",
+    "Also a Globe, a Carpenter's Table upgrade for your backpack and a hammock."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:workbench",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_panda",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_cat",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:globe",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:chipped/carpenters_table_upgrade",
+     1
+    ],
+    [
+     "item",
+     "comforts:hammock_white",
+     1
+    ],
+    [
+     "item",
+     "comforts:rope_and_nail",
+     2
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

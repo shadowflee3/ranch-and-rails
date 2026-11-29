@@ -1,0 +1,651 @@
+{
+ "name": "decor_shop",
+ "title": "Decor Shop",
+ "icon": "handcrafted:oak_couch",
+ "group": "shop",
+ "order": 2,
+ "subtitle": "Furniture sets, lamps, curtains, art and plants",
+ "repeatable": true,
+ "quests": [
+  {
+   "key": "dining_oak",
+   "title": "Oak dining set",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_table",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:oak_chair",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "2 tables and 4 chairs.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_table"
+  },
+  {
+   "key": "dining_spruce",
+   "title": "Spruce dining set",
+   "pos": [
+    1.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:spruce_table",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:spruce_chair",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "2 tables and 4 chairs.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:spruce_table"
+  },
+  {
+   "key": "dining_dark",
+   "title": "Dark Oak dining set",
+   "pos": [
+    3.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:dark_oak_table",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:dark_oak_chair",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "2 tables and 4 chairs.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:dark_oak_table"
+  },
+  {
+   "key": "couch",
+   "title": "Couch set",
+   "pos": [
+    4.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_couch",
+     3
+    ],
+    [
+     "item",
+     "handcrafted:white_cushion",
+     8
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_coffee_table",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "3 oak couch pieces, 8 cushions and a coffee table.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_couch"
+  },
+  {
+   "key": "kitchen",
+   "title": "Kitchen set",
+   "pos": [
+    0.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_counter",
+     4
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_cabinet",
+     2
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_sink",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oven",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:kitchen_hood",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Oak counters, cabinets, sink, oven and hood.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_counter"
+  },
+  {
+   "key": "bedroom",
+   "title": "Bedroom set",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_fancy_bed",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oak_nightstand",
+     2
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_wardrobe",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Oak fancy bed, 2 nightstands, wardrobe and sheets.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_fancy_bed"
+  },
+  {
+   "key": "soft",
+   "title": "Cushions and sheets",
+   "pos": [
+    3.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:white_cushion",
+     8
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "White. Use them on beds, seats and tables.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:white_cushion"
+  },
+  {
+   "key": "crockery",
+   "title": "Table settings",
+   "pos": [
+    4.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:wood_crockery_combo",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:wood_cup",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:wood_bowl",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Plates, cups and bowls.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:wood_crockery_combo"
+  },
+  {
+   "key": "lamps",
+   "title": "Indoor lamp pack",
+   "pos": [
+    0.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:iron_chandelier",
+     1
+    ],
+    [
+     "item",
+     "mcwlights:wall_lantern",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:covered_lantern",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "A chandelier and 8 lanterns.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "mcwlights:iron_chandelier"
+  },
+  {
+   "key": "street",
+   "title": "Street lamp pack",
+   "pos": [
+    1.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:classic_street_lamp",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:garden_light",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "4 street lamps and 4 garden lights.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "mcwlights:classic_street_lamp"
+  },
+  {
+   "key": "curtains",
+   "title": "Curtain pack",
+   "pos": [
+    3.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "another_furniture:white_curtain",
+     8
+    ],
+    [
+     "item",
+     "mcwwindows:metal_curtain_rod",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "8 white curtains and 4 rods.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "another_furniture:white_curtain"
+  },
+  {
+   "key": "art",
+   "title": "Art pack",
+   "pos": [
+    4.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:painting",
+     8
+    ],
+    [
+     "item",
+     "minecraft:item_frame",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:fancy_painting",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Paintings and frames.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:painting"
+  },
+  {
+   "key": "plants",
+   "title": "Plant pack",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:flower_box",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:planter",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:terracotta_medium_pot",
+     2
+    ],
+    [
+     "item",
+     "minecraft:flower_pot",
+     4
+    ],
+    [
+     "item",
+     "minecraft:fern",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "Flower boxes, planters and pots.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:flower_box"
+  },
+  {
+   "key": "curios",
+   "title": "Curio pack",
+   "pos": [
+    1.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:jar",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:item_shelf",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:clock_block",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:doormat",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:pedestal",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Jars, shelves, a clock, a doormat and pedestals.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:jar"
+  },
+  {
+   "key": "globe",
+   "title": "Globe",
+   "pos": [
+    3.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:globe",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Rare. You cannot craft it.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:globe"
+  },
+  {
+   "key": "hammers",
+   "title": "Decorator's hammers",
+   "pos": [
+    4.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:hammer",
+     1
+    ],
+    [
+     "item",
+     "another_furniture:furniture_hammer",
+     1
+    ],
+    [
+     "item",
+     "mcwwindows:hammer",
+     1
+    ],
+    [
+     "item",
+     "mcwroofs:roofing_hammer",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "All four hammers that change how blocks look.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:hammer"
+  }
+ ]
+}

@@ -8,8 +8,9 @@
  "repeatable": false,
  "quests": [
   {
-   "key": "fusion",
-   "title": "Fusion reactor",
+   "key": "alloys",
+   "title": "Top tier parts",
+   "sub": "The Endgame starts here",
    "deps": [
     "electric.gate"
    ],
@@ -17,21 +18,604 @@
     0,
     0
    ],
-   "size": 1.5,
+   "tasks": [
+    [
+     "item",
+     "mekanism:alloy_atomic",
+     4
+    ],
+    [
+     "item",
+     "mekanism:ultimate_control_circuit",
+     2
+    ]
+   ],
+   "desc": [
+    "Endgame machines need the best alloy and circuits.",
+    "Reinforced Alloy: Infused Alloy + diamond in the Infuser.",
+    "Refined Obsidian Dust: crush obsidian, then infuse the dust with diamond.",
+    "Atomic Alloy: Reinforced Alloy + Refined Obsidian Dust in the Infuser.",
+    "Ultimate Control Circuit: 1 Elite circuit + 2 Atomic Alloy.",
+    "Tip: an Osmium Compressor presses that dust into Refined Obsidian Ingots."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:elite_control_circuit",
+     4
+    ],
+    [
+     "item",
+     "mekanism:enriched_diamond",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "evap",
+   "title": "Thermal Evaporation Plant",
+   "deps": [
+    "alloys"
+   ],
+   "pos": [
+    2,
+    -2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:thermal_evaporation_controller",
+     1
+    ],
+    [
+     "item",
+     "mekanism:thermal_evaporation_valve",
+     2
+    ]
+   ],
+   "desc": [
+    "This tower boils liquid with the heat of the sun.",
+    "Base: 4 x 4 Thermal Evaporation Blocks. Walls: 3 to 18 blocks tall, hollow.",
+    "Put the Controller and 2 Valves in the walls, not on an edge.",
+    "Water in gives brine. Brine in a second tower gives lithium.",
+    "Taller and hotter is faster.",
+    "Tip: Advanced Solar Generators on the top corners add heat."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanismgenerators:advanced_solar_generator",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "matrix",
+   "title": "Induction Matrix",
+   "deps": [
+    "evap"
+   ],
+   "pos": [
+    2,
+    -4
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:induction_port",
+     2
+    ],
+    [
+     "item",
+     "mekanism:basic_induction_cell",
+     1
+    ],
+    [
+     "item",
+     "mekanism:basic_induction_provider",
+     1
+    ]
+   ],
+   "desc": [
+    "The Induction Matrix is a giant battery.",
+    "Build a hollow box of Induction Casing, up to 18 blocks each way.",
+    "Inside: Induction Cells store power. Induction Providers set how fast it moves.",
+    "You need at least one of each, so start with a 3 x 3 x 4 box.",
+    "Add 2 Induction Ports. Sneak + right-click one with a Configurator to make it the output.",
+    "Lithium Dust: lithium through a Rotary Condensentrator, then a Chemical Crystallizer."
+   ],
+   "rewards": [
+    [
+     "coins",
+     512
+    ],
+    [
+     "item",
+     "mekanism:induction_casing",
+     16
+    ],
+    [
+     "item",
+     "mekanism:advanced_induction_cell",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "deut",
+   "title": "Deuterium",
+   "deps": [
+    "alloys"
+   ],
+   "pos": [
+    4,
+    -4
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:electric_pump",
+     1
+    ],
+    [
+     "item",
+     "mekanism:upgrade_filter",
+     1
+    ]
+   ],
+   "desc": [
+    "Deuterium is one half of fusion fuel.",
+    "Place an Electric Pump over water. Put a Filter Upgrade in it.",
+    "Now it pumps heavy water.",
+    "An Electrolytic Separator splits heavy water into deuterium and oxygen."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:advanced_chemical_tank",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "trit",
+   "title": "Tritium",
+   "deps": [
+    "evap"
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:solar_neutron_activator",
+     1
+    ]
+   ],
+   "desc": [
+    "Tritium is the other half of fusion fuel. It is made from lithium.",
+    "A Rotary Condensentrator turns liquid lithium into a chemical.",
+    "Pipe that into a Solar Neutron Activator. It becomes tritium.",
+    "The Activator needs open sky and only works in the day."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:advanced_chemical_tank",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "dtfuel",
+   "title": "D-T Fuel and the Hohlraum",
+   "deps": [
+    "trit",
+    "deut"
+   ],
+   "pos": [
+    6,
+    -2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:hohlraum",
+     1
+    ]
+   ],
+   "desc": [
+    "A Chemical Infuser mixes deuterium and tritium into D-T Fuel.",
+    "The Hohlraum is a small fuel capsule.",
+    "Make it in the Metallurgic Infuser: 4 gold dust + carbon.",
+    "Fill the Hohlraum in a Chemical Tank that holds D-T Fuel.",
+    "It starts the reactor. After that, the reactor runs on deuterium and tritium."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:elite_chemical_tank",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "hdpe",
+   "title": "HDPE plastic",
+   "sub": "The ranch feeds the lab",
+   "deps": [
+    "alloys"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:pressurized_reaction_chamber",
+     1
+    ],
+    [
+     "item",
+     "mekanism:hdpe_sheet",
+     8
+    ]
+   ],
+   "desc": [
+    "HDPE is plastic. The MekaSuit and the SPS need it.",
+    "It is made in the Pressurized Reaction Chamber (PRC).",
+    "1. Bio Fuel + water + hydrogen makes Substrate and ethene.",
+    "2. A Rotary Condensentrator turns the ethene into a liquid.",
+    "3. Substrate + liquid ethene + oxygen makes an HDPE Pellet.",
+    "4. Three pellets in the Enrichment Chamber make 1 sheet. Crops into plastic!"
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:hdpe_sheet",
+     8
+    ],
+    [
+     "item",
+     "mekanism:block_bio_fuel",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "fuel",
+   "title": "Fissile Fuel",
+   "deps": [
+    "alloys"
+   ],
+   "pos": [
+    2,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:chemical_dissolution_chamber",
+     1
+    ],
+    [
+     "item",
+     "mekanism:isotopic_centrifuge",
+     1
+    ]
+   ],
+   "desc": [
+    "A fission reactor burns Fissile Fuel. It is made from uranium.",
+    "1. Uranium ingot in the Enrichment Chamber makes Yellow Cake.",
+    "2. Yellow Cake in a Chemical Oxidizer makes uranium oxide.",
+    "3. Fluorite + sulfuric acid in a Chemical Dissolution Chamber makes hydrofluoric acid.",
+    "4. A Chemical Infuser joins the two. An Isotopic Centrifuge turns that into Fissile Fuel.",
+    "Tip: Sulfur Dust in the Dissolution Chamber's small slot works as the acid."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:ingot_uranium",
+     16
+    ],
+    [
+     "item",
+     "mekanism:fluorite_gem",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "fission",
+   "title": "Fission Reactor",
+   "sub": "Handle with care",
+   "deps": [
+    "fuel"
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:fission_reactor_port",
+     4
+    ],
+    [
+     "item",
+     "mekanismgenerators:fission_fuel_assembly",
+     1
+    ],
+    [
+     "item",
+     "mekanismgenerators:control_rod_assembly",
+     1
+    ]
+   ],
+   "desc": [
+    "This reactor makes nuclear waste. You need the waste for polonium.",
+    "Smallest build: a 3 x 4 x 3 box of Fission Reactor Casing.",
+    "Inside: 1 Fuel Assembly with a Control Rod Assembly on top.",
+    "4 Ports: fuel in, water in, steam out, waste out. Set them with the Configurator.",
+    "&6Danger:&r with no water it overheats and melts down. That spreads radiation.",
+    "Build it far from the horses. Send the steam to an Industrial Turbine. Start at burn rate 0.1."
+   ],
+   "rewards": [
+    [
+     "coins",
+     512
+    ],
+    [
+     "item",
+     "mekanism:hazmat_mask",
+     1
+    ],
+    [
+     "item",
+     "mekanism:hazmat_gown",
+     1
+    ],
+    [
+     "item",
+     "mekanism:hazmat_pants",
+     1
+    ],
+    [
+     "item",
+     "mekanism:hazmat_boots",
+     1
+    ],
+    [
+     "item",
+     "mekanism:geiger_counter",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "waste",
+   "title": "Polonium and plutonium",
+   "deps": [
+    "fission",
+    "hdpe"
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:pellet_polonium",
+     4
+    ]
+   ],
+   "desc": [
+    "Pipe nuclear waste out of the reactor with Pressurized Tubes.",
+    "Solar Neutron Activator: waste becomes polonium. It needs sunlight.",
+    "Isotopic Centrifuge: waste becomes plutonium.",
+    "PRC: polonium or plutonium + water + Fluorite Dust makes a pellet.",
+    "Left-over spent waste goes into Radioactive Waste Barrels. It slowly fades away.",
+    "&6Never break&r a tube or barrel that holds waste. It leaks radiation."
+   ],
+   "rewards": [
+    [
+     "coins",
+     512
+    ],
+    [
+     "item",
+     "mekanism:radioactive_waste_barrel",
+     4
+    ],
+    [
+     "item",
+     "mekanism:dust_fluorite",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "fusion",
+   "title": "Fusion Reactor",
+   "deps": [
+    "dtfuel",
+    "waste"
+   ],
+   "pos": [
+    8,
+    0
+   ],
    "tasks": [
     [
      "item",
      "mekanismgenerators:fusion_reactor_controller",
      1
+    ],
+    [
+     "item",
+     "mekanismgenerators:fusion_reactor_port",
+     2
+    ],
+    [
+     "item",
+     "mekanismgenerators:laser_focus_matrix",
+     1
     ]
    ],
    "desc": [
-    "The biggest power source in the pack."
+    "The biggest power source in the pack.",
+    "It is a hollow 5 x 5 x 5 ball of Fusion Reactor Frame.",
+    "The Controller sits in the centre of the top layer.",
+    "Swap some frames for 2 Ports and 1 Laser Focus Matrix. Reactor Glass lets you look in.",
+    "Frames need polonium pellets and Atomic Alloy. One craft gives 4.",
+    "Tip: the Mekanism wiki shows the shape layer by layer."
    ],
    "rewards": [
     [
      "coins",
      1024
+    ],
+    [
+     "item",
+     "mekanismgenerators:reactor_glass",
+     16
+    ],
+    [
+     "item",
+     "mekanism:ultimate_control_circuit",
+     2
+    ]
+   ],
+   "size": 1.5
+  },
+  {
+   "key": "ignite",
+   "title": "Ignition",
+   "sub": "Light the sun",
+   "deps": [
+    "fusion"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:laser",
+     1
+    ],
+    [
+     "item",
+     "mekanism:laser_amplifier",
+     1
+    ],
+    [
+     "check",
+     "Ignite the Fusion Reactor"
+    ]
+   ],
+   "desc": [
+    "Starting the reactor takes one huge laser shot.",
+    "Aim Lasers into a Laser Amplifier. It saves up their energy.",
+    "Aim the Amplifier at the Laser Focus Matrix. Save at least 1 billion FE (1 GFE).",
+    "Put the filled Hohlraum in the Controller. Fire the Amplifier with redstone.",
+    "Then pipe deuterium and tritium into a Port. Set the other Port to output for power.",
+    "&6Never stand inside&r a running reactor. Tip: run it without water. It is simpler."
+   ],
+   "rewards": [
+    [
+     "coins",
+     1024
+    ],
+    [
+     "item",
+     "mekanism:ultimate_energy_cube",
+     1
+    ],
+    [
+     "item",
+     "mekanism:ultimate_universal_cable",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "station",
+   "title": "Modification Station",
+   "deps": [
+    "waste"
+   ],
+   "pos": [
+    8,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:modification_station",
+     1
+    ],
+    [
+     "item",
+     "mekanism:module_base",
+     2
+    ]
+   ],
+   "desc": [
+    "The Modification Station puts modules into the MekaSuit and the Meka-Tool.",
+    "Put the gear in the station, add a module and give it power.",
+    "Every module starts from a Module Base. Each one adds a power.",
+    "Jetpack Unit: fly. Gravitational Modulating Unit: creative-style flight.",
+    "Vision Enhancement Unit: see in the dark. Energy Unit: a bigger battery."
+   ],
+   "rewards": [
+    [
+     "coins",
+     512
+    ],
+    [
+     "item",
+     "mekanism:module_energy_unit",
+     2
+    ],
+    [
+     "item",
+     "mekanism:module_base",
+     4
     ]
    ]
   },
@@ -39,11 +623,11 @@
    "key": "suit",
    "title": "MekaSuit",
    "deps": [
-    "fusion"
+    "station"
    ],
    "pos": [
-    2,
-    -1
+    10,
+    2
    ],
    "tasks": [
     [
@@ -67,34 +651,273 @@
      1
     ]
    ],
+   "desc": [
+    "Power armour. It uses stored energy to block damage.",
+    "Each piece: netherite armour, HDPE Sheets, polonium pellets,",
+    "an Ultimate Control Circuit and a Basic Induction Cell.",
+    "Charge it in an Energy Cube.",
+    "Tip: a Radiation Shielding Unit in every piece keeps you safe from radiation."
+   ],
    "rewards": [
     [
      "coins",
      2048
+    ],
+    [
+     "item",
+     "mekanism:module_energy_unit",
+     4
+    ],
+    [
+     "item",
+     "mekanism:module_vision_enhancement_unit",
+     1
+    ],
+    [
+     "item",
+     "mekanism:module_nutritional_injection_unit",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "mekatool",
+   "title": "Meka-Tool",
+   "deps": [
+    "station"
+   ],
+   "pos": [
+    10,
+    4
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:meka_tool",
+     1
+    ]
+   ],
+   "desc": [
+    "One tool that digs any block and hits hard.",
+    "It is built from an Atomic Disassembler, a Configurator, HDPE, polonium and an Induction Cell.",
+    "Excavation Escalation Unit: digs faster.",
+    "Vein Mining Unit: takes a whole ore vein at once.",
+    "Farming Unit: tills soil in an area. Handy on the ranch.",
+    "Tip: install modules in the Modification Station."
+   ],
+   "rewards": [
+    [
+     "coins",
+     1024
+    ],
+    [
+     "item",
+     "mekanism:module_excavation_escalation_unit",
+     2
+    ],
+    [
+     "item",
+     "mekanism:module_vein_mining_unit",
+     1
+    ],
+    [
+     "item",
+     "mekanism:module_farming_unit",
+     1
     ]
    ]
   },
   {
    "key": "sps",
-   "title": "Antimatter",
+   "title": "The SPS",
+   "sub": "Antimatter factory",
    "deps": [
-    "fusion"
+    "ignite"
    ],
    "pos": [
-    2,
-    1
+    12,
+    0
    ],
    "tasks": [
     [
      "item",
      "mekanism:sps_casing",
-     16
+     60
+    ],
+    [
+     "item",
+     "mekanism:sps_port",
+     3
+    ],
+    [
+     "item",
+     "mekanism:supercharged_coil",
+     1
     ]
+   ],
+   "desc": [
+    "The Supercritical Phase Shifter (SPS) turns polonium into antimatter.",
+    "It is a hollow 7 x 7 x 7 ball. Each face is 7 x 7 with the corners cut off.",
+    "The frame is SPS Casing. Fill the faces with Structural Glass or Reactor Glass.",
+    "3 SPS Ports: polonium in, power in, antimatter out.",
+    "Put a Supercharged Coil on the inside of the power port.",
+    "It needs huge power. Feed it from the Fusion Reactor."
    ],
    "rewards": [
     [
      "coins",
      2048
+    ],
+    [
+     "item",
+     "mekanism:structural_glass",
+     64
+    ],
+    [
+     "item",
+     "mekanismgenerators:reactor_glass",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "antimatter",
+   "title": "Antimatter",
+   "deps": [
+    "sps"
+   ],
+   "pos": [
+    14,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:pellet_antimatter",
+     1
+    ]
+   ],
+   "desc": [
+    "Pipe antimatter into a Chemical Crystallizer.",
+    "1000 mB makes 1 Antimatter Pellet.",
+    "The Antiprotonic Nucleosynthesizer uses antimatter to turn cheap things into rare ones.",
+    "Coal becomes a diamond. An egg becomes a dragon egg.",
+    "A golden apple becomes an enchanted golden apple."
+   ],
+   "rewards": [
+    [
+     "coins",
+     2048
+    ],
+    [
+     "item",
+     "minecraft:nether_star",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     4
+    ]
+   ]
+  },
+  {
+   "key": "bigcraft",
+   "title": "Big autocrafting",
+   "sub": "AE2 endgame",
+   "deps": [
+    "electric.gate"
+   ],
+   "pos": [
+    2,
+    6.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:16k_crafting_storage",
+     1
+    ],
+    [
+     "item",
+     "ae2:crafting_accelerator",
+     2
+    ],
+    [
+     "item",
+     "ae2:pattern_access_terminal",
+     1
+    ]
+   ],
+   "desc": [
+    "Make the network build whole machines for you.",
+    "Give every part its own pattern. AE2 chains the steps together.",
+    "Processing Patterns are for machines. You say what goes in and what comes out.",
+    "Put that Pattern Provider touching the machine.",
+    "Send results back into the provider, or use an Import Bus.",
+    "A Pattern Access Terminal shows all your providers in one screen."
+   ],
+   "rewards": [
+    [
+     "coins",
+     512
+    ],
+    [
+     "item",
+     "ae2:item_storage_cell_64k",
+     1
+    ],
+    [
+     "item",
+     "ae2:blank_pattern",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "quantum",
+   "title": "Quantum Network Bridge",
+   "deps": [
+    "bigcraft"
+   ],
+   "pos": [
+    6,
+    6.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:quantum_ring",
+     16
+    ],
+    [
+     "item",
+     "ae2:quantum_link",
+     2
+    ]
+   ],
+   "desc": [
+    "A Quantum Bridge joins two far places into one network.",
+    "Each end is a flat 3 x 3: 8 Quantum Rings around 1 Quantum Link Chamber.",
+    "Singularity: feed 256,000 items into a Matter Condenser with a 64k Component in it.",
+    "Drop the Singularity and an ender pearl together. Blow them up with TNT.",
+    "You get 2 linked Singularities. Put one in each Link Chamber.",
+    "Both ends must stay loaded. Cables join the side rings, not the corner rings."
+   ],
+   "rewards": [
+    [
+     "coins",
+     1024
+    ],
+    [
+     "item",
+     "ae2:spatial_anchor",
+     2
+    ],
+    [
+     "item",
+     "ae2:fluix_smart_dense_cable",
+     16
     ]
    ]
   },
@@ -104,24 +927,24 @@
    "sub": "The last quest",
    "deps": [
     "suit",
-    "sps"
+    "sps",
+    "quantum"
    ],
    "pos": [
-    4,
-    0
+    14.5,
+    4
    ],
-   "size": 2.5,
-   "shape": "gear",
-   "icon": "swem:western_saddle_brown",
    "tasks": [
     [
-     "check"
+     "check",
+     "My ranch town is finished"
     ]
    ],
    "desc": [
     "Barns, a train line, an airship port, shops and happy horses.",
-    "",
-    "Tick this when your town feels done. Congratulations!"
+    "Fusion power hums behind the hill.",
+    "Tick this when your town feels done.",
+    "Congratulations, and thank you for playing &6Ranch & Rails&r!"
    ],
    "rewards": [
     [
@@ -130,10 +953,28 @@
      2
     ],
     [
+     "item",
+     "sophisticatedbackpacks:netherite_backpack",
+     1
+    ],
+    [
+     "item",
+     "swem:horse_armor_amethyst",
+     1
+    ],
+    [
+     "item",
+     "minecraft:beacon",
+     1
+    ],
+    [
      "xp",
      2000
     ]
-   ]
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "swem:western_saddle_brown"
   }
  ]
 }

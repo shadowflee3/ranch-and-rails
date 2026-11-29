@@ -3,16 +3,16 @@
  "title": "Fish Tank",
  "icon": "aquaculture:smallmouth_bass",
  "group": "bundles",
- "order": 3,
- "subtitle": null,
+ "order": 5,
+ "subtitle": "Catches from rivers and the sea",
  "repeatable": false,
  "quests": [
   {
    "key": "s0",
    "title": "Smallmouth Bass",
    "pos": [
-    -1.5,
-    -2
+    -2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -22,12 +22,13 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     32
+     48
     ],
     [
      "xp",
@@ -39,8 +40,8 @@
    "key": "s1",
    "title": "Brown Trout",
    "pos": [
-    0.0,
-    -2
+    -0.75,
+    -4.75
    ],
    "tasks": [
     [
@@ -50,7 +51,37 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Catfish",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:catfish",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
@@ -64,26 +95,27 @@
    ]
   },
   {
-   "key": "s2",
-   "title": "Catfish",
+   "key": "s6",
+   "title": "Bluegill",
    "pos": [
-    1.5,
-    -2
+    2.25,
+    -4.75
    ],
    "tasks": [
     [
      "give",
-     "aquaculture:catfish",
-     2
+     "aquaculture:bluegill",
+     4
     ]
    ],
    "desc": [
-    "Hand in 2. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     48
     ],
     [
      "xp",
@@ -92,11 +124,61 @@
    ]
   },
   {
-   "key": "s3",
-   "title": "Salmon",
+   "key": "set_a",
+   "title": "River Fish",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s6"
+   ],
    "pos": [
-    -1.5,
-    2
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "aquaculture:smallmouth_bass",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "These bite in rivers and lakes.",
+    "Different fish live in different biomes.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_fishing_rod",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:worm",
+     16
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Raw Salmon",
+   "pos": [
+    -2.25,
+    4.75
    ],
    "tasks": [
     [
@@ -106,12 +188,13 @@
     ]
    ],
    "desc": [
-    "Hand in 8. You get paid for it right away."
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     48
     ],
     [
      "xp",
@@ -121,10 +204,10 @@
   },
   {
    "key": "s4",
-   "title": "Cod",
+   "title": "Raw Cod",
    "pos": [
-    0.0,
-    2
+    -0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -134,12 +217,13 @@
     ]
    ],
    "desc": [
-    "Hand in 8. You get paid for it right away."
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     16
+     48
     ],
     [
      "xp",
@@ -151,8 +235,8 @@
    "key": "s5",
    "title": "Tropical Fish",
    "pos": [
-    1.5,
-    2
+    0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -162,12 +246,13 @@
     ]
    ],
    "desc": [
-    "Hand in 2. You get paid for it right away."
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     32
     ],
     [
      "xp",
@@ -176,16 +261,230 @@
    ]
   },
   {
-   "key": "hub",
-   "title": "Fish Tank Bundle",
-   "sub": "Fill every slot",
+   "key": "s7",
+   "title": "Pufferfish",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:pufferfish",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Sea Fish",
+   "sub": "Set bonus",
    "deps": [
-    "s0",
-    "s1",
-    "s2",
     "s3",
     "s4",
-    "s5"
+    "s5",
+    "s7"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:salmon",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Cast from a beach or a boat.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_hook",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:fishing_line",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Cooked Fish Fillet",
+   "pos": [
+    -6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:fish_fillet_cooked",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Cook raw fillets in a furnace, smoker or campfire."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Sushi",
+   "pos": [
+    -6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "aquaculture:sushi",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Sushi is a raw fillet and seagrass."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Ink Sac",
+   "pos": [
+    -6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:ink_sac",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Fish Kitchen",
+   "sub": "Set bonus",
+   "deps": [
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    -3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "aquaculture:fish_fillet_cooked",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Craft a fish with a fillet knife to cut it into fillets.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_fillet_knife",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:bobber",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Fish Tank Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
    ],
    "pos": [
     0,
@@ -196,13 +495,15 @@
    "icon": "aquaculture:smallmouth_bass",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the bundle prize"
     ]
    ],
    "desc": [
-    "Fish from every river and sea. Reward: the Neptunium rod, the best in the game.",
+    "The fish tank is full.",
     "",
-    "Hand in every item around this bundle to claim the big reward."
+    "Prize: the &6Neptunium Fishing Rod&r. It is the best rod in the pack.",
+    "Also a Tackle Box, a Double Hook and a Worm Farm for bait."
    ],
    "rewards": [
     [
@@ -221,12 +522,22 @@
      1
     ],
     [
+     "item",
+     "aquaculture:worm_farm",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:worm",
+     32
+    ],
+    [
      "coins",
-     256
+     384
     ],
     [
      "xp",
-     250
+     300
     ]
    ]
   }

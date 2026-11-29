@@ -1,41 +1,106 @@
 {
  "name": "horse_care",
- "title": "Breeding and Horse Care",
+ "title": "Horse Care",
  "icon": "swem:booster_health",
  "group": "side",
  "order": 1,
- "subtitle": null,
+ "subtitle": "Feed, water, bedding and first aid",
  "repeatable": false,
  "quests": [
   {
-   "key": "feeder",
-   "title": "Grain feeder",
+   "key": "needs",
+   "title": "What a horse needs",
+   "desc": [
+    "Sneak + right-click your tamed horse with an empty hand.",
+    "This opens the horse inventory. You can also press E while riding.",
+    "It shows hunger, thirst and the four skills.",
+    "A horse needs one full meal every day.",
+    "It also needs to drink twice a day.",
+    "A hungry or thirsty horse gets slower and may refuse to gallop."
+   ],
    "pos": [
     0,
     0
    ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Open your horse's inventory"
     ]
    ],
    "rewards": [
     [
      "item",
-     "swem:oat_bushel",
+     "swem:timothy_bale",
+     4
+    ],
+    [
+     "coins",
      16
+    ]
+   ]
+  },
+  {
+   "key": "seeds",
+   "title": "Grow horse feed",
+   "desc": [
+    "Break grass to find Timothy, Alfalfa and Oat seeds.",
+    "Plant them on farmland like wheat.",
+    "A grown plant gives a &6bushel&r and seeds.",
+    "Timothy and alfalfa make hay. Oats make Sweet Feed."
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:timothy_bushel",
+     8
+    ],
+    [
+     "item",
+     "swem:alfalfa_bushel",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:oat_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
+    ],
+    [
+     "coins",
+     24
     ]
    ]
   },
   {
    "key": "hay",
    "title": "Good hay",
-   "deps": [
-    "feeder"
+   "desc": [
+    "Recipe: 4 bushels and 1 string make 1 bale.",
+    "Timothy and alfalfa bales feed a horse the same amount.",
+    "A horse needs about 4 of these bales a day.",
+    "Place a bale on the ground, put it in a hay feeder or feed it by hand.",
+    "Feeders only take SWEM bales, not vanilla hay bales. Horses also graze on grass."
    ],
    "pos": [
-    2,
-    0
+    4,
+    -1.5
+   ],
+   "deps": [
+    "seeds"
    ],
    "tasks": [
     [
@@ -46,6 +111,11 @@
    ],
    "rewards": [
     [
+     "item",
+     "swem:timothy_bale",
+     8
+    ],
+    [
      "coins",
      32
     ]
@@ -54,12 +124,19 @@
   {
    "key": "quality",
    "title": "Quality bale",
-   "deps": [
-    "hay"
+   "desc": [
+    "The best hay there is.",
+    "Recipe: 1 timothy bale and 1 alfalfa bale.",
+    "Or use 4 timothy bushels, 4 alfalfa bushels and 1 string.",
+    "One quality bale is a full day of food for one horse.",
+    "Tip: any bale can be cut into 2 slabs. A slab is half a bale."
    ],
    "pos": [
-    4,
-    0
+    6,
+    -1.5
+   ],
+   "deps": [
+    "hay"
    ],
    "tasks": [
     [
@@ -68,10 +145,12 @@
      4
     ]
    ],
-   "desc": [
-    "The best feed for a growing foal."
-   ],
    "rewards": [
+    [
+     "item",
+     "swem:quality_bale",
+     4
+    ],
     [
      "coins",
      64
@@ -79,11 +158,247 @@
    ]
   },
   {
+   "key": "hayfeeder",
+   "title": "Hay feeders",
+   "desc": [
+    "Feeders keep hay tidy. Horses walk to them when hungry.",
+    "Paddock Feeder: 2 planks and 2 iron bars. It holds 3 bales.",
+    "Slow Feeder: 5 sticks, 3 dried kelp, 1 dye. It holds 1 bale.",
+    "Right-click a feeder with a SWEM bale to fill it.",
+    "Horses look for food and water within 15 blocks."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:paddock_feeder",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_bale",
+     6
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "feeder",
+   "title": "Grain feeder",
+   "desc": [
+    "A small tub for grain. It hangs on a wall.",
+    "Recipe: 5 dried kelp and 1 dye. Any colour works.",
+    "Fill it by right-clicking with an &6opened&r bag of Sweet Feed.",
+    "It holds one serving.",
+    "Tip: deep shavings around a feeder can block the horse. Keep the floor near it clear."
+   ],
+   "pos": [
+    2,
+    1.5
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place a grain feeder"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:oat_bushel",
+     16
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "sweet",
+   "title": "Sweet Feed",
+   "desc": [
+    "Sweet Feed is grain. Hay alone is not enough.",
+    "A horse needs hay and grain each day to be &6Fully Fed&r.",
+    "Recipe: 1 oat bushel, 1 sugar, 1 egg, 1 iron nugget.",
+    "Right-click with the bag in your hand to open it.",
+    "One bag has 4 servings."
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "deps": [
+    "feeder"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "grainbin",
+   "title": "Grain bin",
+   "desc": [
+    "A grain bin stores opened feed.",
+    "Recipe: 1 chest, 2 wooden trapdoors and 1 plank or dye.",
+    "It stores Sweet Feed or Rose Feed, but not both at once.",
+    "It holds 12 servings. That is 3 bags.",
+    "Right-click it to take out one scoop. A scoop fills a grain feeder."
+   ],
+   "pos": [
+    6,
+    1.5
+   ],
+   "deps": [
+    "sweet"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make any grain bin"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     3
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "water",
+   "title": "Running water",
+   "desc": [
+    "Stop carrying buckets.",
+    "Block O'Water: 4 gold rivets, 4 glass panes, 1 ender pearl.",
+    "Gold rivets: 2 gold ingots make 16.",
+    "Spigot: 4 iron nuggets and 1 iron ingot make 2.",
+    "A spigot or hose works within 15 blocks of the Block O'Water.",
+    "Put a spigot just above a trough and right-click it to fill the trough."
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:block_o_water",
+     1
+    ],
+    [
+     "item",
+     "swem:spigot",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:hose",
+     1
+    ],
+    [
+     "item",
+     "swem:water_trough",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "vet",
+   "title": "Vet check",
+   "desc": [
+    "The Vet Check Bag tells you how your horse is doing.",
+    "Recipe: 3 black carpets and 1 red dye.",
+    "Right-click a horse with it and read the chat.",
+    "It shows the food eaten today and if the horse has had grain.",
+    "It also shows missed meals and missed drinks. You want both at 0."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "hayfeeder"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:vet_check_bag",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:health_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
    "key": "heal",
    "title": "First aid",
+   "desc": [
+    "A Health Booster heals a horse to full.",
+    "It also adds 10 extra hearts for a long time.",
+    "Brew it: put Potions of Healing in a brewing stand and add a golden carrot.",
+    "You can also buy one in the &6Feed and Tack Shop&r chapter.",
+    "Right-click a horse with it to use it."
+   ],
    "pos": [
     0,
     2
+   ],
+   "deps": [
+    "needs"
    ],
    "tasks": [
     [
@@ -94,24 +409,222 @@
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:golden_carrot",
+     4
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "flyspray",
+   "title": "Fly Spray",
+   "desc": [
+    "Fly Spray is a quick heal you can carry.",
+    "Brew it: put Awkward Potions in a brewing stand and add a Glistening Melon.",
+    "Glistening Melon: 1 glistering melon slice and 1 Cantazarite.",
+    "Right-click a hurt horse with it.",
+    "It heals 5 hearts and gives a short boost of healing."
+   ],
+   "pos": [
+    0,
+    3.5
+   ],
+   "deps": [
+    "heal"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:spray_fly",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:glistening_melon",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "shavings",
+   "title": "Bedding",
+   "desc": [
+    "Shavings are bedding for the stall floor.",
+    "Smelt leaves in a furnace to get a bag of shavings.",
+    "Birch and jungle give light. Oak and acacia give medium. Spruce and dark oak give dark.",
+    "Right-click with the bag in your hand to open it.",
+    "Then right-click the floor to lay it. One bag has 8 uses.",
+    "8 bags and 1 dried kelp make a Deluxe bag with 64 uses."
+   ],
+   "pos": [
+    4,
+    3
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Lay shavings in a stall"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:medium_shavings_deluxe",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "pitchfork",
+   "title": "Mucking out",
+   "desc": [
+    "Horses poop and pee about twice an hour.",
+    "Recipe: 3 iron nuggets and 2 sticks make a pitchfork.",
+    "Wet shavings turn dark. Hit them with the pitchfork to clear them in one go.",
+    "Punch a poop pile to pick it up.",
+    "Wash a pee puddle away with a hose, or cover it with fresh shavings."
+   ],
+   "pos": [
+    6,
+    3
+   ],
+   "deps": [
+    "shavings"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:pitchfork",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:medium_shavings",
+     4
+    ],
+    [
      "coins",
      32
     ]
    ]
   },
   {
-   "key": "tack_box",
-   "title": "Tack room",
-   "deps": [
-    "feeder"
+   "key": "barrow",
+   "title": "Wheelbarrow",
+   "desc": [
+    "A wheelbarrow turns stable mess into compost.",
+    "Recipe: 4 sticks, 1 bucket, 1 dried kelp, 1 dye. Any colour works.",
+    "Right-click it with poop or soiled shavings to load it.",
+    "After 8 loads it drops 1 Wet Compost block.",
+    "Sneak + right-click to pick the wheelbarrow up."
    ],
    "pos": [
-    2,
-    -2
+    8,
+    3
+   ],
+   "deps": [
+    "pitchfork"
    ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Fill a wheelbarrow until it makes Wet Compost"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:wet_compost",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "compost",
+   "title": "Compost",
+   "desc": [
+    "Put a Wet Compost block in the crafting grid.",
+    "You get 4 Compost.",
+    "Use it on crops like bone meal.",
+    "Your horses now help grow their own hay."
+   ],
+   "pos": [
+    10,
+    3
+   ],
+   "deps": [
+    "barrow"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:bone_meal_compost",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_seeds",
+     8
+    ],
+    [
+     "item",
+     "swem:alfalfa_seeds",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "tack_box",
+   "title": "Tack room",
+   "desc": [
+    "A tack box stores one horse's gear.",
+    "Recipe: 1 chest, 2 Star Worms, 1 iron ingot, 4 iron nuggets, 1 dye. Any colour works.",
+    "Right-click your tamed horse with the box to link them. Then place it.",
+    "It holds three full sets of tack and a few spare items.",
+    "Saddle Rack: 1 stick, 1 stone, 1 stone slab.",
+    "The &6Stable and Arena&r chapter has more on barns."
+   ],
+   "pos": [
+    2,
+    -3
+   ],
+   "deps": [
+    "needs"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make any tack box"
     ],
     [
      "item",
@@ -121,40 +634,112 @@
    ],
    "rewards": [
     [
+     "item",
+     "swem:bridle_rack",
+     2
+    ],
+    [
      "coins",
      48
     ]
    ]
   },
   {
-   "key": "breed",
-   "title": "A new foal",
-   "sub": "Breed two horses",
-   "deps": [
-    "quality",
-    "heal"
+   "key": "routine",
+   "title": "A week of good care",
+   "sub": "Keep it up",
+   "desc": [
+    "The daily list:",
+    "1. Hay in the feeder. 2. Grain in the tub. 3. Water in the trough.",
+    "4. Muck out the stall. 5. Brush your horse.",
+    "A horse that misses meals loses max health. Good care brings it back.",
+    "Health XP comes from eating, so a well-fed horse also grows more hearts."
    ],
    "pos": [
-    6,
+    8,
     0
    ],
-   "size": 1.5,
+   "deps": [
+    "quality",
+    "sweet",
+    "water",
+    "vet",
+    "pitchfork"
+   ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Vet bag shows 0 missed meals and 0 missed drinks"
+    ],
+    [
+     "check",
+     "Your horse reached Health level 2"
     ]
    ],
    "rewards": [
     [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "item",
+     "swem:health_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     8
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1
+    ],
+    [
      "coins",
      256
-    ],
+    ]
+   ],
+   "size": 2,
+   "shape": "heart"
+  },
+  {
+   "key": "breed",
+   "title": "A new foal",
+   "sub": "Breed two horses",
+   "desc": [
+    "A healthy mare and stallion can have a foal.",
+    "You need an opened bag of &6Rose Feed&r for each parent.",
+    "Rose Feed: 1 Sweet Feed and 1 rose bush.",
+    "The &6Horse Breeding&r chapter walks you through every step."
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "deps": [
+    "routine"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Breed two horses"
+    ]
+   ],
+   "rewards": [
     [
      "item",
      "plushie_buddies:plushie_donkey",
      1
+    ],
+    [
+     "coins",
+     256
     ]
-   ]
+   ],
+   "size": 1.5
   }
  ]
 }

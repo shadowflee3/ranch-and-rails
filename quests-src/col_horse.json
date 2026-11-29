@@ -1,0 +1,917 @@
+{
+ "name": "col_horse",
+ "title": "Horse Supplies",
+ "icon": "swem:brush",
+ "group": "collection",
+ "order": 8,
+ "subtitle": "Feed, tools and toys for a happy horse",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Timothy Bale",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:timothy_bale",
+     1
+    ]
+   ],
+   "icon": "swem:timothy_bale",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Alfalfa Bale",
+   "pos": [
+    1.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:alfalfa_bale",
+     1
+    ]
+   ],
+   "icon": "swem:alfalfa_bale",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Oat Bale",
+   "pos": [
+    2.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:oat_bale",
+     1
+    ]
+   ],
+   "icon": "swem:oat_bale",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Quality Bale",
+   "pos": [
+    3.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:quality_bale",
+     1
+    ]
+   ],
+   "icon": "swem:quality_bale",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Sweet Feed",
+   "pos": [
+    5.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:sweet_feed",
+     1
+    ]
+   ],
+   "icon": "swem:sweet_feed",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Sugar Cube",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:sugar_cube",
+     1
+    ]
+   ],
+   "icon": "swem:sugar_cube",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Paddock Feeder",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:paddock_feeder",
+     1
+    ]
+   ],
+   "icon": "swem:paddock_feeder",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Water Trough",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:water_trough",
+     1
+    ]
+   ],
+   "icon": "swem:water_trough",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Feed Room",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "swem:quality_bale",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Everything a horse eats and drinks from.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:quality_bale",
+     16
+    ],
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Brush",
+   "pos": [
+    0.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:brush",
+     1
+    ]
+   ],
+   "icon": "swem:brush",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Hose",
+   "pos": [
+    1.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:hose",
+     1
+    ]
+   ],
+   "icon": "swem:hose",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Horse Whistle",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:whistle",
+     1
+    ]
+   ],
+   "icon": "swem:whistle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Tracker",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:tracker",
+     1
+    ]
+   ],
+   "icon": "swem:tracker",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Vet Check Bag",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:vet_check_bag",
+     1
+    ]
+   ],
+   "icon": "swem:vet_check_bag",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Measurement Tool",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:measurement_tool",
+     1
+    ]
+   ],
+   "icon": "swem:measurement_tool",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Fence Tool",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:fence_tool",
+     1
+    ]
+   ],
+   "icon": "swem:fence_tool",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Riding Helmet",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:helmet_riding",
+     1
+    ]
+   ],
+   "icon": "swem:helmet_riding",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Grooming Kit",
+   "sub": "Row reward",
+   "deps": [
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "swem:all_xp_potion",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Tools for looking after a horse.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:light_shavings",
+     4
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Jolly Ball",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:toy_jolly_ball",
+     1
+    ]
+   ],
+   "icon": "swem:toy_jolly_ball",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Salt Lick",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:toy_lick_salt",
+     1
+    ]
+   ],
+   "icon": "swem:toy_lick_salt",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Scratchy Pole",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:toy_scratchy_pole",
+     1
+    ]
+   ],
+   "icon": "swem:toy_scratchy_pole",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Treats on a String",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:toy_string_treats",
+     1
+    ]
+   ],
+   "icon": "swem:toy_string_treats",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Saddle Rack",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:saddle_rack",
+     1
+    ]
+   ],
+   "icon": "swem:saddle_rack",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Bridle Rack",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:bridle_rack",
+     1
+    ]
+   ],
+   "icon": "swem:bridle_rack",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Horse Armor Rack",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_rack",
+     1
+    ]
+   ],
+   "icon": "swem:horse_armor_rack",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Ring Hitch",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:hitching_ring",
+     1
+    ]
+   ],
+   "icon": "swem:hitching_ring",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Toys and Tack Room",
+   "sub": "Row reward",
+   "deps": [
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "swem:all_xp_potion",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Toys for the stall and racks for your gear.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:hat_cowboy",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Horse Care complete",
+   "sub": "Finish every row",
+   "deps": [
+    "m1",
+    "m2",
+    "m3"
+   ],
+   "pos": [
+    13.75,
+    1.25
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "swem:brush",
+   "tasks": [
+    [
+     "check",
+     "Claim the collection prize"
+    ]
+   ],
+   "desc": [
+    "Your horses have everything they need.",
+    "",
+    "Prize: &6Diamond Horse Armor&r and 4 XP potions for your horse.",
+    "Also a stack of Quality Bales."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:horse_armor_diamond",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     4
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     64
+    ],
+    [
+     "coins",
+     1024
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

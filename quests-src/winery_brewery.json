@@ -1,0 +1,707 @@
+{
+ "name": "winery_brewery",
+ "title": "Winery and Brewery",
+ "icon": "vinery:red_wine",
+ "group": "side",
+ "order": 9,
+ "subtitle": "Wine 12, beer 8, whiskey 20, tea 5 spurs: drinks are good money",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "grapes",
+   "title": "Find grapes",
+   "pos": [
+    0,
+    -2.5
+   ],
+   "desc": [
+    "Wine starts with grapes.",
+    "Wild grape bushes grow in the world. Harvest one.",
+    "Jungle, savanna and taiga have their own grapes and their own wines.",
+    "Craft a grape into Grape Seeds."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Pick up any grapes"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:grapevine_stem",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "icon": "vinery:red_grape",
+   "sub": "Wine starts here"
+  },
+  {
+   "key": "stem",
+   "title": "Grapevine Stems",
+   "pos": [
+    2,
+    -2.5
+   ],
+   "desc": [
+    "2 logs make 4 Grapevine Stems.",
+    "Place a stem. Right-click it with Grape Seeds.",
+    "When grapes hang on it, right-click to pick them.",
+    "Bone meal speeds it up.",
+    "Jungle grapes are different. They climb a &eLattice&r."
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:grapevine_stem",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "grapes"
+   ]
+  },
+  {
+   "key": "pot",
+   "title": "Stomp the grapes",
+   "pos": [
+    4,
+    -2.5
+   ],
+   "desc": [
+    "Grapes are stomped into juice.",
+    "Right-click the Grapevine Pot with 6 grapes of one kind. You can add more.",
+    "Stand in it and jump, about 12 times.",
+    "Right-click with a &eWine Bottle&r to take the juice.",
+    "2 glass bottles make 4 Wine Bottles."
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:grapevine_pot",
+     1
+    ],
+    [
+     "item",
+     "vinery:wine_bottle",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:wine_bottle",
+     16
+    ],
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "stem"
+   ]
+  },
+  {
+   "key": "wine",
+   "title": "Fermentation Barrel",
+   "pos": [
+    6,
+    -2.5
+   ],
+   "desc": [
+    "The Fermentation Barrel turns juice into wine.",
+    "Put grape juice in to fill the barrel. One bottle fills a quarter.",
+    "Add the extra item and empty Wine Bottles.",
+    "&eRed Wine&r: red grape juice and sugar.",
+    "One wine takes 5 minutes. EMI lists every wine."
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sugar",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "pot"
+   ]
+  },
+  {
+   "key": "vintage",
+   "title": "First vintage",
+   "pos": [
+    8,
+    -2.5
+   ],
+   "desc": [
+    "Take your first wine out of the barrel.",
+    "A bottle of wine sells for &612 spurs&r in the Shipping Bin.",
+    "That is much better than selling fruit raw.",
+    "Each wine also gives an effect when you drink it."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Bottle your first wine, any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:wine_box",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "deps": [
+    "wine"
+   ],
+   "icon": "vinery:red_wine"
+  },
+  {
+   "key": "cellar",
+   "title": "Wine cellar",
+   "pos": [
+    10,
+    -2.5
+   ],
+   "desc": [
+    "Wine gets stronger with age.",
+    "A wine year is 24 days.",
+    "Store it in a wine rack, a Wine Box or as a placed bottle.",
+    "With no sky above it, like in a cellar, it ages 1.5 times faster.",
+    "Every 6 wine years the effect goes up a level."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Store wine in a wine rack or Wine Box"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:storage_pot",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "deps": [
+    "vintage"
+   ],
+   "icon": "vinery:wine_box"
+  },
+  {
+   "key": "press",
+   "title": "Apple Press",
+   "pos": [
+    6,
+    -4
+   ],
+   "desc": [
+    "The Apple Press mashes apples into Apple Mash.",
+    "Then it ferments the mash into Apple Juice. Give it Wine Bottles.",
+    "Apple Juice fills the barrel for Apple Cider, Apple Wine and Mead.",
+    "It also turns a Honeycomb Block into 4 Honeycomb."
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:apple_press",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:apple_tree_sapling",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "pot"
+   ]
+  },
+  {
+   "key": "hops",
+   "title": "Hops",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Beer needs Hops.",
+    "Look for &eWild Hops&r in the world and break them.",
+    "Plant the Hops to grow more."
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:hops",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:hops",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Beer starts here"
+  },
+  {
+   "key": "dried",
+   "title": "Dry the grain",
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "Beer and whiskey use dried grain.",
+    "Put wheat, barley, oat or corn in a &eSilo&r.",
+    "Open the hatch when it is dried.",
+    "You also need &eYeast&r.",
+    "Yeast comes from the Farm & Charm Cooking Pot. See the Kitchen chapter."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:silo_wood",
+     1
+    ],
+    [
+     "check",
+     "Dry any grain in the Silo"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:yeast",
+     12
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "hops"
+   ]
+  },
+  {
+   "key": "beer",
+   "title": "Brewhouse",
+   "pos": [
+    4,
+    0
+   ],
+   "desc": [
+    "Craft the Wooden Brewing Station and place it.",
+    "It has four parts: kettle, oven, timer and whistle.",
+    "Give it some room."
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:wooden_brewingstation",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:beer_mug",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "dried"
+   ]
+  },
+  {
+   "key": "pint",
+   "title": "A cold one",
+   "pos": [
+    6,
+    0
+   ],
+   "desc": [
+    "Fill the kettle with a water bucket. Put fuel in the oven.",
+    "Add Hops, a dried grain and Yeast. Press the timer button.",
+    "Brewing takes 1 minute. Parts act up while it brews.",
+    "Right-click them fast to fix them. Good care means better beer.",
+    "Then right-click the kettle with a Beer Mug.",
+    "Beer sells for &68 spurs&r."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Brew any beer"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sentry_armor_trim_smithing_template",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "deps": [
+    "beer"
+   ],
+   "icon": "brewery:beer_wheat"
+  },
+  {
+   "key": "whiskey",
+   "title": "Copper still",
+   "pos": [
+    8,
+    0
+   ],
+   "desc": [
+    "Whiskey needs the Copper Brewing Station.",
+    "Upgrade in a Smithing Table.",
+    "Use the Wooden Station, a copper ingot and a Sentry trim template.",
+    "The beer quest gave you one template. More are in pillager outposts.",
+    "Whiskey: two dried grains and Yeast. Fill it into a glass bottle.",
+    "Whiskey sells for &620 spurs&r."
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:copper_brewingstation",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:barrel_main",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "deps": [
+    "pint"
+   ]
+  },
+  {
+   "key": "barrel",
+   "title": "Big Barrel",
+   "pos": [
+    10,
+    0
+   ],
+   "desc": [
+    "The Big Barrel ages drinks.",
+    "Right-click it with a drink to store it.",
+    "Look at it to see how far it has aged.",
+    "Shift right-click to take the drink out."
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:barrel_main",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:pretzel",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "deps": [
+    "whiskey"
+   ]
+  },
+  {
+   "key": "blossom",
+   "title": "Tea Blossom",
+   "pos": [
+    0,
+    2.5
+   ],
+   "desc": [
+    "Tea starts with a Tea Blossom.",
+    "Break flowers with &eshears&r. Sometimes a Tea Blossom drops.",
+    "Plant it and harvest Green Tea Leaves.",
+    "Wild coffee, rooibos and yerba mate also grow in the world."
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:green_tea_leaf",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "herbalbrews:tea_blossom",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Tea starts here"
+  },
+  {
+   "key": "dry",
+   "title": "Dry the leaves",
+   "pos": [
+    2,
+    2.5
+   ],
+   "desc": [
+    "9 Green Tea Leaves craft into a Green Tea Leaf Block.",
+    "Place the block and wait. It dries by itself.",
+    "Break it for &eDried Green Tea&r.",
+    "A block of Dried Green Tea dries again into &eBlack Tea&r.",
+    "A Mixed Tea Leaf Block dries into &eOolong&r."
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:dried_green_tea",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "herbalbrews:tea_kettle",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "blossom"
+   ]
+  },
+  {
+   "key": "tea",
+   "title": "Tea time",
+   "pos": [
+    4,
+    2.5
+   ],
+   "desc": [
+    "The Tea Kettle brews tea and coffee.",
+    "Add water. Add Blaze Powder to raise the heat.",
+    "Put in the tea and a glass bottle. Some recipes want sugar.",
+    "Hibiscus Tea and Lavender Tea need no heat at all."
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:tea_kettle",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:blaze_powder",
+     4
+    ],
+    [
+     "item",
+     "minecraft:glass_bottle",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "dry"
+   ]
+  },
+  {
+   "key": "cuppa",
+   "title": "A proper cuppa",
+   "pos": [
+    6,
+    2.5
+   ],
+   "desc": [
+    "Each tea gives an effect to you and to players near you.",
+    "Tea and coffee sell for &65 spurs&r each.",
+    "The &eJug&r holds up to three teas.",
+    "One drink from it gives all their effects."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Brew any tea or coffee"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "herbalbrews:jug",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "tea"
+   ],
+   "icon": "herbalbrews:green_tea"
+  },
+  {
+   "key": "tasting",
+   "title": "The Tasting Room",
+   "pos": [
+    12.5,
+    0
+   ],
+   "desc": [
+    "Wine, beer, whiskey and tea, all made at home.",
+    "Tick the box when you have made one of each.",
+    "",
+    "Drinks are your steadiest income. They need no season.",
+    "The template in the reward upgrades a Copper Station to Netherite."
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ],
+    [
+     "item",
+     "brewery:copper_brewingstation",
+     1
+    ],
+    [
+     "item",
+     "herbalbrews:tea_kettle",
+     1
+    ],
+    [
+     "check",
+     "Made a wine, a beer, a whiskey and a tea"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:netherite_upgrade_smithing_template",
+     1
+    ],
+    [
+     "item",
+     "herbalbrews:copper_tea_kettle",
+     1
+    ],
+    [
+     "item",
+     "brewery:barrel_main",
+     2
+    ],
+    [
+     "item",
+     "vinery:wine_bottle",
+     32
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_villager",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "deps": [
+    "cellar",
+    "barrel",
+    "cuppa"
+   ],
+   "size": 2.25,
+   "shape": "hexagon",
+   "sub": "Chapter capstone",
+   "icon": "brewery:whiskey_jojannik"
+  }
+ ]
+}

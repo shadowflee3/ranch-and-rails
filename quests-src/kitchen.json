@@ -1,18 +1,25 @@
 {
  "name": "kitchen",
- "title": "Kitchen and Brewing",
+ "title": "Kitchen and Bakery",
  "icon": "farmersdelight:cooking_pot",
  "group": "side",
  "order": 2,
- "subtitle": null,
+ "subtitle": "Cook, bake and sell: cooked food pays far more than raw crops",
  "repeatable": false,
  "quests": [
   {
    "key": "board",
-   "title": "Cutting board",
+   "title": "Knife and Cutting Board",
    "pos": [
     0,
-    0
+    1
+   ],
+   "desc": [
+    "Farmer's Delight cooking starts here.",
+    "Put food on the Cutting Board. Then right-click it with a knife.",
+    "It cuts meat, fish and vegetables into parts.",
+    "A knife also gets Straw from grass and extra drops from animals.",
+    "Tip: a Flint Knife is cheap and works fine."
    ],
    "tasks": [
     [
@@ -21,27 +28,152 @@
      1
     ],
     [
+     "check",
+     "Craft any knife"
+    ]
+   ],
+   "rewards": [
+    [
      "item",
      "farmersdelight:iron_knife",
+     1
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Start here"
+  },
+  {
+   "key": "pot",
+   "title": "Cooking Pot",
+   "pos": [
+    2,
+    -0.5
+   ],
+   "desc": [
+    "The Cooking Pot makes soups, stews and big meals.",
+    "It needs heat below it: a Stove, a campfire or a fire.",
+    "Put in the ingredients.",
+    "Most meals also need a &ebowl&r in the small slot.",
+    "EMI shows every recipe. Hover an item and press R."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cooking_pot",
      1
     ]
    ],
    "rewards": [
     [
-     "coins",
+     "item",
+     "minecraft:bowl",
      16
+    ],
+    [
+     "coins",
+     24
     ]
+   ],
+   "deps": [
+    "board"
+   ]
+  },
+  {
+   "key": "stove",
+   "title": "Stove",
+   "pos": [
+    4,
+    -3.5
+   ],
+   "desc": [
+    "The Stove is a safe heat source for a kitchen.",
+    "Put a Cooking Pot or a Skillet on top of it.",
+    "You can also lay up to 6 raw foods right on it, like a campfire.",
+    "If it is not burning, light it with flint and steel."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:stove",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:flint_and_steel",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "pot"
+   ]
+  },
+  {
+   "key": "skillet",
+   "title": "Skillet",
+   "pos": [
+    6,
+    -3.5
+   ],
+   "desc": [
+    "A Skillet fries food fast.",
+    "Sneak and right-click to place it on a Stove. Then put food in it.",
+    "Or hold it near heat, with the food in your other hand.",
+    "It works well for quick steaks and fried eggs."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:fried_egg",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:egg",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "stove"
    ]
   },
   {
    "key": "stew",
-   "title": "Beef stew",
-   "deps": [
-    "board"
-   ],
+   "title": "Beef Stew",
    "pos": [
-    2,
-    -1
+    4,
+    -0.5
+   ],
+   "desc": [
+    "Cook beef, a carrot and a potato in the Cooking Pot.",
+    "Keep a bowl in the pot's small slot.",
+    "",
+    "&6Money tip:&r a raw crop sells for a quarter spur.",
+    "A cooked meal sells for 3 to 12 spurs."
    ],
    "tasks": [
     [
@@ -52,20 +184,381 @@
    ],
    "rewards": [
     [
+     "item",
+     "farmersdelight:tomato_seeds",
+     4
+    ],
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     4
+    ],
+    [
      "coins",
      32
     ]
+   ],
+   "deps": [
+    "pot"
+   ]
+  },
+  {
+   "key": "sell",
+   "title": "Sell it cooked",
+   "pos": [
+    6,
+    -2
+   ],
+   "desc": [
+    "Right-click a Shipping Bin while holding a stack of cooked food.",
+    "You get paid at sunrise.",
+    "The bin takes up to 128 of one item each day.",
+    "So cook a few kinds of food and sell them all."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Sell 16 cooked meals in a Shipping Bin"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "minecraft:bowl",
+     16
+    ]
+   ],
+   "deps": [
+    "stew"
+   ],
+   "icon": "kubejs:shipping_bin",
+   "sub": "Cooked food is money"
+  },
+  {
+   "key": "order",
+   "title": "Party order",
+   "pos": [
+    8,
+    -2
+   ],
+   "desc": [
+    "The town wants stew for a party.",
+    "Hand in 8 Beef Stew.",
+    "This pays far more than the Shipping Bin would.",
+    "You also get a Diamond Knife."
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:beef_stew",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:diamond_knife",
+     1
+    ],
+    [
+     "coins",
+     192
+    ]
+   ],
+   "deps": [
+    "sell"
+   ],
+   "sub": "Hand-in with a big payback"
+  },
+  {
+   "key": "meals",
+   "title": "Soup of the day",
+   "pos": [
+    6,
+    -0.5
+   ],
+   "desc": [
+    "Meals from the pot give &eNourishment&r.",
+    "While it lasts, your food bar does not go down.",
+    "Cook two kinds of soup. EMI shows what goes in.",
+    "",
+    "Reward: a Feeding Upgrade.",
+    "Put it in a backpack and the backpack feeds you by itself."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:vegetable_soup",
+     2
+    ],
+    [
+     "item",
+     "farmersdelight:chicken_soup",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "stew"
+   ]
+  },
+  {
+   "key": "roast",
+   "title": "A meal to share",
+   "pos": [
+    8,
+    -0.5
+   ],
+   "desc": [
+    "Some meals are placed as a block and shared.",
+    "Make a Roast Chicken. EMI shows the recipe.",
+    "Place it on a table.",
+    "Right-click it with a bowl to take one plate."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:roast_chicken_block",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "deps": [
+    "meals"
+   ]
+  },
+  {
+   "key": "auto",
+   "title": "Kitchen machines",
+   "pos": [
+    8,
+    -3.5
+   ],
+   "desc": [
+    "Create Central Kitchen lets Create machines cook.",
+    "A Mechanical Arm can put food on a Cutting Board.",
+    "A Deployer holding a knife can cut it. A Mechanical Saw can cut too.",
+    "Funnels can take cooked food out of a Cooking Pot.",
+    "Good for selling the same meal every day."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Automate one kitchen job with Create"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "deps": [
+    "skillet"
+   ],
+   "icon": "create:deployer",
+   "optional": true
+  },
+  {
+   "key": "fcboard",
+   "title": "Board and Cleaver",
+   "pos": [
+    2,
+    2.5
+   ],
+   "desc": [
+    "Farm & Charm has its own Cutting Board.",
+    "Place a knife or a Cleaver on it. Then hold right-click with food to chop.",
+    "With no tool on it, stack ingredients on the board.",
+    "Then right-click with an empty hand to put a dish together.",
+    "Place an axe on it to strip logs."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:cutting_board",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:iron_cleaver",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:crafting_bowl",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "board"
+   ]
+  },
+  {
+   "key": "mincer",
+   "title": "Mincer",
+   "pos": [
+    4,
+    1.5
+   ],
+   "desc": [
+    "Put an item in the Mincer. Right-click to crank it.",
+    "Wheat becomes 4 Flour.",
+    "Beef becomes Minced Beef.",
+    "It also crushes ore: 1 iron ore gives 3 raw iron."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:mincer",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:flour",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "fcboard"
+   ]
+  },
+  {
+   "key": "fcpot",
+   "title": "Yeast pot",
+   "pos": [
+    4,
+    3.5
+   ],
+   "desc": [
+    "The Farm & Charm Cooking Pot also needs heat below it.",
+    "It makes soups, herb teas and &eYeast&r.",
+    "Yeast: sugar, a water bottle and wheat. Take it out with a bowl.",
+    "One batch gives 12 Yeast.",
+    "You need Yeast for dough and for beer."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:cooking_pot",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:yeast",
+     12
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sugar",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "fcboard"
+   ]
+  },
+  {
+   "key": "bowl",
+   "title": "Crafting Bowl",
+   "pos": [
+    6,
+    2.5
+   ],
+   "desc": [
+    "Put the ingredients in the Crafting Bowl.",
+    "Right-click to stir until it is done.",
+    "Milk becomes 4 Butter.",
+    "Flour, Yeast and a water bottle become 5 Dough."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:crafting_bowl",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:butter",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:butter",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "mincer",
+    "fcpot"
    ]
   },
   {
    "key": "dough",
    "title": "Dough",
-   "deps": [
-    "board"
-   ],
    "pos": [
-    2,
-    1
+    8,
+    2.5
+   ],
+   "desc": [
+    "Dough is the base of bread, pasta and pastry.",
+    "Mincer: wheat into Flour.",
+    "Cooking Pot: Yeast.",
+    "Crafting Bowl: Flour, Yeast and a water bottle.",
+    "Chop Dough on the Cutting Board for Raw Pasta."
    ],
    "tasks": [
     [
@@ -76,189 +569,345 @@
    ],
    "rewards": [
     [
+     "item",
+     "farm_and_charm:roaster",
+     1
+    ],
+    [
      "coins",
      16
     ]
+   ],
+   "deps": [
+    "bowl"
+   ]
+  },
+  {
+   "key": "bread",
+   "title": "Brick Stove and bread",
+   "pos": [
+    10,
+    1.5
+   ],
+   "desc": [
+    "The brick Stove from Farm & Charm bakes.",
+    "It needs fuel to light.",
+    "Dough and a water bottle bake into 3 Farmer's Bread.",
+    "A Cooking Pot or Roaster on top uses its heat too."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:stove",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:farmers_bread",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:small_cooking_pot",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "dough"
+   ]
+  },
+  {
+   "key": "roaster",
+   "title": "Roaster",
+   "pos": [
+    10,
+    3.5
+   ],
+   "desc": [
+    "The Roaster fries full plates. It needs heat below it.",
+    "Bacon with Eggs: 2 Bacon, 2 eggs and Butter.",
+    "Chop a raw porkchop on the Cutting Board to get Bacon.",
+    "Every Roaster meal needs Butter. Keep bowls ready too."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:roaster",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:bacon_with_eggs",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:butter",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "dough"
+   ]
+  },
+  {
+   "key": "sandwich",
+   "title": "Sandwich bar",
+   "pos": [
+    12,
+    1.5
+   ],
+   "desc": [
+    "Sandwiches are put together on the Farm & Charm Cutting Board.",
+    "Take the knife off the board first.",
+    "Stack bread, cooked beef and lettuce or cabbage.",
+    "Right-click with an empty hand.",
+    "You get 2 Sandwiches."
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:sandwich",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:tray",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "bread"
+   ]
+  },
+  {
+   "key": "jam",
+   "title": "Jam Pot",
+   "pos": [
+    6,
+    5
+   ],
+   "desc": [
+    "The Jam Pot needs heat below it.",
+    "Put in 2 fruits and sugar. Strawberries, apples or sweet berries work.",
+    "Watch it. When it says &eStir!&r, right-click to stir.",
+    "If you miss stirs, the jam can burn.",
+    "When it is ready, bottle it with empty Jars."
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:small_cooking_pot",
+     1
+    ],
+    [
+     "check",
+     "Bottle any jam"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:jar",
+     8
+    ],
+    [
+     "item",
+     "bakery:rolling_pin",
+     1
+    ],
+    [
+     "item",
+     "bakery:bread_knife",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "fcpot"
+   ]
+  },
+  {
+   "key": "station",
+   "title": "Caking Station",
+   "pos": [
+    8,
+    5
+   ],
+   "desc": [
+    "The Caking Station is your baking table. Keep the space above it empty.",
+    "Cake Dough on it becomes a cake base. Fill it with jam.",
+    "Sweet Dough: cut it with a knife for cupcakes.",
+    "Or roll it flat with the Rolling Pin, then cut it for cookies.",
+    "Add jam to finish them.",
+    "Mix Cake Dough and Sweet Dough in the Crafting Bowl."
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:baker_station",
+     1
+    ],
+    [
+     "item",
+     "bakery:rolling_pin",
+     1
+    ],
+    [
+     "item",
+     "bakery:bread_knife",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:cake_dough",
+     4
+    ],
+    [
+     "item",
+     "bakery:strawberry_jam",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "jam",
+    "bowl"
    ]
   },
   {
    "key": "bakery",
    "title": "Bake a cake",
-   "deps": [
-    "dough"
-   ],
    "pos": [
-    4,
-    1
+    10,
+    5
+   ],
+   "desc": [
+    "Place Cake Dough on the Caking Station.",
+    "Right-click the cake base with a jar of jam.",
+    "Strawberry Jam makes a Strawberry Cake.",
+    "Chocolate Truffles make a Chocolate Cake.",
+    "Right-click a placed cake with a knife to cut slices."
    ],
    "tasks": [
     [
-     "item",
-     "bakery:strawberry_cake",
-     1
+     "check",
+     "Finish any cake on the Caking Station"
     ]
    ],
    "rewards": [
     [
      "item",
      "bakery:cake_stand",
-     1
-    ]
-   ]
-  },
-  {
-   "key": "tea",
-   "title": "Tea time",
-   "deps": [
-    "board"
-   ],
-   "pos": [
-    2,
-    -2.5
-   ],
-   "tasks": [
-    [
-     "item",
-     "herbalbrews:tea_kettle",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     24
-    ]
-   ]
-  },
-  {
-   "key": "wine",
-   "title": "Wine press",
-   "deps": [
-    "stew"
-   ],
-   "pos": [
-    4,
-    -1
-   ],
-   "tasks": [
-    [
-     "item",
-     "vinery:apple_press",
-     1
+     2
     ],
     [
      "item",
-     "vinery:fermentation_barrel",
+     "bakery:cupcake_display",
      1
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     48
-    ]
-   ]
-  },
-  {
-   "key": "vintage",
-   "title": "First vintage",
-   "deps": [
-    "wine"
-   ],
-   "pos": [
-    6,
-    -1
-   ],
-   "tasks": [
-    [
-     "item",
-     "vinery:red_wine",
-     4
-    ]
-   ],
-   "desc": [
-    "Wine sells for a lot in the shipping bin."
-   ],
-   "rewards": [
-    [
-     "coins",
-     96
-    ]
-   ]
-  },
-  {
-   "key": "beer",
-   "title": "Brewhouse",
-   "deps": [
-    "dough"
-   ],
-   "pos": [
-    4,
-    2.5
-   ],
-   "tasks": [
-    [
-     "item",
-     "brewery:copper_brewingstation",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     48
-    ]
-   ]
-  },
-  {
-   "key": "pint",
-   "title": "A cold one",
-   "deps": [
-    "beer"
-   ],
-   "pos": [
-    6,
-    2.5
-   ],
-   "tasks": [
-    [
-     "item",
-     "brewery:beer_wheat",
-     4
-    ]
-   ],
-   "rewards": [
+    ],
     [
      "coins",
      64
     ]
-   ]
+   ],
+   "deps": [
+    "station"
+   ],
+   "icon": "bakery:strawberry_cake"
   },
   {
    "key": "feast",
    "title": "Ranch feast",
-   "sub": "Cook for the whole town",
-   "deps": [
-    "vintage",
-    "bakery",
-    "pint"
-   ],
    "pos": [
-    8,
-    0.5
+    14,
+    2.5
    ],
-   "size": 1.5,
+   "desc": [
+    "Cook for the whole town.",
+    "Bring a Roast Chicken, a Farmer's Breakfast and a cake.",
+    "Farmer's Breakfast: bread, Bacon with Eggs and Roasted Corn.",
+    "",
+    "You now run a real kitchen.",
+    "Cooked food is your best money maker."
+   ],
    "tasks": [
     [
-     "check"
+     "item",
+     "farmersdelight:roast_chicken_block",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:farmers_breakfast",
+     1
+    ],
+    [
+     "check",
+     "A finished cake from the Caking Station"
     ]
    ],
    "rewards": [
     [
+     "item",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:diamond_cleaver",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_pig",
+     1
+    ],
+    [
      "coins",
-     256
+     384
+    ],
+    [
+     "xp",
+     200
     ]
-   ]
+   ],
+   "deps": [
+    "roast",
+    "sandwich",
+    "roaster",
+    "bakery"
+   ],
+   "size": 2.25,
+   "shape": "hexagon",
+   "sub": "Chapter capstone",
+   "icon": "farmersdelight:roast_chicken_block"
   }
  ]
 }

@@ -10,12 +10,13 @@
   {
    "key": "osmium",
    "title": "Osmium",
+   "sub": "Mekanism starts here",
    "deps": [
     "flight.gate"
    ],
    "pos": [
     0,
-    -1
+    -3
    ],
    "tasks": [
     [
@@ -24,10 +25,71 @@
      16
     ]
    ],
+   "desc": [
+    "This is the &6Mekanism&r branch. It gives you power and more ingots per ore.",
+    "Osmium is its main metal. Almost every machine needs it.",
+    "Mine osmium ore underground. Smelt the raw osmium into ingots.",
+    "Tip: 16 ingots is only the start. Grab all you see."
+   ],
    "rewards": [
     [
      "coins",
      32
+    ],
+    [
+     "item",
+     "minecraft:redstone",
+     32
+    ],
+    [
+     "item",
+     "minecraft:coal",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "ores",
+   "title": "Tin, lead and fluorite",
+   "deps": [
+    "osmium"
+   ],
+   "pos": [
+    0,
+    -5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:ingot_tin",
+     8
+    ],
+    [
+     "item",
+     "mekanism:ingot_lead",
+     8
+    ],
+    [
+     "item",
+     "mekanism:fluorite_gem",
+     4
+    ]
+   ],
+   "desc": [
+    "Mekanism adds four more ores: tin, lead, fluorite and uranium.",
+    "Tin and lead go into tanks and late machines.",
+    "Fluorite and uranium matter in the &6Endgame&r chapter.",
+    "Tip: no need to hunt them now. Just keep what you find in one chest."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "mekanism:ingot_osmium",
+     8
     ]
    ]
   },
@@ -39,7 +101,7 @@
    ],
    "pos": [
     2,
-    -1
+    -3
    ],
    "tasks": [
     [
@@ -48,22 +110,336 @@
      1
     ]
    ],
+   "desc": [
+    "The Infuser mixes a material into a metal. It is your first machine.",
+    "Craft it: 4 iron, 2 redstone, 2 furnaces and 1 osmium ingot.",
+    "Put redstone or coal in the small slot on the left. That fills the bar.",
+    "Put a metal in the middle slot. With power, it makes the new item.",
+    "Tip: it needs power. Do the &eHeat Generator&r quest next."
+   ],
    "rewards": [
     [
      "coins",
      48
+    ],
+    [
+     "item",
+     "mekanism:enriched_redstone",
+     8
+    ],
+    [
+     "item",
+     "mekanism:enriched_carbon",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "heat",
+   "title": "Heat Generator",
+   "deps": [
+    "osmium"
+   ],
+   "pos": [
+    2,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:heat_generator",
+     1
+    ]
+   ],
+   "desc": [
+    "Machines need power. The Heat Generator is the easiest start.",
+    "It burns coal, charcoal or wood, like a furnace.",
+    "Lava touching it also makes a little power.",
+    "Tip: join it to your machine with Universal Cable. That is the next quest."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "cables",
+   "title": "Universal Cable",
+   "deps": [
+    "heat",
+    "steel"
+   ],
+   "pos": [
+    4,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_universal_cable",
+     16
+    ]
+   ],
+   "desc": [
+    "Universal Cable carries power.",
+    "Craft 8 from 2 steel and 1 redstone.",
+    "Lay it from a generator to your machines. It connects by itself.",
+    "Tip: it also powers other mods, like AE2 and Immersive Engineering."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "item",
+     "mekanism:basic_universal_cable",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "cube",
+   "title": "Energy Cube",
+   "deps": [
+    "cables"
+   ],
+   "pos": [
+    6,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_energy_cube",
+     1
+    ]
+   ],
+   "desc": [
+    "An Energy Cube is a battery block.",
+    "It stores power, so machines keep running when the generator stops.",
+    "Craft it from a Steel Casing, 2 Energy Tablets, redstone and iron.",
+    "An Energy Tablet is a small battery: gold, redstone and Infused Alloy.",
+    "Tip: the cube has a slot to charge tools and gear."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanism:energy_tablet",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "gen",
+   "title": "Wind power",
+   "deps": [
+    "cube"
+   ],
+   "pos": [
+    8,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:wind_generator",
+     2
+    ]
+   ],
+   "desc": [
+    "Wind Generators make free power, day and night.",
+    "They make more power the higher you place them.",
+    "They need open sky above them.",
+    "Tip: put them on a hill or a tower next to the ranch."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "mekanismgenerators:wind_generator",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "solar",
+   "title": "Solar power",
+   "deps": [
+    "gen"
+   ],
+   "pos": [
+    10,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:solar_generator",
+     1
+    ]
+   ],
+   "desc": [
+    "Solar Generators make power from sunlight.",
+    "Craft Solar Panels first. Three panels go into one generator.",
+    "They need open sky and only work in the day.",
+    "Tip: add an Energy Cube so your machines get through the night."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanismgenerators:solar_generator",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "runners",
+   "title": "Free Runners",
+   "deps": [
+    "cube"
+   ],
+   "pos": [
+    8,
+    0.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:free_runners",
+     1
+    ]
+   ],
+   "desc": [
+    "Free Runners are electric boots.",
+    "They stop fall damage and let you walk up full blocks.",
+    "They use stored power. Charge them in an Energy Cube.",
+    "This quest is optional."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "mekanism:energy_tablet",
+     2
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "steel",
+   "title": "Steel Casing",
+   "deps": [
+    "infuser"
+   ],
+   "pos": [
+    4,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:steel_casing",
+     1
+    ]
+   ],
+   "desc": [
+    "Mekanism steel is made in the Infuser, in two steps.",
+    "1. Iron ingot + coal makes Enriched Iron.",
+    "2. Enriched Iron + coal makes Steel Dust. Smelt the dust.",
+    "Steel from Immersive Engineering works too.",
+    "The Steel Casing is the body of most machines: steel, glass and 1 osmium."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "mekanism:ingot_steel",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "circuits",
+   "title": "Circuits and alloy",
+   "deps": [
+    "infuser"
+   ],
+   "pos": [
+    4,
+    -5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_control_circuit",
+     4
+    ],
+    [
+     "item",
+     "mekanism:alloy_infused",
+     4
+    ]
+   ],
+   "desc": [
+    "Two parts you will craft all the time. Both come from the Infuser.",
+    "Basic Control Circuit: osmium ingot + redstone.",
+    "Infused Alloy: copper ingot + redstone.",
+    "Tip: Enriched Redstone fills the bar 8 times more than dust.",
+    "You make it in the Enrichment Chamber. That is the next machine."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "mekanism:basic_control_circuit",
+     4
+    ],
+    [
+     "item",
+     "mekanism:alloy_infused",
+     4
     ]
    ]
   },
   {
    "key": "enrich",
    "title": "Ore doubling",
+   "sub": "Two ingots from every ore",
    "deps": [
-    "infuser"
+    "steel",
+    "circuits"
    ],
    "pos": [
-    4,
-    -1
+    6,
+    -3
    ],
    "tasks": [
     [
@@ -73,60 +449,587 @@
     ]
    ],
    "desc": [
-    "Two ingots from every ore."
+    "The Enrichment Chamber doubles your ore.",
+    "1 ore block makes 2 dust. Smelt each dust into an ingot.",
+    "3 raw ore make 4 dust.",
+    "It works on iron, gold, copper, osmium, tin, lead and uranium.",
+    "Tip: it also turns coal into Enriched Carbon, for faster steel."
    ],
    "rewards": [
     [
      "coins",
      64
+    ],
+    [
+     "item",
+     "mekanism:upgrade_speed",
+     2
     ]
    ]
   },
   {
-   "key": "cube",
-   "title": "Energy Cube",
+   "key": "smelter",
+   "title": "Energized Smelter",
    "deps": [
-    "infuser"
+    "enrich"
    ],
    "pos": [
-    4,
-    -2.5
+    8,
+    -3
    ],
    "tasks": [
     [
      "item",
-     "mekanism:basic_energy_cube",
+     "mekanism:energized_smelter",
      1
     ]
+   ],
+   "desc": [
+    "The Energized Smelter is an electric furnace.",
+    "It smelts your dust with power. No coal needed.",
+    "Tip: it does every furnace recipe, so it cooks food too."
    ],
    "rewards": [
     [
      "coins",
      48
+    ],
+    [
+     "item",
+     "mekanism:upgrade_energy",
+     2
     ]
    ]
   },
   {
-   "key": "gen",
-   "title": "Clean power",
+   "key": "crusher",
+   "title": "Crusher",
    "deps": [
-    "cube"
+    "enrich"
    ],
    "pos": [
-    6,
-    -2.5
+    8,
+    -5
    ],
    "tasks": [
     [
      "item",
-     "mekanismgenerators:wind_generator",
-     2
+     "mekanism:crusher",
+     1
     ]
+   ],
+   "desc": [
+    "The Crusher grinds things down.",
+    "Ingots become dust. Cobblestone becomes gravel. Gravel becomes sand.",
+    "It also turns crops into Bio Fuel. Your farm can make power!",
+    "Tip: the recipe needs 2 lava buckets."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "minecraft:gravel",
+     32
+    ],
+    [
+     "item",
+     "mekanism:bio_fuel",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "bio",
+   "title": "Crops to power",
+   "sub": "The ranch feeds the factory",
+   "deps": [
+    "crusher"
+   ],
+   "pos": [
+    10,
+    -7
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:bio_generator",
+     1
+    ],
+    [
+     "item",
+     "mekanism:bio_fuel",
+     32
+    ]
+   ],
+   "desc": [
+    "Turn the farm into electricity.",
+    "Crush crops in the Crusher to get Bio Fuel.",
+    "Most crops give 2. A melon or pumpkin gives 6. Seeds give 1.",
+    "Put Bio Fuel in the Bio Generator. It burns it for power.",
+    "Tip: spare seeds and extra harvest are free fuel."
    ],
    "rewards": [
     [
      "coins",
      96
+    ],
+    [
+     "item",
+     "mekanism:block_bio_fuel",
+     8
+    ],
+    [
+     "item",
+     "mekanism:upgrade_speed",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "configurator",
+   "title": "Configurator",
+   "deps": [
+    "circuits"
+   ],
+   "pos": [
+    4,
+    -7
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:configurator",
+     1
+    ]
+   ],
+   "desc": [
+    "The Configurator is Mekanism's wrench.",
+    "Sneak + right-click the end of a pipe or cable to change it.",
+    "Set a pipe end to &epull&r to take things out of a chest or machine.",
+    "In a machine screen, the &eSide Config&r tab sets what each side does.",
+    "Read more in the guide: &eMekanism Basics&r."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "mekanism:configuration_card",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "pipes",
+   "title": "Pipes and tubes",
+   "deps": [
+    "configurator"
+   ],
+   "pos": [
+    6,
+    -7
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_logistical_transporter",
+     8
+    ],
+    [
+     "item",
+     "mekanism:basic_mechanical_pipe",
+     8
+    ],
+    [
+     "item",
+     "mekanism:basic_pressurized_tube",
+     8
+    ]
+   ],
+   "desc": [
+    "Mekanism has three kinds of pipe.",
+    "Logistical Transporter moves items.",
+    "Mechanical Pipe moves liquids.",
+    "Pressurized Tube moves chemicals, like oxygen.",
+    "Tip: machines can push items out by themselves. Turn on &eauto-eject&r in Side Config."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanism:logistical_sorter",
+     1
+    ],
+    [
+     "item",
+     "mekanism:basic_fluid_tank",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "installer",
+   "title": "Tier Installer",
+   "deps": [
+    "smelter"
+   ],
+   "pos": [
+    10,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:basic_tier_installer",
+     1
+    ]
+   ],
+   "desc": [
+    "A Tier Installer upgrades a machine where it stands.",
+    "Right-click the machine with it.",
+    "A Basic installer turns a Smelter, Crusher or Enrichment Chamber into a &eFactory&r.",
+    "Tiers go in order: Basic, Advanced, Elite, Ultimate."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanism:basic_tier_installer",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "factory",
+   "title": "Factories",
+   "deps": [
+    "installer"
+   ],
+   "pos": [
+    12,
+    -3
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make any Factory with a Tier Installer"
+    ]
+   ],
+   "desc": [
+    "A Factory works on many items at once.",
+    "Basic does 3. Advanced does 5. Elite does 7. Ultimate does 9.",
+    "It keeps the machine's job. A Smelting Factory smelts.",
+    "Tip: turn on sorting in its screen so items spread over all slots."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "item",
+     "mekanism:advanced_tier_installer",
+     1
+    ],
+    [
+     "item",
+     "mekanism:advanced_control_circuit",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "separator",
+   "title": "Electrolytic Separator",
+   "deps": [
+    "crusher"
+   ],
+   "pos": [
+    12,
+    -5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:electrolytic_separator",
+     1
+    ]
+   ],
+   "desc": [
+    "The Electrolytic Separator splits liquids with power.",
+    "Water becomes hydrogen and oxygen.",
+    "Brine (salt water) becomes sodium and chlorine.",
+    "Pipe water in. Take the chemicals out with Pressurized Tubes.",
+    "Tip: its core needs iron, gold and osmium dust. Crush ingots for those."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanism:basic_chemical_tank",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "purify",
+   "title": "Ore tripling",
+   "sub": "Three ingots from every ore",
+   "deps": [
+    "factory"
+   ],
+   "pos": [
+    14,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:purification_chamber",
+     1
+    ]
+   ],
+   "desc": [
+    "The Purification Chamber turns 1 ore into 3 clumps. It needs oxygen.",
+    "Then: Crusher, Enrichment Chamber, Smelter. You end with 3 ingots.",
+    "Flint in the small slot gives a little oxygen to get started.",
+    "For real use, pipe oxygen in from an Electrolytic Separator.",
+    "Tip: put the machines in a row. Let each one auto-eject into the next."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "mekanism:advanced_control_circuit",
+     4
+    ],
+    [
+     "item",
+     "minecraft:flint",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "hcl",
+   "title": "Hydrogen chloride",
+   "deps": [
+    "separator"
+   ],
+   "pos": [
+    16,
+    -5
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:chemical_infuser",
+     1
+    ]
+   ],
+   "desc": [
+    "The Chemical Infuser joins two chemicals into one.",
+    "Hydrogen + chlorine makes hydrogen chloride. The x4 ore machine needs it.",
+    "Hydrogen: from water in an Electrolytic Separator.",
+    "Chlorine: from brine in a second Separator.",
+    "Brine: put Salt in a Chemical Oxidizer. A Rotary Condensentrator makes it liquid.",
+    "Tip: salt blocks are found in the ground near water."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "mekanism:salt",
+     32
+    ],
+    [
+     "item",
+     "mekanism:basic_chemical_tank",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "inject",
+   "title": "Ore quadrupling",
+   "sub": "Four ingots from every ore",
+   "deps": [
+    "purify",
+    "hcl"
+   ],
+   "pos": [
+    16,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:chemical_injection_chamber",
+     1
+    ]
+   ],
+   "desc": [
+    "The Chemical Injection Chamber turns 1 ore into 4 shards.",
+    "It needs hydrogen chloride.",
+    "Then: Purification Chamber, Crusher, Enrichment Chamber, Smelter.",
+    "You end with 4 ingots from 1 ore.",
+    "Tip: Salt in its small slot gives a little hydrogen chloride to test it."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "item",
+     "mekanism:elite_control_circuit",
+     2
+    ],
+    [
+     "item",
+     "mekanism:upgrade_chemical",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "miner",
+   "title": "Digital Miner",
+   "deps": [
+    "purify"
+   ],
+   "pos": [
+    16,
+    -1
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:digital_miner",
+     1
+    ]
+   ],
+   "desc": [
+    "The Digital Miner pulls ores out of the ground from where it stands.",
+    "Open it and add a filter. A tag filter with &ec:ores&r takes every ore.",
+    "Set the radius (up to 32 blocks), then press Start.",
+    "It needs a lot of power. Turn on auto-eject to send ores into pipes.",
+    "It is built from Atomic Alloy, a Robit, Teleportation Cores and Logistical Sorters.",
+    "Tip: look each part up in EMI. Atomic Alloy needs diamond and obsidian."
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "item",
+     "mekanism:upgrade_speed",
+     4
+    ],
+    [
+     "item",
+     "mekanism:upgrade_energy",
+     4
+    ]
+   ]
+  },
+  {
+   "key": "jetpack",
+   "title": "Jetpack",
+   "deps": [
+    "separator"
+   ],
+   "pos": [
+    14,
+    -7
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:jetpack",
+     1
+    ]
+   ],
+   "desc": [
+    "The Jetpack lets you fly. It burns hydrogen.",
+    "Make hydrogen in an Electrolytic Separator.",
+    "Put the Jetpack in the Separator's hydrogen slot to fill it.",
+    "Wear it in the chest slot. Hold jump to go up.",
+    "This quest is optional."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "mekanism:basic_chemical_tank",
+     1
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "compass",
+   "title": "Find a meteorite",
+   "sub": "AE2 starts here",
+   "deps": [
+    "flight.gate"
+   ],
+   "pos": [
+    0,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:meteorite_compass",
+     1
+    ]
+   ],
+   "desc": [
+    "This is the &6Applied Energistics 2&r (AE2) branch: storage and autocrafting.",
+    "It starts at a meteorite. That is a crater with dark Sky Stone in it.",
+    "Craft a &eCharger&r from iron and copper. Put a &eCrank&r on top of it.",
+    "Put a compass in the Charger and turn the crank.",
+    "You get a Meteorite Compass. It points to the nearest meteorite."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "item",
+     "ae2:crank",
+     1
+    ],
+    [
+     "item",
+     "minecraft:torch",
+     32
     ]
    ]
   },
@@ -134,11 +1037,11 @@
    "key": "certus",
    "title": "Certus Quartz",
    "deps": [
-    "flight.gate"
+    "compass"
    ],
    "pos": [
-    0,
-    1
+    2,
+    3
    ],
    "tasks": [
     [
@@ -148,13 +1051,104 @@
     ]
    ],
    "desc": [
-    "Find meteorites with a Meteorite Compass."
+    "Dig into the middle of the meteorite.",
+    "Mine the Certus Quartz clusters. Full-grown ones drop 4 crystals.",
+    "Break the &eMysterious Cube&r in the centre. It drops all 4 presses. Keep them!",
+    "Take the budding quartz blocks and a stack of Sky Stone home too.",
+    "Tip: leave &eFlawless&r budding blocks in place. Moving them damages them."
    ],
    "rewards": [
+    [
+     "coins",
+     48
+    ],
     [
      "item",
      "ae2:charged_certus_quartz_crystal",
      4
+    ],
+    [
+     "item",
+     "ae2:quartz_glass",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "charger",
+   "title": "Charger and Fluix",
+   "deps": [
+    "certus"
+   ],
+   "pos": [
+    4,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:charger",
+     1
+    ],
+    [
+     "item",
+     "ae2:fluix_crystal",
+     8
+    ]
+   ],
+   "desc": [
+    "The Charger turns Certus Quartz into Charged Certus Quartz.",
+    "Power it from the top or bottom, or use a Crank.",
+    "Fluix: drop 1 charged certus, 1 redstone and 1 nether quartz into water together.",
+    "They turn into 2 Fluix Crystals.",
+    "Tip: nether quartz comes from the Nether. Bring a stack."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "ae2:fluix_crystal",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "growth",
+   "title": "Grow your own certus",
+   "deps": [
+    "charger"
+   ],
+   "pos": [
+    4,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:growth_accelerator",
+     1
+    ]
+   ],
+   "desc": [
+    "Place a budding certus block. Crystals grow on its sides, like amethyst.",
+    "A Growth Accelerator next to it makes them grow much faster.",
+    "Power the accelerator from its top or bottom. A Crank works too.",
+    "Budding blocks wear out over time.",
+    "Fix one: drop it in water with Charged Certus Quartz.",
+    "Tip: the accelerator also speeds up crops next to it."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:growth_accelerator",
+     1
     ]
    ]
   },
@@ -162,23 +1156,55 @@
    "key": "inscriber",
    "title": "Inscriber",
    "deps": [
-    "certus"
+    "charger"
    ],
    "pos": [
-    2,
-    1
+    6,
+    3
    ],
    "tasks": [
     [
      "item",
      "ae2:inscriber",
      1
+    ],
+    [
+     "item",
+     "ae2:silicon_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:logic_processor_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:calculation_processor_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:engineering_processor_press",
+     1
     ]
+   ],
+   "desc": [
+    "The Inscriber stamps circuits. Craft it from iron, copper and a piston.",
+    "It uses the 4 presses from the Mysterious Cube.",
+    "It also crushes a Certus crystal into Certus Dust.",
+    "Smelt Certus Dust in a furnace to get Silicon.",
+    "Tip: a press on top and an iron block in the middle makes a copy of the press."
    ],
    "rewards": [
     [
      "coins",
      48
+    ],
+    [
+     "item",
+     "ae2:silicon",
+     16
     ]
    ]
   },
@@ -189,8 +1215,8 @@
     "inscriber"
    ],
    "pos": [
-    4,
-    1
+    8,
+    3
    ],
    "tasks": [
     [
@@ -209,27 +1235,45 @@
      4
     ]
    ],
+   "desc": [
+    "Each processor takes 3 stampings in the Inscriber.",
+    "1. Silicon Press + Silicon makes Printed Silicon.",
+    "2. Logic Press + gold. Calculation Press + certus. Engineering Press + diamond.",
+    "3. Printed circuit on top, redstone in the middle, Printed Silicon at the bottom.",
+    "Tip: you will need dozens. Make extra Logic Processors."
+   ],
    "rewards": [
     [
      "coins",
      96
+    ],
+    [
+     "item",
+     "ae2:logic_processor",
+     4
+    ],
+    [
+     "item",
+     "ae2:printed_silicon",
+     8
     ]
    ]
   },
   {
    "key": "me",
-   "title": "ME network",
+   "title": "Your first ME network",
+   "sub": "All your items in one screen",
    "deps": [
     "processors"
    ],
    "pos": [
-    6,
-    1
+    10,
+    3
    ],
    "tasks": [
     [
      "item",
-     "ae2:controller",
+     "ae2:energy_acceptor",
      1
     ],
     [
@@ -239,48 +1283,441 @@
     ],
     [
      "item",
+     "ae2:terminal",
+     1
+    ],
+    [
+     "item",
+     "ae2:item_storage_cell_1k",
+     1
+    ]
+   ],
+   "desc": [
+    "ME storage keeps all your items in one searchable screen.",
+    "Place an &eME Drive&r. Put an &eEnergy Acceptor&r next to it and give it power.",
+    "Put a cable on the Drive and a &eTerminal&r on the cable.",
+    "Slide Storage Cells into the Drive. Your items now live in the cells.",
+    "Tip: Mekanism Universal Cable can power the Energy Acceptor."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "ae2:item_storage_cell_1k",
+     2
+    ],
+    [
+     "item",
+     "ae2:item_storage_cell_4k",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "craftterm",
+   "title": "Crafting Terminal",
+   "deps": [
+    "me"
+   ],
+   "pos": [
+    10,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
      "ae2:crafting_terminal",
      1
     ]
    ],
    "desc": [
-    "All your items in one searchable screen."
+    "A Crafting Terminal is a Terminal with a crafting grid.",
+    "The grid takes ingredients straight from storage.",
+    "Craft it: Terminal + crafting table + Calculation Processor.",
+    "Tip: put one where you craft the most, like the workshop or kitchen."
    ],
    "rewards": [
     [
+     "coins",
+     64
+    ],
+    [
      "item",
-     "ae2:item_storage_cell_1k",
+     "ae2:item_storage_cell_4k",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "controller",
+   "title": "ME Controller",
+   "deps": [
+    "me"
+   ],
+   "pos": [
+    12,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:controller",
+     1
+    ]
+   ],
+   "desc": [
+    "Without a Controller, a network can only run 8 devices.",
+    "The ME Controller lifts that limit. Each face gives 32 channels.",
+    "Craft it from Smooth Sky Stone, Fluix Crystals and an Engineering Processor.",
+    "Smooth Sky Stone: smelt the Sky Stone from the meteorite.",
+    "Only one Controller per network. It needs power all the time."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "item",
+     "ae2:fluix_glass_cable",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "channels",
+   "title": "Cables and channels",
+   "deps": [
+    "controller"
+   ],
+   "pos": [
+    12,
+    5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place ME Smart Cable and look at the lit channel lines"
+    ]
+   ],
+   "desc": [
+    "A &echannel&r is one device's line to the Controller.",
+    "Each terminal, bus or drive uses 1 channel.",
+    "A normal cable carries 8 channels. A dense cable carries 32.",
+    "Smart Cable shows lit lines. One line is one channel in use.",
+    "Tip: run dense cable from the Controller, then normal cable to groups of 8 devices.",
+    "Read more in the guide: &eAE2 Basics&r."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:fluix_smart_cable",
+     16
+    ],
+    [
+     "item",
+     "ae2:fluix_covered_dense_cable",
+     8
+    ]
+   ]
+  },
+  {
+   "key": "buses",
+   "title": "Import and Export Bus",
+   "deps": [
+    "controller"
+   ],
+   "pos": [
+    14,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:import_bus",
+     1
+    ],
+    [
+     "item",
+     "ae2:export_bus",
+     1
+    ]
+   ],
+   "desc": [
+    "Buses move items by themselves.",
+    "Import Bus: pulls items out of the block it touches, into storage.",
+    "Export Bus: pushes the items you choose from storage into the block it touches.",
+    "Example: Export Bus on top of a furnace, Import Bus on the bottom.",
+    "Each bus uses 1 channel."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:speed_card",
      2
     ]
    ]
   },
   {
-   "key": "gate",
-   "title": "Gate: Endgame",
-   "sub": "Unlocks fusion and the MekaSuit",
+   "key": "storagebus",
+   "title": "Storage Bus",
    "deps": [
-    "enrich",
-    "gen",
-    "me"
+    "buses"
    ],
    "pos": [
-    9,
+    16,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:storage_bus",
+     1
+    ]
+   ],
+   "desc": [
+    "A Storage Bus makes a chest part of your network.",
+    "Put it on a chest or barrel. The terminal now shows what is inside.",
+    "New items can be stored in that chest too.",
+    "Tip: good for one big chest of crops or cobblestone.",
+    "Tip: the wrench button sets priority. Higher priority fills first."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:capacity_card",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedstorage:stack_upgrade_tier_1",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "interface",
+   "title": "ME Interface",
+   "deps": [
+    "channels"
+   ],
+   "pos": [
+    14,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:interface",
+     1
+    ]
+   ],
+   "desc": [
+    "An ME Interface is a small chest that the network keeps stocked.",
+    "Set an item and an amount in its top row. It keeps that many inside.",
+    "Anything else that is put into it goes into storage.",
+    "Use it to hand items to pipes, hoppers or Create belts."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:annihilation_core",
+     2
+    ],
+    [
+     "item",
+     "ae2:formation_core",
+     2
+    ]
+   ]
+  },
+  {
+   "key": "autocraft",
+   "title": "Autocrafting",
+   "deps": [
+    "interface"
+   ],
+   "pos": [
+    16,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:pattern_encoding_terminal",
+     1
+    ],
+    [
+     "item",
+     "ae2:pattern_provider",
+     1
+    ],
+    [
+     "item",
+     "ae2:molecular_assembler",
+     1
+    ],
+    [
+     "item",
+     "ae2:blank_pattern",
+     4
+    ]
+   ],
+   "desc": [
+    "Let the network craft for you.",
+    "1. In a Pattern Encoding Terminal, lay out a recipe and save it on a Blank Pattern.",
+    "2. Put the pattern in a Pattern Provider.",
+    "3. Put a Molecular Assembler touching the provider. It does the crafting.",
+    "4. Build a Crafting CPU. That is the next quest.",
+    "Then click the item in a terminal to order it."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "item",
+     "ae2:blank_pattern",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "cpu",
+   "title": "Crafting CPU",
+   "deps": [
+    "autocraft"
+   ],
+   "pos": [
+    18,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:1k_crafting_storage",
+     1
+    ]
+   ],
+   "desc": [
+    "A Crafting CPU runs one crafting job at a time.",
+    "The smallest CPU is a single Crafting Storage block on a cable.",
+    "Bigger jobs need more storage. Stack the blocks into a solid box.",
+    "Crafting Co-Processing Units in the box make jobs faster.",
+    "Tip: build 2 CPUs to run 2 jobs at once."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "item",
+     "ae2:4k_crafting_storage",
+     1
+    ],
+    [
+     "item",
+     "ae2:crafting_accelerator",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "wireless",
+   "title": "Wireless Terminal",
+   "deps": [
+    "craftterm"
+   ],
+   "pos": [
+    12,
+    7
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:wireless_access_point",
+     1
+    ],
+    [
+     "check",
+     "Link a Wireless Terminal to your network"
+    ]
+   ],
+   "desc": [
+    "Open your storage from anywhere on the ranch.",
+    "Place a Wireless Access Point on your network.",
+    "Put a Wireless Terminal in its top-right slot to link it.",
+    "Wireless Boosters in the access point give more range.",
+    "Tip: charge the terminal in a Charger."
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "item",
+     "ae2:wireless_booster",
+     4
+    ],
+    [
+     "item",
+     "ae2:energy_card",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "gate",
+   "title": "Capstone: The Electric Age",
+   "sub": "Factory and storage, both running",
+   "deps": [
+    "miner",
+    "inject",
+    "cpu"
+   ],
+   "pos": [
+    20,
     0
    ],
-   "size": 2.0,
-   "shape": "hexagon",
-   "icon": "mekanismgenerators:fusion_reactor_controller",
    "tasks": [
     [
      "item",
      "mekanism:digital_miner",
      1
+    ],
+    [
+     "item",
+     "ae2:controller",
+     1
     ]
    ],
    "desc": [
-    "A Digital Miner proves your factory is ready.",
-    "",
-    "Unlocks the &6Endgame&r."
+    "Both branches meet here.",
+    "Mekanism makes your power and metal. AE2 stores and crafts everything.",
+    "Have a Digital Miner and an ME Controller to finish the chapter.",
+    "Next is the &6Endgame&r: fusion power, the MekaSuit and antimatter."
    ],
    "rewards": [
     [
@@ -298,6 +1735,11 @@
      4
     ],
     [
+     "item",
+     "mekanism:elite_tier_installer",
+     1
+    ],
+    [
      "coins",
      1024
     ],
@@ -305,7 +1747,10 @@
      "xp",
      800
     ]
-   ]
+   ],
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "mekanismgenerators:fusion_reactor_controller"
   }
  ]
 }

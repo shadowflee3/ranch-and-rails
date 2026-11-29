@@ -12,6 +12,10 @@
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				count: 1
+				id: "numismatics:spur"
+			}
 			id: "614717A1ECF426CF"
 			rewards: [
 				{
@@ -31,6 +35,10 @@
 		}
 		{
 			dependencies: ["614717A1ECF426CF"]
+			icon: {
+				count: 1
+				id: "kubejs:shipping_bin"
+			}
 			id: "0D7B9FE12A11BF13"
 			rewards: [
 				{
@@ -50,6 +58,10 @@
 		}
 		{
 			dependencies: ["0D7B9FE12A11BF13"]
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
 			id: "18D1226882869E35"
 			rewards: [
 				{
@@ -69,6 +81,10 @@
 		}
 		{
 			dependencies: ["18D1226882869E35"]
+			icon: {
+				count: 1
+				id: "minecraft:bricks"
+			}
 			id: "5D588A707E51D355"
 			rewards: [
 				{
@@ -85,6 +101,98 @@
 			]
 			x: 6.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["614717A1ECF426CF"]
+			icon: {
+				count: 1
+				id: "numismatics:bevel"
+			}
+			id: "2A021AD47A3BC665"
+			rewards: [
+				{
+					id: "27B4346AE7630EFE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5D5EAEE106D803EC"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A021AD47A3BC665"]
+			icon: {
+				count: 1
+				id: "numismatics:bank_terminal"
+			}
+			id: "00F44A8F8D6673FF"
+			rewards: [
+				{
+					id: "50D683DEEE3F405D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3A4804F29E5C48C0"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["00F44A8F8D6673FF"]
+			icon: {
+				count: 1
+				id: "numismatics:vendor"
+			}
+			id: "1FD824AB302BC52B"
+			rewards: [
+				{
+					id: "76D4510370783A1E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4EA9FEF6A875A753"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1FD824AB302BC52B"]
+			icon: {
+				count: 1
+				id: "numismatics:andesite_depositor"
+			}
+			id: "11AA40AF68942BBE"
+			rewards: [
+				{
+					id: "68483FDF6281CDF8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "72A90728C254CF63"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
 		}
 	]
 }

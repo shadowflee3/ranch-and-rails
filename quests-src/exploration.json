@@ -1,0 +1,1016 @@
+{
+ "name": "exploration",
+ "title": "Exploring the Valley",
+ "icon": "minecraft:spyglass",
+ "group": "side",
+ "order": 15,
+ "subtitle": "Maps, waystones and places worth the ride.",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "map",
+   "title": "Open the map",
+   "sub": "Start here",
+   "desc": [
+    "FTB Chunks draws a map as you walk.",
+    "Press the Open Map key to see it full size.",
+    "Scroll to zoom. Drag to move around.",
+    "Tip: you can also claim your ranch chunks on this map."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "check",
+     "Opened the big map"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:compass",
+     1
+    ],
+    [
+     "item",
+     "minecraft:bread",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "shape": "square",
+   "size": 1.5
+  },
+  {
+   "key": "waypoint",
+   "title": "Mark a place",
+   "desc": [
+    "A waypoint is a pin on the map.",
+    "Right-click the map to add one.",
+    "There is also a Quick Add Waypoint key.",
+    "Tip: mark your ranch first, so you can always find home."
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "map"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Added a waypoint"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:torch",
+     32
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "biomes",
+   "title": "See the land",
+   "desc": [
+    "Walk or ride out and look around.",
+    "Each kind of land has its own plants, animals and wood.",
+    "Tip: Jade shows the name of what you look at."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "waypoint"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited a forest"
+    ],
+    [
+     "check",
+     "Visited a hot or dry place"
+    ],
+    [
+     "check",
+     "Visited a snowy or mountain place"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:spyglass",
+     1
+    ],
+    [
+     "item",
+     "minecraft:cooked_beef",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "village",
+   "title": "Find a village",
+   "desc": [
+    "Villagers trade for emeralds.",
+    "Villages have beds, farms and often a waystone.",
+    "Tip: put a waypoint on every village you find."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "biomes"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited a village"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ],
+    [
+     "item",
+     "supplementaries:sack",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "shipwreck",
+   "title": "Find a shipwreck",
+   "desc": [
+    "Shipwrecks lie on beaches and under the sea.",
+    "Their chests can hold a treasure map.",
+    "Tip: bring a boat and some food."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "village"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited a shipwreck"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_boat",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:iron_fishing_rod",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "warp_stone",
+   "title": "Warp Stone",
+   "desc": [
+    "A stone you can use again and again.",
+    "Hold right-click to teleport to any waystone you have activated.",
+    "Craft: 4 amethyst shards, 4 ender pearls and 1 emerald."
+   ],
+   "pos": [
+    2,
+    -2
+   ],
+   "deps": [
+    "map"
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     4
+    ],
+    [
+     "item",
+     "minecraft:amethyst_shard",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "waystone",
+   "title": "Build a waystone",
+   "desc": [
+    "A waystone is a teleport point.",
+    "Right-click it once to activate it.",
+    "After that you can travel to it from any other waystone.",
+    "Craft: a Warp Stone, 3 stone bricks and 3 obsidian.",
+    "Tip: put the first one at your ranch."
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "deps": [
+    "warp_stone"
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "item",
+     "minecraft:obsidian",
+     3
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "size": 1.5
+  },
+  {
+   "key": "wild_waystone",
+   "title": "A waystone in the wild",
+   "desc": [
+    "Some villages have a waystone of their own.",
+    "Activate it and you can come back any time."
+   ],
+   "pos": [
+    4,
+    -4
+   ],
+   "deps": [
+    "waystone"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Activated a waystone I did not build"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_scroll",
+     3
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "scrolls",
+   "title": "Travel scrolls",
+   "desc": [
+    "Scrolls are used up after one teleport.",
+    "&eWarp Scroll&r: go to any waystone you activated.",
+    "&eReturn Scroll&r: go to the nearest waystone.",
+    "&eBlank Scroll&r: use it on a waystone to bind it. Then it takes you there.",
+    "Have a Warp Scroll to finish this quest."
+   ],
+   "pos": [
+    6,
+    -2
+   ],
+   "deps": [
+    "waystone"
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:warp_scroll",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:return_scroll",
+     3
+    ],
+    [
+     "item",
+     "waystones:blank_scroll",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "sharestone",
+   "title": "Sharestones",
+   "desc": [
+    "A sharestone teleports you to any other sharestone of the same colour.",
+    "Craft: a Warp Stone, 3 stone bricks, 3 obsidian and 2 dyes of one colour.",
+    "Tip: one colour for each of you, or one pair between your two ranches."
+   ],
+   "pos": [
+    8,
+    -2
+   ],
+   "deps": [
+    "scrolls"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Placed two sharestones of one colour"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "optional": true,
+   "icon": "waystones:light_blue_sharestone"
+  },
+  {
+   "key": "warp_plate",
+   "title": "Warp Plates",
+   "desc": [
+    "Stand on a warp plate to go to the plate it is linked to.",
+    "A new plate gives you an attuned shard.",
+    "Put that shard into another plate to link the two.",
+    "Tip: good for short hops, like house to stable."
+   ],
+   "pos": [
+    10,
+    -2
+   ],
+   "deps": [
+    "scrolls"
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:warp_plate",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_dust",
+     8
+    ],
+    [
+     "item",
+     "waystones:dormant_shard",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "rope",
+   "title": "Rope",
+   "desc": [
+    "Hang rope down a cliff or a cave and climb it.",
+    "Craft it from flax.",
+    "Tip: sliding down a rope does not hurt you."
+   ],
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "map"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:rope",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:rope",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "sack",
+   "title": "Sack",
+   "desc": [
+    "A small bag you can place like a block.",
+    "It keeps its items when you pick it up.",
+    "Sacks are heavy. Carry too many and you walk slowly.",
+    "Craft it from flax and string."
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "rope"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:sack",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:sack",
+     1
+    ],
+    [
+     "item",
+     "minecraft:string",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "basket",
+   "title": "Lunch Basket",
+   "desc": [
+    "A basket just for food.",
+    "Hold it and eat straight from it.",
+    "You can also set it down on the ground.",
+    "Craft it from bamboo and a carpet."
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "sack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:lunch_basket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cooked_chicken",
+     8
+    ],
+    [
+     "item",
+     "minecraft:pumpkin_pie",
+     4
+    ],
+    [
+     "item",
+     "minecraft:cookie",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "slingshot",
+   "title": "Slingshot",
+   "desc": [
+    "The slingshot throws blocks.",
+    "The block is placed where it lands.",
+    "Tip: place a torch across a gap or up on a high wall."
+   ],
+   "pos": [
+    8,
+    2
+   ],
+   "deps": [
+    "basket"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:slingshot",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:torch",
+     64
+    ],
+    [
+     "item",
+     "minecraft:slime_ball",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "quiver",
+   "title": "Quiver",
+   "desc": [
+    "A quiver holds stacks of arrows in one slot.",
+    "You cannot craft it.",
+    "Some skeletons carry one. You will not see them on Easy."
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "deps": [
+    "slingshot"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:quiver",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:arrow",
+     64
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "globe",
+   "title": "Globe",
+   "desc": [
+    "A spinning model of your own world.",
+    "The Wandering Trader sells it.",
+    "A lovely thing for the study."
+   ],
+   "pos": [
+    4,
+    4
+   ],
+   "deps": [
+    "sack"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:globe",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:map",
+     3
+    ],
+    [
+     "item",
+     "minecraft:cartography_table",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "way_sign",
+   "title": "Way signs",
+   "desc": [
+    "You may find way signs standing by the road.",
+    "They point the way to a village.",
+    "You can make your own from any wooden sign.",
+    "Tip: sign your trails so guests do not get lost."
+   ],
+   "pos": [
+    6,
+    4
+   ],
+   "deps": [
+    "sack"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Followed or placed a way sign"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:way_sign_oak",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:way_sign_oak"
+  },
+  {
+   "key": "seasons",
+   "title": "A year in the valley",
+   "desc": [
+    "Serene Seasons changes the land through the year.",
+    "Leaves turn in autumn. Snow falls in winter.",
+    "The Calendar tells you the season and the day.",
+    "Tip: visit one pretty spot in every season."
+   ],
+   "pos": [
+    8,
+    4
+   ],
+   "deps": [
+    "way_sign"
+   ],
+   "tasks": [
+    [
+     "item",
+     "sereneseasons:calendar",
+     1
+    ],
+    [
+     "check",
+     "Saw the valley in all four seasons"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_fox",
+     1
+    ],
+    [
+     "item",
+     "minecraft:painting",
+     4
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "bottle",
+   "title": "From the sea",
+   "desc": [
+    "Fishing can bring up more than fish.",
+    "A Message in a Bottle holds a short note.",
+    "A rare catch is Neptune's Bounty, a chest of sea-metal gear."
+   ],
+   "pos": [
+    10,
+    4
+   ],
+   "deps": [
+    "seasons"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Fished up a Message in a Bottle"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:gold_hook",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:worm",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true,
+   "icon": "aquaculture:message_in_a_bottle"
+  },
+  {
+   "key": "meteorite",
+   "title": "Hunt a meteorite",
+   "desc": [
+    "Meteorites leave big craters in the ground.",
+    "The Meteorite Compass points to the nearest one.",
+    "Make it by putting a compass in an AE2 Charger.",
+    "Inside you find sky stone, certus quartz and a Mysterious Cube."
+   ],
+   "pos": [
+    8,
+    -4
+   ],
+   "deps": [
+    "wild_waystone"
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:meteorite_compass",
+     1
+    ],
+    [
+     "check",
+     "Found a meteorite"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     16
+    ],
+    [
+     "item",
+     "ae2:sky_stone_block",
+     16
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "capstone",
+   "title": "Valley Explorer",
+   "sub": "Chapter capstone",
+   "desc": [
+    "You know the land around your home.",
+    "A village, a shipwreck and a waystone to get back.",
+    "&6Reward:&r 3 waystones, a Warp Stone, a Gold Backpack and a Crown.",
+    "Now go further."
+   ],
+   "pos": [
+    12.5,
+    0
+   ],
+   "deps": [
+    "shipwreck",
+    "waystone",
+    "basket"
+   ],
+   "tasks": [
+    [
+     "check",
+     "I have a waystone network of 3 or more"
+    ],
+    [
+     "check",
+     "The valley is on my map"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:waystone",
+     3
+    ],
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_wandering_trader",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "size": 2.5,
+   "shape": "hexagon",
+   "icon": "minecraft:filled_map"
+  },
+  {
+   "key": "nether",
+   "title": "The Nether",
+   "desc": [
+    "A late goal. Only if you want it.",
+    "Build a frame of obsidian and light it with flint and steel.",
+    "The Nether has quartz, glowstone and blaze rods.",
+    "&6Careful:&r bring armor and a shield. Beds explode there."
+   ],
+   "pos": [
+    15,
+    0
+   ],
+   "deps": [
+    "capstone"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited the Nether"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:golden_apple",
+     4
+    ],
+    [
+     "item",
+     "minecraft:obsidian",
+     10
+    ],
+    [
+     "coins",
+     256
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "ancient_city",
+   "title": "The Ancient City",
+   "desc": [
+    "Far below the mountains, in the Deep Dark.",
+    "Be very quiet. Sneak. Noise wakes the Warden.",
+    "You do not have to fight it. Just leave.",
+    "The chests hold rare loot."
+   ],
+   "pos": [
+    15,
+    -2
+   ],
+   "deps": [
+    "capstone"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited an Ancient City"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_warden",
+     1
+    ],
+    [
+     "item",
+     "minecraft:golden_apple",
+     4
+    ],
+    [
+     "coins",
+     512
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "end",
+   "title": "The End",
+   "desc": [
+    "The last place to see.",
+    "Eyes of Ender lead you to a stronghold.",
+    "The Ender Dragon waits past the portal.",
+    "Beyond it are End cities, with elytra and shulker shells."
+   ],
+   "pos": [
+    15,
+    2
+   ],
+   "deps": [
+    "nether"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Visited the End"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_enderdragon",
+     1
+    ],
+    [
+     "item",
+     "minecraft:shulker_shell",
+     4
+    ],
+    [
+     "coins",
+     1024
+    ]
+   ],
+   "optional": true
+  }
+ ]
+}

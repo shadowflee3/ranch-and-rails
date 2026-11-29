@@ -1,18 +1,311 @@
 {
  "name": "farm",
- "title": "Farm, Garden and Fishing",
+ "title": "Farm and Garden",
  "icon": "farmersdelight:rich_soil",
  "group": "side",
  "order": 3,
- "subtitle": null,
+ "subtitle": "Crops, soil, fertilizer and seasons. Then cook it before you sell it",
  "repeatable": false,
  "quests": [
+  {
+   "key": "wild",
+   "title": "Wild crops",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Wild crops grow all over the world. Break them for seeds and crops.",
+    "Wild tomatoes grow in dry lands. Cabbage and beets grow on beaches.",
+    "Onions and carrots grow in plains and forests.",
+    "Rice grows in swamp and jungle ponds.",
+    "Farm & Charm adds wild corn, barley, oat, lettuce and strawberries."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Find a wild crop and plant what it drops"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     4
+    ],
+    [
+     "item",
+     "farmersdelight:tomato_seeds",
+     4
+    ],
+    [
+     "item",
+     "farm_and_charm:lettuce_seeds",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "icon": "farmersdelight:wild_tomatoes",
+   "sub": "Start here"
+  },
+  {
+   "key": "calendar",
+   "title": "Calendar",
+   "pos": [
+    2,
+    -3.5
+   ],
+   "desc": [
+    "Craft a Calendar from paper and a clock.",
+    "It shows the season and the day.",
+    "Hover over a seed to see its &eFertile Seasons&r.",
+    "Out of season, a crop grows very slowly.",
+    "The &6Seasons&r guide chapter has the full list."
+   ],
+   "tasks": [
+    [
+     "item",
+     "sereneseasons:calendar",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:beetroot_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:pumpkin_seeds",
+     4
+    ],
+    [
+     "item",
+     "minecraft:melon_seeds",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "wild"
+   ]
+  },
+  {
+   "key": "greenhouse",
+   "title": "Greenhouse",
+   "pos": [
+    4,
+    -3.5
+   ],
+   "desc": [
+    "Glass makes a greenhouse.",
+    "Put any glass block above a crop, up to 16 blocks up.",
+    "That crop then grows in every season.",
+    "Crops in a cave below Y 48, with no sky above, also grow all year."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a glass roof over a field"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glass",
+     64
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "calendar"
+   ],
+   "icon": "minecraft:glass"
+  },
+  {
+   "key": "veg",
+   "title": "Vegetable patch",
+   "pos": [
+    2,
+    -1.5
+   ],
+   "desc": [
+    "Grow cabbage, tomatoes and onions.",
+    "Tomato vines climb. Hang &eRope&r above them and they grow taller.",
+    "Cabbage is one of the few crops that grows in winter.",
+    "These three go into most soups and stews."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cabbage",
+     16
+    ],
+    [
+     "check",
+     "Also grow tomatoes and onions"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rope",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "wild"
+   ]
+  },
+  {
+   "key": "rice",
+   "title": "Rice paddy",
+   "pos": [
+    4,
+    -1.5
+   ],
+   "desc": [
+    "Plant rice in shallow water, one block deep.",
+    "It grows up out of the water.",
+    "Harvest the Rice Panicles and craft them into Rice.",
+    "Rice grows in summer and autumn."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:rice",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "veg"
+   ]
+  },
+  {
+   "key": "berries",
+   "title": "Strawberries and corn",
+   "pos": [
+    6,
+    -1.5
+   ],
+   "desc": [
+    "Both start as Farm & Charm wild crops.",
+    "Craft a strawberry into seeds.",
+    "Craft corn into Kernels to plant it.",
+    "Strawberries make jam and cake.",
+    "Corn makes whiskey and Roasted Corn."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:strawberry",
+     16
+    ],
+    [
+     "item",
+     "farm_and_charm:corn",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sugar",
+     16
+    ],
+    [
+     "item",
+     "bakery:jar",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "veg"
+   ]
+  },
+  {
+   "key": "cook",
+   "title": "Cook before you sell",
+   "pos": [
+    6,
+    -3.5
+   ],
+   "desc": [
+    "A raw crop sells for only a quarter spur.",
+    "A cooked meal sells for 3 to 12 spurs.",
+    "Wine sells for 12, beer 8, whiskey 20 and tea 5.",
+    "So cook or brew your harvest first.",
+    "See the &6Kitchen&r and &6Winery and Brewery&r chapters."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Turn a harvest into food or drink, then sell it"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bowl",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "veg"
+   ],
+   "icon": "kubejs:shipping_bin",
+   "sub": "The money tip"
+  },
   {
    "key": "compost",
    "title": "Organic compost",
    "pos": [
-    0,
-    0
+    2,
+    1
+   ],
+   "desc": [
+    "Craft Organic Compost. EMI shows the recipe.",
+    "Place it as a block.",
+    "It slowly turns into &eRich Soil&r.",
+    "It works faster in sunlight, next to water and near mushrooms."
    ],
    "tasks": [
     [
@@ -26,52 +319,102 @@
      "item",
      "farmersdelight:rich_soil",
      8
+    ],
+    [
+     "coins",
+     16
     ]
+   ],
+   "deps": [
+    "wild"
    ]
   },
   {
-   "key": "veg",
-   "title": "Vegetable patch",
-   "deps": [
-    "compost"
-   ],
+   "key": "richsoil",
+   "title": "Rich Soil",
    "pos": [
-    2,
-    -1
+    4,
+    1
+   ],
+   "desc": [
+    "Use a hoe on Rich Soil to make Rich Soil Farmland.",
+    "Crops on it sometimes get a free growth boost, like bone meal.",
+    "Mushrooms on plain Rich Soil can grow into big Mushroom Colonies.",
+    "Cut a full colony with shears."
    ],
    "tasks": [
     [
-     "item",
-     "farmersdelight:tomato",
-     16
-    ],
-    [
-     "item",
-     "farmersdelight:cabbage",
-     16
-    ],
-    [
-     "item",
-     "farmersdelight:onion",
-     16
+     "check",
+     "Till Rich Soil and plant on it"
     ]
    ],
    "rewards": [
     [
+     "item",
+     "farmersdelight:brown_mushroom_colony",
+     2
+    ],
+    [
+     "item",
+     "farmersdelight:red_mushroom_colony",
+     2
+    ],
+    [
      "coins",
      32
     ]
+   ],
+   "deps": [
+    "compost"
+   ],
+   "icon": "farmersdelight:rich_soil_farmland"
+  },
+  {
+   "key": "sprinkler",
+   "title": "Water Sprinkler",
+   "pos": [
+    6,
+    1
+   ],
+   "desc": [
+    "The Water Sprinkler keeps nearby farmland wet.",
+    "No more water holes in the middle of a field.",
+    "Right-click it to switch its spray mode."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:water_sprinkler",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "richsoil"
    ]
   },
   {
    "key": "grains",
    "title": "Grain field",
-   "deps": [
-    "compost"
-   ],
    "pos": [
     2,
-    1
+    2.5
+   ],
+   "desc": [
+    "Barley and oat feed the bakery and the brewery.",
+    "Look for Wild Barley and Wild Oat.",
+    "Or craft Oat Seeds: 2 wheat seeds and 2 bone meal make 2.",
+    "Nine barley or oat craft into a bale for storage."
    ],
    "tasks": [
     [
@@ -87,44 +430,159 @@
    ],
    "rewards": [
     [
+     "item",
+     "farm_and_charm:kernels",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:silo_wood",
+     1
+    ],
+    [
      "coins",
      32
     ]
+   ],
+   "deps": [
+    "wild"
    ]
   },
   {
-   "key": "grapes",
-   "title": "Vineyard",
-   "deps": [
-    "veg"
-   ],
+   "key": "silo",
+   "title": "Silo",
    "pos": [
     4,
-    -1
+    2.5
+   ],
+   "desc": [
+    "The Silo dries things.",
+    "Right-click it with items to fill it.",
+    "When they are dried, right-click with an empty hand to open the hatch.",
+    "Bone meal dries into &eFertilizer&r.",
+    "Wheat, barley, oat and corn dry into brewing grain."
    ],
    "tasks": [
     [
      "item",
-     "vinery:red_grape",
-     32
+     "farm_and_charm:silo_wood",
+     1
     ]
    ],
    "rewards": [
     [
+     "item",
+     "farm_and_charm:fertilizer",
+     18
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "grains"
+   ]
+  },
+  {
+   "key": "fertsoil",
+   "title": "Fertilized Soil",
+   "pos": [
+    6,
+    2.5
+   ],
+   "desc": [
+    "9 Fertilizer craft into Fertilized Soil.",
+    "Use a &ePitchfork&r on it. It uses up compost and boosts plants nearby.",
+    "Or use a hoe on a full block to make Fertilized Farmland.",
+    "That farmland sometimes boosts the crop on it.",
+    "Loose Fertilizer also works by hand on a few crops at once."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:fertilized_soil",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:pitchfork",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:compost",
+     4
+    ],
+    [
+     "item",
+     "farm_and_charm:water_sprinkler",
+     1
+    ],
+    [
      "coins",
      48
     ]
+   ],
+   "deps": [
+    "silo"
+   ]
+  },
+  {
+   "key": "carts",
+   "title": "Plow and Seeder",
+   "pos": [
+    4,
+    4
+   ],
+   "desc": [
+    "Farm & Charm has farm carts.",
+    "Right-click a tamed horse or donkey with a cart to hitch it.",
+    "The &ePlow&r works the ground while it is pulled. Shift right-click toggles it.",
+    "The &eSeeder&r sows seeds from its storage onto farmland.",
+    "The &eSupply Cart&r is a chest on wheels."
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:plow",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:seeder",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:supply_cart",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "grains"
    ]
   },
   {
    "key": "market",
    "title": "Seed market",
-   "deps": [
-    "grains"
-   ],
    "pos": [
-    4,
-    1
+    8,
+    0
+   ],
+   "desc": [
+    "Place the Market and a merchant moves in.",
+    "It sells seeds and saplings.",
+    "You pay with emeralds.",
+    "Good for crops you can not find in the wild."
    ],
    "tasks": [
     [
@@ -133,124 +591,227 @@
      1
     ]
    ],
-   "desc": [
-    "Buy seeds and saplings you can't find."
-   ],
    "rewards": [
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ],
     [
      "coins",
      64
     ]
-   ]
-  },
-  {
-   "key": "rod",
-   "title": "Better rod",
-   "pos": [
-    0,
-    3
    ],
-   "tasks": [
-    [
-     "item",
-     "aquaculture:iron_fishing_rod",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "aquaculture:iron_hook",
-     1
-    ]
-   ]
-  },
-  {
-   "key": "catch",
-   "title": "River catch",
    "deps": [
-    "rod"
-   ],
+    "veg",
+    "compost"
+   ]
+  },
+  {
+   "key": "fertilizers",
+   "title": "Three fertilizers",
    "pos": [
-    2,
-    3
+    10,
+    1
+   ],
+   "desc": [
+    "Farming for Blockheads has three fertilizers. Use them on farmland.",
+    "Red: crops grow faster.",
+    "Green: crops drop more.",
+    "Yellow: the farmland can not be trampled.",
+    "The effect can wear off, so keep some spare."
    ],
    "tasks": [
     [
      "item",
-     "aquaculture:smallmouth_bass",
+     "farmingforblockheads:green_fertilizer",
      4
-    ],
-    [
-     "item",
-     "aquaculture:brown_trout",
-     4
-    ],
-    [
-     "item",
-     "aquaculture:catfish",
-     2
     ]
    ],
    "rewards": [
+    [
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     8
+    ],
+    [
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     8
+    ],
     [
      "coins",
      48
     ]
+   ],
+   "deps": [
+    "market"
    ]
   },
   {
-   "key": "neptune",
-   "title": "Neptune's Bounty",
-   "deps": [
-    "catch"
-   ],
+   "key": "orchard",
+   "title": "Orchard",
    "pos": [
-    4,
-    3
+    10,
+    -1.5
+   ],
+   "desc": [
+    "Vinery adds Apple Trees and Cherry Trees. Look in plains.",
+    "Fruit grows on the leaves over time.",
+    "Apples go to the Apple Press for cider.",
+    "Cherries go into Cherry Wine."
    ],
    "tasks": [
     [
      "item",
-     "aquaculture:neptunes_bounty",
-     1
+     "minecraft:apple",
+     8
+    ],
+    [
+     "item",
+     "vinery:cherry",
+     8
     ]
-   ],
-   "desc": [
-    "A rare treasure chest from the sea."
    ],
    "rewards": [
     [
+     "item",
+     "vinery:apple_tree_sapling",
+     2
+    ],
+    [
+     "item",
+     "vinery:dark_cherry_sapling",
+     2
+    ],
+    [
      "coins",
-     128
+     48
     ]
+   ],
+   "deps": [
+    "market"
    ]
+  },
+  {
+   "key": "grapes",
+   "title": "Vineyard",
+   "pos": [
+    12,
+    -1.5
+   ],
+   "desc": [
+    "Wild grape bushes grow in many biomes.",
+    "Jungle, savanna and taiga each have their own kind.",
+    "Craft a grape into seeds.",
+    "Plant the seeds on a &eGrapevine Stem&r. 2 logs make 4 stems.",
+    "Right-click a ripe stem to pick the grapes.",
+    "The &6Winery and Brewery&r chapter goes on from here."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Harvest 16 grapes of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:grapevine_stem",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "orchard"
+   ],
+   "icon": "vinery:red_grape"
   },
   {
    "key": "harvest",
    "title": "Harvest festival",
-   "sub": "A full year of farming",
-   "deps": [
-    "grapes",
-    "market",
-    "neptune"
-   ],
    "pos": [
-    6,
-    1
+    13,
+    1.5
    ],
-   "size": 1.5,
+   "desc": [
+    "A full year of farming.",
+    "Bring a big harvest.",
+    "Tick the box when you have farmed in all four seasons.",
+    "",
+    "Reward: the Neptunium Hoe.",
+    "Farmland tilled with it stays wet."
+   ],
    "tasks": [
     [
-     "check"
+     "item",
+     "minecraft:wheat",
+     64
+    ],
+    [
+     "item",
+     "farmersdelight:cabbage",
+     32
+    ],
+    [
+     "item",
+     "farm_and_charm:corn",
+     32
+    ],
+    [
+     "item",
+     "minecraft:pumpkin",
+     16
+    ],
+    [
+     "check",
+     "Farmed through all four seasons"
     ]
    ],
    "rewards": [
     [
+     "item",
+     "aquaculture:neptunium_hoe",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     32
+    ],
+    [
+     "item",
+     "farm_and_charm:water_sprinkler",
+     2
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_rabbit",
+     1
+    ],
+    [
      "coins",
-     256
+     384
+    ],
+    [
+     "xp",
+     200
     ]
-   ]
+   ],
+   "deps": [
+    "grapes",
+    "fertilizers",
+    "fertsoil",
+    "greenhouse",
+    "rice"
+   ],
+   "size": 2.25,
+   "shape": "hexagon",
+   "sub": "Chapter capstone",
+   "icon": "minecraft:hay_block"
   }
  ]
 }

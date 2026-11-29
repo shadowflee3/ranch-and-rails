@@ -1,0 +1,635 @@
+{
+ "name": "trail_riding",
+ "title": "Trail Riding",
+ "icon": "swem:whistle",
+ "group": "side",
+ "order": 17,
+ "subtitle": "Pack the saddle bags. The valley is waiting.",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "start",
+   "title": "Out the gate",
+   "sub": "Start here",
+   "desc": [
+    "Time to see the valley from the saddle.",
+    "Tack up a horse you trust and ride out of the ranch.",
+    "Stay at a walk or trot until you both feel ready.",
+    "Tip: mark the ranch on your map before you leave."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "check",
+     "Rode my horse out of the ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sugar_cube",
+     8
+    ],
+    [
+     "item",
+     "minecraft:carrot",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "shape": "square",
+   "size": 1.5
+  },
+  {
+   "key": "bags",
+   "title": "Saddle bags",
+   "desc": [
+    "A saddle bag gives your horse its own storage.",
+    "Put it in the Saddle Bag slot of the horse's tack screen.",
+    "Craft: 3 carpet, 3 refined leather and 2 chests.",
+    "Any colour is fine. Pick one you like."
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "start"
+   ],
+   "tasks": [
+    [
+     "check",
+     "My horse wears a saddle bag"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "item",
+     "swem:oat_bushel",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "swem:saddle_bag_brown"
+  },
+  {
+   "key": "whistle",
+   "title": "Horse whistle",
+   "desc": [
+    "The whistle calls your own horse to you.",
+    "Handy when it wanders off at a rest stop.",
+    "Look up the recipe in EMI. It needs a star worm."
+   ],
+   "pos": [
+    2,
+    -2
+   ],
+   "deps": [
+    "start"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:whistle",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "lunch",
+   "title": "Pack a lunch",
+   "desc": [
+    "The Lunch Basket carries food for the road.",
+    "Fill it with cooked meals from your kitchen.",
+    "Put it in the saddle bag or keep it on your hotbar.",
+    "Tip: bring carrots or sugar cubes for the horse too."
+   ],
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "start"
+   ],
+   "tasks": [
+    [
+     "item",
+     "supplementaries:lunch_basket",
+     1
+    ],
+    [
+     "check",
+     "Filled it with cooked food"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:egg_sandwich",
+     4
+    ],
+    [
+     "item",
+     "minecraft:apple",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "km1",
+   "title": "One kilometre",
+   "desc": [
+    "Ride 1000 blocks from home.",
+    "Check the distance on your map or with F3.",
+    "Gallop has a cooldown. Save it for open ground."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "bags"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Rode 1 km from the ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:speed_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:sugar_cube",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "water",
+   "title": "Water stop",
+   "desc": [
+    "Horses get thirsty on long rides.",
+    "A thirsty horse will not go fast.",
+    "Stop at a river or lake and let it drink."
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "deps": [
+    "km1"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Watered my horse on the trail"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:water_bucket",
+     1
+    ],
+    [
+     "item",
+     "swem:timothy_bushel",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "village",
+   "title": "Ride into town",
+   "desc": [
+    "Ride your horse to a village.",
+    "Tie it up with a lead while you trade.",
+    "Tip: follow way signs if you find them. They point to villages."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "km1"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Rode to a village"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ],
+    [
+     "item",
+     "swem:alfalfa_bushel",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "camp",
+   "title": "Make camp",
+   "desc": [
+    "A sleeping bag is a bed for the road.",
+    "It does not change your spawn point. Home stays home.",
+    "Sneak and use it to lay it out. Light a campfire next to it.",
+    "Any colour of sleeping bag is fine."
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "lunch"
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:campfire",
+     1
+    ],
+    [
+     "check",
+     "Slept in a sleeping bag on the trail"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     4
+    ],
+    [
+     "item",
+     "minecraft:baked_potato",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "picnic",
+   "title": "Trail picnic",
+   "desc": [
+    "Find a spot with a view.",
+    "Set the lunch basket down and eat a cooked meal together.",
+    "Tip: a campfire cooks raw food without any fuel."
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "camp"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Ate a cooked meal on a picnic"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:apple_pie_slice",
+     4
+    ],
+    [
+     "item",
+     "minecraft:honey_bottle",
+     2
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_bee",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "markers",
+   "title": "Mark the trail",
+   "desc": [
+    "Make your favourite route easy to follow.",
+    "Use way signs, lanterns or map waypoints.",
+    "Tip: a way sign is made from any wooden sign."
+   ],
+   "pos": [
+    6,
+    -2
+   ],
+   "deps": [
+    "water"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Marked a trail from the ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:way_sign_oak",
+     4
+    ],
+    [
+     "item",
+     "minecraft:lantern",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "waystones",
+   "title": "Trail stops",
+   "desc": [
+    "Place a waystone at a good stop along the trail.",
+    "Activate it. Now you can get back there quickly.",
+    "Tip: put one at the far end of your longest trail."
+   ],
+   "pos": [
+    8,
+    -2
+   ],
+   "deps": [
+    "markers"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Placed a waystone on the trail"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "item",
+     "waystones:return_scroll",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "km5",
+   "title": "Five kilometres",
+   "desc": [
+    "A real journey. 5000 blocks from home.",
+    "Pack food, a sleeping bag and feed for the horse.",
+    "Take it in stages. Camp when it gets dark."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "village"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Rode 5 km from the ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "size": 1.5
+  },
+  {
+   "key": "together",
+   "title": "Ride together",
+   "desc": [
+    "Two riders, two horses, one trail.",
+    "Pick a place neither of you has seen yet.",
+    "Tip: share your waypoints so you both find the way home."
+   ],
+   "pos": [
+    8,
+    2
+   ],
+   "deps": [
+    "picnic"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Went on a trail ride together"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "item",
+     "minecraft:cookie",
+     16
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "visit",
+   "title": "Visit each other's ranch",
+   "desc": [
+    "Ride over to see each other's place.",
+    "Bring a small gift for the horses.",
+    "Tip: a pair of sharestones makes the trip home quick."
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "deps": [
+    "together"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Rode to the other ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:rainbow_sweet_feed",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_donkey",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "capstone",
+   "title": "The Long Ride",
+   "sub": "Chapter capstone",
+   "desc": [
+    "The big one. Go together.",
+    "Ride far, camp overnight and ride home the next day.",
+    "&6Reward:&r an Iron Backpack, a Warp Stone, horse potions, feed and a Crown.",
+    "Your horses earned it too."
+   ],
+   "pos": [
+    11,
+    0
+   ],
+   "deps": [
+    "km5",
+    "together",
+    "waystones"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Two riders set out together"
+    ],
+    [
+     "check",
+     "Camped overnight on the trail"
+    ],
+    [
+     "check",
+     "Rode home again"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ],
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "swem:rainbow_sweet_feed",
+     2
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "size": 2.5,
+   "shape": "hexagon",
+   "icon": "swem:horse_armor_leather"
+  }
+ ]
+}

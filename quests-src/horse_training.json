@@ -4,12 +4,62 @@
  "icon": "swem:jump_xc_gold",
  "group": "side",
  "order": 0,
- "subtitle": null,
+ "subtitle": "Bond with your horse, level it up and build a course",
  "repeatable": false,
  "quests": [
   {
+   "key": "halter",
+   "title": "Halter and lead",
+   "desc": [
+    "A &6halter&r is for leading and tying up. It is not for riding.",
+    "Recipe: 4 carpets of one colour and 1 iron nugget. Any colour works.",
+    "Right-click your tamed horse with it to put it on.",
+    "Then right-click the horse with a &6lead&r and walk.",
+    "Tip: SWEM adds a lead recipe. 4 string and 1 Star Worm Goop make 2 leads."
+   ],
+   "pos": [
+    0,
+    -2
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make any halter"
+    ],
+    [
+     "item",
+     "minecraft:lead",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "item",
+     "minecraft:apple",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
    "key": "brush",
    "title": "Grooming",
+   "desc": [
+    "Recipe: 1 wooden slab and 1 dried kelp.",
+    "Right-click your horse with the brush.",
+    "Each brush gives a little &6Affinity&r. That is how much your horse trusts you.",
+    "Purple and green sparkles mean it worked.",
+    "Red sparkles mean the horse has had enough for today.",
+    "You get 7 good brushes per horse each day."
+   ],
    "pos": [
     0,
     0
@@ -21,10 +71,12 @@
      1
     ]
    ],
-   "desc": [
-    "A brushed horse is a happy horse."
-   ],
    "rewards": [
+    [
+     "item",
+     "swem:sugar_cube",
+     8
+    ],
     [
      "coins",
      16
@@ -32,24 +84,76 @@
    ]
   },
   {
-   "key": "cones",
-   "title": "Practice course",
+   "key": "treats",
+   "title": "Treats",
+   "desc": [
+    "Hold a treat and right-click your horse.",
+    "Good treats: sugar cubes, carrots, apples, melon slices, sweet berries.",
+    "Sugar cubes: 4 sugar make 8.",
+    "Only the first 3 treats each day add Affinity.",
+    "Too many of one treat makes the horse grumpy. You will see red sparkles."
+   ],
+   "pos": [
+    0,
+    2
+   ],
    "deps": [
     "brush"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:sugar_cube",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:apple",
+     8
+    ],
+    [
+     "item",
+     "minecraft:carrot",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "gaits",
+   "title": "Learn the gaits",
+   "desc": [
+    "A gait is how fast the horse moves.",
+    "Press &6H&r to go one gait faster. Press &6G&r to go one slower.",
+    "The order is Walk, Trot, Canter, Extended Canter, Gallop.",
+    "Press &6S&r, or let go of W, to drop back to a walk.",
+    "A gallop only lasts a short time. Then it needs a rest before you can gallop again.",
+    "You need a bridle to steer."
    ],
    "pos": [
     2,
     0
    ],
+   "deps": [
+    "brush"
+   ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Ride at every gait, from walk to gallop"
     ]
    ],
-   "desc": [
-    "Set up cones and practice turns."
-   ],
    "rewards": [
+    [
+     "item",
+     "swem:oat_bushel",
+     8
+    ],
     [
      "coins",
      24
@@ -57,23 +161,220 @@
    ]
   },
   {
-   "key": "speed",
-   "title": "Speed training",
-   "deps": [
-    "cones"
+   "key": "whistle",
+   "title": "Horse whistle",
+   "desc": [
+    "A whistle calls your horse to you.",
+    "Recipe: 1 Shining Amethyst Shard, 1 Star Worm, 1 ender pearl, 1 bone.",
+    "Right-click your horse with it to pair them.",
+    "Tap right-click to call at a trot. Hold it longer to call at a canter.",
+    "The horse must be awake and in a loaded area to hear you.",
+    "See the Horses guide for where Star Worms and shards come from."
    ],
    "pos": [
-    4,
-    -1
+    2,
+    -2
+   ],
+   "deps": [
+    "halter"
    ],
    "tasks": [
     [
      "item",
-     "swem:speed_xp_potion",
+     "swem:whistle",
      1
     ]
    ],
    "rewards": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "tracker",
+   "title": "Tracker",
+   "desc": [
+    "A tracker remembers where your horses are.",
+    "Recipe: 1 Shining Amethyst Shard, 2 iron bars, 1 ender pearl, 1 redstone.",
+    "Right-click a tamed horse with it to start tracking.",
+    "Right-click the air to read the last known spot of each tracked horse.",
+    "Sneak + right-click the horse to stop tracking it.",
+    "One tracker can follow many horses."
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "deps": [
+    "whistle"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:tracker",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:name_tag",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "trail",
+   "title": "Trail ride",
+   "sub": "Go exploring",
+   "desc": [
+    "Take your horse out and see the world.",
+    "Horses swim on their own in deep water. Swimming is slow.",
+    "A fall of 9 blocks or more hurts the horse.",
+    "Horses do not eat or drink while they are on a lead or tied up.",
+    "Plant the waystone at the far end. Then you can warp home and back."
+   ],
+   "pos": [
+    4,
+    -3.5
+   ],
+   "deps": [
+    "gaits"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Ride 1,000 blocks away from home and back"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:waystone",
+     1
+    ],
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "cones",
+   "title": "Practice course",
+   "desc": [
+    "Cones mark out a riding pattern.",
+    "Recipe: 3 dried kelp and 1 dye make 4 cones. Any colour works.",
+    "Try a line of cones and weave through them at a trot.",
+    "Then try it at a canter.",
+    "Tip: press &6N&r for tank controls. A and D then turn the horse and the mouse just looks around."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "gaits"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Set up cones and ride a pattern"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_pole",
+     6
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "barrels",
+   "title": "Barrel racing",
+   "desc": [
+    "Recipe: 8 dried kelp make 1 Western Barrel.",
+    "Place three barrels in a triangle.",
+    "Ride a loop around each one as fast as you can. That is a barrel race.",
+    "Time each other and see who wins.",
+    "Tip: use shears on a barrel to cut it into 2 half barrels. Those hold water."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "cones"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:western_barrel",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:speed_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "speed",
+   "title": "Speed training",
+   "desc": [
+    "Your horse earns &6Speed&r XP for every block you ride.",
+    "Faster gaits cover more ground, so they earn XP faster.",
+    "Walk, trot and canter never change speed.",
+    "A higher Speed level makes the extended canter and the gallop faster.",
+    "Check the level in the horse inventory. Sneak + right-click the horse, or press E while riding."
+   ],
+   "pos": [
+    6,
+    -2
+   ],
+   "deps": [
+    "cones"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Reach Speed level 2"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:speed_xp_potion",
+     2
+    ],
     [
      "coins",
      48
@@ -83,21 +384,32 @@
   {
    "key": "jump",
    "title": "Jump training",
+   "desc": [
+    "Hold &6Space&r to fill the jump bar. Let go to jump.",
+    "Hold W as well, or the horse only hops on the spot.",
+    "Each jump gives &6Jump&r XP.",
+    "Level 1 clears under 2 blocks. Level 5 clears almost 6.",
+    "A horse with low Affinity may refuse a jump. Keep brushing."
+   ],
+   "pos": [
+    6,
+    2
+   ],
    "deps": [
     "cones"
    ],
-   "pos": [
-    4,
-    1
-   ],
    "tasks": [
     [
-     "item",
-     "swem:jump_xp_potion",
-     1
+     "check",
+     "Reach Jump level 2"
     ]
    ],
    "rewards": [
+    [
+     "item",
+     "swem:jump_xp_potion",
+     2
+    ],
     [
      "coins",
      48
@@ -105,15 +417,222 @@
    ]
   },
   {
+   "key": "affinity",
+   "title": "Building trust",
+   "desc": [
+    "&6Affinity&r is the bond between you and your horse.",
+    "It goes up when you ride, brush and give treats.",
+    "High Affinity means fewer refused jumps and gait changes.",
+    "Hurting your horse lowers it. Never hit your horse.",
+    "Affinity has more levels than the other skills, so it takes the longest."
+   ],
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "treats"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Raise your horse's Affinity by one level"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:affinity_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:sugar_cube",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "desens",
+   "title": "Spook training",
+   "desc": [
+    "Scary things teach a horse to stay calm.",
+    "Hoolahoop: 4 sticks. Tarp: 4 dried kelp.",
+    "Right-click the horse with one. It may buck at first, so stand clear.",
+    "Keep going until the sparkles turn grey.",
+    "Use the same item 3 days in a row for a big Affinity bonus.",
+    "Bells, Pom Poms and Shopping Bags work the same way."
+   ],
+   "pos": [
+    2,
+    3.5
+   ],
+   "deps": [
+    "affinity"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:hoolahoop",
+     1
+    ],
+    [
+     "item",
+     "swem:tarp",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:affinity_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "golden",
+   "title": "Golden treats",
+   "desc": [
+    "Some treats are special. They give a huge amount of Affinity.",
+    "Golden Carrot and Glistening Melon: a big boost.",
+    "Golden Apple: twice as much.",
+    "Enchanted Golden Apple: five times as much.",
+    "They also heal the horse to full.",
+    "Glistening Melon: 1 glistering melon slice and 1 Cantazarite."
+   ],
+   "pos": [
+    4,
+    3.5
+   ],
+   "deps": [
+    "affinity"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Feed your horse a golden treat"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:glistening_melon",
+     1
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "measure",
+   "title": "Measurement Tool",
+   "desc": [
+    "This tool builds show jumps.",
+    "Recipe: 1 iron ingot, 2 iron nuggets, 1 dried kelp.",
+    "Place two blocks in a straight line with exactly 5 empty spaces between them.",
+    "Face the first block and right-click it with the tool.",
+    "Step sideways, face the second block and right-click it.",
+    "The Jump Builder screen opens."
+   ],
+   "pos": [
+    8,
+    2
+   ],
+   "deps": [
+    "jump"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:measurement_tool",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "jumpbuild",
+   "title": "Build a show jump",
+   "desc": [
+    "In the Jump Builder you pick what the jump looks like.",
+    "&6Add Layer&r makes it one block taller. A jump can have up to 5 layers.",
+    "Click the buttons to change rails, planks, colours and the side posts.",
+    "Right-click a jump with the tool to edit it again.",
+    "To remove a jump, use the &6Destroy&r button. Do not break it by hand."
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "deps": [
+    "measure"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a jump with the Jump Builder"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:jump_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:medium_rubber_mat",
+     16
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
    "key": "xc",
    "title": "Cross-country course",
+   "desc": [
+    "XC means cross-country. These are solid jumps out in the open.",
+    "An XC Jump Spawn is a throwable item. Throw it and a ready-made jump appears.",
+    "Bronze: 2 wooden fences and 1 copper ingot.",
+    "Each throw picks one of five bronze designs.",
+    "Set four of them along a trail."
+   ],
+   "pos": [
+    8,
+    0
+   ],
    "deps": [
     "speed",
     "jump"
-   ],
-   "pos": [
-    6,
-    0
    ],
    "tasks": [
     [
@@ -127,6 +646,134 @@
      "item",
      "waystones:waystone",
      1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "xc_silver",
+   "title": "Bigger fences",
+   "desc": [
+    "Silver XC jumps are the next set of designs.",
+    "Recipe: 2 wooden fences, 2 iron ingots, 2 logs.",
+    "There is a diagonal version of every XC jump too.",
+    "Work up to these once your horse has a few Jump levels."
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "deps": [
+    "xc"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:jump_xc_silver",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "awards",
+   "title": "Ribbons and trophies",
+   "desc": [
+    "Every show needs prizes.",
+    "Rosette: 1 carpet and 1 dye. Hang it on a wall.",
+    "Ribbons, plaques and trophies cannot be crafted in this pack.",
+    "This quest gives you a starter set of prizes to hand out."
+   ],
+   "pos": [
+    10,
+    -2
+   ],
+   "deps": [
+    "speed"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Craft any rosette"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:trophy_bronze",
+     1
+    ],
+    [
+     "item",
+     "swem:trophy_silver",
+     1
+    ],
+    [
+     "item",
+     "swem:plaque_gold",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "champion",
+   "title": "Champion horse",
+   "sub": "Max out Speed and Jump",
+   "desc": [
+    "Speed and Jump both stop at level 5.",
+    "At Speed 5 the gallop is much faster than at level 1.",
+    "At Jump 5 a galloping horse can leap a gap about 11 blocks wide.",
+    "XP potions help. Right-click a tamed horse with one.",
+    "XP potions cannot be crafted. Find them in chests or earn them from quests."
+   ],
+   "pos": [
+    8,
+    -3.5
+   ],
+   "deps": [
+    "speed"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Reach Speed level 5"
+    ],
+    [
+     "check",
+     "Reach Jump level 5"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "swem:booster_health",
+     1
+    ],
+    [
+     "coins",
+     256
     ]
    ]
   },
@@ -134,14 +781,22 @@
    "key": "show",
    "title": "Host a horse show",
    "sub": "Invite your friends",
-   "deps": [
-    "xc"
+   "desc": [
+    "Time for the big event.",
+    "Gold XC jumps are the fanciest set.",
+    "Recipe: 4 wooden fences, 2 gold ingots, 2 logs, 1 Shining Amethyst Shard.",
+    "Build a ring, set your course and invite a friend.",
+    "Hand out the trophy to the winner."
    ],
    "pos": [
-    8,
+    12,
     0
    ],
-   "size": 1.5,
+   "deps": [
+    "xc_silver",
+    "jumpbuild",
+    "awards"
+   ],
    "tasks": [
     [
      "item",
@@ -149,10 +804,17 @@
      4
     ]
    ],
-   "desc": [
-    "Build a show ring and hold an event."
-   ],
    "rewards": [
+    [
+     "item",
+     "swem:trophy_gold",
+     1
+    ],
+    [
+     "item",
+     "swem:ribbon_champion",
+     1
+    ],
     [
      "item",
      "sophisticatedbackpacks:iron_backpack",
@@ -162,7 +824,9 @@
      "coins",
      256
     ]
-   ]
+   ],
+   "size": 2,
+   "shape": "hexagon"
   }
  ]
 }

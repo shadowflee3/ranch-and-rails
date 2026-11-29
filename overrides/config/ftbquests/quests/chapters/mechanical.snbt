@@ -16,16 +16,33 @@
 			id: "10ECD6620D613109"
 			rewards: [
 				{
-					count: 8
+					count: 16
 					id: "40E8AB544E7F7EC5"
 					item: {
 						count: 1
-						id: "create:cogwheel"
+						id: "create:andesite_alloy"
 					}
 					type: "item"
 				}
 				{
+					count: 8
 					id: "12A314E9AC636425"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "65B9005A7E400880"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7B188FC92ABEA326"
 					type: "xp"
 					xp: 25
 				}
@@ -46,6 +63,115 @@
 		}
 		{
 			dependencies: ["10ECD6620D613109"]
+			id: "39470F46D854DB22"
+			rewards: [
+				{
+					count: 8
+					id: "18C6D6CDC7D2FD9E"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5EAB07C61626C4BF"
+					item: {
+						count: 1
+						id: "minecraft:stripped_oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "00260BD01E47CE3C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "472ACEFA1A994E5D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "0771FAB350878C40"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3DB5FBC102FA7AF8"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "363A19FE6BCEB8A2"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39470F46D854DB22"]
+			id: "5E307DFD9E2FF53D"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "4B4BD91065A85728"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "582F5A7AC3F4B3E5"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7DC854FD5404F419"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4EB6F04AE9FEA3B0"
+					item: {
+						count: 1
+						id: "create:hand_crank"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["39470F46D854DB22"]
 			id: "5DCA1AD17C0C37DB"
 			rewards: [
 				{
@@ -59,6 +185,30 @@
 				}
 				{
 					id: "47105907A76B3396"
+					item: {
+						count: 1
+						id: "minecraft:water_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "07EF44B2D07B490B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "47BE218593655254"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "21C7E26985E8D40A"
 					type: "xp"
 					xp: 25
 				}
@@ -73,15 +223,26 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 4.0d
+			y: -1.5d
 		}
 		{
-			dependencies: ["10ECD6620D613109"]
-			id: "13A5211BBBB75269"
+			dependencies: ["5DCA1AD17C0C37DB"]
+			id: "13C5D2B86F2195CB"
+			optional: true
 			rewards: [
 				{
-					id: "7F07B938365BE056"
+					count: 4
+					id: "04023275297F8370"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "61F6B6CF4765E8E0"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -89,26 +250,290 @@
 					type: "item"
 				}
 				{
-					id: "1A3688AED2328794"
+					id: "28690E344B8B5C73"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					id: "09D2F8E2E8617DCF"
+					id: "60728C5B9CBC4EE8"
 					item: {
 						count: 1
-						id: "create:goggles"
+						id: "create:large_water_wheel"
 					}
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["5DCA1AD17C0C37DB"]
+			id: "0D848626F83BC37E"
+			rewards: [
+				{
+					count: 16
+					id: "3B7BC6C254EA5621"
+					item: {
+						count: 1
+						id: "create:white_sail"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "20E7FB6BCAF7063C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "53E171B0978CC371"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "518B831C603132AA"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["39470F46D854DB22"]
+			id: "693A1E0A471988BC"
+			rewards: [
+				{
+					count: 8
+					id: "4DF6453917544DF8"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B99D1DF56322052"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "517F8B41A33803D8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7FEF9DF2AA88F913"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2772709E6D3AC47A"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DCA1AD17C0C37DB"]
+			id: "4FEF8BCC9B8A122F"
+			rewards: [
+				{
+					count: 2
+					id: "3884D749EB581817"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7EF98F17C43E4C49"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "51869F968DC36C1C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3A1F33586A50ED6E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4F55A556ADB0343B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1192E4B3E2865B39"
+					item: {
+						count: 1
+						id: "create:speedometer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5DCA1AD17C0C37DB", "693A1E0A471988BC"]
+			id: "100030737564AEE7"
+			rewards: [
+				{
+					count: 8
+					id: "1C735EF51CC651E1"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4B05B49EA8538697"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2709356D8C179666"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0E2B731AB568DAEA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "59C31E89CA6FF902"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+				{
+					id: "0AB3BEE48DDA063E"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["693A1E0A471988BC"]
+			id: "10B88822AC9F0823"
+			rewards: [
+				{
+					count: 24
+					id: "2CAA54980967FECA"
+					item: {
+						count: 1
+						id: "minecraft:dried_kelp"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02DE58451424159A"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+				{
+					id: "54365896AF9D984D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "00043B0177C6D453"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6844CAFC6B4AF1E5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "31222F4B09B92F0F"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["693A1E0A471988BC"]
 			id: "533DD6B5F2515804"
 			rewards: [
 				{
@@ -122,6 +547,22 @@
 				}
 				{
 					id: "38F06C7D25D94979"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2A80E07CAB19B7A1"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "48DADA25AC0AD7B0"
 					type: "xp"
 					xp: 25
 				}
@@ -136,48 +577,32 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.0d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["5DCA1AD17C0C37DB"]
-			id: "100030737564AEE7"
+			dependencies: ["100030737564AEE7", "4FEF8BCC9B8A122F"]
+			id: "13A5211BBBB75269"
 			rewards: [
 				{
-					count: 8
-					id: "1C735EF51CC651E1"
+					id: "7F07B938365BE056"
 					item: {
 						count: 1
-						id: "minecraft:iron_ingot"
+						id: "create:stressometer"
 					}
 					type: "item"
 				}
 				{
-					id: "4B05B49EA8538697"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "59C31E89CA6FF902"
+					id: "1A3688AED2328794"
 					item: {
 						count: 1
-						id: "create:mechanical_press"
+						id: "create:wrench"
 					}
 					type: "item"
 				}
-			]
-			x: 4.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["533DD6B5F2515804"]
-			id: "07AA2D694EE4E8B9"
-			rewards: [
 				{
-					count: 3
-					id: "2577A3779864A9D1"
+					count: 2
+					id: "75FBA45BECD37CEB"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -185,24 +610,72 @@
 					type: "item"
 				}
 				{
-					id: "22032CF785EC0673"
+					id: "4C142A859C7BE8FB"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					count: 2L
-					id: "0ADC4CBEC0D03A1F"
+					id: "09D2F8E2E8617DCF"
 					item: {
 						count: 1
-						id: "create:mechanical_harvester"
+						id: "create:goggles"
 					}
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 8.0d
 			y: -1.5d
+		}
+		{
+			dependencies: ["100030737564AEE7"]
+			id: "3AFB74F64FC312B4"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "0F452EFE3FBC1816"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "0579FD6481A5DB15"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F2C8B9C6E9EDCBC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2843879B204147B1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0D0AAF675CE58BA9"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["100030737564AEE7"]
@@ -213,12 +686,29 @@
 					id: "236296574CD62F42"
 					item: {
 						count: 1
-						id: "create:zinc_ingot"
+						id: "create:raw_zinc"
 					}
 					type: "item"
 				}
 				{
 					id: "5807C437729E056F"
+					item: {
+						count: 1
+						id: "create:whisk"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3BFEB83258409776"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "75193F5F047A0251"
 					type: "xp"
 					xp: 25
 				}
@@ -241,15 +731,386 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.0d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["07AA2D694EE4E8B9", "104D686CD123B885"]
-			id: "1E8A2CF9A0ED97E1"
+			dependencies: ["10B88822AC9F0823", "100030737564AEE7"]
+			id: "38ABF997E20AB07D"
 			rewards: [
 				{
-					id: "78B85EC92635278B"
+					count: 4
+					id: "677BCC0C1D0774A4"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4DC9D81B950DA183"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+				{
+					id: "313A558FCB210F23"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1166C6E81F7107D9"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0C8925541565F718"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "42334F56CF2BB96A"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6D2183C410B98C2A"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["533DD6B5F2515804"]
+			id: "508807F807C3250C"
+			rewards: [
+				{
+					count: 32
+					id: "31AC5CA9CCE1A54A"
+					item: {
+						count: 1
+						id: "minecraft:wheat"
+					}
+					type: "item"
+				}
+				{
+					id: "76E8D705B94AC60B"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1226D71D62BC675F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3708DFB2C90775E8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "3E8F4527618AD736"
+					item: {
+						count: 1
+						id: "create:dough"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["100030737564AEE7"]
+			id: "575495E6E72BBD86"
+			rewards: [
+				{
+					count: 4
+					id: "7EDFF74615C89CB4"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+				{
+					id: "43A9E0D2CEF143CB"
+					item: {
+						count: 1
+						id: "minecraft:campfire"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7D964EEAA5EAB033"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "652C9C07CD19FFBE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0AD42CC8AFF79589"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["575495E6E72BBD86"]
+			id: "59F4A4F7281AE04D"
+			rewards: [
+				{
+					count: 64
+					id: "5D3BDD8BB3750D35"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					type: "item"
+				}
+				{
+					count: 18
+					id: "070A824C686B4B34"
+					item: {
+						count: 1
+						id: "minecraft:iron_nugget"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55F3F7D82BCE5A9D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "50746A398990BA60"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0869CA0C3F0BD1D1"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["575495E6E72BBD86"]
+			id: "67D6B93521CA17CC"
+			rewards: [
+				{
+					id: "62355C6C0883CE33"
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "41722BB5E772CD3B"
+					item: {
+						count: 1
+						id: "minecraft:soul_campfire"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "55AE30EA1D65E445"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0A1F08C750AFB44E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6ADF1A12F02D0D5C"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["100030737564AEE7"]
+			id: "43077E0406DF0763"
+			rewards: [
+				{
+					id: "14923AF87E3CD257"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1B04652AB0C76645"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "66C16530E844E059"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "180186B6373E57B2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "10232590379707A3"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["38ABF997E20AB07D"]
+			id: "06799982AA991F73"
+			rewards: [
+				{
+					count: 4
+					id: "6D797CAFB102A29A"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+				{
+					id: "4293BE33E4D1130E"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A427B93031993E2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "44E249FC31EE66DE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "431CCDF3E3C93591"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["508807F807C3250C", "38ABF997E20AB07D"]
+			id: "1805ACBE7D0AD1A9"
+			rewards: [
+				{
+					id: "054DD4B62382934B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "2885D4635D80AAA9"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "5ECA4A7A2D64E867"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -257,11 +1118,283 @@
 					type: "item"
 				}
 				{
-					id: "049649C6081FE8FA"
+					count: 2
+					id: "1E30C5260DB9E739"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4809C31197DA8261"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					count: 32L
+					id: "41CA64F3BB18C2F4"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["693A1E0A471988BC"]
+			id: "43870996280347E3"
+			rewards: [
+				{
+					count: 6
+					id: "5E8AE983FAADB65E"
+					item: {
+						count: 1
+						id: "create:linear_chassis"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "350B72BC5A997E25"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C93C4EA9604BDF0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2B4CD3591F568329"
 					type: "xp"
 					xp: 25
 				}
 			]
+			tasks: [
+				{
+					id: "721C73FEF887AECC"
+					item: {
+						count: 1
+						id: "create:mechanical_bearing"
+					}
+					type: "item"
+				}
+				{
+					id: "3854EE18105E4306"
+					item: {
+						count: 1
+						id: "create:super_glue"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["43870996280347E3", "100030737564AEE7"]
+			id: "07AA2D694EE4E8B9"
+			rewards: [
+				{
+					count: 4
+					id: "2577A3779864A9D1"
+					item: {
+						count: 1
+						id: "create:mechanical_harvester"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22032CF785EC0673"
+					item: {
+						count: 1
+						id: "create:mechanical_plough"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "408828FC40D87EA0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7B0A98CDE353FAC5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "0ADC4CBEC0D03A1F"
+					item: {
+						count: 1
+						id: "create:mechanical_harvester"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["43870996280347E3"]
+			id: "2CB15506DCCBDE5F"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "2294ED0D362E88FB"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "43864EA5D7322D48"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69EB98FEBDE151C7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3F13B4A8C53E056D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3E5E0DC773C3C20C"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["07AA2D694EE4E8B9"]
+			id: "1F5D33E3CDA2F061"
+			rewards: [
+				{
+					count: 2
+					id: "337D44EDBBBD3453"
+					item: {
+						count: 1
+						id: "create:portable_storage_interface"
+					}
+					type: "item"
+				}
+				{
+					id: "3E041A34E4DB8D11"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "725ECB5F0A04FB88"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "42450D75AD7CB8CE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "71A9242624CDB62B"
+					item: {
+						count: 1
+						id: "create:portable_storage_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1F5D33E3CDA2F061"]
+			id: "1E8A2CF9A0ED97E1"
+			rewards: [
+				{
+					count: 8
+					id: "78B85EC92635278B"
+					item: {
+						count: 1
+						id: "swem:quality_bale"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "049649C6081FE8FA"
+					item: {
+						count: 1
+						id: "swem:sweet_feed"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "27752342C9ED8FE3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "51AD8ECABC6CDD6D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "square"
 			tasks: [
 				{
 					count: 16L
@@ -273,14 +1406,190 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["104D686CD123B885"]
+			id: "4D6D265A09BC4D49"
+			rewards: [
+				{
+					count: 8
+					id: "48BFE205F2173C8C"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0C66D806E8145B31"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6FFDC4C44C22DC4D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1892F47D78254BC8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "71AE0D8FBF6CD1EB"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "31FF6E1BFD6A419A"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["1E8A2CF9A0ED97E1"]
+			dependencies: ["4D6D265A09BC4D49"]
+			id: "7239870262FD28A4"
+			rewards: [
+				{
+					count: 4
+					id: "4BEEE6C5056157FF"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "737106256866DBFC"
+					item: {
+						count: 1
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "15FA0EC0F432EA0A"
+					item: {
+						count: 1
+						id: "create:copper_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "022C6511B4B962CC"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "397356BB09612849"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "536F230A851F4EB3"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "39E8588DD929BE56"
+					item: {
+						count: 1
+						id: "create:spout"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7239870262FD28A4"]
+			id: "645727B2842DCEC5"
+			rewards: [
+				{
+					count: 16
+					id: "11994DAACC078692"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "4B0EC1F1FCBC22C3"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0B06368CB40568D4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "72FAEB7035F763F8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "46C89F5047AB686B"
+					item: {
+						count: 1
+						id: "create:empty_blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["645727B2842DCEC5", "1E8A2CF9A0ED97E1", "67D6B93521CA17CC"]
 			icon: {
 				count: 1
-				id: "create:brass_ingot"
+				id: "create:blaze_burner"
 			}
 			id: "36DA9BDF13A521B4"
 			rewards: [
@@ -302,13 +1611,22 @@
 					id: "512593117BEB5DFB"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:pickup_upgrade"
+						id: "sophisticatedbackpacks:magnet_upgrade"
 					}
 					type: "item"
 				}
 				{
-					count: 3
+					count: 16
 					id: "652E7E9DE152AF55"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "378FE5E9F10CF24F"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -316,7 +1634,7 @@
 					type: "item"
 				}
 				{
-					id: "378FE5E9F10CF24F"
+					id: "33800ECA619EA479"
 					type: "xp"
 					xp: 200
 				}
@@ -333,7 +1651,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 16.5d
 			y: 0.0d
 		}
 	]

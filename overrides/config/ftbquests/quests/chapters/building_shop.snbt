@@ -13,6 +13,10 @@
 	quests: [
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
 			id: "3FD37BA0DA2E16B1"
 			rewards: [
 				{
@@ -42,14 +46,18 @@
 		}
 		{
 			can_repeat: true
-			id: "0142603B7FD7EA34"
+			icon: {
+				count: 1
+				id: "minecraft:spruce_log"
+			}
+			id: "74F98F73A8CFA2EC"
 			rewards: [
 				{
 					count: 64
-					id: "7833610222766151"
+					id: "3DC3988121202402"
 					item: {
 						count: 1
-						id: "minecraft:bricks"
+						id: "minecraft:spruce_log"
 					}
 					type: "item"
 				}
@@ -57,8 +65,8 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 3L
-					id: "7E418548DC254418"
+					count: 2L
+					id: "583A3F8B4CFEDA04"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -71,6 +79,108 @@
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:birch_log"
+			}
+			id: "18456230F658BABB"
+			rewards: [
+				{
+					count: 64
+					id: "3982C4467B3C78AA"
+					item: {
+						count: 1
+						id: "minecraft:birch_log"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "4F02B4DBB079507B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_log"
+			}
+			id: "4C7DA836CEE218A7"
+			rewards: [
+				{
+					count: 64
+					id: "32AE559B34A967AC"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_log"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "1BACE550D16C5B8D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			id: "5D1853A167225F80"
+			rewards: [
+				{
+					count: 64
+					id: "6F6E95993D55B099"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "3F8BD7910B66EDE9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:stone_bricks"
+			}
 			id: "457EFD40DFAF94DB"
 			rewards: [
 				{
@@ -95,69 +205,48 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			can_repeat: true
-			id: "72808329309C2637"
-			rewards: [
-				{
-					count: 64
-					id: "753802C49B9B1995"
-					item: {
-						count: 1
-						id: "minecraft:glass"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 2L
-					id: "1E1061E57F5A2388"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-			]
-			x: 4.5d
-			y: 0.0d
-		}
-		{
-			can_repeat: true
-			id: "37B089C10E3FD9E0"
-			rewards: [
-				{
-					count: 16
-					id: "12030F6EA05E55E8"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 2L
-					id: "6C5980C5BD74118F"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
+			x: 1.5d
 			y: 1.5d
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:bricks"
+			}
+			id: "0142603B7FD7EA34"
+			rewards: [
+				{
+					count: 64
+					id: "7833610222766151"
+					item: {
+						count: 1
+						id: "minecraft:bricks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "7E418548DC254418"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "immersiveengineering:treated_wood_horizontal"
+			}
 			id: "507DCD077B472485"
 			rewards: [
 				{
@@ -181,11 +270,15 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
+			x: 4.5d
 			y: 1.5d
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:sand"
+			}
 			id: "2917F246403FB11B"
 			rewards: [
 				{
@@ -210,11 +303,15 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.5d
+			x: 0.0d
+			y: 3.0d
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:clay_ball"
+			}
 			id: "1121E429F302393F"
 			rewards: [
 				{
@@ -239,8 +336,205 @@
 					type: "item"
 				}
 			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:white_concrete"
+			}
+			id: "6A1C8DECA2D02408"
+			rewards: [
+				{
+					count: 64
+					id: "61C6A0FD87F885C2"
+					item: {
+						count: 1
+						id: "minecraft:white_concrete"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "6554DB36F07B6CBA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:terracotta"
+			}
+			id: "61BC250445553D18"
+			rewards: [
+				{
+					count: 64
+					id: "27EA7F0689F11A1B"
+					item: {
+						count: 1
+						id: "minecraft:terracotta"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "50D2B27F53372BA2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
 			x: 4.5d
-			y: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:glass"
+			}
+			id: "72808329309C2637"
+			rewards: [
+				{
+					count: 64
+					id: "753802C49B9B1995"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "1E1061E57F5A2388"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:quartz_block"
+			}
+			id: "3E34B570E499C293"
+			rewards: [
+				{
+					count: 32
+					id: "3B99B8EBB4FCDA20"
+					item: {
+						count: 1
+						id: "minecraft:quartz_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "5FB7F2F8A3034FC5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:lantern"
+			}
+			id: "37B089C10E3FD9E0"
+			rewards: [
+				{
+					count: 16
+					id: "12030F6EA05E55E8"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "6C5980C5BD74118F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:glowstone"
+			}
+			id: "2F31712B286AD089"
+			rewards: [
+				{
+					count: 16
+					id: "23A6DC5FFDDA487E"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "58430185C6C01189"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
 		}
 	]
 }

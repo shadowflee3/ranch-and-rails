@@ -4,7 +4,7 @@
  "icon": "vinery:red_wine",
  "group": "collection",
  "order": 3,
- "subtitle": null,
+ "subtitle": "Brew one of every drink",
  "repeatable": false,
  "quests": [
   {
@@ -12,7 +12,7 @@
    "title": "Red Wine",
    "pos": [
     0.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -25,12 +25,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -38,7 +41,7 @@
    "title": "Cherry Wine",
    "pos": [
     1.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -51,11 +54,241 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Noir Wine",
+   "pos": [
+    2.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:noir_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:noir_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Apple Wine",
+   "pos": [
+    3.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:apple_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:apple_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Mead",
+   "pos": [
+    5.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:mead",
+     1
+    ]
+   ],
+   "icon": "vinery:mead",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Solaris Wine",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:solaris_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:solaris_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Sun-kissed Wine",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:glowing_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:glowing_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Strad Wine",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:strad_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:strad_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "House Wines",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "vinery:wine_bottle",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Wine is made in a Fermentation Barrel.",
+    "It needs grape juice, a wine bottle and the extra item in the recipe.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:wine_bottle",
+     16
+    ],
+    [
+     "item",
+     "vinery:oak_wine_rack_mid",
+     2
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -63,8 +296,8 @@
    "key": "c2",
    "title": "Chenet Wine",
    "pos": [
-    2.5,
-    2.0
+    0.0,
+    1.25
    ],
    "tasks": [
     [
@@ -77,20 +310,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c3",
    "title": "Bolvar Wine",
    "pos": [
-    3.75,
-    2.0
+    1.25,
+    1.25
    ],
    "tasks": [
     [
@@ -103,11 +339,527 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Eiswein",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:eiswein",
+     1
+    ]
+   ],
+   "icon": "vinery:eiswein",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Clark Wine",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:clark_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:clark_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Miss Lilitus Wine",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:lilitu_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:lilitu_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Magnetic Wine",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:magnetic_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:magnetic_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Aegis Wine",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:aegis_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:aegis_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Stal Wine",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:stal_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:stal_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Regional Wines",
+   "sub": "Row reward",
+   "deps": [
+    "c2",
+    "c3",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "vinery:wine_box",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "These need juice from savanna, taiga or jungle grapes.",
+    "Look up each one in EMI.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:wine_box",
+     1
+    ],
+    [
+     "item",
+     "vinery:straw_hat",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "A Bottle of 'Creepers Crush'",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:creepers_crush",
+     1
+    ]
+   ],
+   "icon": "vinery:creepers_crush",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "A Bottle of 'Villagers Fright'",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:villagers_fright",
+     1
+    ]
+   ],
+   "icon": "vinery:villagers_fright",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Jo's Special Mixture",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:jo_special_mixture",
+     1
+    ]
+   ],
+   "icon": "vinery:jo_special_mixture",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Mellohi Wine",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:mellohi_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:mellohi_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Kelp Cider",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:kelp_cider",
+     1
+    ]
+   ],
+   "icon": "vinery:kelp_cider",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Cider",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:apple_cider",
+     1
+    ]
+   ],
+   "icon": "vinery:apple_cider",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "This is the Vinery cider.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Cristel Wine",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:cristel_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:cristel_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Jellie Wine",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:jellie_wine",
+     1
+    ]
+   ],
+   "icon": "vinery:jellie_wine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Made from three other wines.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Odd Bottles",
+   "sub": "Row reward",
+   "deps": [
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "vinery:oak_wine_rack_big",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Strange recipes with strange effects.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:oak_wine_rack_big",
+     2
+    ],
+    [
+     "item",
+     "vinery:winemaker_apron",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -115,8 +867,8 @@
    "key": "c4",
    "title": "Wheat Beer",
    "pos": [
-    5.0,
-    2.0
+    0.0,
+    3.75
    ],
    "tasks": [
     [
@@ -129,20 +881,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c5",
    "title": "Barley Beer",
    "pos": [
-    6.25,
-    2.0
+    1.25,
+    3.75
    ],
    "tasks": [
     [
@@ -155,20 +910,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c6",
    "title": "Hops Beer",
    "pos": [
-    0.0,
-    3.25
+    2.5,
+    3.75
    ],
    "tasks": [
     [
@@ -181,20 +939,82 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Oat Beer",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_oat",
+     1
+    ]
+   ],
+   "icon": "brewery:beer_oat",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Nettle Beer",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:beer_nettle",
+     1
+    ]
+   ],
+   "icon": "brewery:beer_nettle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Needs wild nettle. It grows in the world.",
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c7",
    "title": "JoJannik Select",
    "pos": [
-    1.25,
-    3.25
+    6.25,
+    3.75
    ],
    "tasks": [
     [
@@ -207,11 +1027,126 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "MaggoAllan, Aged",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:whiskey_maggoallan",
+     1
+    ]
+   ],
+   "icon": "brewery:whiskey_maggoallan",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Lilitu Single Malt",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "brewery:whiskey_lilitusinglemalt",
+     1
+    ]
+   ],
+   "icon": "brewery:whiskey_lilitusinglemalt",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Beer and Whiskey",
+   "sub": "Row reward",
+   "deps": [
+    "c4",
+    "c5",
+    "c6",
+    "c29",
+    "c30",
+    "c7",
+    "c31",
+    "c32"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "brewery:beer_mug",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Beer is brewed in a Wooden Brewing Station.",
+    "Whiskey needs a Copper Brewing Station.",
+    "The Brewery bundle gives you a copper one.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:beer_mug",
+     4
+    ],
+    [
+     "item",
+     "brewery:brewfest_hat_red",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -219,8 +1154,8 @@
    "key": "c8",
    "title": "Honey Bottle",
    "pos": [
-    2.5,
-    3.25
+    0.0,
+    5.0
    ],
    "tasks": [
     [
@@ -233,43 +1168,302 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Green Tea",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:green_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:green_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Black Tea",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:black_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:black_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "Hibiscus Tea",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:hibiscus_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:hibiscus_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "Lavender Tea",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:lavender_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:lavender_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "Rooibos Tea",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:rooibos_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:rooibos_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Yerba Mate Tea",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:yerba_mate_tea",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:yerba_mate_tea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Coffee",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "herbalbrews:coffee",
+     1
+    ]
+   ],
+   "icon": "herbalbrews:coffee",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Tea and Coffee",
+   "sub": "Row reward",
+   "deps": [
+    "c8",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    11.0,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "herbalbrews:copper_tea_kettle",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Brewed in a Tea Kettle.",
+    "Green and black tea leaves must be dried first.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "herbalbrews:copper_tea_kettle",
+     1
+    ],
+    [
+     "item",
+     "herbalbrews:jug",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
   {
    "key": "done",
    "title": "Drinks complete",
-   "sub": "Collect them all",
+   "sub": "Finish every row",
    "deps": [
-    "c0",
-    "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
    ],
    "pos": [
-    3.125,
-    0
+    13.75,
+    2.5
    ],
-   "size": 2.0,
+   "size": 2.5,
    "shape": "gear",
    "icon": "vinery:red_wine",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "desc": [
-    "Reward: the netherite brewing station, the best one there is."
+    "You brewed every drink in the valley.",
+    "",
+    "Prize: a &6Netherite Brewing Station&r. It brews the three rarest drinks.",
+    "Also a Brewfest outfit and 8 beer mugs."
    ],
    "rewards": [
     [
@@ -279,12 +1473,27 @@
     ],
     [
      "item",
+     "brewery:brewfest_regalia",
+     1
+    ],
+    [
+     "item",
+     "brewery:brewfest_trousers",
+     1
+    ],
+    [
+     "item",
+     "brewery:brewfest_boots",
+     1
+    ],
+    [
+     "item",
      "brewery:beer_mug",
-     4
+     8
     ],
     [
      "coins",
-     768
+     1024
     ],
     [
      "xp",

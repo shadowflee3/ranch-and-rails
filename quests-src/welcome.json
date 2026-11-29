@@ -4,7 +4,7 @@
  "icon": "minecraft:book",
  "group": "",
  "order": 0,
- "subtitle": null,
+ "subtitle": "Start here: how the book, coins and teams work",
  "repeatable": false,
  "quests": [
   {
@@ -17,22 +17,30 @@
     0,
     0
    ],
+   "tasks": [
+    [
+     "check",
+     "I'm ready"
+    ]
+   ],
    "desc": [
-    "You start with nothing but a field and a dream.",
+    "You have a field, a dream and this quest book.",
+    "Raise horses. Grow food. Build a ranch.",
+    "Later come machines, trains and airships.",
     "",
-    "Raise horses, grow food, and build a ranch town.",
-    "Then build machines, trains and airships.",
-    "",
-    "The &6Main Path&r unlocks new mods one chapter at a time.",
-    "The &aSide Chapters&r are open any time. Their rewards help a lot.",
-    "",
-    "Tick the box to get a few things to start."
+    "Every mod is open from the start. Nothing is locked.",
+    "Tick the box to get a starter kit."
    ],
    "rewards": [
     [
      "item",
      "minecraft:bread",
-     8
+     16
+    ],
+    [
+     "item",
+     "minecraft:torch",
+     16
     ],
     [
      "item",
@@ -46,31 +54,109 @@
    ]
   },
   {
-   "key": "money",
-   "title": "How money works",
-   "sub": "Coins and the shipping bin",
+   "key": "book",
+   "title": "How this book works",
+   "sub": "The folders on the left",
+   "icon": "minecraft:bookshelf",
    "deps": [
     "start"
    ],
    "pos": [
-    2.5,
-    -1
+    3,
+    -2.5
    ],
-   "icon": "numismatics:cog",
+   "tasks": [
+    [
+     "check",
+     "Got it"
+    ]
+   ],
    "desc": [
-    "Money is Numismatics coins.",
-    "Small to big: Spur, Bevel (8), Sprocket (16), Cog (64), Crown (512), Sun (4096).",
+    "&6Main Path&r: the story, in a good order. Start with Homestead.",
+    "&aSide Chapters&r: horses, cooking, farming, building. Do them any time.",
+    "&eBundles&r: collect themed sets of goods for big prizes.",
+    "&eCollections&r: find one of everything.",
+    "&eShop&r: trade coins for goods. You can buy again and again.",
+    "&eGuides&r: short help pages."
+   ],
+   "rewards": [
+    [
+     "item",
+     "ftbquests:book",
+     1
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "stages",
+   "title": "Nothing is locked",
+   "sub": "Play in any order",
+   "icon": "create:cogwheel",
+   "deps": [
+    "book"
+   ],
+   "pos": [
+    5.5,
+    -2.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Got it"
+    ]
+   ],
+   "desc": [
+    "You can craft and use every mod right away.",
+    "The &6Main Path&r is a guide, not a gate.",
+    "It teaches each mod step by step.",
+    "Skip ahead any time you like."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "money",
+   "title": "How money works",
+   "sub": "Coins",
+   "icon": "numismatics:cog",
+   "deps": [
+    "start"
+   ],
+   "pos": [
+    3,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Got it"
+    ]
+   ],
+   "desc": [
+    "Money is coins. The smallest coin is the Spur.",
+    "Bevel = 8 Spurs. Sprocket = 16. Cog = 64.",
+    "Crown = 512. Sun = 4096.",
     "",
-    "Sell food and goods in a &6Shipping Bin&r.",
-    "Right-click it while holding a stack.",
-    "You get paid at sunrise.",
-    "",
-    "Cooked food and drinks pay much more than raw crops."
+    "You earn coins from quests and from the &6Shipping Bin&r.",
+    "Spend them in the &eShop&r chapters."
    ],
    "rewards": [
     [
      "coins",
-     16
+     32
     ]
    ]
   },
@@ -81,8 +167,8 @@
     "money"
    ],
    "pos": [
-    5,
-    -1
+    5.5,
+    0
    ],
    "tasks": [
     [
@@ -92,39 +178,57 @@
     ]
    ],
    "desc": [
-    "Make a Shipping Bin from planks, slabs and a chest.",
+    "The Shipping Bin is how you sell things.",
+    "Recipe: 3 wooden slabs on top.",
+    "Then a chest in the middle with 5 planks around it.",
+    "Any wood works.",
     "Put it near your house."
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:wheat_seeds",
+     16
+    ],
+    [
      "coins",
-     32
+     48
     ]
    ]
   },
   {
-   "key": "stages",
-   "title": "Locked items",
-   "sub": "Why some items have a lock",
+   "key": "sell",
+   "title": "Your first sale",
+   "icon": "numismatics:sprocket",
    "deps": [
-    "start"
+    "bin"
    ],
    "pos": [
-    2.5,
-    1
+    8,
+    0
    ],
-   "icon": "create:cogwheel",
+   "tasks": [
+    [
+     "check",
+     "Sell something in the Shipping Bin"
+    ]
+   ],
    "desc": [
-    "Some mods start locked.",
-    "Finish a chapter on the Main Path to unlock the next set of mods.",
-    "Locked items show a lock in EMI and can't be crafted yet.",
-    "",
-    "Type &e/stage&r to see the progression map."
+    "Hold a stack and right-click the bin to sell it.",
+    "You get paid at sunrise.",
+    "Raw crops pay very little.",
+    "Cooked food and drinks pay much more.",
+    "Each item has a daily limit, so sell a mix."
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:cooked_beef",
+     8
+    ],
+    [
      "coins",
-     16
+     64
     ]
    ]
   },
@@ -132,18 +236,26 @@
    "key": "team",
    "title": "Play together",
    "sub": "Teams share quests",
+   "icon": "minecraft:white_bed",
    "deps": [
     "start"
    ],
    "pos": [
-    0,
+    3,
     2.5
    ],
-   "icon": "minecraft:white_bed",
+   "tasks": [
+    [
+     "check",
+     "Make or join a team"
+    ]
+   ],
    "desc": [
-    "Make a team with &e/ftbteams party create&r.",
-    "Your team shares quest progress and unlocks.",
-    "Claim land on the map (press M) so nobody breaks your stuff."
+    "Open your inventory. Click &eMy Team&r in the top left.",
+    "Create a party, then invite your partner.",
+    "You can also type &e/ftbteams party create <name>&r.",
+    "",
+    "A team shares quest progress and land claims."
    ],
    "rewards": [
     [
@@ -153,7 +265,89 @@
     ],
     [
      "coins",
-     16
+     32
+    ]
+   ]
+  },
+  {
+   "key": "claim",
+   "title": "Claim your land",
+   "sub": "Keep your home safe",
+   "icon": "minecraft:filled_map",
+   "deps": [
+    "team"
+   ],
+   "pos": [
+    5.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Claim the land around your home"
+    ]
+   ],
+   "desc": [
+    "Press &eM&r to open the map.",
+    "Press &eC&r there to open the claim screen.",
+    "Drag with left-click to claim. Drag with right-click to unclaim.",
+    "",
+    "Claimed land belongs to your team.",
+    "Claim your house and barn first."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "next",
+   "title": "Where to go next",
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "swem:western_saddle_brown",
+   "deps": [
+    "stages",
+    "sell",
+    "claim"
+   ],
+   "pos": [
+    10.5,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Let's go"
+    ]
+   ],
+   "desc": [
+    "Open &61 · Homestead&r on the Main Path.",
+    "It walks you through your first days and your first horse.",
+    "",
+    "Open &aGetting Started&r in Side Chapters too.",
+    "It lists the handy keys. Have fun!"
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bundle",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   }

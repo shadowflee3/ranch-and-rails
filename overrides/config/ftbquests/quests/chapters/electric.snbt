@@ -25,7 +25,25 @@
 					type: "item"
 				}
 				{
+					count: 32
 					id: "45A010DCC26E8AB4"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "422E9F4FD8615116"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "1F8E9F2DB477BEEE"
 					type: "xp"
 					xp: 25
 				}
@@ -42,7 +60,67 @@
 				}
 			]
 			x: 0.0d
-			y: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4564E571A4FD519E"]
+			id: "4E96E9D9A3272FF1"
+			rewards: [
+				{
+					count: 3
+					id: "56C4C0755024162B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "558F4CD425A3DD49"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+				{
+					id: "6784D039DD5ECB4D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7590F241AD466A2B"
+					item: {
+						count: 1
+						id: "mekanism:ingot_tin"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5298F6225EC275DF"
+					item: {
+						count: 1
+						id: "mekanism:ingot_lead"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "791AFB8DDAB5D20B"
+					item: {
+						count: 1
+						id: "mekanism:fluorite_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4564E571A4FD519E"]
@@ -58,7 +136,25 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "70CCBF5ADD9925BD"
+					item: {
+						count: 1
+						id: "mekanism:enriched_redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "24FC32F48FF9017C"
+					item: {
+						count: 1
+						id: "mekanism:enriched_carbon"
+					}
+					type: "item"
+				}
+				{
+					id: "59F00ACF3456B23E"
 					type: "xp"
 					xp: 25
 				}
@@ -74,32 +170,84 @@
 				}
 			]
 			x: 2.0d
-			y: -1.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["0024EB507FEF3373"]
-			id: "0DAC234298D63D85"
+			dependencies: ["4564E571A4FD519E"]
+			id: "6A5BDBCBB6D6003B"
 			rewards: [
 				{
-					id: "5A76F0695EC61D09"
+					count: 2
+					id: "7EA80EBB4DD6F9DE"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					id: "163C6C6AA30FA94C"
+					count: 32
+					id: "590A8DC4B04D5566"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "1569D533D2502F21"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					id: "45F73C5C24C10D84"
+					id: "77E1E5575FFBA55B"
 					item: {
 						count: 1
-						id: "mekanism:enrichment_chamber"
+						id: "mekanismgenerators:heat_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6A5BDBCBB6D6003B", "0F4E0B6E60CA0F01"]
+			id: "181C1AC0319A54F8"
+			rewards: [
+				{
+					count: 2
+					id: "0CE186AF44D6257E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "7607858180CC6940"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "454DCBE3D4E14764"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "04BBB472AD1D539A"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
 					}
 					type: "item"
 				}
@@ -108,20 +256,28 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["0024EB507FEF3373"]
+			dependencies: ["181C1AC0319A54F8"]
 			id: "286969CB1A559072"
 			rewards: [
 				{
-					count: 3
 					id: "65AE03503AE0374B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "21EE7CE257D370B1"
+					item: {
+						count: 1
+						id: "mekanism:energy_tablet"
+					}
+					type: "item"
+				}
+				{
+					id: "75282DC2406D29E9"
 					type: "xp"
 					xp: 25
 				}
@@ -136,8 +292,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.5d
+			x: 6.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["286969CB1A559072"]
@@ -162,6 +318,14 @@
 				}
 				{
 					id: "089F1A8CF7CD5402"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+				{
+					id: "548EE266FA352AC6"
 					type: "xp"
 					xp: 25
 				}
@@ -177,16 +341,956 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.5d
+			x: 8.0d
+			y: -1.0d
 		}
 		{
-			dependencies: ["6FB305A3F246C92F"]
-			id: "4D2CBFEAF151E5D6"
+			dependencies: ["546CCF3C6F556AF2"]
+			id: "1E71E08A87EF9C96"
+			rewards: [
+				{
+					id: "5E9ED864626ACBAB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "25F3D9E385D26358"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+					type: "item"
+				}
+				{
+					id: "7A341B3A65C8812F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4FA23C1C1E3B2D56"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["286969CB1A559072"]
+			id: "67FAE4FF98D515B3"
+			optional: true
+			rewards: [
+				{
+					id: "585A91F4E97FBD85"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C3FBC0DB6AE3FAB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5697D7E0FCDF0AD9"
+					item: {
+						count: 1
+						id: "mekanism:energy_tablet"
+					}
+					type: "item"
+				}
+				{
+					id: "183FC7981433864E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7CC26B5FFAC10763"
+					item: {
+						count: 1
+						id: "mekanism:free_runners"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0024EB507FEF3373"]
+			id: "0F4E0B6E60CA0F01"
+			rewards: [
+				{
+					count: 3
+					id: "42BB81233CDC546A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "09500372D70AD9F4"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+				{
+					id: "77D78D50D7A507B9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7FB3A4474122B4FA"
+					item: {
+						count: 1
+						id: "mekanism:steel_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0024EB507FEF3373"]
+			id: "5222888CCF6374C4"
+			rewards: [
+				{
+					count: 3
+					id: "10F626C60AF2B63A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "348459B659BAE17B"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1500A6B39629C948"
+					item: {
+						count: 1
+						id: "mekanism:alloy_infused"
+					}
+					type: "item"
+				}
+				{
+					id: "159C1197034CFE38"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0476BF5123763318"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "63133127D50C4924"
+					item: {
+						count: 1
+						id: "mekanism:alloy_infused"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["0F4E0B6E60CA0F01", "5222888CCF6374C4"]
+			id: "0DAC234298D63D85"
+			rewards: [
+				{
+					id: "5A76F0695EC61D09"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "163C6C6AA30FA94C"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					id: "6D307C4AA5688616"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "45F73C5C24C10D84"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0DAC234298D63D85"]
+			id: "6D205E5F2A88CF9E"
+			rewards: [
+				{
+					count: 3
+					id: "2BCD2B2F5A0E9D28"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "01A174E709CDCEBD"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "667949B91E8BE9A9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "724FA6DBEA572999"
+					item: {
+						count: 1
+						id: "mekanism:energized_smelter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0DAC234298D63D85"]
+			id: "67FEC8FDB33119D4"
+			rewards: [
+				{
+					count: 3
+					id: "33E91AE81B5A3C0D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "76D147AD624E4C60"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7DC5CE30138A0819"
+					item: {
+						count: 1
+						id: "mekanism:bio_fuel"
+					}
+					type: "item"
+				}
+				{
+					id: "083DA0424D1896AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "349D4CACD96D53A4"
+					item: {
+						count: 1
+						id: "mekanism:crusher"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["67FEC8FDB33119D4"]
+			id: "5832EC3E250B7B1A"
+			rewards: [
+				{
+					id: "6E7E5354A3A8CE0F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2EAD7277488AE39F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5A3018722C996A2D"
+					item: {
+						count: 1
+						id: "mekanism:block_bio_fuel"
+					}
+					type: "item"
+				}
+				{
+					id: "64223F07125C7EFF"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					id: "133BD64EE9A5D839"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2A9859408BDFA83B"
+					item: {
+						count: 1
+						id: "mekanismgenerators:bio_generator"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "3DAE5F8487504F4B"
+					item: {
+						count: 1
+						id: "mekanism:bio_fuel"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5222888CCF6374C4"]
+			id: "45CC982CAE60F3D6"
+			rewards: [
+				{
+					count: 3
+					id: "73C9E20407622332"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "031BB411EA9D4377"
+					item: {
+						count: 1
+						id: "mekanism:configuration_card"
+					}
+					type: "item"
+				}
+				{
+					id: "393A860934851EAD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "336BF8E1D350D081"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["45CC982CAE60F3D6"]
+			id: "631BF2313E1D9CC4"
+			rewards: [
+				{
+					id: "130DF6442E12D7FE"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "36166F2C29E14824"
+					item: {
+						count: 1
+						id: "mekanism:logistical_sorter"
+					}
+					type: "item"
+				}
+				{
+					id: "04B6E648DCE0E133"
+					item: {
+						count: 1
+						id: "mekanism:basic_fluid_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "16A6FF8CB4B83A7A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6A387945848FD59C"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2540EEAE5610C977"
+					item: {
+						count: 1
+						id: "mekanism:basic_mechanical_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4E9F8502C0AE2336"
+					item: {
+						count: 1
+						id: "mekanism:basic_pressurized_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6D205E5F2A88CF9E"]
+			id: "1BD3BB45CA0AF831"
+			rewards: [
+				{
+					id: "25AA9ED8CAA7815D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0EC81A7248F662CF"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					id: "3457596D8C34AF7D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2F179F0C044C043C"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1BD3BB45CA0AF831"]
+			id: "5A7B4F8B96C0EA5E"
+			rewards: [
+				{
+					count: 2
+					id: "0A1762246B519827"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "30C8956EEF8532BB"
+					item: {
+						count: 1
+						id: "mekanism:advanced_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1FDA36F2BC3408D9"
+					item: {
+						count: 1
+						id: "mekanism:advanced_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					id: "7B5764C0CE4D40C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7DE8498EBB5450A0"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["67FEC8FDB33119D4"]
+			id: "7166BB2E2E2668F0"
+			rewards: [
+				{
+					id: "58D9C4013F018A2F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "12088D802C03C45A"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "6D92B38CE2EA7375"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3A31A71A2B4B640E"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5A7B4F8B96C0EA5E"]
+			id: "51E9A58B4FBFCA34"
+			rewards: [
+				{
+					id: "167C8E07B3BB5A4A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "52D13A483307FFBE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0F4A52F266C61CED"
+					item: {
+						count: 1
+						id: "mekanism:advanced_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1E0546ED1EB5E98C"
+					item: {
+						count: 1
+						id: "minecraft:flint"
+					}
+					type: "item"
+				}
+				{
+					id: "0A83FAAC07A38D17"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4A8EDA353F6B098E"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7166BB2E2E2668F0"]
+			id: "6E6CCAE7CAF2A95C"
+			rewards: [
+				{
+					id: "1A714BF529F17FF5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "291739E4D84DCF36"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1439FDAC1E273E01"
+					item: {
+						count: 1
+						id: "mekanism:salt"
+					}
+					type: "item"
+				}
+				{
+					id: "491F5EB19F2A25F3"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "255CB98DB4072E18"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0B4E207A4F5DB60D"
+					item: {
+						count: 1
+						id: "mekanism:chemical_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["51E9A58B4FBFCA34", "6E6CCAE7CAF2A95C"]
+			id: "75396176B40E6126"
+			rewards: [
+				{
+					count: 2
+					id: "6A222DD515CF0820"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4317E75DA8A439A8"
+					item: {
+						count: 1
+						id: "mekanism:elite_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "009C992A89D3C86F"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_chemical"
+					}
+					type: "item"
+				}
+				{
+					id: "27D13D03C94E6F8C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "582439AF2A46E9AC"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["51E9A58B4FBFCA34"]
+			id: "6C10FD2DF141FAED"
 			rewards: [
 				{
 					count: 4
+					id: "622C73FC7D79D969"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "36F4F1A4118E603C"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_speed"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2E67DA4747AF1E19"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+				{
+					id: "6106AB634D4D0C1E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1D9F6BBB8DF5D075"
+					item: {
+						count: 1
+						id: "mekanism:digital_miner"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7166BB2E2E2668F0"]
+			id: "0FC63326C5732C10"
+			optional: true
+			rewards: [
+				{
+					id: "334B473DA2B893B7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3AC167EA324DEF24"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4867DA1211103D2F"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "6BF3FBCD1E7952AA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "63C8BFBB66544B0F"
+					item: {
+						count: 1
+						id: "mekanism:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6FB305A3F246C92F"]
+			id: "3644F0BE21952F1B"
+			rewards: [
+				{
+					count: 2
+					id: "62C5FFF6FE741E0B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4B39127C077DC5C4"
+					item: {
+						count: 1
+						id: "ae2:crank"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3376D831F6BF3877"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "7720C3CA24767B52"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "508CF84C5E277112"
+					item: {
+						count: 1
+						id: "ae2:meteorite_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3644F0BE21952F1B"]
+			id: "4D2CBFEAF151E5D6"
+			rewards: [
+				{
+					count: 3
 					id: "224A93D4774366E2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38D8804B9DB5F6AF"
 					item: {
 						count: 1
 						id: "ae2:charged_certus_quartz_crystal"
@@ -194,7 +1298,16 @@
 					type: "item"
 				}
 				{
-					id: "38D8804B9DB5F6AF"
+					count: 8
+					id: "7EF55BDC646661E5"
+					item: {
+						count: 1
+						id: "ae2:quartz_glass"
+					}
+					type: "item"
+				}
+				{
+					id: "2FBDE275976A8F51"
 					type: "xp"
 					xp: 25
 				}
@@ -210,11 +1323,100 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.0d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4D2CBFEAF151E5D6"]
+			id: "5B5361DF4CC863DC"
+			rewards: [
+				{
+					count: 3
+					id: "128FE8573DF923AD"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "02148C25F816D7F6"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "4A9B7596D4EACFF3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "18517D623591CE53"
+					item: {
+						count: 1
+						id: "ae2:charger"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "75F51C24EE6FDC48"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5B5361DF4CC863DC"]
+			id: "3D1CD145B8C7562A"
+			rewards: [
+				{
+					id: "6D6717A606BA9007"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "49B75086159B9F47"
+					item: {
+						count: 1
+						id: "ae2:growth_accelerator"
+					}
+					type: "item"
+				}
+				{
+					id: "73D42E64E15F2AF9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "05B8EE94B7883887"
+					item: {
+						count: 1
+						id: "ae2:growth_accelerator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5B5361DF4CC863DC"]
 			id: "355EE22E3FAC074C"
 			rewards: [
 				{
@@ -227,7 +1429,16 @@
 					type: "item"
 				}
 				{
+					count: 16
 					id: "17E3A334E60124D2"
+					item: {
+						count: 1
+						id: "ae2:silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "780A38BEA43EC53F"
 					type: "xp"
 					xp: 25
 				}
@@ -241,9 +1452,41 @@
 					}
 					type: "item"
 				}
+				{
+					id: "3F67983A5CB8DC7D"
+					item: {
+						count: 1
+						id: "ae2:silicon_press"
+					}
+					type: "item"
+				}
+				{
+					id: "623D0BDCD027D930"
+					item: {
+						count: 1
+						id: "ae2:logic_processor_press"
+					}
+					type: "item"
+				}
+				{
+					id: "5C311698CAF3FB4E"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor_press"
+					}
+					type: "item"
+				}
+				{
+					id: "78D1C04DC2AB1137"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor_press"
+					}
+					type: "item"
+				}
 			]
-			x: 2.0d
-			y: 1.0d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["355EE22E3FAC074C"]
@@ -267,7 +1510,25 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "5EF6D199261A2366"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3759151DC86389F8"
+					item: {
+						count: 1
+						id: "ae2:printed_silicon"
+					}
+					type: "item"
+				}
+				{
+					id: "31C9D58201388E75"
 					type: "xp"
 					xp: 25
 				}
@@ -301,16 +1562,33 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.0d
+			x: 8.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["46DADF77F202CA5C"]
 			id: "43230B52F450A9D0"
 			rewards: [
 				{
-					count: 2
 					id: "5296DAF1E9F51AB7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A9D7366E0DAA285"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4AB01FA38A09723A"
 					item: {
 						count: 1
 						id: "ae2:item_storage_cell_1k"
@@ -318,7 +1596,15 @@
 					type: "item"
 				}
 				{
-					id: "2A9D7366E0DAA285"
+					id: "27D599F8522BCB42"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_4k"
+					}
+					type: "item"
+				}
+				{
+					id: "003806A414C056F0"
 					type: "xp"
 					xp: 25
 				}
@@ -328,7 +1614,7 @@
 					id: "2BDF0FE3F6715714"
 					item: {
 						count: 1
-						id: "ae2:controller"
+						id: "ae2:energy_acceptor"
 					}
 					type: "item"
 				}
@@ -344,16 +1630,468 @@
 					id: "2A033F72D445DF0D"
 					item: {
 						count: 1
+						id: "ae2:terminal"
+					}
+					type: "item"
+				}
+				{
+					id: "6447B5795A70C92C"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43230B52F450A9D0"]
+			id: "1EC3AB92DF43EC4B"
+			rewards: [
+				{
+					id: "2FA9DE5270EEB955"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6D38B8C8F6AA5D72"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_4k"
+					}
+					type: "item"
+				}
+				{
+					id: "127581A8D2D766FA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "319576B36716908A"
+					item: {
+						count: 1
 						id: "ae2:crafting_terminal"
 					}
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.0d
+			x: 10.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["0DAC234298D63D85", "546CCF3C6F556AF2", "43230B52F450A9D0"]
+			dependencies: ["43230B52F450A9D0"]
+			id: "3788F42A3AAE28B9"
+			rewards: [
+				{
+					id: "1647D58DBBAD0215"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1C82D1F762591170"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0907FCC18AA58D39"
+					item: {
+						count: 1
+						id: "ae2:fluix_glass_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "5756E9AA468EE9ED"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "288CFF1DC404C1DD"
+					item: {
+						count: 1
+						id: "ae2:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3788F42A3AAE28B9"]
+			id: "6619B6FA3348E432"
+			rewards: [
+				{
+					id: "3A7FF91B464D2235"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "44AD4E0151598AAB"
+					item: {
+						count: 1
+						id: "ae2:fluix_smart_cable"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4C2C412E0B363202"
+					item: {
+						count: 1
+						id: "ae2:fluix_covered_dense_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "18C4891E1B850DDF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "28D07E4745E6EE56"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3788F42A3AAE28B9"]
+			id: "19EC184C3322B519"
+			rewards: [
+				{
+					id: "115D683A8ED723DF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "16153F1AA74D0573"
+					item: {
+						count: 1
+						id: "ae2:speed_card"
+					}
+					type: "item"
+				}
+				{
+					id: "6F8124D090884D61"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "377D5C5011B96842"
+					item: {
+						count: 1
+						id: "ae2:import_bus"
+					}
+					type: "item"
+				}
+				{
+					id: "417736797CBEF0BC"
+					item: {
+						count: 1
+						id: "ae2:export_bus"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19EC184C3322B519"]
+			id: "073830FD8827E1A1"
+			rewards: [
+				{
+					id: "5D14E2FEFBA10CC2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "473716A21DF0C008"
+					item: {
+						count: 1
+						id: "ae2:capacity_card"
+					}
+					type: "item"
+				}
+				{
+					id: "6B47AD3261647AA0"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "4F93385ADAFAD435"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "05DDFA7C6D9220F3"
+					item: {
+						count: 1
+						id: "ae2:storage_bus"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6619B6FA3348E432"]
+			id: "328F2C382138C542"
+			rewards: [
+				{
+					id: "3365F42CEA1BC6C9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5A8C6ECDFA103A71"
+					item: {
+						count: 1
+						id: "ae2:annihilation_core"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "084B7E288B3C7948"
+					item: {
+						count: 1
+						id: "ae2:formation_core"
+					}
+					type: "item"
+				}
+				{
+					id: "7E111521A9F38DF6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "242365B8E1F6026F"
+					item: {
+						count: 1
+						id: "ae2:interface"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["328F2C382138C542"]
+			id: "380912103107EAFC"
+			rewards: [
+				{
+					count: 2
+					id: "5147C216FC21A03F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3595881B2573F38D"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					type: "item"
+				}
+				{
+					id: "1934B1E0E52418A0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "699B8BE3DA053AB2"
+					item: {
+						count: 1
+						id: "ae2:pattern_encoding_terminal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A1BFA7B2146876D"
+					item: {
+						count: 1
+						id: "ae2:pattern_provider"
+					}
+					type: "item"
+				}
+				{
+					id: "5E3245FB2F3F6E71"
+					item: {
+						count: 1
+						id: "ae2:molecular_assembler"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "33C90061C23C49D2"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["380912103107EAFC"]
+			id: "390E4CB2E6B07931"
+			rewards: [
+				{
+					count: 2
+					id: "5980666E1F2724E9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "45E976E7D228172D"
+					item: {
+						count: 1
+						id: "ae2:4k_crafting_storage"
+					}
+					type: "item"
+				}
+				{
+					id: "1DF5D99AF1183153"
+					item: {
+						count: 1
+						id: "ae2:crafting_accelerator"
+					}
+					type: "item"
+				}
+				{
+					id: "49079BE1C1BCC3AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "47A43567C732C56E"
+					item: {
+						count: 1
+						id: "ae2:1k_crafting_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1EC3AB92DF43EC4B"]
+			id: "2ECF595AD291F1DB"
+			rewards: [
+				{
+					count: 2
+					id: "4BCE500A36B130A3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "325547BE821F2336"
+					item: {
+						count: 1
+						id: "ae2:wireless_booster"
+					}
+					type: "item"
+				}
+				{
+					id: "4FA743B4C9BE3A22"
+					item: {
+						count: 1
+						id: "ae2:energy_card"
+					}
+					type: "item"
+				}
+				{
+					id: "30EA5AFE440956E6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "265DB02F14B4A895"
+					item: {
+						count: 1
+						id: "ae2:wireless_access_point"
+					}
+					type: "item"
+				}
+				{
+					id: "378952BF72C6D9F9"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6C10FD2DF141FAED", "75396176B40E6126", "390E4CB2E6B07931"]
 			icon: {
 				count: 1
 				id: "mekanismgenerators:fusion_reactor_controller"
@@ -384,8 +2122,16 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1C6D953BDE4127EF"
+					item: {
+						count: 1
+						id: "mekanism:elite_tier_installer"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "56DF0A44D048DD24"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -393,7 +2139,7 @@
 					type: "item"
 				}
 				{
-					id: "56DF0A44D048DD24"
+					id: "1D68A26505CA81D7"
 					type: "xp"
 					xp: 800
 				}
@@ -409,8 +2155,16 @@
 					}
 					type: "item"
 				}
+				{
+					id: "0EE3424EC3732271"
+					item: {
+						count: 1
+						id: "ae2:controller"
+					}
+					type: "item"
+				}
 			]
-			x: 9.0d
+			x: 20.0d
 			y: 0.0d
 		}
 	]

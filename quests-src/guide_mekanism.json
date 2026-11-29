@@ -1,0 +1,210 @@
+{
+ "name": "guide_mekanism",
+ "title": "Mekanism Basics",
+ "icon": "mekanism:configurator",
+ "group": "guides",
+ "order": 7,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "Power",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "Mekanism machines run on electricity.",
+    "Generators make it. Universal Cable carries it. Energy Cubes store it.",
+    "The green bar in a machine screen shows its stored power.",
+    "Other mods' machines can use the same power through Universal Cable."
+   ],
+   "icon": "mekanism:basic_universal_cable",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Side configuration",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Every machine has a &eSide Config&r tab in its screen.",
+    "It shows the six sides of the block.",
+    "Click a side to choose what it does: input, output, power or nothing.",
+    "Turn on &eauto-eject&r and the machine pushes results out of its output sides.",
+    "Tip: a Configuration Card copies the setup from one machine to another."
+   ],
+   "icon": "mekanism:configuration_card",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Pipes: push and pull",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Pipes do not pull by themselves.",
+    "Sneak + right-click a pipe end with a Configurator to change it.",
+    "&ePull&r takes things out of the block. &ePush&r only puts things in.",
+    "Or skip pulling: let the machine auto-eject into the pipe.",
+    "Transporter for items. Mechanical Pipe for liquids. Pressurized Tube for chemicals."
+   ],
+   "icon": "mekanism:basic_logistical_transporter",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p3",
+   "title": "Tiers",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "Most things come in 4 tiers: Basic, Advanced, Elite, Ultimate.",
+    "Higher tiers hold more and move more.",
+    "Alloys set the tier: redstone, Infused Alloy, Reinforced Alloy, Atomic Alloy.",
+    "Circuits follow the same four steps.",
+    "A Tier Installer upgrades a machine in place. Go one tier at a time."
+   ],
+   "icon": "mekanism:basic_tier_installer",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p4",
+   "title": "Upgrades",
+   "pos": [
+    0,
+    2
+   ],
+   "deps": [
+    "p3"
+   ],
+   "desc": [
+    "Machines have an &eUpgrades&r tab in their screen.",
+    "Speed Upgrade: works faster, but uses more power.",
+    "Energy Upgrade: uses less power and stores more.",
+    "Chemical Upgrade: uses less chemical, like oxygen.",
+    "Muffling Upgrade: makes the machine quiet.",
+    "Tip: add Energy Upgrades together with Speed Upgrades."
+   ],
+   "icon": "mekanism:upgrade_speed",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p5",
+   "title": "Ore processing tiers",
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "p4"
+   ],
+   "desc": [
+    "x2: Enrichment Chamber, then Smelter.",
+    "x3: Purification Chamber (oxygen), Crusher, Enrichment Chamber, Smelter.",
+    "x4: Chemical Injection Chamber (hydrogen chloride), then the x3 line.",
+    "Each step up adds one machine in front of the line you already have.",
+    "Tip: x2 is plenty for a long time. Build x3 when you want more ingots."
+   ],
+   "icon": "mekanism:enrichment_chamber",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p6",
+   "title": "Chemicals",
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "p5"
+   ],
+   "desc": [
+    "Mekanism calls gases and similar stuff &echemicals&r.",
+    "They move in Pressurized Tubes and are stored in Chemical Tanks.",
+    "Electrolytic Separator: water makes hydrogen and oxygen.",
+    "Chemical Infuser: joins two chemicals into a new one.",
+    "Chemical Oxidizer: turns an item into a chemical.",
+    "Rotary Condensentrator: swaps between chemical and liquid."
+   ],
+   "icon": "mekanism:basic_chemical_tank",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p7",
+   "title": "Radiation",
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "p6"
+   ],
+   "desc": [
+    "Nuclear waste, polonium and plutonium are radioactive.",
+    "Radiation leaks if you break a block that holds them.",
+    "It also leaks if a fission reactor melts down or its waste tank is full.",
+    "A Geiger Counter shows the radiation where you stand.",
+    "A full Hazmat Suit protects you. So does a MekaSuit with Radiation Shielding Units."
+   ],
+   "icon": "mekanism:geiger_counter",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

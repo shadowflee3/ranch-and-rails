@@ -1,0 +1,1490 @@
+{
+ "name": "col_machines",
+ "title": "Machines",
+ "icon": "create:mechanical_press",
+ "group": "collection",
+ "order": 9,
+ "subtitle": "Build one of every key machine",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Water Wheel",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:water_wheel",
+     1
+    ]
+   ],
+   "icon": "create:water_wheel",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Millstone",
+   "pos": [
+    1.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:millstone",
+     1
+    ]
+   ],
+   "icon": "create:millstone",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Mechanical Press",
+   "pos": [
+    2.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_press",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_press",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Mechanical Mixer",
+   "pos": [
+    3.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_mixer",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_mixer",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Encased Fan",
+   "pos": [
+    5.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:encased_fan",
+     1
+    ]
+   ],
+   "icon": "create:encased_fan",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Mechanical Saw",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_saw",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_saw",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Mechanical Drill",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_drill",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_drill",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Deployer",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ]
+   ],
+   "icon": "create:deployer",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Create Basics",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "create:shaft",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Create machines run on rotation.",
+    "Start with a Water Wheel.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:shaft",
+     32
+    ],
+    [
+     "item",
+     "create:cogwheel",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Mechanical Crafter",
+   "pos": [
+    0.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_crafter",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_crafter",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Mechanical Arm",
+   "pos": [
+    1.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_arm",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_arm",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Crushing Wheel",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:crushing_wheel",
+     1
+    ]
+   ],
+   "icon": "create:crushing_wheel",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Steam Engine",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:steam_engine",
+     1
+    ]
+   ],
+   "icon": "create:steam_engine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Spout",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:spout",
+     1
+    ]
+   ],
+   "icon": "create:spout",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Item Drain",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:item_drain",
+     1
+    ]
+   ],
+   "icon": "create:item_drain",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Mechanical Harvester",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     1
+    ]
+   ],
+   "icon": "create:mechanical_harvester",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Rotation Speed Controller",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:rotation_speed_controller",
+     1
+    ]
+   ],
+   "icon": "create:rotation_speed_controller",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Create Advanced",
+   "sub": "Row reward",
+   "deps": [
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "create:precision_mechanism",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Bigger machines for a bigger factory.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:precision_mechanism",
+     4
+    ],
+    [
+     "item",
+     "create:brass_casing",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Alternator",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:alternator",
+     1
+    ]
+   ],
+   "icon": "createaddition:alternator",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Electric Motor",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:electric_motor",
+     1
+    ]
+   ],
+   "icon": "createaddition:electric_motor",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Rolling Mill",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:rolling_mill",
+     1
+    ]
+   ],
+   "icon": "createaddition:rolling_mill",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Tesla Coil",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:tesla_coil",
+     1
+    ]
+   ],
+   "icon": "createaddition:tesla_coil",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Kinetic Dynamo",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:dynamo",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:dynamo",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "LV Accumulator",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:capacitor_lv",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:capacitor_lv",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "External Heater",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:furnace_heater",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:furnace_heater",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Garden Cloche",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:cloche",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:cloche",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Power and Wires",
+   "sub": "Row reward",
+   "deps": [
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "immersiveengineering:wirecoil_copper",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Crafts & Additions and Immersive Engineering.",
+    "These turn rotation into power, or power into work.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:wirecoil_copper",
+     8
+    ],
+    [
+     "item",
+     "immersiveengineering:connector_lv",
+     8
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Metallurgic Infuser",
+   "pos": [
+    0.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:metallurgic_infuser",
+     1
+    ]
+   ],
+   "icon": "mekanism:metallurgic_infuser",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Enrichment Chamber",
+   "pos": [
+    1.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:enrichment_chamber",
+     1
+    ]
+   ],
+   "icon": "mekanism:enrichment_chamber",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Crusher",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:crusher",
+     1
+    ]
+   ],
+   "icon": "mekanism:crusher",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Energized Smelter",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:energized_smelter",
+     1
+    ]
+   ],
+   "icon": "mekanism:energized_smelter",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Osmium Compressor",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:osmium_compressor",
+     1
+    ]
+   ],
+   "icon": "mekanism:osmium_compressor",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Precision Sawmill",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:precision_sawmill",
+     1
+    ]
+   ],
+   "icon": "mekanism:precision_sawmill",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Electrolytic Separator",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:electrolytic_separator",
+     1
+    ]
+   ],
+   "icon": "mekanism:electrolytic_separator",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "Heat Generator",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanismgenerators:heat_generator",
+     1
+    ]
+   ],
+   "icon": "mekanismgenerators:heat_generator",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Mekanism",
+   "sub": "Row reward",
+   "deps": [
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "mekanism:basic_energy_cube",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Mekanism machines run on power and process ore.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "mekanism:basic_energy_cube",
+     1
+    ],
+    [
+     "item",
+     "mekanism:basic_universal_cable",
+     16
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Charger",
+   "pos": [
+    0.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:charger",
+     1
+    ]
+   ],
+   "icon": "ae2:charger",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Inscriber",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:inscriber",
+     1
+    ]
+   ],
+   "icon": "ae2:inscriber",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Energy Acceptor",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:energy_acceptor",
+     1
+    ]
+   ],
+   "icon": "ae2:energy_acceptor",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "ME Controller",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:controller",
+     1
+    ]
+   ],
+   "icon": "ae2:controller",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "ME Drive",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:drive",
+     1
+    ]
+   ],
+   "icon": "ae2:drive",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "ME Crafting Terminal",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:crafting_terminal",
+     1
+    ]
+   ],
+   "icon": "ae2:crafting_terminal",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Physics Assembler",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "simulated:physics_assembler",
+     1
+    ]
+   ],
+   "icon": "simulated:physics_assembler",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Digital Miner",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:digital_miner",
+     1
+    ]
+   ],
+   "icon": "mekanism:digital_miner",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Storage and Flight",
+   "sub": "Row reward",
+   "deps": [
+    "c32",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    11.0,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "ae2:fluix_crystal",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Applied Energistics stores items as data.",
+    "The Physics Assembler turns a build into a vehicle.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "ae2:fluix_crystal",
+     16
+    ],
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     16
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Machines complete",
+   "sub": "Finish every row",
+   "deps": [
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
+   ],
+   "pos": [
+    13.75,
+    2.5
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "create:mechanical_press",
+   "tasks": [
+    [
+     "check",
+     "Claim the collection prize"
+    ]
+   ],
+   "desc": [
+    "You built one of every key machine.",
+    "",
+    "Prize: a &6Jetpack&r from Mekanism. It runs on hydrogen.",
+    "Also 8 Speed Upgrades for Mekanism machines and an Elite Energy Cube."
+   ],
+   "rewards": [
+    [
+     "item",
+     "mekanism:jetpack",
+     1
+    ],
+    [
+     "item",
+     "mekanism:upgrade_speed",
+     8
+    ],
+    [
+     "item",
+     "mekanism:elite_energy_cube",
+     1
+    ],
+    [
+     "coins",
+     1024
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

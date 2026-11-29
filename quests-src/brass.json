@@ -4,7 +4,7 @@
  "icon": "create:track",
  "group": "main",
  "order": 2,
- "subtitle": "Brass, trains, Create power turned into FE",
+ "subtitle": "Brass machines, logistics, trains and electric power",
  "repeatable": false,
  "quests": [
   {
@@ -21,17 +21,105 @@
     [
      "item",
      "create:brass_ingot",
-     32
+     16
     ]
    ],
    "desc": [
-    "Mix copper and zinc with heat."
+    "&6Brass&r is copper and zinc mixed with heat.",
+    "Zinc ore is found underground, like iron.",
+    "Put copper and zinc ingots in a Basin with a fed Blaze Burner below it.",
+    "The Mixer above turns each pair into 2 brass.",
+    "Tip: press some brass into sheets right away. You will need them."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:brass_ingot",
+     8
+    ],
+    [
+     "item",
+     "create:sand_paper",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "sub": "Start of chapter 3"
+  },
+  {
+   "key": "bcasing",
+   "title": "Brass Casing",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:brass_casing",
+     8
+    ]
+   ],
+   "desc": [
+    "Brass Casing is the body of smart machines.",
+    "Hold a brass ingot and right-click a stripped log or stripped wood.",
+    "Any wood type works."
    ],
    "rewards": [
     [
      "item",
      "create:brass_casing",
      8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "quartz",
+   "title": "Rose Quartz",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:polished_rose_quartz",
+     4
+    ]
+   ],
+   "desc": [
+    "Craft &6Rose Quartz&r from 1 nether quartz and 8 redstone.",
+    "Then polish it with Sand Paper (paper + sand).",
+    "Hold Sand Paper in one hand and the quartz in the other. Hold right-click.",
+    "Tip: washing soul sand with a fan gives nether quartz."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:redstone",
+     32
+    ],
+    [
+     "item",
+     "minecraft:quartz",
+     8
+    ],
+    [
+     "coins",
+     24
     ]
    ]
   },
@@ -39,11 +127,11 @@
    "key": "tube",
    "title": "Electron Tube",
    "deps": [
-    "brass"
+    "quartz"
    ],
    "pos": [
-    2,
-    -1
+    4,
+    -1.5
    ],
    "tasks": [
     [
@@ -52,7 +140,22 @@
      8
     ]
    ],
+   "desc": [
+    "Electron Tubes are the brains of brass machines.",
+    "Craft one from Polished Rose Quartz on top of an iron sheet.",
+    "You need a lot of them. Make a stack of quartz while you are at it."
+   ],
    "rewards": [
+    [
+     "item",
+     "create:electron_tube",
+     4
+    ],
+    [
+     "item",
+     "create:brass_hand",
+     1
+    ],
     [
      "coins",
      32
@@ -60,13 +163,59 @@
    ]
   },
   {
-   "key": "precision",
-   "title": "Precision Mechanism",
+   "key": "deployer",
+   "title": "Deployer",
    "deps": [
     "tube"
    ],
    "pos": [
-    4,
+    6,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:deployer",
+     2
+    ]
+   ],
+   "desc": [
+    "A Deployer is a robot hand. It does what your right-click does.",
+    "Give it an item and it uses that item on the block or belt in front of it.",
+    "It can plant, place blocks, shear sheep, or add parts to items on a belt.",
+    "Craft it from an Electron Tube, Andesite Casing and a Brass Hand.",
+    "Tip: a Deployer can feed fuel to a Blaze Burner."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ],
+    [
+     "item",
+     "create:cogwheel",
+     16
+    ],
+    [
+     "item",
+     "create:large_cogwheel",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "precision",
+   "title": "Precision Mechanism",
+   "deps": [
+    "deployer"
+   ],
+   "pos": [
+    8,
     -1.5
    ],
    "tasks": [
@@ -77,9 +226,702 @@
     ]
    ],
    "desc": [
-    "Made on a belt with deployers. Take your time."
+    "Your first &6sequenced assembly&r: one item built in steps on a belt.",
+    "Start with a golden sheet on a belt or depot.",
+    "Three Deployers add a cogwheel, a large cogwheel and an iron nugget.",
+    "The sheet must pass all three, in that order, 5 times.",
+    "It sometimes fails and gives scrap instead. That is normal."
    ],
    "rewards": [
+    [
+     "item",
+     "create:precision_mechanism",
+     2
+    ],
+    [
+     "item",
+     "create:golden_sheet",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "sub": "Sequenced assembly"
+  },
+  {
+   "key": "arm",
+   "title": "Mechanical Arm",
+   "deps": [
+    "precision"
+   ],
+   "pos": [
+    10,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_arm",
+     1
+    ]
+   ],
+   "desc": [
+    "The Arm picks items up and puts them down somewhere else.",
+    "Before placing it, right-click its inputs and outputs with the arm item.",
+    "Click a block twice to switch it between input and output.",
+    "It can reach depots, belts, funnels, basins and more.",
+    "Tip: an Arm can keep a Blaze Burner fed."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:rotation_speed_controller",
+     1
+    ],
+    [
+     "item",
+     "create:depot",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "kitchen",
+   "title": "Robot kitchen",
+   "deps": [
+    "arm"
+   ],
+   "pos": [
+    12,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Automated a Cutting Board or Cooking Pot with Create"
+    ]
+   ],
+   "desc": [
+    "Create Central Kitchen lets your machines cook.",
+    "A Mechanical Arm can put food on a Cutting Board.",
+    "A Deployer holding a knife then cuts it. A Mechanical Saw works too.",
+    "A Blaze Burner under a Cooking Pot counts as its heat.",
+    "Arms and funnels can take the cooked food out. Sell it in the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:diamond_knife",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "farmersdelight:cutting_board",
+   "sub": "Create Central Kitchen"
+  },
+  {
+   "key": "rolling",
+   "title": "Rolling Mill",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:rolling_mill",
+     1
+    ]
+   ],
+   "desc": [
+    "Crafts & Additions adds electric power to Create.",
+    "The &6Rolling Mill&r is its first machine. It needs rotation.",
+    "Ingots go in and come out as rods.",
+    "Sheets go in and come out as wire.",
+    "Craft it from iron sheets, shafts, Andesite Alloy and Andesite Casing."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:iron_rod",
+     4
+    ],
+    [
+     "item",
+     "createaddition:copper_wire",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "sub": "Crafts & Additions"
+  },
+  {
+   "key": "wire",
+   "title": "Spools and capacitors",
+   "deps": [
+    "rolling"
+   ],
+   "pos": [
+    4,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:copper_spool",
+     4
+    ],
+    [
+     "item",
+     "createaddition:capacitor",
+     1
+    ]
+   ],
+   "desc": [
+    "Copper sheets rolled into wire are the start of every electric part.",
+    "Craft empty Spools from 2 iron sheets and an iron rod.",
+    "Put 4 copper wire around a spool to make a Copper Spool.",
+    "A Capacitor is a zinc sheet, a copper sheet and a redstone torch.",
+    "Zinc sheets come from the Mechanical Press."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:spool",
+     8
+    ],
+    [
+     "item",
+     "createaddition:connector",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "alt",
+   "title": "Alternator",
+   "deps": [
+    "wire"
+   ],
+   "pos": [
+    6,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:alternator",
+     1
+    ]
+   ],
+   "desc": [
+    "The Alternator turns &6rotation into FE&r, the power other tech mods use.",
+    "It needs at least 32 RPM. Faster spin makes more FE.",
+    "It is built in Mechanical Crafters, so make those first.",
+    "Take the power out with Connectors.",
+    "Right-click one connector, then another, with a spool to run a wire."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:connector",
+     4
+    ],
+    [
+     "item",
+     "createaddition:copper_spool",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "sub": "Rotation into electricity"
+  },
+  {
+   "key": "motor",
+   "title": "Electric Motor",
+   "deps": [
+    "alt"
+   ],
+   "pos": [
+    8,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:electric_motor",
+     1
+    ]
+   ],
+   "desc": [
+    "The Electric Motor does the reverse: &6FE into rotation&r.",
+    "You set its speed on the panel at the back.",
+    "Higher speed uses more FE.",
+    "Great for a machine far from your water wheels.",
+    "It is built in Mechanical Crafters too."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:capacitor",
+     2
+    ],
+    [
+     "item",
+     "createaddition:large_connector",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "accu",
+   "title": "Accumulator",
+   "deps": [
+    "motor"
+   ],
+   "pos": [
+    10,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "createaddition:modular_accumulator",
+     1
+    ]
+   ],
+   "desc": [
+    "The Modular Accumulator is a big battery for FE.",
+    "It needs &6electrum&r wire. Electrum is gold that has been charged.",
+    "A Tesla Coil with FE charges gold on a depot below it into electrum.",
+    "Roll an electrum sheet into wire in the Rolling Mill.",
+    "Tip: place accumulators together to build a bigger one."
+   ],
+   "rewards": [
+    [
+     "item",
+     "createaddition:electrum_ingot",
+     4
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:battery_upgrade",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "boiler",
+   "title": "Build a boiler",
+   "deps": [
+    "accu"
+   ],
+   "pos": [
+    12,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:fluid_tank",
+     4
+    ],
+    [
+     "item",
+     "create:mechanical_pump",
+     1
+    ],
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "Steam is the strongest power in Create.",
+    "A boiler is a block of &6Fluid Tanks&r. The smallest one is 4 tanks.",
+    "Pump water into it and put Blaze Burners under it.",
+    "More heat, more water and a bigger tank give more power.",
+    "Wear goggles and look at the tank to see its power level."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:fluid_tank",
+     4
+    ],
+    [
+     "item",
+     "create:steam_whistle",
+     1
+    ],
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "sub": "Steam power"
+  },
+  {
+   "key": "bfunnel",
+   "title": "Smart item handling",
+   "deps": [
+    "tube"
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:brass_funnel",
+     2
+    ],
+    [
+     "item",
+     "create:brass_tunnel",
+     2
+    ],
+    [
+     "item",
+     "create:filter",
+     1
+    ]
+   ],
+   "desc": [
+    "Brass Funnels can &6filter&r items and move a set amount each time.",
+    "Brass Tunnels sit on belts. They split or merge items across belts side by side.",
+    "A &6List Filter&r holds a list of items to allow or block.",
+    "Right-click the filter to set it, then put it in a funnel's filter slot.",
+    "Use these to sort farm output into the right chests."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:smart_chute",
+     2
+    ],
+    [
+     "item",
+     "create:filter",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:filter_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "sub": "Filters, funnels, tunnels"
+  },
+  {
+   "key": "packager",
+   "title": "Packager",
+   "deps": [
+    "bfunnel"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:packager",
+     2
+    ]
+   ],
+   "desc": [
+    "A Packager turns items from a chest into a cardboard &6package&r.",
+    "Attach it to a chest or vault. A redstone pulse makes it pack.",
+    "Push a package into another Packager and it unpacks into that chest.",
+    "Put a sign on a Packager to give its packages an address.",
+    "Cardboard: mix paper or plants with water into pulp, then press it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:cardboard",
+     16
+    ],
+    [
+     "item",
+     "create:item_vault",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "sub": "Create 6 logistics"
+  },
+  {
+   "key": "stock",
+   "title": "Stock Link and Ticker",
+   "deps": [
+    "packager"
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:stock_link",
+     2
+    ],
+    [
+     "item",
+     "create:stock_ticker",
+     1
+    ]
+   ],
+   "desc": [
+    "A &6Stock Link&r on a Packager shares that chest with your network.",
+    "Right-click an old link with a new one before placing it to join them.",
+    "A &6Stock Ticker&r is the shop counter for your own storage.",
+    "Seat a mob or a Blaze Burner in front of it as the keeper.",
+    "Right-click the keeper to order items. They arrive as packages."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:stock_link",
+     2
+    ],
+    [
+     "item",
+     "create:transmitter",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "frog",
+   "title": "Frogports",
+   "deps": [
+    "stock"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:package_frogport",
+     2
+    ],
+    [
+     "item",
+     "create:chain_conveyor",
+     2
+    ]
+   ],
+   "desc": [
+    "Frogports send packages across the ranch on chains.",
+    "Link two &6Chain Conveyors&r by right-clicking them with chains.",
+    "Right-click a conveyor with a Frogport, then place the frog nearby.",
+    "Name each frog in its menu. Packages go to the frog with a matching address.",
+    "A frog on top of a chest or Packager drops deliveries straight in."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:chain",
+     32
+    ],
+    [
+     "item",
+     "create:package_frogport",
+     2
+    ],
+    [
+     "item",
+     "create:factory_gauge",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "sub": "Package delivery"
+  },
+  {
+   "key": "crafter",
+   "title": "Mechanical Crafter",
+   "deps": [
+    "bcasing"
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_crafter",
+     9
+    ]
+   ],
+   "desc": [
+    "Mechanical Crafters build recipes that are too big for a crafting table.",
+    "Place them in a flat grid. Each one holds one item of the recipe.",
+    "Use a wrench so the arrows all lead to one crafter. That one drops the result.",
+    "Every crafter needs rotation. Crafters side by side pass it along.",
+    "One recipe makes 3: an Electron Tube, Brass Casing and a crafting table."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:mechanical_crafter",
+     6
+    ],
+    [
+     "item",
+     "create:crafter_slot_cover",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "crush",
+   "title": "Crushing Wheels",
+   "deps": [
+    "crafter"
+   ],
+   "pos": [
+    6,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:crushing_wheel",
+     2
+    ]
+   ],
+   "desc": [
+    "Crushing Wheels grind anything, and fast.",
+    "They are built in a 5x5 grid of Mechanical Crafters. Check the recipe in EMI.",
+    "Place two wheels side by side. They must spin toward each other.",
+    "Drop items in from above. Catch the output below with a belt or chute.",
+    "Crush raw ore, then wash it with a fan to get nuggets and a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:experience_nugget",
+     16
+    ],
+    [
+     "item",
+     "minecraft:obsidian",
+     8
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "sturdy",
+   "title": "Sturdy Sheet",
+   "deps": [
+    "crush"
+   ],
+   "pos": [
+    8,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:sturdy_sheet",
+     4
+    ]
+   ],
+   "desc": [
+    "Trains are built on Sturdy Sheets. This is another sequenced assembly.",
+    "Crush obsidian into Powdered Obsidian.",
+    "On a belt: a Spout fills it with lava, then two Presses stamp it.",
+    "Right-click Brass Casing with a Sturdy Sheet to make &6Train Casing&r.",
+    "Tip: one lava bucket is enough for 2 sheets."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:railway_casing",
+     4
+    ],
+    [
+     "item",
+     "minecraft:lava_bucket",
+     1
+    ],
     [
      "coins",
      64
@@ -90,11 +932,11 @@
    "key": "track",
    "title": "Lay track",
    "deps": [
-    "brass"
+    "sturdy"
    ],
    "pos": [
-    2,
-    1
+    10,
+    1.5
    ],
    "tasks": [
     [
@@ -104,13 +946,26 @@
     ]
    ],
    "desc": [
+    "Train track is a sequenced assembly too.",
+    "Start with a stone, smooth stone or andesite slab on a belt.",
+    "Two Deployers add an iron nugget each. Then a Press finishes it.",
+    "To place: click one spot, then another. The track bends to join them.",
     "Plan a line from your ranch to your mine."
    ],
    "rewards": [
     [
      "item",
-     "minecraft:iron_ingot",
+     "create:track",
+     64
+    ],
+    [
+     "item",
+     "create:metal_girder",
      16
+    ],
+    [
+     "coins",
+     64
     ]
    ]
   },
@@ -121,8 +976,8 @@
     "track"
    ],
    "pos": [
-    4,
-    1
+    12,
+    1.5
    ],
    "tasks": [
     [
@@ -137,69 +992,162 @@
     ]
    ],
    "desc": [
-    "Two stations and a set of controls make a train line."
+    "Right-click a track with a Station, then place the station next to it.",
+    "Open the station and switch to &6Assembly Mode&r.",
+    "Use Train Casing on the track to add wheels. Glue your train on top.",
+    "Every train needs Train Controls. Then press Assemble in the station.",
+    "Sit at the controls to drive: W and S for speed, A and D to pick turns."
    ],
    "rewards": [
     [
      "item",
      "create:schedule",
      2
-    ]
-   ]
-  },
-  {
-   "key": "motor",
-   "title": "Electric Motor",
-   "deps": [
-    "precision"
-   ],
-   "pos": [
-    6,
-    -1
-   ],
-   "tasks": [
+    ],
     [
      "item",
-     "createaddition:electric_motor",
+     "create:super_glue",
      1
-    ]
-   ],
-   "desc": [
-    "Crafts & Additions turns power into rotation and back."
-   ],
-   "rewards": [
+    ],
     [
      "item",
-     "createaddition:copper_wire",
-     16
-    ]
-   ]
-  },
-  {
-   "key": "alt",
-   "title": "Alternator",
-   "deps": [
-    "motor"
-   ],
-   "pos": [
-    8,
-    -1
-   ],
-   "tasks": [
-    [
-     "item",
-     "createaddition:alternator",
-     1
-    ]
-   ],
-   "desc": [
-    "Make FE power from Create rotation.",
-    "Later machines run on FE."
-   ],
-   "rewards": [
+     "create:railway_casing",
+     2
+    ],
     [
      "coins",
      96
+    ]
+   ],
+   "sub": "Build your first train"
+  },
+  {
+   "key": "ranchline",
+   "title": "Ranch to mine line",
+   "deps": [
+    "station"
+   ],
+   "pos": [
+    14,
+    1.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Ran a train between the ranch and the mine"
+    ]
+   ],
+   "desc": [
+    "Build a station at the ranch and one at the mine.",
+    "Join them with track and drive your train across.",
+    "Chests and barrels glued to the train carry ore home and feed out.",
+    "A Portable Storage Interface on the train unloads it at the station.",
+    "Tip: fuel in a chest on the train makes it go faster."
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     1
+    ],
+    [
+     "coins",
+     192
+    ],
+    [
+     "xp",
+     100
+    ]
+   ],
+   "icon": "minecraft:chest_minecart",
+   "sub": "Rails across the land",
+   "shape": "square"
+  },
+  {
+   "key": "signal",
+   "title": "Signals",
+   "deps": [
+    "station"
+   ],
+   "pos": [
+    12,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:track_signal",
+     2
+    ]
+   ],
+   "desc": [
+    "Signals stop trains from crashing into each other.",
+    "Right-click a track with a Signal, then place it nearby.",
+    "Signals cut the line into sections. Only one train may be in a section.",
+    "Trains with a schedule only pass a signal that faces their way.",
+    "For two-way track, place one signal on each side."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:track_signal",
+     4
+    ],
+    [
+     "item",
+     "create:nixie_tube",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "sched",
+   "title": "Schedules",
+   "deps": [
+    "station"
+   ],
+   "pos": [
+    14,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:schedule",
+     1
+    ]
+   ],
+   "desc": [
+    "A Schedule lets the train drive itself.",
+    "Right-click the Schedule in your hand to edit it.",
+    "Add each station by name, and how long to wait there.",
+    "Seat a mob or a Blaze Burner in front of the Train Controls.",
+    "Right-click that driver with the Schedule and the train sets off."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:track_observer",
+     2
+    ],
+    [
+     "item",
+     "create:display_board",
+     4
+    ],
+    [
+     "coins",
+     64
     ]
    ]
   },
@@ -207,11 +1155,11 @@
    "key": "vendor",
    "title": "Open a shop",
    "deps": [
-    "brass"
+    "bcasing"
    ],
    "pos": [
     2,
-    2.5
+    1.5
    ],
    "tasks": [
     [
@@ -220,32 +1168,185 @@
      1
     ]
    ],
-   "optional": true,
    "desc": [
-    "A Vendor sells your goods to other players for coins."
+    "A &6Vendor&r from Numismatics is a shop that runs while you are away.",
+    "Craft it from Framed Glass, Brass Casing and an Electron Tube.",
+    "Put your goods inside and set the item and its price in coins.",
+    "Other players pay coins and take the goods.",
+    "Collect your coins from the Vendor later."
    ],
    "rewards": [
+    [
+     "item",
+     "numismatics:andesite_depositor",
+     1
+    ],
     [
      "coins",
      64
     ]
-   ]
+   ],
+   "optional": true,
+   "sub": "Numismatics"
+  },
+  {
+   "key": "piston",
+   "title": "Pistons, gantries and pulleys",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_piston",
+     1
+    ],
+    [
+     "item",
+     "create:gantry_carriage",
+     1
+    ],
+    [
+     "item",
+     "create:rope_pulley",
+     1
+    ]
+   ],
+   "desc": [
+    "Three more ways to move a contraption.",
+    "A &6Mechanical Piston&r pushes in a line. Extension Poles behind it set how far.",
+    "A &6Gantry Carriage&r rides along a Gantry Shaft, like a crane.",
+    "A &6Rope Pulley&r lowers and lifts what hangs under it.",
+    "Use Super Glue to attach your build, same as with a bearing."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:piston_extension_pole",
+     16
+    ],
+    [
+     "item",
+     "create:gantry_shaft",
+     16
+    ],
+    [
+     "item",
+     "create:sticker",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "schem",
+   "title": "Schematics",
+   "deps": [
+    "brass"
+   ],
+   "pos": [
+    2,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:schematic_and_quill",
+     1
+    ],
+    [
+     "item",
+     "create:schematic_table",
+     1
+    ]
+   ],
+   "desc": [
+    "Schematics let you copy a building and build it again.",
+    "Hold the &6Schematic and Quill&r. Right-click two corners, then save with a name.",
+    "Put an Empty Schematic in the Schematic Table to load a saved build.",
+    "Hold the loaded Schematic to see a ghost of it, and right-click to place the ghost.",
+    "Great for a second barn that matches the first."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:empty_schematic",
+     4
+    ],
+    [
+     "item",
+     "minecraft:gunpowder",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "cannon",
+   "title": "Schematicannon",
+   "deps": [
+    "schem"
+   ],
+   "pos": [
+    4,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:schematicannon",
+     1
+    ]
+   ],
+   "desc": [
+    "The Schematicannon builds a schematic for you, block by block.",
+    "Place it near the ghost and put the positioned Schematic inside.",
+    "It takes blocks from chests placed next to it.",
+    "It needs gunpowder as fuel.",
+    "It can print a list of the blocks it is missing if you give it a clipboard or book."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:gunpowder",
+     32
+    ],
+    [
+     "item",
+     "create:clipboard",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
   },
   {
    "key": "gate",
-   "title": "Gate: Steam and Steel",
-   "sub": "Unlocks Immersive Engineering",
+   "title": "Full Steam Ahead",
    "deps": [
-    "alt",
-    "station"
+    "ranchline",
+    "boiler",
+    "frog"
    ],
    "pos": [
-    10,
+    16.5,
     0
    ],
-   "size": 2.0,
-   "shape": "hexagon",
-   "icon": "immersiveengineering:ingot_steel",
    "tasks": [
     [
      "item",
@@ -254,9 +1355,11 @@
     ]
    ],
    "desc": [
-    "Build a steam engine to show you're ready for heavy industry.",
-    "",
-    "Unlocks &6Immersive Engineering&r."
+    "Chapter capstone. Brass, logistics, trains and electricity are yours.",
+    "Place a &6Steam Engine&r on the side of your boiler.",
+    "Right-click the engine with a shaft to give it an output.",
+    "One engine can run a whole workshop.",
+    "Next up: Immersive Engineering and steel."
    ],
    "rewards": [
     [
@@ -274,14 +1377,28 @@
      1
     ],
     [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     1
+    ],
+    [
      "coins",
-     256
+     384
     ],
     [
      "xp",
      300
     ]
-   ]
+   ],
+   "sub": "Chapter 3 complete",
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "create:steam_engine"
   }
  ]
 }

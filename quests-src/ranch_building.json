@@ -4,15 +4,64 @@
  "icon": "mcwroofs:oak_roof",
  "group": "side",
  "order": 4,
- "subtitle": null,
+ "subtitle": "Build your ranch house: walls, roof, windows, rooms and yard",
  "repeatable": false,
  "quests": [
+  {
+   "key": "claim",
+   "title": "Pick your spot",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Find a flat place you like for your ranch house.",
+    "Press &eM&r to open the map. Press &eC&r there to open the claim screen.",
+    "Drag with the left mouse button to claim land.",
+    "Drag with the right button to unclaim.",
+    "Claimed land is safe. Other teams cannot break your blocks."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Claim the land around your home"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_log",
+     32
+    ],
+    [
+     "item",
+     "minecraft:torch",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Start here",
+   "icon": "minecraft:map",
+   "size": 1.25
+  },
   {
    "key": "chipped",
    "title": "Carpenter's Table",
    "pos": [
-    0,
-    0
+    2,
+    -1.5
+   ],
+   "desc": [
+    "Chipped benches turn one block into many styles.",
+    "Put a block in, pick a look, take it out. It costs nothing extra.",
+    "The Carpenter's Table does planks, logs, doors and trapdoors.",
+    "Tip: build the house first, then swap blocks for fancy ones."
+   ],
+   "deps": [
+    "claim"
    ],
    "tasks": [
     [
@@ -21,10 +70,17 @@
      1
     ]
    ],
-   "desc": [
-    "Chipped benches turn one block into dozens of styles."
-   ],
    "rewards": [
+    [
+     "item",
+     "minecraft:oak_planks",
+     32
+    ],
+    [
+     "item",
+     "minecraft:spruce_planks",
+     32
+    ],
     [
      "coins",
      16
@@ -34,12 +90,17 @@
   {
    "key": "mason",
    "title": "Mason's Table",
+   "pos": [
+    4,
+    -2.5
+   ],
+   "desc": [
+    "The Mason's Table does stone.",
+    "It also does bricks, terracotta and concrete.",
+    "Good for chimneys, floors and garden walls."
+   ],
    "deps": [
     "chipped"
-   ],
-   "pos": [
-    2,
-    -1
    ],
    "tasks": [
     [
@@ -50,138 +111,365 @@
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:stone_bricks",
+     32
+    ],
+    [
+     "item",
+     "minecraft:bricks",
+     16
+    ],
+    [
      "coins",
      16
     ]
    ]
   },
   {
-   "key": "kitchen",
-   "title": "Kitchen",
-   "deps": [
-    "chipped"
-   ],
-   "pos": [
-    2,
-    1
-   ],
-   "tasks": [
-    [
-     "item",
-     "mcwfurnitures:oak_kitchen_cabinet",
-     4
-    ],
-    [
-     "item",
-     "mcwfurnitures:oak_kitchen_sink",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     32
-    ]
-   ]
-  },
-  {
-   "key": "living",
-   "title": "Living room",
-   "deps": [
-    "kitchen"
-   ],
-   "pos": [
-    4,
-    1
-   ],
-   "tasks": [
-    [
-     "item",
-     "another_furniture:oak_chair",
-     4
-    ],
-    [
-     "item",
-     "another_furniture:oak_table",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     32
-    ]
-   ]
-  },
-  {
-   "key": "lights",
-   "title": "Lights and lamps",
-   "deps": [
-    "living"
-   ],
-   "pos": [
-    6,
-    1
-   ],
-   "tasks": [
-    [
-     "item",
-     "mcwlights:bell_lantern",
-     4
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     32
-    ]
-   ]
-  },
-  {
-   "key": "decor",
-   "title": "Little touches",
-   "deps": [
-    "mason"
-   ],
+   "key": "glass",
+   "title": "Glassblower",
    "pos": [
     4,
     -1
    ],
+   "desc": [
+    "The Glassblower makes glass and panes in many patterns.",
+    "Try a few patterns on your front windows."
+   ],
+   "deps": [
+    "chipped"
+   ],
    "tasks": [
     [
      "item",
-     "supplementaries:flower_box",
-     4
-    ],
-    [
-     "item",
-     "supplementaries:jar",
-     2
-    ],
-    [
-     "item",
-     "supplementaries:globe",
-     2
+     "chipped:glassblower",
+     1
     ]
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:glass",
+     32
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "benches",
+   "title": "The other benches",
+   "pos": [
+    6,
+    -1.75
+   ],
+   "desc": [
+    "Three more Chipped benches are worth a spot in your workshop.",
+    "Loom Table: wool and carpet.",
+    "Botanist's Workbench: leaves, dirt, hay, pumpkins and more.",
+    "Tinkering Table: lanterns, iron bars and redstone lamps."
+   ],
+   "deps": [
+    "mason",
+    "glass"
+   ],
+   "tasks": [
+    [
+     "item",
+     "chipped:loom_table",
+     1
+    ],
+    [
+     "item",
+     "chipped:botanist_workbench",
+     1
+    ],
+    [
+     "item",
+     "chipped:tinkering_table",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     8
+    ],
+    [
+     "item",
+     "minecraft:white_wool",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "frame",
+   "title": "Walls and floor",
+   "pos": [
+    2,
+    1.5
+   ],
+   "desc": [
+    "Build the shell of your house: floor, walls and gaps for windows.",
+    "Any blocks are fine. Mix wood and stone so it does not look flat.",
+    "Tip: a Supplementaries Timber Frame can hold any full block.",
+    "Use it for a half-timbered farm house look."
+   ],
+   "deps": [
+    "claim"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build the walls and floor of a house"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:scaffolding",
+     32
+    ],
+    [
+     "item",
+     "supplementaries:timber_frame",
+     16
+    ],
+    [
      "coins",
      32
     ]
-   ]
+   ],
+   "icon": "supplementaries:timber_frame"
+  },
+  {
+   "key": "roof",
+   "title": "Raise the roof",
+   "pos": [
+    4,
+    0.5
+   ],
+   "desc": [
+    "Macaw's Roofs come in every wood and many stones.",
+    "They place like stairs. There are steep and low shapes too.",
+    "A Roofing Hammer changes the shape of the top roof piece.",
+    "Rain Gutters finish the edge.",
+    "Look up any roof in EMI to see the recipe."
+   ],
+   "deps": [
+    "frame"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Put a Macaw's roof on your house"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwroofs:roofing_hammer",
+     1
+    ],
+    [
+     "item",
+     "mcwroofs:rain_gutter",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "mcwroofs:roofing_hammer"
+  },
+  {
+   "key": "windows",
+   "title": "Windows",
+   "pos": [
+    4,
+    2
+   ],
+   "desc": [
+    "Macaw's Windows fit into a wall like glass panes.",
+    "They come in every wood and many stones.",
+    "Right-click a window with a Window Hammer to change its shape.",
+    "There are also shutters, blinds and curtains."
+   ],
+   "deps": [
+    "frame"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Fit 4 windows of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwwindows:hammer",
+     1
+    ],
+    [
+     "item",
+     "minecraft:glass_pane",
+     32
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "mcwwindows:hammer"
+  },
+  {
+   "key": "doors",
+   "title": "Doors",
+   "pos": [
+    4,
+    3.5
+   ],
+   "desc": [
+    "Macaw's Doors and Trapdoors add many styles.",
+    "Barn and stable doors suit a ranch.",
+    "Garage doors hang from the ceiling and roll down.",
+    "Metal doors need a redstone signal to open."
+   ],
+   "deps": [
+    "frame"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Hang a new front door of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:doormat",
+     1
+    ],
+    [
+     "item",
+     "minecraft:bell",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:doormat"
+  },
+  {
+   "key": "kitchen",
+   "title": "First room: kitchen",
+   "pos": [
+    6,
+    0.5
+   ],
+   "desc": [
+    "Every home needs a place to cook.",
+    "Use any wood you like.",
+    "Macaw's Furniture has kitchen cabinets and a sink.",
+    "Handcrafted has counters, an oven and a hood.",
+    "The &aHome Decor&r chapter has much more on kitchens."
+   ],
+   "deps": [
+    "roof"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a kitchen with a sink, counters and a table"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cutting_board",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "farmersdelight:skillet"
+  },
+  {
+   "key": "living",
+   "title": "A place to sit",
+   "pos": [
+    6,
+    2
+   ],
+   "desc": [
+    "Chairs, benches, stools and sofas all work as seats.",
+    "Right-click one to sit down.",
+    "Any wood and any color is fine."
+   ],
+   "deps": [
+    "windows"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place a table and 4 seats of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:white_cushion",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:white_cushion"
   },
   {
    "key": "bed",
    "title": "Cozy bedroom",
-   "deps": [
-    "decor"
-   ],
    "pos": [
-    6,
-    -1
+    8,
+    2
+   ],
+   "desc": [
+    "Make a bedroom with a bed and somewhere to keep your things.",
+    "Sleeping sets your spawn point and skips the night.",
+    "Here is a hammock for the porch.",
+    "It needs a Rope and Nail on each end. You sleep in it by day."
+   ],
+   "deps": [
+    "living"
    ],
    "tasks": [
+    [
+     "check",
+     "Make a bedroom with a bed and storage"
+    ]
+   ],
+   "rewards": [
     [
      "item",
      "comforts:hammock_white",
@@ -189,46 +477,307 @@
     ],
     [
      "item",
-     "handcrafted:white_sheet",
+     "comforts:rope_and_nail",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "comforts:hammock_white"
+  },
+  {
+   "key": "lights",
+   "title": "Lights and lamps",
+   "pos": [
+    8,
+    0.5
+   ],
+   "desc": [
+    "Monsters spawn in the dark. Light every room and the yard.",
+    "Macaw's Lights has lanterns, wall lamps, chandeliers and street lamps.",
+    "Vanilla lanterns can hang on walls too."
+   ],
+   "deps": [
+    "kitchen"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Light your house and yard with 8 lamps of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:covered_lantern",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:wall_lantern",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "mcwlights:covered_lantern"
+  },
+  {
+   "key": "decor",
+   "title": "Little touches",
+   "pos": [
+    6,
+    3.5
+   ],
+   "desc": [
+    "Small things make a house feel lived in.",
+    "Try flower boxes, jars, item shelves, pots and paintings.",
+    "Your reward is a Globe. You cannot craft one.",
+    "Normally only the Wandering Trader sells it."
+   ],
+   "deps": [
+    "doors"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Add 5 small decorations to your home"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:globe",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:flower_box",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:flower_box"
+  },
+  {
+   "key": "fence",
+   "title": "Fences and gates",
+   "pos": [
+    8,
+    3.5
+   ],
+   "desc": [
+    "Fence the yard so animals stay in and stay safe.",
+    "SWEM has western and pasture fences for a ranch look.",
+    "Supplementaries has a wicker fence for gardens.",
+    "Do not forget a gate you can ride through."
+   ],
+   "deps": [
+    "decor"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Fence your yard and add a gate"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_fence_oak",
+     32
+    ],
+    [
+     "item",
+     "minecraft:lantern",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "swem:western_fence_oak"
+  },
+  {
+   "key": "path",
+   "title": "Paths and signs",
+   "pos": [
+    10,
+    3.5
+   ],
+   "desc": [
+    "Right-click grass with a shovel to make a path.",
+    "Lay one from your door to the barn and the Shipping Bin.",
+    "A Supplementaries Way Sign points the way. You can write on it."
+   ],
+   "deps": [
+    "fence"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Lay a path from your door to the barn"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:way_sign_oak",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:garden_light",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:way_sign_oak"
+  },
+  {
+   "key": "porch",
+   "title": "Front porch",
+   "pos": [
+    10,
+    2
+   ],
+   "desc": [
+    "A porch is the best seat on the ranch.",
+    "Add a roof on posts, a bench or two and some plants.",
+    "Hang the hammock from the bedroom quest out here."
+   ],
+   "deps": [
+    "bed"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a porch with seats and plants"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "another_furniture:oak_bench",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:terracotta_wide_pot",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "another_furniture:oak_bench"
+  },
+  {
+   "key": "waystone",
+   "title": "Home waystone",
+   "pos": [
+    10,
+    0.5
+   ],
+   "desc": [
+    "A Waystone lets you teleport home from far away.",
+    "Place one near your door and right-click it to turn it on.",
+    "You can rename it.",
+    "The &aTravel&r guide explains scrolls and warp stones."
+   ],
+   "deps": [
+    "lights"
+   ],
+   "tasks": [
+    [
+     "item",
+     "waystones:waystone",
      1
     ]
    ],
    "rewards": [
     [
+     "item",
+     "waystones:return_scroll",
+     3
+    ],
+    [
      "coins",
-     32
+     48
     ]
    ]
   },
   {
    "key": "home",
    "title": "Dream home",
-   "sub": "Show it off",
-   "deps": [
-    "lights",
-    "bed"
-   ],
    "pos": [
-    8,
-    0
+    12.5,
+    2
    ],
-   "size": 1.5,
+   "desc": [
+    "Walls, roof, rooms, lights and a yard. That is a home.",
+    "Walk your partner through it, then tick the box.",
+    "",
+    "Next: the &aHome Decor&r chapter for the inside,",
+    "and &aTown Building&r for everything around it."
+   ],
+   "deps": [
+    "waystone",
+    "porch",
+    "path"
+   ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Finish your home and give a tour"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     256
+     "item",
+     "sophisticatedbackpacks:copper_backpack",
+     1
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     1
     ],
     [
      "item",
      "plushie_buddies:plushie_cat",
      1
+    ],
+    [
+     "item",
+     "mcwlights:golden_chandelier",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     100
     ]
-   ]
+   ],
+   "sub": "Show it off",
+   "size": 2.25,
+   "shape": "hexagon",
+   "icon": "mcwroofs:oak_roof"
   }
  ]
 }

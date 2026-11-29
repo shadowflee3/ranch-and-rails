@@ -1,0 +1,546 @@
+{
+ "name": "bundle_bakery",
+ "title": "Bakery",
+ "icon": "bakery:croissant",
+ "group": "bundles",
+ "order": 4,
+ "subtitle": "Fresh bread, sweets and cakes",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Baguette",
+   "pos": [
+    -2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:baguette",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Bun",
+   "pos": [
+    -0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:bun",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Crusty Bread",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:crusty_bread",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Toast",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:toast",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Bread Shelf",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "bakery:baguette",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Most Bakery breads are baked in the Farm & Charm stove.",
+    "You need dough and yeast first.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:yeast",
+     16
+    ],
+    [
+     "item",
+     "farm_and_charm:flour",
+     32
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Cookie",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:cookie",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Waffle",
+   "pos": [
+    -0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:waffle",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Chocolate Truffle",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:chocolate_truffle",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Pumpkin Pie",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:pumpkin_pie",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Sweet Counter",
+   "sub": "Set bonus",
+   "deps": [
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:cookie",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Sweet things sell well and make good gifts.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:strawberry_jam",
+     4
+    ],
+    [
+     "item",
+     "minecraft:sugar",
+     32
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Cake",
+   "pos": [
+    6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:cake",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Linzer Tart",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:linzer_tart",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Apple Pie",
+   "pos": [
+    6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:apple_pie",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Cake Window",
+   "sub": "Set bonus",
+   "deps": [
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:cake",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Big bakes for the shop window.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:cake_stand",
+     2
+    ],
+    [
+     "item",
+     "bakery:cake_display",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Bakery Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "bakery:croissant",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "The whole street smells of fresh bread.",
+    "",
+    "Prize: a &6Caking Station&r and a stove, with a rolling pin and a bread knife.",
+    "Also a Smoking Upgrade. It cooks food inside your backpack."
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:baker_station",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:stove",
+     1
+    ],
+    [
+     "item",
+     "bakery:rolling_pin",
+     1
+    ],
+    [
+     "item",
+     "bakery:bread_knife",
+     1
+    ],
+    [
+     "item",
+     "bakery:breadbox",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:smoking_upgrade",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

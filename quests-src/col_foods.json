@@ -4,7 +4,7 @@
  "icon": "farmersdelight:beef_stew",
  "group": "collection",
  "order": 2,
- "subtitle": null,
+ "subtitle": "Cook one of every dish",
  "repeatable": false,
  "quests": [
   {
@@ -12,7 +12,7 @@
    "title": "Bread",
    "pos": [
     0.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -25,12 +25,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -38,7 +41,7 @@
    "title": "Cake",
    "pos": [
     1.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -51,12 +54,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -64,7 +70,7 @@
    "title": "Pumpkin Pie",
    "pos": [
     2.5,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -77,12 +83,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -90,7 +99,7 @@
    "title": "Cookie",
    "pos": [
     3.75,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -103,11 +112,182 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Baked Potato",
+   "pos": [
+    5.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:baked_potato",
+     1
+    ]
+   ],
+   "icon": "minecraft:baked_potato",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Steak",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cooked_beef",
+     1
+    ]
+   ],
+   "icon": "minecraft:cooked_beef",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Mushroom Stew",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:mushroom_stew",
+     1
+    ]
+   ],
+   "icon": "minecraft:mushroom_stew",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Cooked Chicken",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cooked_chicken",
+     1
+    ]
+   ],
+   "icon": "minecraft:cooked_chicken",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Classics",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "farmersdelight:cooking_pot",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Simple food from the vanilla game.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:iron_knife",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -115,8 +295,8 @@
    "key": "c4",
    "title": "Beef Stew",
    "pos": [
-    5.0,
-    2.0
+    0.0,
+    1.25
    ],
    "tasks": [
     [
@@ -129,20 +309,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c5",
    "title": "Fish Stew",
    "pos": [
-    6.25,
-    2.0
+    1.25,
+    1.25
    ],
    "tasks": [
     [
@@ -155,20 +338,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c6",
    "title": "Fried Rice",
    "pos": [
-    0.0,
-    3.25
+    2.5,
+    1.25
    ],
    "tasks": [
     [
@@ -181,89 +367,496 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
-   "key": "c7",
-   "title": "Croissant",
-   "pos": [
-    1.25,
-    3.25
-   ],
-   "tasks": [
-    [
-     "item",
-     "bakery:croissant",
-     1
-    ]
-   ],
-   "icon": "bakery:croissant",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c8",
-   "title": "Strawberry Cake",
-   "pos": [
-    2.5,
-    3.25
-   ],
-   "tasks": [
-    [
-     "item",
-     "bakery:strawberry_cake",
-     1
-    ]
-   ],
-   "icon": "bakery:strawberry_cake",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c9",
-   "title": "Bread with Jam",
+   "key": "c16",
+   "title": "Vegetable Soup",
    "pos": [
     3.75,
-    3.25
+    1.25
    ],
    "tasks": [
     [
      "item",
-     "bakery:bread_with_jam",
+     "farmersdelight:vegetable_soup",
      1
     ]
    ],
-   "icon": "bakery:bread_with_jam",
+   "icon": "farmersdelight:vegetable_soup",
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Chicken Soup",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:chicken_soup",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:chicken_soup",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Pumpkin Soup",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:pumpkin_soup",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:pumpkin_soup",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Noodle Soup",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:noodle_soup",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:noodle_soup",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Ratatouille",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:ratatouille",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:ratatouille",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Soups and Stews",
+   "sub": "Row reward",
+   "deps": [
+    "c4",
+    "c5",
+    "c6",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "farmersdelight:stove",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Made in the Farmer's Delight Cooking Pot.",
+    "The pot needs heat under it. Most soups need a bowl.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:stove",
+     1
+    ],
+    [
+     "item",
+     "minecraft:bowl",
+     16
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Pasta with Meatballs",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:pasta_with_meatballs",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:pasta_with_meatballs",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Steak and Potatoes",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:steak_and_potatoes",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:steak_and_potatoes",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Hamburger",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:hamburger",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:hamburger",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Bacon and Eggs",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:bacon_and_eggs",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:bacon_and_eggs",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Dumplings",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:dumplings",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:dumplings",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Stuffed Potato",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:stuffed_potato",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:stuffed_potato",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Cabbage Rolls",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cabbage_rolls",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:cabbage_rolls",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Mixed Salad",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:mixed_salad",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:mixed_salad",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Dinner Plates",
+   "sub": "Row reward",
+   "deps": [
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "farmersdelight:skillet",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Bigger Farmer's Delight meals.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cutting_board",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
@@ -271,8 +864,8 @@
    "key": "c10",
    "title": "Barley Soup",
    "pos": [
-    5.0,
-    3.25
+    0.0,
+    3.75
    ],
    "tasks": [
     [
@@ -285,20 +878,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c11",
    "title": "Oatmeal with Strawberries",
    "pos": [
-    6.25,
-    3.25
+    1.25,
+    3.75
    ],
    "tasks": [
     [
@@ -311,56 +907,568 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Farmer Salad",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:farmer_salad",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:farmer_salad",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Goulash",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:goulash",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:goulash",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "Simple Tomato Soup",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:simple_tomato_soup",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:simple_tomato_soup",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Oat Pancake",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:oat_pancake",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:oat_pancake",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Roasted Corn",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:roasted_corn",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:roasted_corn",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Farmers Breakfast",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:farmers_breakfast",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:farmers_breakfast",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Country Kitchen",
+   "sub": "Row reward",
+   "deps": [
+    "c10",
+    "c11",
+    "c29",
+    "c30",
+    "c31",
+    "c32",
+    "c33",
+    "c34"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "farm_and_charm:roaster",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Farm & Charm dishes.",
+    "They use the Farm & Charm Cooking Pot, Roaster, Stove and Crafting Bowl.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:roaster",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:crafting_bowl",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Croissant",
+   "pos": [
+    0.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:croissant",
+     1
+    ]
+   ],
+   "icon": "bakery:croissant",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Strawberry Cake",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:strawberry_cake",
+     1
+    ]
+   ],
+   "icon": "bakery:strawberry_cake",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Put strawberry jam on a plain Bakery cake.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Bread with Jam",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:bread_with_jam",
+     1
+    ]
+   ],
+   "icon": "bakery:bread_with_jam",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "Baguette",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:baguette",
+     1
+    ]
+   ],
+   "icon": "bakery:baguette",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "Waffle",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:waffle",
+     1
+    ]
+   ],
+   "icon": "bakery:waffle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "Linzer Tart",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:linzer_tart",
+     1
+    ]
+   ],
+   "icon": "bakery:linzer_tart",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Chocolate Truffle",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:chocolate_truffle",
+     1
+    ]
+   ],
+   "icon": "bakery:chocolate_truffle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Sandwich",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "bakery:sandwich",
+     1
+    ]
+   ],
+   "icon": "bakery:sandwich",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Bakery Window",
+   "sub": "Row reward",
+   "deps": [
+    "c7",
+    "c8",
+    "c9",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    11.0,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "bakery:baker_station",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Baked goods from the Bakery mod.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "bakery:baker_station",
+     1
+    ],
+    [
+     "item",
+     "bakery:rolling_pin",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
     ]
    ]
   },
   {
    "key": "done",
    "title": "Foods complete",
-   "sub": "Collect them all",
+   "sub": "Finish every row",
    "deps": [
-    "c0",
-    "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8",
-    "c9",
-    "c10",
-    "c11"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
    ],
    "pos": [
-    3.125,
-    0
+    13.75,
+    2.5
    ],
-   "size": 2.0,
+   "size": 2.5,
    "shape": "gear",
    "icon": "farmersdelight:beef_stew",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "desc": [
-    "Reward: an advanced feeding upgrade so your backpack keeps you fed with your best food."
+    "You cooked every dish in the book.",
+    "",
+    "Prize: a &6Netherite Knife&r and an &6Advanced Feeding Upgrade&r.",
+    "Also 4 Golden Apples and 1 Enchanted Golden Apple."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:advanced_feeding_upgrade",
+     "farmersdelight:netherite_knife",
      1
     ],
     [
      "item",
-     "farmersdelight:skillet",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
      1
     ],
     [
@@ -369,8 +1477,13 @@
      4
     ],
     [
+     "item",
+     "minecraft:enchanted_golden_apple",
+     1
+    ],
+    [
      "coins",
-     512
+     1024
     ],
     [
      "xp",

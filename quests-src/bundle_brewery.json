@@ -3,16 +3,16 @@
  "title": "Brewery",
  "icon": "vinery:red_wine",
  "group": "bundles",
- "order": 4,
- "subtitle": null,
+ "order": 6,
+ "subtitle": "Wine, beer and tea",
  "repeatable": false,
  "quests": [
   {
    "key": "s0",
    "title": "Red Wine",
    "pos": [
-    -1.5,
-    -2
+    -2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -22,7 +22,174 @@
     ]
    ],
    "desc": [
-    "Hand in 2. You get paid for it right away."
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Cherry Wine",
+   "pos": [
+    -0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "vinery:cherry_wine",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Red Grape",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "vinery:red_grape",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "White Grape",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "vinery:white_grape",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Wine Cellar",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s6",
+    "s4",
+    "s7"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "vinery:red_wine",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Stomp grapes in a Grapevine Pot to make juice.",
+    "Then ferment the juice in a Fermentation Barrel.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:grapevine_pot",
+     1
+    ],
+    [
+     "item",
+     "vinery:wine_bottle",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Wheat Beer",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "brewery:beer_wheat",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
@@ -36,54 +203,27 @@
    ]
   },
   {
-   "key": "s1",
-   "title": "Wheat Beer",
+   "key": "s8",
+   "title": "Barley Beer",
    "pos": [
-    0.0,
-    -2
+    -0.75,
+    4.75
    ],
    "tasks": [
     [
      "give",
-     "brewery:beer_wheat",
+     "brewery:beer_barley",
      2
     ]
    ],
    "desc": [
-    "Hand in 2. You get paid for it right away."
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     32
-    ],
-    [
-     "xp",
-     30
-    ]
-   ]
-  },
-  {
-   "key": "s2",
-   "title": "Hibiscus",
-   "pos": [
-    1.5,
-    -2
-   ],
-   "tasks": [
-    [
-     "give",
-     "herbalbrews:hibiscus",
-     8
-    ]
-   ],
-   "desc": [
-    "Hand in 8. You get paid for it right away."
-   ],
-   "rewards": [
-    [
-     "coins",
-     16
+     48
     ],
     [
      "xp",
@@ -95,8 +235,8 @@
    "key": "s3",
    "title": "Hops",
    "pos": [
-    -1.5,
-    2
+    0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -106,12 +246,15 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Wild hops grow in the world. Break them for hops."
    ],
    "rewards": [
     [
      "coins",
-     24
+     64
     ],
     [
      "xp",
@@ -120,26 +263,106 @@
    ]
   },
   {
-   "key": "s4",
-   "title": "Red Grape",
+   "key": "s9",
+   "title": "Pretzel",
    "pos": [
-    0.0,
-    2
+    2.25,
+    4.75
    ],
    "tasks": [
     [
      "give",
-     "vinery:red_grape",
-     32
+     "brewery:pretzel",
+     4
     ]
    ],
    "desc": [
-    "Hand in 32. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Beer Hall",
+   "sub": "Set bonus",
+   "deps": [
+    "s1",
+    "s8",
+    "s3",
+    "s9"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "brewery:beer_wheat",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Beer needs hops, dried grain and yeast.",
+    "A Wooden Brewing Station is enough for beer.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "brewery:beer_mug",
+     4
+    ],
+    [
+     "item",
+     "farm_and_charm:yeast",
+     8
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Hibiscus",
+   "pos": [
+    6.25,
+    -2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "herbalbrews:hibiscus",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
     ],
     [
      "xp",
@@ -151,8 +374,8 @@
    "key": "s5",
    "title": "Honey Bottle",
    "pos": [
-    1.5,
-    2
+    6.25,
+    -0.75
    ],
    "tasks": [
     [
@@ -162,12 +385,13 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     16
+     48
     ],
     [
      "xp",
@@ -176,16 +400,120 @@
    ]
   },
   {
+   "key": "s10",
+   "title": "Green Tea",
+   "pos": [
+    6.25,
+    0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "herbalbrews:green_tea",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s11",
+   "title": "Coffee",
+   "pos": [
+    6.25,
+    2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "herbalbrews:coffee",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Tea Room",
+   "sub": "Set bonus",
+   "deps": [
+    "s2",
+    "s5",
+    "s10",
+    "s11"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "herbalbrews:hibiscus",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Tea and coffee are brewed in a Tea Kettle.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "herbalbrews:tea_kettle",
+     1
+    ],
+    [
+     "item",
+     "minecraft:glass_bottle",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
    "key": "hub",
    "title": "Brewery Bundle",
-   "sub": "Fill every slot",
+   "sub": "Finish every set",
    "deps": [
-    "s0",
-    "s1",
-    "s2",
-    "s3",
-    "s4",
-    "s5"
+    "set_a",
+    "set_b",
+    "set_c"
    ],
    "pos": [
     0,
@@ -196,13 +524,16 @@
    "icon": "vinery:red_wine",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the bundle prize"
     ]
    ],
    "desc": [
-    "The finest drinks in the valley. Reward: a copper brewing station and a brewfest hat.",
+    "Cheers! The cellar is stocked.",
     "",
-    "Hand in every item around this bundle to claim the big reward."
+    "Prize: a &6Copper Brewing Station&r. You need it to brew whiskey.",
+    "It is hard to make yourself. The recipe needs a rare armor trim.",
+    "Also 2 big wine racks, a Fermentation Barrel and a Brewfest Hat."
    ],
    "rewards": [
     [
@@ -212,13 +543,23 @@
     ],
     [
      "item",
+     "vinery:oak_wine_rack_big",
+     2
+    ],
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ],
+    [
+     "item",
      "brewery:brewfest_hat",
      1
     ],
     [
      "item",
-     "vinery:oak_wine_rack_big",
-     2
+     "brewery:beer_mug",
+     4
     ],
     [
      "coins",
@@ -226,7 +567,7 @@
     ],
     [
      "xp",
-     250
+     300
     ]
    ]
   }

@@ -4,7 +4,7 @@
  "icon": "create:cogwheel",
  "group": "guides",
  "order": 1,
- "subtitle": null,
+ "subtitle": "Short pages on how Create works",
  "repeatable": false,
  "quests": [
   {
@@ -17,14 +17,17 @@
    "deps": [],
    "desc": [
     "Create machines run on rotation, not electricity.",
-    "Water wheels and windmills make rotation."
+    "Water wheels, windmills and steam engines make rotation.",
+    "Shafts, cogwheels and belts carry it to your machines.",
+    "Everything joined together is one network and shares one power pool."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "create:shaft"
   },
   {
    "key": "p1",
@@ -37,14 +40,19 @@
     "p0"
    ],
    "desc": [
-    "Each machine uses stress. Goggles show how much you have."
+    "Stress is how hard a network is working. It is measured in su.",
+    "Power sources add stress capacity. Machines use it up.",
+    "If the machines need more than you have, everything stops.",
+    "Add more power, remove a machine, or slow it down.",
+    "Engineer's Goggles show the numbers when you look at a part."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "create:goggles"
   },
   {
    "key": "p2",
@@ -57,14 +65,194 @@
     "p1"
    ],
    "desc": [
-    "Hold W over a Create item to watch a short tutorial."
+    "Create has a built-in video guide called Ponder.",
+    "Hover over a Create item in your inventory or in EMI.",
+    "Hold &eW&r until the bar fills.",
+    "A small animated scene shows how the part works.",
+    "Use the arrows at the bottom to see more scenes."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "create:clipboard"
+  },
+  {
+   "key": "p3",
+   "title": "Speed and gearing",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "Speed is measured in RPM. The top speed is 256 RPM.",
+    "A large cog driving a small cog doubles the speed.",
+    "A small cog driving a large cog halves it.",
+    "A machine at double speed uses double the stress.",
+    "Some machines, like the Mixer, refuse to run when too slow."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:large_cogwheel"
+  },
+  {
+   "key": "p4",
+   "title": "Heat levels",
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "p3"
+   ],
+   "desc": [
+    "Some Basin recipes need a Blaze Burner under the Basin.",
+    "&eNot fed:&r the blaze just sits there. No heat for recipes.",
+    "&6Heated:&r feed it coal, wood or any furnace fuel. Needed for brass.",
+    "&aSuperheated:&r feed it a Blaze Cake. Needed for a few late recipes.",
+    "EMI shows which heat a recipe needs under the Basin picture."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:blaze_burner"
+  },
+  {
+   "key": "p5",
+   "title": "Fan processing",
+   "pos": [
+    0,
+    1.5
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "An Encased Fan processes items when its air passes through a block.",
+    "&aWater:&r washing. Cleans crushed ore, gravel and sand.",
+    "&6Lava:&r blasting. Smelts like a furnace.",
+    "&eFire or campfire:&r smoking. Cooks food.",
+    "&aSoul fire:&r haunting. Makes soul sand and other spooky things."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:encased_fan"
+  },
+  {
+   "key": "p6",
+   "title": "Sequenced assembly",
+   "pos": [
+    2,
+    1.5
+   ],
+   "deps": [
+    "p5"
+   ],
+   "desc": [
+    "Some items are built in steps, one machine after another.",
+    "Put the starting item on a belt.",
+    "Line up the machines above the belt in the order EMI shows.",
+    "If the recipe repeats, loop the belt or send the item back to the start.",
+    "The half-built item shows its next step in its tooltip."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:precision_mechanism"
+  },
+  {
+   "key": "p7",
+   "title": "Contraptions and glue",
+   "pos": [
+    4,
+    1.5
+   ],
+   "deps": [
+    "p6"
+   ],
+   "desc": [
+    "A contraption is a group of blocks that moves as one.",
+    "Bearings spin it. Pistons, gantries and pulleys slide it.",
+    "Super Glue joins the blocks: click one corner, then the opposite corner.",
+    "Drills, saws, harvesters and ploughs work while they move.",
+    "Chests on a contraption collect what those tools gather."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:super_glue"
+  },
+  {
+   "key": "p8",
+   "title": "Trains basics",
+   "pos": [
+    6,
+    1.5
+   ],
+   "deps": [
+    "p7"
+   ],
+   "desc": [
+    "Lay track by clicking two points. Curves need room.",
+    "A Station is where trains are built, parked and found by schedules.",
+    "A train needs wheels (Train Casing on track) and Train Controls.",
+    "Drive it yourself, or hand a Schedule to a seated mob or Blaze Burner.",
+    "Signals keep two trains out of the same section of track."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:track"
+  },
+  {
+   "key": "p9",
+   "title": "Packages and stock",
+   "pos": [
+    8,
+    1.5
+   ],
+   "deps": [
+    "p8"
+   ],
+   "desc": [
+    "Create 6 can run your storage like a mail service.",
+    "Packagers on chests pack items into cardboard packages.",
+    "Stock Links join those chests into one network.",
+    "A Stock Ticker lets you order anything on the network.",
+    "Belts, Frogports on chains, or trains carry the packages to you."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "create:cardboard_package_12x12"
   }
  ]
 }

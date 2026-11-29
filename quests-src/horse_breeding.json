@@ -1,0 +1,560 @@
+{
+ "name": "horse_breeding",
+ "title": "Horse Breeding",
+ "icon": "swem:feed_rose",
+ "group": "side",
+ "order": 7,
+ "subtitle": "Mares, stallions, foals and coat colours",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "genders",
+   "title": "Mares and stallions",
+   "desc": [
+    "Every horse is male or female.",
+    "A &6mare&r is an adult female. A &6stallion&r is an adult male.",
+    "A &6gelding&r is a male that cannot breed.",
+    "Open the horse inventory and hover over the gender icon to check.",
+    "A Vet Check Bag shows it too.",
+    "You need one mare and one stallion. Both must belong to you."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "tasks": [
+    [
+     "check",
+     "Find out the gender of your horses"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_bale",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "wild",
+   "title": "Grow the herd",
+   "desc": [
+    "Wild horses live in herds of up to 5.",
+    "They spawn all over the overworld.",
+    "To tame one, right-click it with an empty hand and hold on.",
+    "It will buck you off. Get back on until you see hearts.",
+    "Stand clear of other animals. A bucking horse can hurt them."
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "deps": [
+    "genders"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Own a mare and a stallion"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "item",
+     "minecraft:name_tag",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "names",
+   "title": "Name your horses",
+   "desc": [
+    "Use a name tag on each horse.",
+    "SWEM adds a recipe: 1 string, 1 gold nugget, 1 sign.",
+    "A named horse shows its name on the tracker and the whistle.",
+    "It also shows a small gender icon above its head.",
+    "Names make family trees much easier to follow."
+   ],
+   "pos": [
+    4,
+    -1.5
+   ],
+   "deps": [
+    "wild"
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:name_tag",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sugar_cube",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "convert",
+   "title": "Cantazarite Potion",
+   "desc": [
+    "This potion turns a vanilla horse into a SWEM horse.",
+    "Mine &6Cantazarite Ore&r deep underground with a stone pickaxe or better.",
+    "Smelt Cantazarite into Cantazarite Dye.",
+    "Brew the dye into water bottles to make the potion.",
+    "Right-click a vanilla horse with it. The new horse is wild, so tame it again."
+   ],
+   "pos": [
+    2,
+    1.5
+   ],
+   "deps": [
+    "genders"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:cantazarite_potion",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:cantazarite",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "rose",
+   "title": "Rose Feed",
+   "desc": [
+    "Rose Feed is the breeding food.",
+    "Recipe: 1 Sweet Feed and 1 rose bush.",
+    "Right-click with the bag in your hand to open it.",
+    "One bag has 4 servings, so one bag is enough for both parents."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "genders"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:feed_rose",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "item",
+     "minecraft:rose_bush",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "love",
+   "title": "Matchmaking",
+   "desc": [
+    "Put the mare and the stallion in the same pen.",
+    "Right-click each one with the &6opened&r Rose Feed.",
+    "Only the owner of a horse can do this.",
+    "Both horses must be adults.",
+    "They stay in the mood for 30 minutes, so do not rush.",
+    "Tip: keep them close with no fence between them."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "rose"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Feed opened Rose Feed to a mare and a stallion"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:quality_bale",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "pregnant",
+   "title": "Expecting",
+   "desc": [
+    "A chat message tells you when the mare is pregnant.",
+    "The foal arrives in about 30 minutes.",
+    "The gender icon in her inventory shows the progress in four steps.",
+    "Keep her fed and watered while you wait.",
+    "After this the stallion rests for 15 minutes. The mare rests for 30 after the birth."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "love"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Your mare is pregnant"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "item",
+     "swem:medium_shavings_deluxe",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "born",
+   "title": "A foal is born",
+   "sub": "Your first homebred",
+   "desc": [
+    "Welcome, little one.",
+    "A female foal is a &6filly&r. A male foal is a &6colt&r.",
+    "The foal appears next to its mother.",
+    "Twins can happen, but only about 1 time in 1,000.",
+    "Give it a name tag before you lose track of who is who."
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "deps": [
+    "pregnant"
+   ],
+   "tasks": [
+    [
+     "check",
+     "A foal is born on your ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_mule",
+     1
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     8
+    ],
+    [
+     "item",
+     "minecraft:name_tag",
+     1
+    ],
+    [
+     "coins",
+     256
+    ]
+   ],
+   "size": 2,
+   "shape": "heart"
+  },
+  {
+   "key": "foalcare",
+   "title": "Raising a foal",
+   "desc": [
+    "A foal grows up in about 30 minutes.",
+    "It follows adult horses around. You can lead it and tie it up.",
+    "You cannot ride a foal or put tack on it.",
+    "It eats and drinks like the others, so keep hay and water close."
+   ],
+   "pos": [
+    12,
+    -1.5
+   ],
+   "deps": [
+    "born"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Your foal has grown up"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:halter_white",
+     1
+    ],
+    [
+     "item",
+     "swem:affinity_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "coats",
+   "title": "Coat colours",
+   "desc": [
+    "SWEM has more than 100 coats.",
+    "A foal gets a foal coat from the colour groups of its parents.",
+    "When it grows up it picks an adult coat from that same colour group.",
+    "You can also change a coat. Right-click your own tamed horse with lapis lazuli.",
+    "Lapis steps forward through the coats. Redstone steps back."
+   ],
+   "pos": [
+    12,
+    1.5
+   ],
+   "deps": [
+    "born"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Compare your foal's coat with its parents"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lapis_lazuli",
+     16
+    ],
+    [
+     "item",
+     "minecraft:redstone",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "genderpot",
+   "title": "Gender potions",
+   "desc": [
+    "Got two mares and no stallion? Brew a fix.",
+    "Start with a Cantazarite Potion in the brewing stand.",
+    "Add blue dye for the Male Gender Potion.",
+    "Add pink dye for the Female Gender Potion.",
+    "Add purple dye for the Random one.",
+    "Right-click a horse with the potion. Chat tells you what changed."
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "convert"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Brew any gender potion"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:potion_gender_random",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "gelding",
+   "title": "Infertility Potion",
+   "desc": [
+    "This potion stops a horse from breeding.",
+    "Brew a Cantazarite Potion with gray dye.",
+    "A stallion becomes a gelding. A mare becomes an infertile mare.",
+    "Handy for riding horses you never want to breed."
+   ],
+   "pos": [
+    8,
+    2
+   ],
+   "deps": [
+    "genderpot"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:infertility_potion",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:cantazarite",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "lineage",
+   "title": "Family tree",
+   "desc": [
+    "Breed a horse that was born on your ranch.",
+    "The Vet Check Bag can show who a horse's parents are.",
+    "Skills are not passed on. Every foal starts at level 1.",
+    "Keep a book with your family tree. The game only remembers the parents."
+   ],
+   "pos": [
+    14,
+    0
+   ],
+   "deps": [
+    "foalcare",
+    "coats"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Breed a second generation foal"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "minecraft:writable_book",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "herd",
+   "title": "A herd of your own",
+   "sub": "Six horses, two homebred",
+   "desc": [
+    "A real ranch has a paddock full of horses.",
+    "Each one needs food and water every day.",
+    "Use paddock feeders and joined-up troughs for a big herd.",
+    "Up to 4 troughs in a row join into one long trough."
+   ],
+   "pos": [
+    16,
+    0
+   ],
+   "deps": [
+    "lineage"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Own 6 horses, with at least 2 born on your ranch"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "swem:quality_bale",
+     16
+    ],
+    [
+     "coins",
+     512
+    ]
+   ],
+   "size": 2,
+   "shape": "hexagon"
+  }
+ ]
+}

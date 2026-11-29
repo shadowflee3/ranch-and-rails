@@ -31,6 +31,10 @@
 		}
 		{
 			dependencies: ["34B9AB90D51A034E"]
+			icon: {
+				count: 1
+				id: "create:track"
+			}
 			id: "3889065702191823"
 			rewards: [
 				{
@@ -50,6 +54,10 @@
 		}
 		{
 			dependencies: ["3889065702191823"]
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
 			id: "24AFA5182271FE2F"
 			rewards: [
 				{
@@ -66,6 +74,98 @@
 			]
 			x: 4.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["34B9AB90D51A034E"]
+			icon: {
+				count: 1
+				id: "waystones:warp_stone"
+			}
+			id: "1E5960AE7DF0D516"
+			rewards: [
+				{
+					id: "45994174CA88F35D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "704C4E24F4776080"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E5960AE7DF0D516"]
+			icon: {
+				count: 1
+				id: "waystones:warp_plate"
+			}
+			id: "5DB13E8FFF4574B0"
+			rewards: [
+				{
+					id: "33F6C3BC75FEFCDA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5C8AA4F1CBDCE234"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DB13E8FFF4574B0"]
+			icon: {
+				count: 1
+				id: "minecraft:map"
+			}
+			id: "7DA0998B7A38908C"
+			rewards: [
+				{
+					id: "4B90365D2130E6DD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3D906955858DA01D"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7DA0998B7A38908C"]
+			icon: {
+				count: 1
+				id: "comforts:sleeping_bag_white"
+			}
+			id: "7F09604ED623F1B6"
+			rewards: [
+				{
+					id: "29219109D901EA91"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "32EBDC41A57D15FA"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
 		}
 	]
 }

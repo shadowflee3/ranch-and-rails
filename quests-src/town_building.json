@@ -1,0 +1,690 @@
+{
+ "name": "town_building",
+ "title": "Town Building",
+ "icon": "minecraft:bell",
+ "group": "side",
+ "order": 13,
+ "subtitle": "Big projects: barn, stables, market, bank, town hall, station and airship dock",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "plan",
+   "title": "Found a town",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Pick a wide, flat place near your ranch.",
+    "Claim the land on the map (&eM&r, then &eC&r).",
+    "Mark where the square, the barn and the station will go.",
+    "Give the town a name. A Way Sign at the entrance can show it."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Choose a place and a name for your town"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:way_sign_oak",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:flag_white",
+     2
+    ],
+    [
+     "item",
+     "minecraft:scaffolding",
+     32
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "sub": "Start here",
+   "size": 1.25,
+   "icon": "supplementaries:flag_white"
+  },
+  {
+   "key": "square",
+   "title": "Town square",
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "The square is the middle of town. Everything else faces it.",
+    "Pave it with stone or brick.",
+    "Add a well or fountain, some benches and street lamps."
+   ],
+   "deps": [
+    "plan"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a square with a well, benches and lamps"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:classic_street_lamp",
+     4
+    ],
+    [
+     "item",
+     "another_furniture:oak_bench",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "mcwlights:classic_street_lamp"
+  },
+  {
+   "key": "barn",
+   "title": "The big barn",
+   "pos": [
+    4,
+    -3
+   ],
+   "desc": [
+    "A barn stores hay, feed and tools.",
+    "Make it tall with a hay loft under the roof.",
+    "Macaw's barn doors and barn trapdoors fit well.",
+    "Keep hay bales dry and close to the stalls."
+   ],
+   "deps": [
+    "square"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a barn with a hay loft"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_bale",
+     16
+    ],
+    [
+     "item",
+     "swem:pitchfork",
+     1
+    ],
+    [
+     "item",
+     "swem:wheel_barrow_brown",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "swem:timothy_bale"
+  },
+  {
+   "key": "stable",
+   "title": "Stable yard",
+   "pos": [
+    6,
+    -3
+   ],
+   "desc": [
+    "Give every horse its own stall with water and feed.",
+    "Add a tack room with saddle and bridle racks.",
+    "A hitching post by the door is handy when you tack up.",
+    "The horse chapters explain stalls and care."
+   ],
+   "deps": [
+    "barn"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a stable yard with 4 stalls and a tack room"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:saddle_rack",
+     2
+    ],
+    [
+     "item",
+     "swem:bridle_rack",
+     2
+    ],
+    [
+     "item",
+     "swem:western_hitching_post",
+     2
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "swem:saddle_rack"
+  },
+  {
+   "key": "arena",
+   "title": "Riding arena",
+   "pos": [
+    8,
+    -3
+   ],
+   "desc": [
+    "Fence a big flat ring with a sand or dirt floor.",
+    "Set up barrels, poles, cones or jumps to practise.",
+    "Leave room for people to watch."
+   ],
+   "deps": [
+    "stable"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a fenced riding arena"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:western_barrel",
+     3
+    ],
+    [
+     "item",
+     "swem:western_pole",
+     6
+    ],
+    [
+     "item",
+     "swem:orange_cone",
+     4
+    ],
+    [
+     "item",
+     "swem:ribbon_champion",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "swem:western_barrel"
+  },
+  {
+   "key": "market",
+   "title": "Market stalls",
+   "pos": [
+    4,
+    -1.25
+   ],
+   "desc": [
+    "Build small stalls along one side of the square.",
+    "A counter, a roof and an Awning make a stall.",
+    "A Notice Board can show a written note.",
+    "Use it for prices and opening news."
+   ],
+   "deps": [
+    "square"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build 3 market stalls"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:awning",
+     6
+    ],
+    [
+     "item",
+     "supplementaries:notice_board",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "supplementaries:awning"
+  },
+  {
+   "key": "vendors",
+   "title": "Stock the stalls",
+   "pos": [
+    6,
+    -1.25
+   ],
+   "desc": [
+    "A Numismatics &6Vendor&r sells your goods while you are away.",
+    "Sneak and right-click your Vendor to set it up.",
+    "Choose the item, the amount and the price. Then fill it with stock.",
+    "Buyers right-click it with coins or a bank card.",
+    "The &aMarket and Trade&r chapter has the details."
+   ],
+   "deps": [
+    "market"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:vendor",
+     2
+    ],
+    [
+     "check",
+     "Set up a Vendor that sells something"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:vendor",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "bank",
+   "title": "Town bank",
+   "pos": [
+    8,
+    -1.25
+   ],
+   "desc": [
+    "Put a &6Bank Terminal&r in a small bank building.",
+    "At the terminal you put coins in and take coins out.",
+    "You can take them out as any size of coin.",
+    "A Safe from Supplementaries locks to its owner."
+   ],
+   "deps": [
+    "vendors"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:bank_terminal",
+     1
+    ],
+    [
+     "check",
+     "Build a bank around it"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:safe",
+     1
+    ],
+    [
+     "item",
+     "numismatics:andesite_depositor",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "hall",
+   "title": "Town hall",
+   "pos": [
+    4,
+    1.25
+   ],
+   "desc": [
+    "The town hall is the grandest building on the square.",
+    "Give it a meeting room and a clock.",
+    "A Blackboard is for drawing plans. Draw on it with dye.",
+    "Hang a bell outside to call everyone together."
+   ],
+   "deps": [
+    "square"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a town hall with a meeting room"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:clock_block",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:blackboard",
+     2
+    ],
+    [
+     "item",
+     "minecraft:bell",
+     1
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "supplementaries:clock_block"
+  },
+  {
+   "key": "inn",
+   "title": "Inn or café",
+   "pos": [
+    6,
+    1.25
+   ],
+   "desc": [
+    "A place to eat what you cook.",
+    "Tables, seats, a counter and a kitchen behind it.",
+    "The Service Bell rings when you right-click it.",
+    "Add a guest room upstairs for visitors."
+   ],
+   "deps": [
+    "hall"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build an inn or café with seats for 8"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "another_furniture:service_bell",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:wood_crockery_combo",
+     8
+    ],
+    [
+     "item",
+     "supplementaries:jar",
+     4
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "another_furniture:service_bell"
+  },
+  {
+   "key": "park",
+   "title": "Park and paths",
+   "pos": [
+    8,
+    1.25
+   ],
+   "desc": [
+    "Join every building to the square with a path.",
+    "Light the paths so nothing spawns at night.",
+    "Plant a small park with trees, flowers and a bench."
+   ],
+   "deps": [
+    "inn"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Link the town with lit paths and plant a park"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:garden_light",
+     8
+    ],
+    [
+     "item",
+     "minecraft:rose_bush",
+     4
+    ],
+    [
+     "item",
+     "minecraft:lilac",
+     4
+    ],
+    [
+     "item",
+     "minecraft:oak_sapling",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "mcwlights:garden_light"
+  },
+  {
+   "key": "station",
+   "title": "Train station",
+   "pos": [
+    4,
+    3.5
+   ],
+   "desc": [
+    "Build a platform next to a Create Train Station block.",
+    "Add a roof, benches and a ticket hall.",
+    "Create Display Boards can show train arrivals.",
+    "The Brass and Rail chapter explains tracks and trains."
+   ],
+   "deps": [
+    "square"
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:track_station",
+     1
+    ],
+    [
+     "check",
+     "Build a platform and a station building"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:display_board",
+     4
+    ],
+    [
+     "item",
+     "create:train_door",
+     2
+    ],
+    [
+     "item",
+     "create:track_signal",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "dock",
+   "title": "Airship dock",
+   "pos": [
+    6,
+    3.5
+   ],
+   "desc": [
+    "Airships need a clear, open place to land.",
+    "Build a tall tower or a wide flat pad at the edge of town.",
+    "Light the edges so you can find it at night.",
+    "The Flight chapter explains how to build an airship."
+   ],
+   "deps": [
+    "station"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a tower or pad where an airship can land"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aeronautics:white_envelope",
+     16
+    ],
+    [
+     "item",
+     "mcwlights:tower_garden_light",
+     4
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "icon": "aeronautics:white_envelope"
+  },
+  {
+   "key": "waystone",
+   "title": "Town waystone",
+   "pos": [
+    8,
+    3.5
+   ],
+   "desc": [
+    "Place a Waystone in the square and give it the town's name.",
+    "Now you can hop between home and town.",
+    "Warp Scrolls take you to any waystone you have used. One use each."
+   ],
+   "deps": [
+    "dock"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Place and name a waystone in town"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_scroll",
+     3
+    ],
+    [
+     "item",
+     "waystones:return_scroll",
+     3
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "waystones:waystone"
+  },
+  {
+   "key": "town",
+   "title": "Ranch town",
+   "pos": [
+    11,
+    0
+   ],
+   "desc": [
+    "A square, a market, a bank and a town hall.",
+    "Barn, stables and arena. Trains and airships come and go.",
+    "",
+    "You built a whole town. Well done, both of you.",
+    "Tick the box and enjoy the view from the town hall steps."
+   ],
+   "deps": [
+    "arena",
+    "bank",
+    "park",
+    "waystone"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Every town project is built"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     1
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     2
+    ],
+    [
+     "item",
+     "numismatics:vendor",
+     2
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_villager",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     300
+    ]
+   ],
+   "sub": "Mayor of somewhere",
+   "size": 2.5,
+   "shape": "hexagon",
+   "icon": "minecraft:bell"
+  }
+ ]
+}

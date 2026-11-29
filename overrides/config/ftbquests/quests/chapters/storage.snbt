@@ -1,0 +1,1396 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "436506238C8DB822"
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2B4BB34920556D5B"
+			rewards: [
+				{
+					count: 2
+					id: "73D68879CC1BEADD"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7BA65464468CBDF2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "57C436AAFC38CEE6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "05CA7BE2A5A8B536"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B4BB34920556D5B"]
+			id: "5A0676DE66E407F9"
+			optional: true
+			rewards: [
+				{
+					id: "77A40D714E2B6E6B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					}
+					type: "item"
+				}
+				{
+					id: "70450C710A5E5127"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "73FAC3BCE8598626"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "4F5AB9FC07135529"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6AC06E3B5ED45C96"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:copper_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B4BB34920556D5B"]
+			id: "737CBB61075B2D04"
+			rewards: [
+				{
+					id: "5729908DFDE99843"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0BC68B205155AA8B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "10F8CF50283021EC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4454FD4673ABEF87"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["737CBB61075B2D04"]
+			id: "39B8CF0343CD7382"
+			rewards: [
+				{
+					id: "46DED7BD82D76435"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "5108303A6F8787B4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "01EBC5ABC85130A4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "64110C44787B55A7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "01DFFBF7FBFF8E44"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39B8CF0343CD7382"]
+			id: "175E61E84B8EAC43"
+			rewards: [
+				{
+					id: "511BB89DA0509862"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "016D09566CBE7A6E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "74E3D66B73B2ACF4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1B36FDD7A08D9B3A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B4BB34920556D5B"]
+			id: "57CD2661E5BA8D35"
+			rewards: [
+				{
+					count: 4
+					id: "2655C243C797AFC7"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "21ADC41DA0A5F087"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "72C56DE5A8EBE91E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "451C6843FF60A74E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1EB2BAC7123B1C35"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "011DCDF4E5439839"
+			rewards: [
+				{
+					count: 2
+					id: "0CF931191070360E"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "693ECD87292CB030"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0538F1DC3F6E6039"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "51D996059B536A46"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["011DCDF4E5439839"]
+			id: "5427677A1E4D2230"
+			rewards: [
+				{
+					id: "7D23D8C35A8BB00C"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:void_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "3A664E52596B88E2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2BB7CBB4874BB4BF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7358E67E7A600CA2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "20B56ECAA4155B78"
+			rewards: [
+				{
+					count: 4
+					id: "624B406309D71EFD"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "2DF2D6CE3DF8E998"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4367E50674B7A4AB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4E41FCFBF5FE1302"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "66DEF4E31A56A4FF"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:refill_upgrade"
+			}
+			id: "5784601F256B3566"
+			rewards: [
+				{
+					count: 2
+					id: "18414B494E18BF86"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "5951212D209E0480"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "20F67265B6D8269B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4DDA7561B5E964E0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2CBAAF6A41599B60"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "38ACA5964F2C38A2"
+			rewards: [
+				{
+					count: 4
+					id: "21AB423E678486F6"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "534554E6CE378FDC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4C81278429FBECDF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "66EF27DA5907C1BE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "1E52B9609A6CC8BC"
+			rewards: [
+				{
+					count: 32
+					id: "52F79939B05822B6"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "1BF5C7E527DAC938"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:smoking_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "21858637C03E24AB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "65B810E4062072CC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4C5F2CD3FD4CB582"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "253DED92E35A3BBB"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "53B7675E8E93B579"
+			rewards: [
+				{
+					id: "038138759546A3F2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_compacting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "467DFDAEE0358792"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "59D618D808A1A8C9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6DAB16BB6A1B35F5"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:compacting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "3C621772D98828BE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			id: "004275AE200E4F51"
+			optional: true
+			rewards: [
+				{
+					id: "6057C4280DE71381"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_cat"
+					}
+					type: "item"
+				}
+				{
+					id: "724C476E16843FF7"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_wait"
+					}
+					type: "item"
+				}
+				{
+					id: "0D694FE3739B616C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB3C7DDBED19DA8"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "21B6FCE7E30ECCB2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "30E9EA5397DD94AE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:jukebox_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["57CD2661E5BA8D35"]
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:tank_upgrade"
+			}
+			id: "7226EC4FB93F5BF4"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "7062DECE0CB29A76"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "03BCF7B00816DC16"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5E6DA0FA748A9BE8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6E6BF463EBA9B47E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "27ABDFA64B749BAE"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5784601F256B3566"]
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:everlasting_upgrade"
+			}
+			id: "628B2E7806E26C95"
+			optional: true
+			rewards: [
+				{
+					id: "1DD772F4EDCB91C6"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "767EB4A583424859"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "342352EA789B145D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3D324E89A21FA046"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			id: "37C604F677BF5B25"
+			rewards: [
+				{
+					count: 2
+					id: "1911CAECD616A52D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "7EEBFC4C00D226CE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "481C3DF4890F52BE"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "56845431B6F72997"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C117E5C9B254420"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["37C604F677BF5B25"]
+			id: "5D71623A98A661FB"
+			rewards: [
+				{
+					id: "5D8AC81E5CE371D1"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "4F385782E000BC51"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "72297D02C4EF7BE0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "7AC11A31C0D61D15"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "39E44CA6061F65CD"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5D71623A98A661FB"]
+			id: "54C940F70934411B"
+			rewards: [
+				{
+					count: 2
+					id: "05AC1E0DAD5E821F"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_2"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "216B3ABCD0E978BB"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_4"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "705ABA5C45D26047"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F499D0D5A9E550F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7210BB048808C2D0"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_1"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["54C940F70934411B"]
+			id: "566506A6C21A7149"
+			rewards: [
+				{
+					count: 2
+					id: "49D73644EA4908DF"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "1D06BC805DD3BF0E"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_to_gold_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "52E2C8CA9B5D8874"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2DF2FAED65AFE0F9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "137FBC0A28D9D418"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["566506A6C21A7149"]
+			id: "43134D1808C1BCE8"
+			rewards: [
+				{
+					count: 2
+					id: "24501D53C10ECAD8"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3FE208748DEB337E"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+				{
+					id: "53DC6DFE3B643DAF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B00EA4045F34A48"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "04BAF91A23CC1CF5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "23210C43CDC31369"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43134D1808C1BCE8"]
+			id: "1BE833509E94C02E"
+			rewards: [
+				{
+					count: 8
+					id: "32B11977F39C3BB0"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:oak_storage_connector"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "179F03287D427DA1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "79096276286179F0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "00348A644D9ABEB4"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+				{
+					id: "11B81A2D33D86FAD"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43134D1808C1BCE8"]
+			id: "25C82EE21A643A9B"
+			rewards: [
+				{
+					count: 2
+					id: "7E755BEC1328AE84"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:hopper_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "6FAB8DB8E4593046"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0F46A4570750B298"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "139DD535BDAFCB20"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_input"
+					}
+					type: "item"
+				}
+				{
+					id: "03B0496ABCD83FA4"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_output"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5D71623A98A661FB"]
+			id: "3674A16EB0ABEFAB"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "71B57F0506F05C30"
+					item: {
+						count: 1
+						id: "minecraft:red_dye"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "24E5F65BC2C28CD3"
+					item: {
+						count: 1
+						id: "minecraft:blue_dye"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0664F984DB1AF126"
+					item: {
+						count: 1
+						id: "minecraft:yellow_dye"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "62BB0858A61DC251"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "040A03574126FEED"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "653AC9145D9815F7"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:paintbrush"
+					}
+					type: "item"
+				}
+				{
+					id: "2EF2AF677D4C5D75"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:decoration_table"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5D71623A98A661FB"]
+			id: "7AD2BD073A59DB0D"
+			rewards: [
+				{
+					count: 2
+					id: "358603D358C37F1D"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:packing_tape"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2096F558E98654E1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4583C28B4C234030"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5CB089BB71AD2602"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:packing_tape"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["37C604F677BF5B25"]
+			id: "4E7214563BFC17B3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "4F1250020C7EC09D"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6E4DB9BAD22EBA5A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "06C0AD441C22A03A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2C4CD4B7E7A51D7E"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:shulker_box"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["175E61E84B8EAC43", "43134D1808C1BCE8", "5427677A1E4D2230", "20B56ECAA4155B78"]
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "316D913818665995"
+			rewards: [
+				{
+					id: "7B40754065A2718F"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "3896A9B874D8BA9E"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "365A8699449B207F"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+				{
+					id: "58C1359E71A6BE89"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2C0AA0C0D88CF991"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "749B1F0C14D3BC7E"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "5E7DE7D1CC094B91"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "793B669988F0ADC2"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "63F29097B18F394B"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+				{
+					id: "70414488FB89F22D"
+					type: "checkmark"
+				}
+			]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["316D913818665995"]
+			id: "1DE49A1D52AFA836"
+			optional: true
+			rewards: [
+				{
+					id: "3B0506FA8EE537D3"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					}
+					type: "item"
+				}
+				{
+					id: "5D20F2A9956CEAA4"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_enderman"
+					}
+					type: "item"
+				}
+				{
+					id: "532F0E188CDCEAE4"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "23A8D857D48543E1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "30F53C44A6209DF8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.5d
+		}
+	]
+}

@@ -1,0 +1,685 @@
+{
+ "name": "seed_shop",
+ "title": "Seed and Sapling Shop",
+ "icon": "minecraft:wheat_seeds",
+ "group": "shop",
+ "order": 3,
+ "subtitle": "Seeds, saplings, flowers and soil",
+ "repeatable": true,
+ "quests": [
+  {
+   "key": "veg",
+   "title": "Vegetable starter",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:carrot",
+     8
+    ],
+    [
+     "item",
+     "minecraft:potato",
+     8
+    ],
+    [
+     "item",
+     "minecraft:beetroot_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:wheat_seeds",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Bevels (16 Spurs).",
+    "Carrots, potatoes, beetroot and wheat.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:carrot"
+  },
+  {
+   "key": "gourds",
+   "title": "Pumpkin and melon seeds",
+   "pos": [
+    1.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:pumpkin_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:melon_seeds",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "8 of each.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:pumpkin_seeds"
+  },
+  {
+   "key": "delight",
+   "title": "Farmer's Delight crops",
+   "pos": [
+    3.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     8
+    ],
+    [
+     "item",
+     "farmersdelight:tomato_seeds",
+     8
+    ],
+    [
+     "item",
+     "farmersdelight:rice",
+     8
+    ],
+    [
+     "item",
+     "farmersdelight:onion",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Cabbage, tomato, rice and onion. Rice grows in water.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "farmersdelight:cabbage_seeds"
+  },
+  {
+   "key": "charm",
+   "title": "Farm & Charm seeds",
+   "pos": [
+    4.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:barley_seeds",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:oat_seeds",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:lettuce_seeds",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:strawberry_seeds",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:tomato_seeds",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Barley, oat, lettuce, strawberry and tomato.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "farm_and_charm:barley_seeds"
+  },
+  {
+   "key": "grapes",
+   "title": "Grape seeds",
+   "pos": [
+    0.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:red_grape_seeds",
+     4
+    ],
+    [
+     "item",
+     "vinery:white_grape_seeds",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "Red and white. For wine.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "vinery:red_grape_seeds"
+  },
+  {
+   "key": "horsefeed",
+   "title": "Horse feed seeds",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:timothy_seeds",
+     16
+    ],
+    [
+     "item",
+     "swem:alfalfa_seeds",
+     16
+    ],
+    [
+     "item",
+     "swem:oat_seeds",
+     16
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Timothy, alfalfa and oat. Grow your own hay.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:timothy_seeds"
+  },
+  {
+   "key": "fibre",
+   "title": "Flax and sugar cane",
+   "pos": [
+    3.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:flax_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:sugar_cane",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Flax makes string and rope.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:flax_seeds"
+  },
+  {
+   "key": "odd",
+   "title": "Berries, cocoa and wart",
+   "pos": [
+    4.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sweet_berries",
+     8
+    ],
+    [
+     "item",
+     "minecraft:cocoa_beans",
+     8
+    ],
+    [
+     "item",
+     "minecraft:nether_wart",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Cocoa grows on jungle logs. Wart grows on soul sand.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:sweet_berries"
+  },
+  {
+   "key": "saplings",
+   "title": "Common saplings",
+   "pos": [
+    0.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_sapling",
+     4
+    ],
+    [
+     "item",
+     "minecraft:birch_sapling",
+     4
+    ],
+    [
+     "item",
+     "minecraft:spruce_sapling",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Oak, birch and spruce.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:oak_sapling"
+  },
+  {
+   "key": "saplings2",
+   "title": "Special saplings",
+   "pos": [
+    1.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:dark_oak_sapling",
+     8
+    ],
+    [
+     "item",
+     "minecraft:jungle_sapling",
+     4
+    ],
+    [
+     "item",
+     "minecraft:acacia_sapling",
+     4
+    ],
+    [
+     "item",
+     "minecraft:cherry_sapling",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Dark oak needs 4 saplings in a square.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:dark_oak_sapling"
+  },
+  {
+   "key": "fruit",
+   "title": "Fruit trees",
+   "pos": [
+    3.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "vinery:apple_tree_sapling",
+     2
+    ],
+    [
+     "item",
+     "vinery:dark_cherry_sapling",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "Apple and cherry trees from Vinery.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "vinery:apple_tree_sapling"
+  },
+  {
+   "key": "garden",
+   "title": "Garden greens",
+   "pos": [
+    4.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:moss_block",
+     16
+    ],
+    [
+     "item",
+     "minecraft:fern",
+     8
+    ],
+    [
+     "item",
+     "minecraft:vine",
+     8
+    ],
+    [
+     "item",
+     "minecraft:azalea",
+     2
+    ],
+    [
+     "item",
+     "minecraft:flowering_azalea",
+     2
+    ],
+    [
+     "item",
+     "minecraft:lily_pad",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Moss, ferns, vines, azaleas and lily pads.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:moss_block"
+  },
+  {
+   "key": "flowers",
+   "title": "Flower mix",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:poppy",
+     4
+    ],
+    [
+     "item",
+     "minecraft:dandelion",
+     4
+    ],
+    [
+     "item",
+     "minecraft:cornflower",
+     4
+    ],
+    [
+     "item",
+     "minecraft:allium",
+     4
+    ],
+    [
+     "item",
+     "minecraft:oxeye_daisy",
+     4
+    ],
+    [
+     "item",
+     "minecraft:red_tulip",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Six kinds of small flower.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:poppy"
+  },
+  {
+   "key": "tall",
+   "title": "Tall flowers",
+   "pos": [
+    1.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:rose_bush",
+     2
+    ],
+    [
+     "item",
+     "minecraft:lilac",
+     2
+    ],
+    [
+     "item",
+     "minecraft:peony",
+     2
+    ],
+    [
+     "item",
+     "minecraft:sunflower",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Use bone meal on one to get more.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:rose_bush"
+  },
+  {
+   "key": "bonemeal",
+   "title": "32 Bone Meal",
+   "pos": [
+    3.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:bone_meal"
+  },
+  {
+   "key": "soil",
+   "title": "Rich Soil and fertilizer",
+   "pos": [
+    4.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     8
+    ],
+    [
+     "item",
+     "farmingforblockheads:green_fertilizer",
+     2
+    ],
+    [
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     2
+    ],
+    [
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Use fertilizer on farmland. Each color gives a different bonus.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "farmersdelight:rich_soil"
+  }
+ ]
+}

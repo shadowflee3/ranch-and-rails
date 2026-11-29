@@ -1,0 +1,551 @@
+{
+ "name": "bundle_animal",
+ "title": "Animals",
+ "icon": "minecraft:egg",
+ "group": "bundles",
+ "order": 3,
+ "subtitle": "Eggs, milk, honey and more from your animals",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Egg",
+   "pos": [
+    -2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:egg",
+     12
+    ]
+   ],
+   "desc": [
+    "Hand in 12.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Feather",
+   "pos": [
+    -0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:feather",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Milk Bucket",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:milk_bucket",
+     3
+    ]
+   ],
+   "desc": [
+    "Hand in 3.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "You get the buckets back."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bucket",
+     3
+    ],
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Butter",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farm_and_charm:butter",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Make butter from milk in a Crafting Bowl."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Coop and Dairy",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:egg",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Chickens and cows are the heart of a small farm.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmingforblockheads:chicken_nest",
+     2
+    ],
+    [
+     "item",
+     "minecraft:wheat_seeds",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Honey Bottle",
+   "pos": [
+    6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:honey_bottle",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Honeycomb",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:honeycomb",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Leather",
+   "pos": [
+    6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:leather",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Bee Yard",
+   "sub": "Set bonus",
+   "deps": [
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:honey_bottle",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Bees make honey when flowers are close by.",
+    "Put a campfire under the hive before you harvest.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:beehive",
+     2
+    ],
+    [
+     "item",
+     "minecraft:shears",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Raw Beef",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:beef",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Raw Porkchop",
+   "pos": [
+    -0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:porkchop",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Raw Chicken",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:chicken",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Raw Mutton",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:mutton",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Butcher",
+   "sub": "Set bonus",
+   "deps": [
+    "s7",
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:beef",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Raw meat from your herd.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:mincer",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:iron_knife",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Animal Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "minecraft:egg",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "Your animals are well looked after.",
+    "",
+    "Prize: a &6Mob Catcher Upgrade&r for your backpack. It can carry an animal home.",
+    "Also 2 Feeding Troughs that feed your animals for you.",
+    "And 4 leads, 4 name tags and 2 Chicken Nests."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:mob_catcher_upgrade",
+     1
+    ],
+    [
+     "item",
+     "farmingforblockheads:feeding_trough",
+     2
+    ],
+    [
+     "item",
+     "farmingforblockheads:chicken_nest",
+     2
+    ],
+    [
+     "item",
+     "minecraft:lead",
+     4
+    ],
+    [
+     "item",
+     "minecraft:name_tag",
+     4
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

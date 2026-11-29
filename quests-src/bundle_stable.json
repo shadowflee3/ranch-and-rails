@@ -4,15 +4,15 @@
  "icon": "swem:timothy_bale",
  "group": "bundles",
  "order": 0,
- "subtitle": null,
+ "subtitle": "Hay, treats and barn chores for your horses",
  "repeatable": false,
  "quests": [
   {
    "key": "s0",
    "title": "Timothy Bale",
    "pos": [
-    -1.5,
-    -2
+    -2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -22,12 +22,15 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Craft timothy bushels and string into a bale."
    ],
    "rewards": [
     [
      "coins",
-     48
+     96
     ],
     [
      "xp",
@@ -39,8 +42,8 @@
    "key": "s1",
    "title": "Alfalfa Bale",
    "pos": [
-    0.0,
-    -2
+    -0.75,
+    -4.75
    ],
    "tasks": [
     [
@@ -50,7 +53,37 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Oat Bushel",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:oat_bushel",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
@@ -64,26 +97,29 @@
    ]
   },
   {
-   "key": "s2",
-   "title": "Oat Bushel",
+   "key": "s6",
+   "title": "Quality Bale",
    "pos": [
-    1.5,
-    -2
+    2.25,
+    -4.75
    ],
    "tasks": [
     [
      "give",
-     "swem:oat_bushel",
-     16
+     "swem:quality_bale",
+     8
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Made from timothy and alfalfa together."
    ],
    "rewards": [
     [
      "coins",
-     32
+     128
     ],
     [
      "xp",
@@ -92,11 +128,61 @@
    ]
   },
   {
+   "key": "set_a",
+   "title": "Hay Loft",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2",
+    "s6"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "swem:timothy_bale",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Hay is what SWEM horses eat every day.",
+    "Seeds for timothy, alfalfa and oats drop when you break grass.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
+     "item",
+     "swem:sugar_cube",
+     16
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
    "key": "s3",
    "title": "Carrot",
    "pos": [
-    -1.5,
-    2
+    -2.25,
+    4.75
    ],
    "tasks": [
     [
@@ -106,12 +192,13 @@
     ]
    ],
    "desc": [
-    "Hand in 32. You get paid for it right away."
+    "Hand in 32.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     64
     ],
     [
      "xp",
@@ -123,8 +210,8 @@
    "key": "s4",
    "title": "Apple",
    "pos": [
-    0.0,
-    2
+    -0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -134,12 +221,13 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     24
+     64
     ],
     [
      "xp",
@@ -151,8 +239,8 @@
    "key": "s5",
    "title": "Golden Carrot",
    "pos": [
-    1.5,
-    2
+    0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -162,7 +250,39 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Sugar Cube",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:sugar_cube",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Craft sugar cubes from sugar."
    ],
    "rewards": [
     [
@@ -176,16 +296,199 @@
    ]
   },
   {
-   "key": "hub",
-   "title": "Stable Bundle",
-   "sub": "Fill every slot",
+   "key": "set_b",
+   "title": "Treat Jar",
+   "sub": "Set bonus",
    "deps": [
-    "s0",
-    "s1",
-    "s2",
     "s3",
     "s4",
-    "s5"
+    "s5",
+    "s7"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:carrot",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Treats keep a horse happy.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:toy_lick_salt",
+     1
+    ],
+    [
+     "item",
+     "swem:toy_jolly_ball",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Sweet Feed",
+   "pos": [
+    -6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "swem:sweet_feed",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Sweet feed is made from oat bushels, sugar, an egg and an iron nugget."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Hay Block",
+   "pos": [
+    -6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:hay_block",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Lead",
+   "pos": [
+    -6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:lead",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Barn Chores",
+   "sub": "Set bonus",
+   "deps": [
+    "s8",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    -3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "swem:sweet_feed",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "The small jobs that keep a barn running.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:brush",
+     1
+    ],
+    [
+     "item",
+     "swem:hose",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Stable Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
    ],
    "pos": [
     0,
@@ -196,13 +499,15 @@
    "icon": "swem:timothy_bale",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the bundle prize"
     ]
    ],
    "desc": [
-    "Everything a well-fed stable needs. Reward: iron horse armor and training potions.",
+    "A full stable, ready for any season.",
     "",
-    "Hand in every item around this bundle to claim the big reward."
+    "Prize: &6Iron Horse Armor&r, a horse whistle and a tracker.",
+    "Also 3 XP potions for your horse and a stack of Quality Bales."
    ],
    "rewards": [
     [
@@ -212,21 +517,31 @@
     ],
     [
      "item",
+     "swem:whistle",
+     1
+    ],
+    [
+     "item",
+     "swem:tracker",
+     1
+    ],
+    [
+     "item",
      "swem:all_xp_potion",
-     2
+     3
     ],
     [
      "item",
      "swem:quality_bale",
-     16
+     32
     ],
     [
      "coins",
-     256
+     384
     ],
     [
      "xp",
-     250
+     300
     ]
    ]
   }

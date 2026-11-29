@@ -4,7 +4,7 @@
  "icon": "numismatics:cog",
  "group": "guides",
  "order": 3,
- "subtitle": null,
+ "subtitle": "Coins, selling, banking and shops in short",
  "repeatable": false,
  "quests": [
   {
@@ -16,14 +16,19 @@
    ],
    "deps": [],
    "desc": [
-    "Spur 1, Bevel 8, Sprocket 16, Cog 64, Crown 512, Sun 4096."
+    "Money is coins. There are six sizes.",
+    "Spur 1. Bevel 8. Sprocket 16.",
+    "Cog 64. Crown 512. Sun 4096.",
+    "Hover over a coin to see its value.",
+    "Coins are items. Keep them in a chest or in the bank."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "numismatics:spur"
   },
   {
    "key": "p1",
@@ -37,15 +42,18 @@
    ],
    "desc": [
     "Right-click a Shipping Bin with a stack to sell it.",
-    "You're paid at sunrise.",
-    "Each item has a daily limit, so sell a mix of goods."
+    "You are paid at sunrise, in the biggest coins.",
+    "If you were offline, you are paid when you log in.",
+    "Right-click with an empty hand to see what you are owed.",
+    "Each item has a daily limit: 128, or 512 for raw crops."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "kubejs:shipping_bin"
   },
   {
    "key": "p2",
@@ -58,14 +66,20 @@
     "p1"
    ],
    "desc": [
-    "Raw crops pay little. Cooked meals, wine, beer and whiskey pay a lot."
+    "Raw crops: 4 for 1 Spur.",
+    "Cooked meals: about 3 to 12 Spurs each.",
+    "Tea 5. Beer 8. Wine 12. Whiskey 20.",
+    "Also sold: eggs, white wool, milk, honey, leather, pumpkins, melons.",
+    "Emeralds pay 4 and diamonds 16.",
+    "Blocks, tools and furniture do not sell."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "farmersdelight:cooking_pot"
   },
   {
    "key": "p3",
@@ -78,14 +92,121 @@
     "p2"
    ],
    "desc": [
-    "Spend coins in the Building Shop and Feed Shop chapters, or open a Vendor."
+    "The &6Shop&r chapters sell goods for coins.",
+    "Building Shop: wood, stone, glass, lights.",
+    "Feed and Tack Shop: hay, feed, saddles.",
+    "Decor Shop: furniture sets, lamps, plants.",
+    "Seed and Sapling Shop: seeds, trees, flowers.",
+    "Shop quests take the coins and can be repeated."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "minecraft:bricks"
+  },
+  {
+   "key": "p4",
+   "title": "Changing coins",
+   "pos": [
+    0,
+    2
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Shops want exact coins.",
+    "You cannot craft one coin into another.",
+    "Early on: use the coin change quests in &aMarket and Trade&r.",
+    "Later: put coins in a Bank Terminal.",
+    "Take them out as the size you need."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "numismatics:bevel"
+  },
+  {
+   "key": "p5",
+   "title": "Bank and cards",
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "p4"
+   ],
+   "desc": [
+    "A Bank Terminal opens your own account.",
+    "Money in the bank is safe if you die.",
+    "A Bank Card binds to you when you right-click with it.",
+    "Hold the card and right-click a Vendor to pay from the bank.",
+    "A Blaze Banker is an extra account you can share."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "numismatics:bank_terminal"
+  },
+  {
+   "key": "p6",
+   "title": "Vendors",
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "p5"
+   ],
+   "desc": [
+    "A Vendor is your own small shop block.",
+    "Sneak and right-click it to set it up.",
+    "Sell mode sells your stock. Buy mode buys from players.",
+    "Players right-click to trade. Sneak to trade a full stack.",
+    "Put your bound Bank Card inside to bank the takings.",
+    "ID Cards in the trust list let a friend manage it."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "numismatics:vendor"
+  },
+  {
+   "key": "p7",
+   "title": "Depositors",
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "p6"
+   ],
+   "desc": [
+    "A Depositor gives a redstone pulse when someone pays.",
+    "Sneak and right-click the top to set the price.",
+    "Use it for a toll gate, a paid door or a ride.",
+    "Andesite: one kind of coin. Brass: mixed prices.",
+    "A redstone signal locks it."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "numismatics:andesite_depositor"
   }
  ]
 }

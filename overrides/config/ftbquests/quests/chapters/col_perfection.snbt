@@ -8,11 +8,11 @@
 		id: "minecraft:nether_star"
 	}
 	id: "7B4C71A7663A1BF4"
-	order_index: 7
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["46F7E5EF760CB500", "10413388FB43002B", "77C31C6AC096694C", "7B01A1B1C64DD4FE", "13682EE01E2B6C19", "23859477CA7BACAC", "1209CDCFFD877793"]
+			dependencies: ["46F7E5EF760CB500", "10413388FB43002B", "77C31C6AC096694C", "7B01A1B1C64DD4FE", "13682EE01E2B6C19", "23859477CA7BACAC", "1209CDCFFD877793", "7A84C49E60892A54", "0DE8C5AAB2805550", "0D75ADDC18C3F927"]
 			icon: {
 				count: 1
 				id: "minecraft:nether_star"
@@ -31,7 +31,7 @@
 					id: "3E7FD46596F03F88"
 					item: {
 						count: 1
-						id: "minecraft:totem_of_undying"
+						id: "sophisticatedbackpacks:netherite_backpack"
 					}
 					type: "item"
 				}
@@ -39,13 +39,46 @@
 					id: "6CE32ED5A2A19D11"
 					item: {
 						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+				{
+					id: "27F4FC7DAC8BD2AC"
+					item: {
+						count: 1
+						id: "minecraft:beacon"
+					}
+					type: "item"
+				}
+				{
+					id: "6DF36B0161EA0291"
+					item: {
+						count: 1
+						id: "swem:horse_armor_netherite"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F00F754A3635C67"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "1467A9D778C28C1F"
+					item: {
+						count: 1
 						id: "plushie_buddies:plushie_wither"
 					}
 					type: "item"
 				}
 				{
-					count: 4
-					id: "27F4FC7DAC8BD2AC"
+					count: 8
+					id: "2CC1E6479D7D072F"
 					item: {
 						count: 1
 						id: "numismatics:sun"
@@ -53,9 +86,9 @@
 					type: "item"
 				}
 				{
-					id: "6DF36B0161EA0291"
+					id: "070F0D960711D36E"
 					type: "xp"
-					xp: 2000
+					xp: 3000
 				}
 			]
 			shape: "gear"

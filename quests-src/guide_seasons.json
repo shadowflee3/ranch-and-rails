@@ -4,7 +4,7 @@
  "icon": "sereneseasons:calendar",
  "group": "guides",
  "order": 4,
- "subtitle": null,
+ "subtitle": "How the year works and what grows when",
  "repeatable": false,
  "quests": [
   {
@@ -16,35 +16,162 @@
    ],
    "deps": [],
    "desc": [
-    "Each season lasts a few weeks in game.",
-    "Crops only grow in their seasons."
+    "The year has four seasons: spring, summer, autumn and winter.",
+    "Each season lasts 24 days.",
+    "Each has an early, a mid and a late part of 8 days.",
+    "A full year is 96 days."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "sereneseasons:calendar"
+  },
+  {
+   "key": "p2",
+   "title": "Calendar",
+   "pos": [
+    2,
+    -1.5
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "Craft a Calendar from 8 paper and a clock.",
+    "It shows the season and the day.",
+    "Hover over a seed or crop to see its &eFertile Seasons&r."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "minecraft:clock"
+  },
+  {
+   "key": "p3",
+   "title": "What grows when",
+   "pos": [
+    4,
+    -1.5
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "Spring: carrot, potato, onion, sweet berries.",
+    "Summer: wheat, melon, sugar cane, cocoa, tomato, rice.",
+    "Autumn: wheat, pumpkin, beetroot, carrot, cabbage, onion, rice.",
+    "Winter: cabbage, sweet berries.",
+    "All year: mushrooms, nether wart, glow berries.",
+    "Out of season, a crop still grows, but very slowly."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "minecraft:wheat"
+  },
+  {
+   "key": "p5",
+   "title": "Farm & Charm crops",
+   "pos": [
+    6,
+    -1.5
+   ],
+   "deps": [
+    "p3"
+   ],
+   "desc": [
+    "Corn, barley, oat, lettuce and strawberries have their own speeds.",
+    "Most grow fastest in summer.",
+    "Oat and strawberries grow fastest in autumn.",
+    "All of them are slowest in winter."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "farm_and_charm:corn"
   },
   {
    "key": "p1",
    "title": "Greenhouses",
    "pos": [
     2,
-    0
+    1.5
    ],
    "deps": [
     "p0"
    ],
    "desc": [
-    "Glass roofs let you grow out of season."
+    "Put any glass block above a crop, up to 16 blocks up.",
+    "That crop then grows in every season.",
+    "A glass roof over a field is all you need."
    ],
    "rewards": [
     [
      "xp",
      10
     ]
-   ]
+   ],
+   "icon": "minecraft:glass"
+  },
+  {
+   "key": "p4",
+   "title": "Winter",
+   "pos": [
+    4,
+    1.5
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "In winter it snows and water freezes.",
+    "Plant cabbage, or farm under glass.",
+    "Crops in a cave below Y 48, with no sky above, grow all year.",
+    "Mushrooms do not care about seasons."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "minecraft:snowball"
+  },
+  {
+   "key": "p6",
+   "title": "Money all year",
+   "pos": [
+    6,
+    1.5
+   ],
+   "deps": [
+    "p4"
+   ],
+   "desc": [
+    "Stock up before winter.",
+    "Cooked food sells the same in every season.",
+    "Wine, beer, whiskey and tea need no season to make.",
+    "Fishing and animals work all year too."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ],
+   "icon": "numismatics:cog"
   }
  ]
 }

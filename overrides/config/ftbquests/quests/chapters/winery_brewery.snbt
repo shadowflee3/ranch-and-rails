@@ -1,0 +1,874 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "winery_brewery"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "vinery:red_wine"
+	}
+	id: "282BE53ABC0D7B48"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "vinery:red_grape"
+			}
+			id: "3CECD31AFDE2779A"
+			rewards: [
+				{
+					count: 4
+					id: "7AC9E1AA739EDE5C"
+					item: {
+						count: 1
+						id: "vinery:grapevine_stem"
+					}
+					type: "item"
+				}
+				{
+					id: "794EC465F45F42FA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "24166A58C9923981"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "51D812DC1FA2E625"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3CECD31AFDE2779A"]
+			id: "18B303553EBAA1B1"
+			rewards: [
+				{
+					count: 16
+					id: "7BCC26823B16E0DE"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "24462FB5D095166F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "003031C2882153C1"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "314852A24E7F4490"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4DB54A288391D501"
+					item: {
+						count: 1
+						id: "vinery:grapevine_stem"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["18B303553EBAA1B1"]
+			id: "4E4CFEB1D90BA0BA"
+			rewards: [
+				{
+					count: 16
+					id: "32957305E38137E7"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "698C803FB7B22CB5"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+				{
+					id: "1FF1F90B5CD04C2F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5067F98F3E1715DC"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "093551F0DC02FDD9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2DF685D81543380F"
+					item: {
+						count: 1
+						id: "vinery:grapevine_pot"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "76ECBEF4EC2D083F"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4E4CFEB1D90BA0BA"]
+			id: "1B3EDDEF98AE59B9"
+			rewards: [
+				{
+					count: 16
+					id: "27E6D8D8B152079A"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "21E86DDE066C388C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "69DDAE70A52FE77A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "046A3F799F112CDA"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B3EDDEF98AE59B9"]
+			icon: {
+				count: 1
+				id: "vinery:red_wine"
+			}
+			id: "761D335C4F797083"
+			rewards: [
+				{
+					id: "58900B8BFDC76CCF"
+					item: {
+						count: 1
+						id: "vinery:wine_box"
+					}
+					type: "item"
+				}
+				{
+					id: "1D170249EF1874E0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E670E6B3F301FCC"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "55FB17453CC13B21"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "70EF848C4FB150B6"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["761D335C4F797083"]
+			icon: {
+				count: 1
+				id: "vinery:wine_box"
+			}
+			id: "68D7E8E248D60641"
+			rewards: [
+				{
+					count: 2
+					id: "50C1D5B81FD10341"
+					item: {
+						count: 1
+						id: "vinery:storage_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "18298FECCD3FE929"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7C42B47CBC22A37B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0E73B61F655BB621"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4E4CFEB1D90BA0BA"]
+			id: "149A495118C37519"
+			rewards: [
+				{
+					count: 2
+					id: "2CC8DEDA9C7A691F"
+					item: {
+						count: 1
+						id: "vinery:apple_tree_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69A11968111E3F33"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1A50608FA08FBD21"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4174E216D101700A"
+					item: {
+						count: 1
+						id: "vinery:apple_press"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			id: "44947A6699744DCF"
+			rewards: [
+				{
+					count: 8
+					id: "6F506B39902B253B"
+					item: {
+						count: 1
+						id: "brewery:hops"
+					}
+					type: "item"
+				}
+				{
+					id: "40686C444EE6F59A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0DA90436F498559B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2F7B192A60E463F4"
+					item: {
+						count: 1
+						id: "brewery:hops"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44947A6699744DCF"]
+			id: "26F4E0F0DED775C7"
+			rewards: [
+				{
+					count: 12
+					id: "00558DF0150BC60D"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "3882BA2EA04C611D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7319C97CAAC48697"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2F92E95806AD47EF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7F939A35D3173086"
+					item: {
+						count: 1
+						id: "farm_and_charm:silo_wood"
+					}
+					type: "item"
+				}
+				{
+					id: "50D08CC6F1D0C6B0"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26F4E0F0DED775C7"]
+			id: "1E94F468DB9176BB"
+			rewards: [
+				{
+					count: 8
+					id: "4D62634EC8BF21BF"
+					item: {
+						count: 1
+						id: "brewery:beer_mug"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "49E69F83A1F2982A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "12A678F31AD2C7EE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "52C67A5D057B7982"
+					item: {
+						count: 1
+						id: "brewery:wooden_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E94F468DB9176BB"]
+			icon: {
+				count: 1
+				id: "brewery:beer_wheat"
+			}
+			id: "03172733EC88C04D"
+			rewards: [
+				{
+					id: "2714797362B100C6"
+					item: {
+						count: 1
+						id: "minecraft:sentry_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "7E29067BBB85CED9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "17E30B7683FF3393"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2D4FC323642F9DE6"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03172733EC88C04D"]
+			id: "0B24AB759B01C6D8"
+			rewards: [
+				{
+					id: "637AF4EA7BA49EEB"
+					item: {
+						count: 1
+						id: "brewery:barrel_main"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "36E7D84E228C16E9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "760475DAD32FD4AE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "66BB3EF44B53A8D3"
+					item: {
+						count: 1
+						id: "brewery:copper_brewingstation"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B24AB759B01C6D8"]
+			id: "2D76DF20347C1E2E"
+			rewards: [
+				{
+					count: 8
+					id: "5AC5A3CAD4D0AA77"
+					item: {
+						count: 1
+						id: "brewery:pretzel"
+					}
+					type: "item"
+				}
+				{
+					id: "259D14E26A29D284"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3311D2A4CB110255"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "461A1389401FE6AA"
+					item: {
+						count: 1
+						id: "brewery:barrel_main"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "04B876276708905F"
+			rewards: [
+				{
+					count: 4
+					id: "0B10AD5430CA0D0C"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_blossom"
+					}
+					type: "item"
+				}
+				{
+					id: "0EA5BE787EFA2912"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4780E7806ACB16B3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7D783418B47B79AC"
+					item: {
+						count: 1
+						id: "herbalbrews:green_tea_leaf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["04B876276708905F"]
+			id: "4F389D20ED261CB5"
+			rewards: [
+				{
+					id: "793AEB7637E06A13"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_kettle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A2E92B27C0AA29B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "190E4EE14EEC7958"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6FDCDA5D94A18F30"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "5388F56F00A566CE"
+					item: {
+						count: 1
+						id: "herbalbrews:dried_green_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F389D20ED261CB5"]
+			id: "196E9A0641C337B4"
+			rewards: [
+				{
+					count: 4
+					id: "18D21C4F89261AC5"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7FB0B72F221471C4"
+					item: {
+						count: 1
+						id: "minecraft:glass_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "69733ECD7C86144D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "590A71965683264B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "54EFD4764F6CC673"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "267E048D5A9A2BE2"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_kettle"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["196E9A0641C337B4"]
+			icon: {
+				count: 1
+				id: "herbalbrews:green_tea"
+			}
+			id: "5A58FB47889F15F0"
+			rewards: [
+				{
+					id: "3EB1D368F68EDC3B"
+					item: {
+						count: 1
+						id: "herbalbrews:jug"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "546A67B7042F929B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6D4B6B2A0B9940A7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "33F5DFA256C90E9E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["68D7E8E248D60641", "2D76DF20347C1E2E", "5A58FB47889F15F0"]
+			icon: {
+				count: 1
+				id: "brewery:whiskey_jojannik"
+			}
+			id: "334E11EFF034063F"
+			rewards: [
+				{
+					id: "7892E6F47BEDD41C"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "3D2D6229CBE3F97F"
+					item: {
+						count: 1
+						id: "herbalbrews:copper_tea_kettle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "09DA3352B9C2F141"
+					item: {
+						count: 1
+						id: "brewery:barrel_main"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "60AD11DC408B2C4F"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "50861E71199425FF"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_villager"
+					}
+					type: "item"
+				}
+				{
+					id: "2707A66BA608FC1A"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "4D445754A5502549"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.25d
+			tasks: [
+				{
+					id: "3D7DBB08E15CC894"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+				{
+					id: "6C6AF44AB3EEECC3"
+					item: {
+						count: 1
+						id: "brewery:copper_brewingstation"
+					}
+					type: "item"
+				}
+				{
+					id: "4064C38A11E3998A"
+					item: {
+						count: 1
+						id: "herbalbrews:tea_kettle"
+					}
+					type: "item"
+				}
+				{
+					id: "0466E85E993A7074"
+					type: "checkmark"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+		}
+	]
+}

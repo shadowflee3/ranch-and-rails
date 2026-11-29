@@ -1,27 +1,29 @@
 {
  "name": "col_tack",
  "title": "Tack",
- "icon": "swem:western_saddle_brown",
+ "icon": "swem:adventure_saddle",
  "group": "collection",
  "order": 5,
- "subtitle": null,
+ "subtitle": "One of every type of tack. Any colour counts.",
  "repeatable": false,
  "quests": [
   {
    "key": "c0",
-   "title": "Brown Western Saddle",
+   "title": "Western Saddle",
+   "desc": [
+    "Recipe: 7 Refined Leather, 1 iron nugget, 1 dye.",
+    "Any colour counts."
+   ],
    "pos": [
-    0.0,
-    2.0
+    0,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:western_saddle_brown",
-     1
+     "check",
+     "Own a Western saddle in any colour"
     ]
    ],
-   "icon": "swem:western_saddle_brown",
    "rewards": [
     [
      "coins",
@@ -31,23 +33,26 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:western_saddle_white"
   },
   {
    "key": "c1",
-   "title": "Brown Western Bridle",
+   "title": "Western Bridle",
+   "desc": [
+    "Recipe: 3 Refined Leather, 1 iron nugget, 1 tripwire hook, 1 dye.",
+    "Any colour counts."
+   ],
    "pos": [
-    1.25,
-    2.0
+    1.5,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:western_bridle_brown",
-     1
+     "check",
+     "Own a Western bridle in any colour"
     ]
    ],
-   "icon": "swem:western_bridle_brown",
    "rewards": [
     [
      "coins",
@@ -57,23 +62,26 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:western_bridle_white"
   },
   {
    "key": "c2",
-   "title": "Brown Western Blanket",
+   "title": "Western Blanket",
+   "desc": [
+    "Recipe: 5 carpets of one colour and 1 Refined Leather.",
+    "Any colour counts."
+   ],
    "pos": [
-    2.5,
-    2.0
+    3,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:western_blanket_brown",
-     1
+     "check",
+     "Own a Western blanket in any colour"
     ]
    ],
-   "icon": "swem:western_blanket_brown",
    "rewards": [
     [
      "coins",
@@ -83,23 +91,26 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:western_blanket_white"
   },
   {
    "key": "c3",
-   "title": "Brown English Saddle",
+   "title": "English Saddle",
+   "desc": [
+    "Recipe: 5 Refined Leather, 1 tripwire hook, 1 dye.",
+    "Any colour counts."
+   ],
    "pos": [
-    3.75,
-    2.0
+    4.5,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_saddle_brown",
-     1
+     "check",
+     "Own an English saddle in any colour"
     ]
    ],
-   "icon": "swem:english_saddle_brown",
    "rewards": [
     [
      "coins",
@@ -109,23 +120,26 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_saddle_black"
   },
   {
    "key": "c4",
-   "title": "Brown English Bridle",
+   "title": "English Bridle",
+   "desc": [
+    "Recipe: 2 Refined Leather, 1 iron nugget, 1 tripwire hook, 1 dye.",
+    "Any colour counts."
+   ],
    "pos": [
-    5.0,
-    2.0
+    6,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_bridle_brown",
-     1
+     "check",
+     "Own an English bridle in any colour"
     ]
    ],
-   "icon": "swem:english_bridle_brown",
    "rewards": [
     [
      "coins",
@@ -135,23 +149,26 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_bridle_black"
   },
   {
    "key": "c5",
-   "title": "Brown English Blanket",
+   "title": "English Blanket",
+   "desc": [
+    "Recipe: 4 carpets of one colour and 1 Refined Leather.",
+    "Any colour counts."
+   ],
    "pos": [
-    6.25,
-    2.0
+    7.5,
+    2
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_blanket_brown",
-     1
+     "check",
+     "Own an English blanket in any colour"
     ]
    ],
-   "icon": "swem:english_blanket_brown",
    "rewards": [
     [
      "coins",
@@ -161,23 +178,28 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_blanket_white"
   },
   {
    "key": "c6",
-   "title": "Brown English Breast Collar",
+   "title": "Breast Collar",
+   "desc": [
+    "It goes on after the saddle. It is for looks.",
+    "English: 3 Refined Leather and 1 dye.",
+    "Western: 3 Refined Leather and 1 carpet.",
+    "Any style and colour counts."
+   ],
    "pos": [
-    0.0,
-    3.25
+    0,
+    3.5
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_breast_collar_brown",
-     1
+     "check",
+     "Own any breast collar"
     ]
    ],
-   "icon": "swem:english_breast_collar_brown",
    "rewards": [
     [
      "coins",
@@ -187,23 +209,28 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_breast_collar_black"
   },
   {
    "key": "c7",
-   "title": "Brown English Girth Strap",
+   "title": "Girth Strap",
+   "desc": [
+    "It holds the saddle on. Without it the saddle can slip and you fall off.",
+    "English: 2 iron nuggets, 2 Refined Leather, 1 carpet.",
+    "Western: 2 iron nuggets, 1 Refined Leather, 2 carpets.",
+    "Any style and colour counts."
+   ],
    "pos": [
-    1.25,
-    3.25
+    1.5,
+    3.5
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_girth_strap_brown",
-     1
+     "check",
+     "Own any girth strap"
     ]
    ],
-   "icon": "swem:english_girth_strap_brown",
    "rewards": [
     [
      "coins",
@@ -213,23 +240,28 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_girth_strap_black"
   },
   {
    "key": "c8",
-   "title": "Brown English Leg Wraps",
+   "title": "Leg Wraps",
+   "desc": [
+    "They are for looks.",
+    "English: 4 carpets and 2 dried kelp.",
+    "Western: 4 carpets and 1 dried kelp.",
+    "Any style and colour counts."
+   ],
    "pos": [
-    2.5,
-    3.25
+    3,
+    3.5
    ],
    "tasks": [
     [
-     "item",
-     "swem:english_leg_wraps_brown",
-     1
+     "check",
+     "Own any leg wraps"
     ]
    ],
-   "icon": "swem:english_leg_wraps_brown",
    "rewards": [
     [
      "coins",
@@ -239,14 +271,111 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:english_leg_wraps_white"
+  },
+  {
+   "key": "c15",
+   "title": "Halter",
+   "desc": [
+    "For leading and tying up.",
+    "Recipe: 4 carpets of one colour and 1 iron nugget.",
+    "Any colour counts."
+   ],
+   "pos": [
+    4.5,
+    3.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Own any halter"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:halter_white"
+  },
+  {
+   "key": "c16",
+   "title": "Saddle Bag",
+   "desc": [
+    "Storage on your horse. It needs a saddle.",
+    "Recipe: 2 chests, 3 Refined Leather, 3 carpets of one colour.",
+    "Press &6K&r while riding to open it.",
+    "Any colour counts."
+   ],
+   "pos": [
+    6,
+    3.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Own any saddle bag"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:saddle_bag_white"
+  },
+  {
+   "key": "c17",
+   "title": "Pasture Blanket",
+   "desc": [
+    "A rug for a horse that is resting. It is not riding tack.",
+    "Recipe: 7 carpets of one colour and 1 dried kelp.",
+    "Add an iron chestplate to make the Armored one.",
+    "Any colour counts."
+   ],
+   "pos": [
+    7.5,
+    3.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Own any pasture blanket"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:pasture_blanket_white"
   },
   {
    "key": "c9",
    "title": "Adventure Saddle",
+   "desc": [
+    "Adventure tack is the set that lets a horse wear armor.",
+    "Recipe: 7 Refined Leather and 1 tripwire hook."
+   ],
    "pos": [
-    3.75,
-    3.25
+    0,
+    5
    ],
    "tasks": [
     [
@@ -255,7 +384,6 @@
      1
     ]
    ],
-   "icon": "swem:adventure_saddle",
    "rewards": [
     [
      "coins",
@@ -265,14 +393,18 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:adventure_saddle"
   },
   {
    "key": "c10",
    "title": "Adventure Bridle",
+   "desc": [
+    "Recipe: 4 Refined Leather, 1 iron nugget, 1 tripwire hook."
+   ],
    "pos": [
-    5.0,
-    3.25
+    1.5,
+    5
    ],
    "tasks": [
     [
@@ -281,7 +413,6 @@
      1
     ]
    ],
-   "icon": "swem:adventure_bridle",
    "rewards": [
     [
      "coins",
@@ -291,14 +422,18 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:adventure_bridle"
   },
   {
    "key": "c11",
    "title": "Adventure Blanket",
+   "desc": [
+    "Recipe: 8 wool carpets and 1 Refined Leather."
+   ],
    "pos": [
-    6.25,
-    3.25
+    3,
+    5
    ],
    "tasks": [
     [
@@ -307,7 +442,6 @@
      1
     ]
    ],
-   "icon": "swem:adventure_blanket",
    "rewards": [
     [
      "coins",
@@ -317,12 +451,111 @@
      "xp",
      20
     ]
-   ]
+   ],
+   "icon": "swem:adventure_blanket"
+  },
+  {
+   "key": "c12",
+   "title": "Adventure Girth Strap",
+   "desc": [
+    "Recipe: 2 iron ingots and 3 Refined Leather."
+   ],
+   "pos": [
+    4.5,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_girth_strap",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:adventure_girth_strap"
+  },
+  {
+   "key": "c13",
+   "title": "Adventure Breast Collar",
+   "desc": [
+    "Recipe: 2 iron ingots and 2 Refined Leather."
+   ],
+   "pos": [
+    6,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_breast_collar",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:adventure_breast_collar"
+  },
+  {
+   "key": "c14",
+   "title": "Adventure Leg Wraps",
+   "desc": [
+    "Recipe: 2 Refined Leather and 2 iron nuggets."
+   ],
+   "pos": [
+    7.5,
+    5
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:adventure_leg_wraps",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     8
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:adventure_leg_wraps"
   },
   {
    "key": "done",
    "title": "Tack complete",
-   "sub": "Collect them all",
+   "sub": "One of every type",
+   "desc": [
+    "Collect one of every kind of tack. Colour never matters.",
+    "Tick a box when you own that piece.",
+    "The full Adventure set is what lets a horse wear armor.",
+    "",
+    "Reward: Diamond Horse Armor and the Elven Adventure Saddle."
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
    "deps": [
     "c0",
     "c1",
@@ -333,24 +566,20 @@
     "c6",
     "c7",
     "c8",
+    "c15",
+    "c16",
+    "c17",
     "c9",
     "c10",
-    "c11"
+    "c11",
+    "c12",
+    "c13",
+    "c14"
    ],
-   "pos": [
-    3.125,
-    0
-   ],
-   "size": 2.0,
-   "shape": "gear",
-   "icon": "swem:western_saddle_brown",
    "tasks": [
     [
      "check"
     ]
-   ],
-   "desc": [
-    "Reward: diamond horse armor and the Elven adventure saddle."
    ],
    "rewards": [
     [
@@ -376,7 +605,352 @@
      "xp",
      500
     ]
-   ]
+   ],
+   "size": 2.0,
+   "shape": "gear",
+   "icon": "swem:adventure_saddle"
+  },
+  {
+   "key": "a1",
+   "title": "Leather Horse Armor",
+   "desc": [
+    "The first tier. Each tier is crafted from the one before.",
+    "Recipe: 4 leather and 2 iron nuggets.",
+    "The horse must wear the full Adventure set before armor goes on.",
+    "It gives basic protection."
+   ],
+   "pos": [
+    0,
+    7
+   ],
+   "deps": [
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_leather",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:white_carpet",
+     6
+    ],
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:horse_armor_leather"
+  },
+  {
+   "key": "a2",
+   "title": "Cloth Horse Armor",
+   "desc": [
+    "Recipe: 6 wool carpets around Leather Horse Armor.",
+    "Same protection as leather. It is the step to copper."
+   ],
+   "pos": [
+    1.5,
+    7
+   ],
+   "deps": [
+    "a1"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_cloth",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:rivet_copper",
+     6
+    ],
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     20
+    ]
+   ],
+   "icon": "swem:horse_armor_cloth"
+  },
+  {
+   "key": "a3",
+   "title": "Copper Horse Armor",
+   "desc": [
+    "Recipe: 6 copper rivets and Cloth Horse Armor.",
+    "Perk: the horse heals itself when it is badly hurt."
+   ],
+   "pos": [
+    3,
+    7
+   ],
+   "deps": [
+    "a2"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_copper",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:plate_iron",
+     4
+    ],
+    [
+     "item",
+     "swem:rivet_iron",
+     2
+    ],
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ],
+   "icon": "swem:horse_armor_copper"
+  },
+  {
+   "key": "a4",
+   "title": "Iron Horse Armor",
+   "desc": [
+    "Recipe: 4 iron plates, 2 iron rivets and Copper Horse Armor.",
+    "Perk: no damage from cactus, berry bushes or dripstone.",
+    "It also shrugs off some of every hit."
+   ],
+   "pos": [
+    4.5,
+    7
+   ],
+   "deps": [
+    "a3"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_iron",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:rivet_gold",
+     6
+    ],
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     40
+    ]
+   ],
+   "icon": "swem:horse_armor_iron"
+  },
+  {
+   "key": "a5",
+   "title": "Gold Horse Armor",
+   "desc": [
+    "Recipe: 6 gold rivets and Iron Horse Armor.",
+    "Perk: frost walk. Water turns to ice under the horse.",
+    "Toggle it with the Frost Walk key. See Options, Controls, SWEM."
+   ],
+   "pos": [
+    6,
+    7
+   ],
+   "deps": [
+    "a4"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_gold",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:plate_diamond",
+     4
+    ],
+    [
+     "item",
+     "swem:rivet_diamond",
+     2
+    ],
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     50
+    ]
+   ],
+   "icon": "swem:horse_armor_gold"
+  },
+  {
+   "key": "a6",
+   "title": "Diamond Horse Armor",
+   "desc": [
+    "Recipe: 4 diamond plates, 2 diamond rivets and Gold Horse Armor.",
+    "Perk: fireproof. No damage from fire or lava.",
+    "Lava turns to magma under the horse so it can walk across."
+   ],
+   "pos": [
+    7.5,
+    7
+   ],
+   "deps": [
+    "a5"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_diamond",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     80
+    ]
+   ],
+   "icon": "swem:horse_armor_diamond"
+  },
+  {
+   "key": "a7",
+   "title": "Netherite Horse Armor",
+   "desc": [
+    "Recipe: 6 netherite rivets and Diamond Horse Armor.",
+    "2 netherite ingots make 16 rivets.",
+    "The toughest armor before amethyst."
+   ],
+   "pos": [
+    7.5,
+    8.5
+   ],
+   "deps": [
+    "a6"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_netherite",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:shining_amethyst_shard",
+     4
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     100
+    ]
+   ],
+   "icon": "swem:horse_armor_netherite"
+  },
+  {
+   "key": "a8",
+   "title": "Amethyst Horse Armor",
+   "sub": "Your horse can fly",
+   "desc": [
+    "Recipe: 8 Shining Amethyst Shards around Netherite Horse Armor.",
+    "Perk: &6flight&r. Press &6J&r to take off.",
+    "Space climbs. Left Shift goes down.",
+    "It also gives slow falling.",
+    "It keeps the perks of every tier below it.",
+    "Add an emerald, a copper ingot or a netherite ingot for the Elven, Sultan or Withered look."
+   ],
+   "pos": [
+    3.75,
+    8.5
+   ],
+   "deps": [
+    "a7"
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:horse_armor_amethyst",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     4
+    ],
+    [
+     "item",
+     "waystones:waystone",
+     2
+    ],
+    [
+     "coins",
+     1024
+    ],
+    [
+     "xp",
+     500
+    ]
+   ],
+   "icon": "swem:horse_armor_amethyst",
+   "size": 2.0,
+   "shape": "hexagon"
   }
  ]
 }

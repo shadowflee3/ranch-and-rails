@@ -3,16 +3,16 @@
  "title": "Vault",
  "icon": "numismatics:crown",
  "group": "bundles",
- "order": 5,
- "subtitle": null,
+ "order": 11,
+ "subtitle": "Coins, gems and treasure. The bank pays interest",
  "repeatable": false,
  "quests": [
   {
    "key": "s0",
    "title": "Crown",
    "pos": [
-    -1.5,
-    -2
+    -2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -22,12 +22,13 @@
     ]
    ],
    "desc": [
-    "Hand in 1. You get paid for it right away."
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     0
+     608
     ],
     [
      "xp",
@@ -39,8 +40,8 @@
    "key": "s1",
    "title": "Cog",
    "pos": [
-    0.0,
-    -2
+    -0.75,
+    -4.75
    ],
    "tasks": [
     [
@@ -50,12 +51,13 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     0
+     320
     ],
     [
      "xp",
@@ -64,11 +66,114 @@
    ]
   },
   {
+   "key": "s6",
+   "title": "Sprocket",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     176
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Bevel",
+   "pos": [
+    2.25,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     176
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Coin Stack",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s6",
+    "s7"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "numismatics:crown",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Put coins in the vault and get more coins back.",
+    "Think of it as interest from the bank.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:bank_terminal",
+     1
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
    "key": "s2",
    "title": "Emerald",
    "pos": [
-    1.5,
-    -2
+    -2.25,
+    4.75
    ],
    "tasks": [
     [
@@ -78,12 +183,13 @@
     ]
    ],
    "desc": [
-    "Hand in 8. You get paid for it right away."
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     32
+     96
     ],
     [
      "xp",
@@ -95,8 +201,8 @@
    "key": "s3",
    "title": "Diamond",
    "pos": [
-    -1.5,
-    2
+    -0.75,
+    4.75
    ],
    "tasks": [
     [
@@ -106,7 +212,37 @@
     ]
    ],
    "desc": [
-    "Hand in 4. You get paid for it right away."
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     160
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Amethyst Shard",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:amethyst_shard",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
@@ -120,11 +256,89 @@
    ]
   },
   {
+   "key": "s8",
+   "title": "Lapis Lazuli",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:lapis_lazuli",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Gem Box",
+   "sub": "Set bonus",
+   "deps": [
+    "s2",
+    "s3",
+    "s5",
+    "s8"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:emerald",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Shiny things from deep underground.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:diamond",
+     4
+    ],
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
    "key": "s4",
    "title": "Gold Ingot",
    "pos": [
-    0.0,
-    2
+    6.25,
+    -2.25
    ],
    "tasks": [
     [
@@ -134,12 +348,13 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     48
+     128
     ],
     [
      "xp",
@@ -148,44 +363,144 @@
    ]
   },
   {
-   "key": "s5",
-   "title": "Amethyst Shard",
+   "key": "s9",
+   "title": "Nether Quartz",
    "pos": [
-    1.5,
-    2
+    6.25,
+    -0.75
    ],
    "tasks": [
     [
      "give",
-     "minecraft:amethyst_shard",
+     "minecraft:quartz",
      16
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     16
+     64
     ],
     [
      "xp",
      30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Redstone Dust",
+   "pos": [
+    6.25,
+    0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:redstone",
+     32
+    ]
+   ],
+   "desc": [
+    "Hand in 32.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s11",
+   "title": "Ender Pearl",
+   "pos": [
+    6.25,
+    2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:ender_pearl",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Treasure Chest",
+   "sub": "Set bonus",
+   "deps": [
+    "s4",
+    "s9",
+    "s10",
+    "s11"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:gold_ingot",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Gold and rare finds.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:golden_apple",
+     2
+    ],
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     60
     ]
    ]
   },
   {
    "key": "hub",
    "title": "Vault Bundle",
-   "sub": "Fill every slot",
+   "sub": "Finish every set",
    "deps": [
-    "s0",
-    "s1",
-    "s2",
-    "s3",
-    "s4",
-    "s5"
+    "set_a",
+    "set_b",
+    "set_c"
    ],
    "pos": [
     0,
@@ -196,13 +511,15 @@
    "icon": "numismatics:crown",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the bundle prize"
     ]
    ],
    "desc": [
-    "An investment. Put in about 2 Crowns of value, get 4 Crowns back plus a gold backpack and a Totem.",
+    "The vault is full. You are rich.",
     "",
-    "Hand in every item around this bundle to claim the big reward."
+    "Prize: 4 Crowns, a &6Gold Backpack&r with a stack upgrade, and a Totem of Undying.",
+    "An Allay plushie guards the door."
    ],
    "rewards": [
     [
@@ -212,12 +529,17 @@
     ],
     [
      "item",
-     "minecraft:totem_of_undying",
+     "sophisticatedbackpacks:gold_backpack",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     1
+    ],
+    [
+     "item",
+     "minecraft:totem_of_undying",
      1
     ],
     [
@@ -227,7 +549,7 @@
     ],
     [
      "xp",
-     250
+     400
     ]
    ]
   }

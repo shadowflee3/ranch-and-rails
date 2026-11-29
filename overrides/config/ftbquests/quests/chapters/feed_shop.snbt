@@ -13,6 +13,10 @@
 	quests: [
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:timothy_bale"
+			}
 			id: "7263E68FE94A57FB"
 			rewards: [
 				{
@@ -42,6 +46,10 @@
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:alfalfa_bale"
+			}
 			id: "77CC4E37B6295369"
 			rewards: [
 				{
@@ -71,6 +79,10 @@
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:oat_bushel"
+			}
 			id: "4373E348EAB65184"
 			rewards: [
 				{
@@ -100,6 +112,10 @@
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:quality_bale"
+			}
 			id: "13D95F8B96A9A72D"
 			rewards: [
 				{
@@ -128,6 +144,116 @@
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:sweet_feed"
+			}
+			id: "30F4AE9DE0DC2C03"
+			rewards: [
+				{
+					count: 4
+					id: "310198C6B91627E6"
+					item: {
+						count: 1
+						id: "swem:sweet_feed"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "77A0E61E098DBE75"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:light_shavings"
+			}
+			id: "355E1B283D2D4809"
+			rewards: [
+				{
+					count: 8
+					id: "5986624562102682"
+					item: {
+						count: 1
+						id: "swem:light_shavings"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "3BCA49B9DBD15F3B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:toy_lick_salt"
+			}
+			id: "5B22CF8156DDF49D"
+			rewards: [
+				{
+					id: "51CB45C4B87CE173"
+					item: {
+						count: 1
+						id: "swem:toy_lick_salt"
+					}
+					type: "item"
+				}
+				{
+					id: "082FF809F8FFAF78"
+					item: {
+						count: 1
+						id: "swem:toy_jolly_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "75E03D15C7D24B9E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:booster_health"
+			}
 			id: "6D7A0A726E31E394"
 			rewards: [
 				{
@@ -151,11 +277,47 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 4.5d
 			y: 1.5d
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:halter_brown"
+			}
+			id: "58CFA60E6A326C96"
+			rewards: [
+				{
+					id: "1A6442F2EBF5CB92"
+					item: {
+						count: 1
+						id: "swem:halter_brown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "3883B90A76FF31ED"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
 			id: "24E5867D5BD75D8C"
 			rewards: [
 				{
@@ -180,10 +342,14 @@
 				}
 			]
 			x: 1.5d
-			y: 1.5d
+			y: 3.0d
 		}
 		{
 			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:western_bridle_brown"
+			}
 			id: "462B318B8C288F75"
 			rewards: [
 				{
@@ -207,17 +373,45 @@
 				}
 			]
 			x: 3.0d
-			y: 1.5d
+			y: 3.0d
 		}
 		{
 			can_repeat: true
-			id: "58CFA60E6A326C96"
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "47CB3DB35E6E76AE"
 			rewards: [
 				{
-					id: "1A6442F2EBF5CB92"
+					id: "67EE034A0675EEE2"
 					item: {
 						count: 1
-						id: "swem:halter_brown"
+						id: "swem:western_saddle_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "1E5EB148BAB5783C"
+					item: {
+						count: 1
+						id: "swem:western_bridle_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "3F2DA4B683474569"
+					item: {
+						count: 1
+						id: "swem:western_blanket_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "6B5995CEC1CAD25E"
+					item: {
+						count: 1
+						id: "swem:western_girth_strap_brown"
 					}
 					type: "item"
 				}
@@ -225,17 +419,185 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 2L
-					id: "3883B90A76FF31ED"
+					count: 4L
+					id: "08216B712AE2B954"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 			]
 			x: 4.5d
-			y: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:english_saddle_brown"
+			}
+			id: "0C4C33B25A6312EA"
+			rewards: [
+				{
+					id: "208C7D8C85823331"
+					item: {
+						count: 1
+						id: "swem:english_saddle_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "05971EF4C54146A2"
+					item: {
+						count: 1
+						id: "swem:english_bridle_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "6048EB36865A4E21"
+					item: {
+						count: 1
+						id: "swem:english_blanket_brown"
+					}
+					type: "item"
+				}
+				{
+					id: "77BC0A1C9AA16BE4"
+					item: {
+						count: 1
+						id: "swem:english_girth_strap_brown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "6BCD41596F72BB44"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:saddle_bag_brown"
+			}
+			id: "1B70905281362FB6"
+			rewards: [
+				{
+					id: "7030B428F34A7083"
+					item: {
+						count: 1
+						id: "swem:saddle_bag_brown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "7587C11124E5383E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:saddle_rack"
+			}
+			id: "7673252CE063703C"
+			rewards: [
+				{
+					count: 2
+					id: "4620DF1E687B9274"
+					item: {
+						count: 1
+						id: "swem:saddle_rack"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "076E0832300C7C51"
+					item: {
+						count: 1
+						id: "swem:bridle_rack"
+					}
+					type: "item"
+				}
+				{
+					id: "746686EBD4688F37"
+					item: {
+						count: 1
+						id: "swem:brush"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "5FA82E6ECCCCEE22"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:horse_armor_iron"
+			}
+			id: "75B0AB4C9E73B509"
+			rewards: [
+				{
+					id: "005712CBDE9249FD"
+					item: {
+						count: 1
+						id: "swem:horse_armor_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "3D3D2568A7D7276E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
 		}
 	]
 }

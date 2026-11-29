@@ -4,7 +4,7 @@
  "icon": "aeronautics:white_envelope",
  "group": "guides",
  "order": 2,
- "subtitle": null,
+ "subtitle": "Short notes on Create Aeronautics",
  "repeatable": false,
  "quests": [
   {
@@ -15,8 +15,14 @@
     0
    ],
    "deps": [],
+   "icon": "aeronautics:adjustable_burner",
    "desc": [
-    "Hot air in envelopes or Levitite makes lift."
+    "Three things can hold a ship up.",
+    "&6Hot air or steam&r in a balloon. You can turn it up and down.",
+    "&6Levitite&r crystal. It floats but cannot climb by itself.",
+    "&6Propellers&r pointing down, like a helicopter.",
+    "All lift gets weaker the higher you go.",
+    "A ship rises until its lift and its weight are equal."
    ],
    "rewards": [
     [
@@ -35,8 +41,14 @@
    "deps": [
     "p0"
    ],
+   "icon": "simulated:physics_assembler",
    "desc": [
-    "Build your ship, then use a Physics Assembler to make it move."
+    "Glue your build with Super Glue or Honey Glue.",
+    "Hold right-click on a Physics Assembler and pull its lever.",
+    "The build becomes a Simulated Contraption with real physics.",
+    "You can still place, break and use blocks on it.",
+    "Parts that are not connected split off.",
+    "A Slime Ball can join two contraptions into one."
    ],
    "rewards": [
     [
@@ -55,8 +67,195 @@
    "deps": [
     "p1"
    ],
+   "icon": "simulated:iron_handle",
    "desc": [
-    "Land before you log off. Leave room for horses to turn around."
+    "Good habit: land and park before you log off.",
+    "Hold on with a Handle when the ship moves.",
+    "You cannot take a ship apart high up or while it moves fast.",
+    "A balloon with a hole leaks. Check the shell for gaps.",
+    "Tie down or dock a parked ship so it stays put."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p3",
+   "title": "Balloons",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "icon": "aeronautics:white_envelope",
+   "desc": [
+    "A balloon is a closed shell of Envelope blocks or Wool.",
+    "A Hot Air Burner under it fills it from the top down.",
+    "The Burner needs a redstone signal. More signal means more hot air.",
+    "A bigger balloon can lift more. Blocks inside it take space away.",
+    "Several Burners can fill one balloon.",
+    "Shafts can pass through the shell inside an Envelope block."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p4",
+   "title": "Levitite",
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "p3"
+   ],
+   "icon": "aeronautics:levitite",
+   "desc": [
+    "Crush End Stone into End Stone Powder.",
+    "Mix 4 Powder, 2 Zinc Nuggets and Water in a heated Basin.",
+    "Pour the Blend where you want it and light it with fire.",
+    "A Soul Torch or Soul Campfire makes pink Pearlescent Levitite.",
+    "You cannot pick Levitite up again. Make it in place.",
+    "It fights slow movement and lets fast movement through."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p5",
+   "title": "Thrust and steering",
+   "pos": [
+    0,
+    2
+   ],
+   "deps": [
+    "p0"
+   ],
+   "icon": "aeronautics:propeller_bearing",
+   "desc": [
+    "Propellers push the ship. A Portable Engine spins them.",
+    "Spin a propeller the other way to push backwards.",
+    "A Throttle Lever sets a redstone signal by hand.",
+    "A Steering Wheel turns a shaft by hand.",
+    "A Comparator on a Steering Wheel reads how far it is turned.",
+    "Symmetric Sails work as rudders and fins."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p6",
+   "title": "Ground vehicles",
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "p5"
+   ],
+   "icon": "offroad:tire",
+   "desc": [
+    "Wheel Mounts hold tires. Right-click the front of a mount with a tire.",
+    "Tires come in four sizes: Small, normal, Large and Monstrous.",
+    "Rotation into the mount drives the wheel.",
+    "Redstone on top brakes. Redstone on a side steers to that side.",
+    "Each mount has a suspension strength setting.",
+    "A Swivel Bearing makes a joint, for a trailer or a turning axle."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p7",
+   "title": "Ropes and docking",
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "p6"
+   ],
+   "icon": "simulated:rope_winch",
+   "desc": [
+    "A Rope Coupling links a Rope Winch to a Rope Connector.",
+    "Two Connectors can link. Two Winches cannot.",
+    "A Winch pulls rope in or lets it out when you spin it.",
+    "Docking Connectors lock together when extended and close.",
+    "A locked pair can pass items and fluids.",
+    "Shears remove a rope. Pull a connector back in to undock."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p8",
+   "title": "Instruments",
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "p7"
+   ],
+   "icon": "simulated:altitude_sensor",
+   "desc": [
+    "Sensors turn flight facts into redstone signals.",
+    "Altitude Sensor: how high you are.",
+    "Velocity Sensor: how fast you move along the way it faces.",
+    "Gimbal Sensor: how far the ship leans, and to which side.",
+    "Navigation Table: which way to a Compass or Map target.",
+    "A Display Link can show their numbers on a board."
+   ],
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p9",
+   "title": "Flying with horses",
+   "pos": [
+    8,
+    2
+   ],
+   "deps": [
+    "p8"
+   ],
+   "icon": "swem:western_saddle_brown",
+   "desc": [
+    "Park the ship before you load a horse.",
+    "Build the stall with a floor, walls and a gate.",
+    "Leave room for the horse to turn around.",
+    "Keep heavy things in the middle so the ship stays level.",
+    "Fly low and slow on your first trip.",
+    "Land and park before you lead the horse off."
    ],
    "rewards": [
     [

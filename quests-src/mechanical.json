@@ -4,7 +4,7 @@
  "icon": "create:water_wheel",
  "group": "main",
  "order": 1,
- "subtitle": "Create basics: water wheels, auto feed and water",
+ "subtitle": "Learn Create step by step: power, machines, farms and feed",
  "repeatable": false,
  "quests": [
   {
@@ -25,20 +25,33 @@
     ]
    ],
    "desc": [
-    "The base of every early Create machine.",
-    "Mix andesite with iron nuggets."
+    "Create is a mod about machines that spin.",
+    "Almost every early part starts with &6Andesite Alloy&r.",
+    "Craft it in a 2x2 square: 2 andesite and 2 iron nuggets, in a checker pattern.",
+    "Andesite is the grey speckled stone found in most caves.",
+    "Tip: hold &eW&r over any Create item to watch a short tutorial (Ponder)."
    ],
    "rewards": [
     [
      "item",
-     "create:cogwheel",
+     "create:andesite_alloy",
+     16
+    ],
+    [
+     "item",
+     "create:shaft",
      8
+    ],
+    [
+     "coins",
+     16
     ]
-   ]
+   ],
+   "sub": "Start of Create"
   },
   {
-   "key": "wheel",
-   "title": "Water power",
+   "key": "cogs",
+   "title": "Shafts and cogwheels",
    "deps": [
     "alloy"
    ],
@@ -49,29 +62,409 @@
    "tasks": [
     [
      "item",
+     "create:shaft",
+     8
+    ],
+    [
+     "item",
+     "create:cogwheel",
+     4
+    ],
+    [
+     "item",
+     "create:large_cogwheel",
+     2
+    ]
+   ],
+   "desc": [
+    "&6Shafts&r carry rotation in a straight line. 2 alloy make 8 shafts.",
+    "&6Cogwheels&r pass rotation sideways. Craft a shaft with 1 plank.",
+    "A &6Large Cogwheel&r is a shaft with 2 planks.",
+    "Two cogs side by side turn in opposite directions.",
+    "Tip: a large cog can turn a corner when it meets another large cog at a right angle."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:cogwheel",
+     8
+    ],
+    [
+     "item",
+     "minecraft:stripped_oak_log",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "crank",
+   "title": "Hand Crank",
+   "deps": [
+    "cogs"
+   ],
+   "pos": [
+    2,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:hand_crank",
+     1
+    ]
+   ],
+   "desc": [
+    "The simplest power source is you.",
+    "Put a Hand Crank on a shaft and hold right-click to turn it.",
+    "It is weak, but great for testing one machine before you build real power."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:shaft",
+     8
+    ],
+    [
+     "coins",
+     8
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "wheel",
+   "title": "Water power",
+   "deps": [
+    "cogs"
+   ],
+   "pos": [
+    4,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
      "create:water_wheel",
      1
     ]
    ],
    "desc": [
-    "Water wheels turn flowing water into rotation."
+    "A &6Water Wheel&r makes rotation from flowing water.",
+    "Craft it from 8 planks around 1 shaft.",
+    "Place it, then let water flow over or past it. A shaft goes through the middle.",
+    "One wheel is slow (8 RPM) and makes 256 su of power.",
+    "Tip: several wheels on the same shaft add their power together."
    ],
    "rewards": [
     [
      "item",
      "create:shaft",
      16
+    ],
+    [
+     "item",
+     "minecraft:water_bucket",
+     1
+    ],
+    [
+     "coins",
+     24
     ]
    ]
+  },
+  {
+   "key": "bigwheel",
+   "title": "Large Water Wheel",
+   "deps": [
+    "wheel"
+   ],
+   "pos": [
+    4,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:large_water_wheel",
+     1
+    ]
+   ],
+   "desc": [
+    "A bigger wheel for bigger jobs.",
+    "Craft it from 8 planks around a normal Water Wheel.",
+    "It turns slower (4 RPM) but makes twice the power: 512 su.",
+    "Tip: right-click a wheel with planks to change how its wood looks."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:large_cogwheel",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "windmill",
+   "title": "Windmill",
+   "deps": [
+    "wheel"
+   ],
+   "pos": [
+    6,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:windmill_bearing",
+     1
+    ]
+   ],
+   "desc": [
+    "No river? Use the wind.",
+    "Place a &6Windmill Bearing&r and build sails on the block in front of it.",
+    "Sails stick to each other. Other blocks need Super Glue.",
+    "You need at least 8 sails. More sails turn it faster and give more power.",
+    "Right-click the bearing to start or stop it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:white_sail",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "sub": "Power from sails"
+  },
+  {
+   "key": "casing",
+   "title": "Andesite Casing",
+   "deps": [
+    "cogs"
+   ],
+   "pos": [
+    4,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:andesite_casing",
+     8
+    ]
+   ],
+   "desc": [
+    "Casing is the body of most machines.",
+    "Hold Andesite Alloy and right-click a &6stripped&r log or stripped wood.",
+    "Strip a log by right-clicking it with an axe.",
+    "Any wood type works."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:andesite_alloy",
+     8
+    ],
+    [
+     "item",
+     "create:andesite_casing",
+     4
+    ],
+    [
+     "coins",
+     16
+    ]
+   ]
+  },
+  {
+   "key": "speed",
+   "title": "Gear up",
+   "deps": [
+    "wheel"
+   ],
+   "pos": [
+    6,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:speedometer",
+     1
+    ]
+   ],
+   "desc": [
+    "Speed is measured in RPM. Some machines need more than a water wheel gives.",
+    "A &6large cog driving a small cog&r doubles the speed.",
+    "A small cog driving a large cog halves it.",
+    "Faster machines use more stress, so gearing up is not free.",
+    "The Speedometer (a compass on Andesite Casing) shows the RPM of a shaft."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:gearbox",
+     2
+    ],
+    [
+     "item",
+     "create:large_cogwheel",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Speed and gearing"
+  },
+  {
+   "key": "press",
+   "title": "Mechanical Press",
+   "deps": [
+    "wheel",
+    "casing"
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_press",
+     1
+    ],
+    [
+     "item",
+     "create:depot",
+     1
+    ]
+   ],
+   "desc": [
+    "The Press stamps metal into &6sheets&r. Many parts need iron sheets.",
+    "Craft it from a shaft, Andesite Casing and an iron block, top to bottom.",
+    "Put a Depot below it with one empty block in between.",
+    "Power the press from the side or top, then drop an iron ingot on the depot.",
+    "Tip: it also presses sugar cane into paper."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:iron_sheet",
+     8
+    ],
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "belt",
+   "title": "Mechanical Belt",
+   "deps": [
+    "casing"
+   ],
+   "pos": [
+    6,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:belt_connector",
+     4
+    ]
+   ],
+   "desc": [
+    "Belts move items. They also pass rotation from one shaft to another.",
+    "Craft a belt from 6 dried kelp. Smelt kelp from the sea to dry it.",
+    "Right-click one shaft, then another, to stretch a belt between them.",
+    "A belt can be up to 20 blocks long.",
+    "Tip: a Press or Deployer above a belt works on items as they pass."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:dried_kelp",
+     24
+    ],
+    [
+     "item",
+     "create:belt_connector",
+     2
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "mill",
+   "title": "Millstone",
+   "deps": [
+    "casing"
+   ],
+   "pos": [
+    6,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:millstone",
+     1
+    ]
+   ],
+   "desc": [
+    "The Millstone grinds things. Wheat becomes &6Wheat Flour&r.",
+    "Craft it from a cogwheel, Andesite Casing and a stone, top to bottom.",
+    "Power it with a cogwheel from the side or a shaft from below.",
+    "Right-click to put items in, or feed it with a funnel.",
+    "Tip: it also grinds cobblestone to gravel, and can give extra seeds."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:wheat",
+     32
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Grind grain into flour"
   },
   {
    "key": "goggles",
    "title": "See the stress",
    "deps": [
-    "alloy"
+    "press",
+    "speed"
    ],
    "pos": [
-    2,
+    8,
     -1.5
    ],
    "tasks": [
@@ -82,97 +475,65 @@
     ]
    ],
    "desc": [
-    "Engineer's Goggles show how much power a machine needs."
+    "Every power source gives &6stress capacity&r (su). Every machine uses some.",
+    "If the machines need more than you have, the whole network stops.",
+    "Wear &6Engineer's Goggles&r and look at a part to see its numbers.",
+    "Craft them from string, 2 glass and a golden sheet (press a gold ingot).",
+    "Fix an overload by adding wheels or sails, or by slowing things down."
    ],
    "rewards": [
+    [
+     "item",
+     "create:stressometer",
+     1
+    ],
+    [
+     "item",
+     "create:wrench",
+     1
+    ],
     [
      "coins",
-     16
-    ]
-   ]
-  },
-  {
-   "key": "mill",
-   "title": "Millstone",
-   "deps": [
-    "wheel"
-   ],
-   "pos": [
-    4,
-    -1
-   ],
-   "tasks": [
-    [
-     "item",
-     "create:millstone",
-     1
-    ]
-   ],
-   "desc": [
-    "Grind wheat into flour for bread and baking."
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:wheat",
      32
     ]
-   ]
+   ],
+   "sub": "Engineer's Goggles"
   },
   {
-   "key": "press",
-   "title": "Mechanical Press",
+   "key": "wrench",
+   "title": "Wrench",
    "deps": [
-    "wheel"
+    "press"
    ],
    "pos": [
-    4,
-    1
+    8,
+    -3
    ],
    "tasks": [
     [
      "item",
-     "create:mechanical_press",
+     "create:wrench",
      1
     ]
    ],
    "desc": [
-    "Press iron into sheets for better machines."
+    "The Wrench is your best friend in Create.",
+    "Right-click a part to turn it around.",
+    "Sneak and right-click to pick a Create block up at once.",
+    "Craft it from 3 golden sheets, a cogwheel and a stick."
    ],
    "rewards": [
     [
      "item",
-     "minecraft:iron_ingot",
-     8
-    ]
-   ]
-  },
-  {
-   "key": "harvest",
-   "title": "Auto harvest",
-   "deps": [
-    "mill"
-   ],
-   "pos": [
-    6,
-    -1.5
-   ],
-   "tasks": [
-    [
-     "item",
-     "create:mechanical_harvester",
-     2
-    ]
-   ],
-   "desc": [
-    "Put harvesters on a moving frame to farm for you."
-   ],
-   "rewards": [
+     "create:andesite_alloy",
+     16
+    ],
     [
      "coins",
-     48
+     24
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "mixer",
@@ -181,8 +542,8 @@
     "press"
    ],
    "pos": [
-    6,
-    1
+    8,
+    0
    ],
    "tasks": [
     [
@@ -197,13 +558,535 @@
     ]
    ],
    "desc": [
-    "Mixers make dough, alloys and horse feed in bulk."
+    "The Mixer stirs items and liquids together in a &6Basin&r.",
+    "Place the mixer above the basin with one empty block in between.",
+    "It will not run at water wheel speed. Gear it up first.",
+    "It can also do any shapeless crafting recipe for you.",
+    "Tip: mix andesite and iron nuggets here to make alloy in bulk."
    ],
    "rewards": [
     [
      "item",
-     "create:zinc_ingot",
+     "create:raw_zinc",
      8
+    ],
+    [
+     "item",
+     "create:whisk",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "funnel",
+   "title": "Funnels and chutes",
+   "deps": [
+    "belt",
+    "press"
+   ],
+   "pos": [
+    8,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:andesite_funnel",
+     2
+    ],
+    [
+     "item",
+     "create:chute",
+     2
+    ]
+   ],
+   "desc": [
+    "A &6Funnel&r moves items between a belt and a chest or machine.",
+    "Place it on the side of a chest to pull items out onto a belt.",
+    "Place it at the end of a belt, on a chest, to put items in.",
+    "A &6Chute&r drops items straight down, like a tall hopper.",
+    "Tip: sneak while placing a funnel to flip its direction."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:andesite_funnel",
+     4
+    ],
+    [
+     "item",
+     "create:chute",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "bread",
+   "title": "Flour and dough",
+   "deps": [
+    "mill"
+   ],
+   "pos": [
+    8,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:dough",
+     8
+    ]
+   ],
+   "desc": [
+    "Turn your grain into food.",
+    "Craft Wheat Flour with a water bucket to make &6Dough&r.",
+    "Or mix flour and water in the Basin to make it in bulk.",
+    "Cook dough in a furnace to get bread.",
+    "One wheat makes at least one flour, so this beats crafting bread by hand."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:wheat",
+     32
+    ],
+    [
+     "item",
+     "minecraft:bucket",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "fan",
+   "title": "Encased Fan",
+   "deps": [
+    "press"
+   ],
+   "pos": [
+    10,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:encased_fan",
+     1
+    ]
+   ],
+   "desc": [
+    "A fan blows air. The air can push items and mobs.",
+    "The real trick: blow the air &6through a block&r to process items in bulk.",
+    "Water washes. Lava smelts. Fire smokes food. Soul fire haunts.",
+    "Put the block in front of the fan and drop items in the air after it.",
+    "Faster spin makes the air reach further."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:depot",
+     4
+    ],
+    [
+     "item",
+     "minecraft:campfire",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "wash",
+   "title": "Bulk washing",
+   "deps": [
+    "fan"
+   ],
+   "pos": [
+    12,
+    -3
+   ],
+   "tasks": [
+    [
+     "check",
+     "Washed items with a fan and water"
+    ]
+   ],
+   "desc": [
+    "Fan + water = &6washing&r.",
+    "Wash gravel for flint and iron nuggets.",
+    "Wash sand for clay. Wash red sand for gold nuggets.",
+    "Wash crushed ore to turn it into nuggets with a small bonus.",
+    "Tip: put a belt in the wet air stream and it washes everything that rides it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:gravel",
+     64
+    ],
+    [
+     "item",
+     "minecraft:iron_nugget",
+     18
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "cook",
+   "title": "Bulk smelting and smoking",
+   "deps": [
+    "fan"
+   ],
+   "pos": [
+    12,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "check",
+     "Cooked or smelted items with a fan"
+    ]
+   ],
+   "desc": [
+    "Fan + lava = &6blasting&r. It smelts like a furnace and needs no fuel.",
+    "Fan + fire or a campfire = &6smoking&r. It cooks food.",
+    "Fan + soul fire = &6haunting&r. It turns sand into soul sand, and more.",
+    "One fan can cook a whole belt of food for the kitchen or the Shipping Bin.",
+    "Tip: use a campfire for smoking. It never burns out."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lava_bucket",
+     1
+    ],
+    [
+     "item",
+     "minecraft:soul_campfire",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "saw",
+   "title": "Mechanical Saw",
+   "deps": [
+    "press"
+   ],
+   "pos": [
+    10,
+    -3
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_saw",
+     1
+    ]
+   ],
+   "desc": [
+    "The Saw cuts things when it spins.",
+    "Facing up, it works like a table saw. Drop logs on it to get planks.",
+    "Facing sideways, it cuts down the tree in front of it.",
+    "It also cuts one Andesite Alloy into 6 shafts.",
+    "Careful: a spinning saw hurts if you walk into it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:mechanical_drill",
+     1
+    ],
+    [
+     "item",
+     "minecraft:oak_log",
+     32
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "vault",
+   "title": "Item Vault",
+   "deps": [
+    "funnel"
+   ],
+   "pos": [
+    10,
+    1.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:item_vault",
+     4
+    ]
+   ],
+   "desc": [
+    "An Item Vault is bulk storage for your machines.",
+    "Craft it from a barrel between 2 iron sheets.",
+    "Place vaults next to each other and they join into one big vault.",
+    "You cannot open it by hand. Use funnels or chutes to move items in and out.",
+    "Good for the end of a farm, where items pile up."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:item_vault",
+     4
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_starter_tier",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "bakery",
+   "title": "Mill and bakery line",
+   "deps": [
+    "bread",
+    "funnel"
+   ],
+   "pos": [
+    10,
+    3
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:bread",
+     32
+    ]
+   ],
+   "desc": [
+    "Join your machines into one line with belts and funnels.",
+    "Wheat goes into the Millstone. Flour comes out.",
+    "Flour and water go into the Mixer and Basin. Dough comes out.",
+    "Dough rides a belt past a fan with a campfire and bakes into bread.",
+    "Bread sells well in the Shipping Bin and feeds the whole ranch."
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ],
+   "sub": "Wheat in, bread out",
+   "shape": "square"
+  },
+  {
+   "key": "bearing",
+   "title": "Moving contraptions",
+   "deps": [
+    "casing"
+   ],
+   "pos": [
+    8,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_bearing",
+     1
+    ],
+    [
+     "item",
+     "create:super_glue",
+     1
+    ]
+   ],
+   "desc": [
+    "A &6contraption&r is a group of blocks that moves as one piece.",
+    "A Mechanical Bearing spins whatever is attached to its front.",
+    "Use &6Super Glue&r to join blocks: click one corner, then the opposite corner.",
+    "Give the bearing rotation and the whole build turns.",
+    "This is how doors, cranes and farms are made."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:linear_chassis",
+     6
+    ],
+    [
+     "item",
+     "minecraft:slime_ball",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "harvest",
+   "title": "Auto harvest",
+   "deps": [
+    "bearing",
+    "press"
+   ],
+   "pos": [
+    10,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     2
+    ]
+   ],
+   "desc": [
+    "A &6Mechanical Harvester&r cuts ripe crops and replants them.",
+    "It only works while it is moving on a contraption.",
+    "Glue a row of harvesters to an arm on a Mechanical Bearing.",
+    "Plant crops in a circle under the arm and let it sweep.",
+    "Tip: a Mechanical Plough on the arm tills dirt as it passes."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     4
+    ],
+    [
+     "item",
+     "create:mechanical_plough",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "drill",
+   "title": "Mechanical Drill",
+   "deps": [
+    "bearing"
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:mechanical_drill",
+     1
+    ]
+   ],
+   "desc": [
+    "The Drill breaks the block in front of it.",
+    "Standing still, it makes a simple cobblestone or tree farm.",
+    "On a moving contraption, it digs a tunnel as it goes.",
+    "Faster spin breaks blocks faster."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:mechanical_drill",
+     2
+    ],
+    [
+     "item",
+     "create:andesite_alloy",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "psi",
+   "title": "Collect the harvest",
+   "deps": [
+    "harvest"
+   ],
+   "pos": [
+    12,
+    4.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:portable_storage_interface",
+     2
+    ]
+   ],
+   "desc": [
+    "A chest glued onto a contraption collects what the harvesters cut.",
+    "A &6Portable Storage Interface&r empties that chest without stopping the farm.",
+    "Glue one to the contraption. Place a second one facing it, 1 or 2 blocks away.",
+    "When they pass each other they link up and items can move.",
+    "Put a funnel or chute on the fixed one to send crops to storage."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:portable_storage_interface",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ],
+    [
+     "coins",
+     48
     ]
    ]
   },
@@ -211,12 +1094,11 @@
    "key": "feed",
    "title": "Automatic feed",
    "deps": [
-    "harvest",
-    "mixer"
+    "psi"
    ],
    "pos": [
-    8,
-    0
+    14,
+    4.5
    ],
    "tasks": [
     [
@@ -226,29 +1108,186 @@
     ]
    ],
    "desc": [
-    "Set up a farm that keeps the barn full of hay."
+    "Now make the farm work for your horses.",
+    "Plant &6timothy&r under a harvester arm. It gives timothy bushels.",
+    "4 bushels around 1 string make a Timothy Bale for the barn.",
+    "Oats and alfalfa work the same way.",
+    "Later, Mechanical Crafters can craft the bales for you."
    ],
    "rewards": [
     [
+     "item",
+     "swem:quality_bale",
+     8
+    ],
+    [
+     "item",
+     "swem:sweet_feed",
+     2
+    ],
+    [
      "coins",
-     64
+     128
+    ],
+    [
+     "xp",
+     50
     ]
-   ]
+   ],
+   "sub": "Hay for the horses",
+   "shape": "square"
   },
   {
-   "key": "gate",
-   "title": "Gate: Brass and Rail",
-   "sub": "Unlocks brass and trains",
+   "key": "pipes",
+   "title": "Pipes and pump",
    "deps": [
-    "feed"
+    "mixer"
    ],
    "pos": [
     10,
     0
    ],
-   "size": 2.0,
-   "shape": "hexagon",
-   "icon": "create:brass_ingot",
+   "tasks": [
+    [
+     "item",
+     "create:fluid_pipe",
+     8
+    ],
+    [
+     "item",
+     "create:mechanical_pump",
+     1
+    ]
+   ],
+   "desc": [
+    "Create moves liquids through copper &6Fluid Pipes&r.",
+    "Liquids only move if a &6Mechanical Pump&r pushes them.",
+    "The arrow on the pump shows which way it pushes. Reverse the rotation to flip it.",
+    "Point an open pipe end at water to pull it in.",
+    "Pipes need copper sheets, so press some copper ingots first."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:copper_sheet",
+     8
+    ],
+    [
+     "item",
+     "create:fluid_pipe",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "tank",
+   "title": "Tanks and spouts",
+   "deps": [
+    "pipes"
+   ],
+   "pos": [
+    12,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:fluid_tank",
+     2
+    ],
+    [
+     "item",
+     "create:spout",
+     1
+    ]
+   ],
+   "desc": [
+    "A &6Fluid Tank&r stores liquid. Stack tanks to make one bigger tank.",
+    "A &6Spout&r fills items below it, like buckets and bottles on a belt.",
+    "An Item Drain does the opposite and empties them.",
+    "Copper Casing is made like Andesite Casing: copper ingot on a stripped log.",
+    "Pipe water into your Basin and the dough line never needs a bucket."
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:fluid_tank",
+     4
+    ],
+    [
+     "item",
+     "create:item_drain",
+     1
+    ],
+    [
+     "item",
+     "create:copper_casing",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "blaze",
+   "title": "Catch a Blaze",
+   "deps": [
+    "tank"
+   ],
+   "pos": [
+    14,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:empty_blaze_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "Some recipes need &6heat&r under the Basin.",
+    "Craft an Empty Blaze Burner from 4 iron sheets around netherrack.",
+    "Take it to a Nether fortress and right-click a Blaze with it.",
+    "It also works on a Blaze spawner, which is safer.",
+    "Bring fire resistance. Blazes hit hard."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:golden_carrot",
+     16
+    ],
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "sub": "A trip to the Nether"
+  },
+  {
+   "key": "gate",
+   "title": "Master of Machines",
+   "deps": [
+    "blaze",
+    "feed",
+    "cook"
+   ],
+   "pos": [
+    16.5,
+    0
+   ],
    "tasks": [
     [
      "item",
@@ -257,9 +1296,11 @@
     ]
    ],
    "desc": [
-    "A Blaze Burner heats the mixer hot enough for brass.",
-    "",
-    "Bring one to unlock &6brass, trains and Crafts & Additions&r."
+    "Chapter capstone. You now know the basics of Create.",
+    "Place the &6Blaze Burner&r under a Basin.",
+    "Right-click it with coal, wood or any furnace fuel to heat it up.",
+    "A fed burner lets the Mixer make &6brass&r.",
+    "Next up: brass, smart machines and trains."
    ],
    "rewards": [
     [
@@ -273,18 +1314,27 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:pickup_upgrade",
+     "sophisticatedbackpacks:magnet_upgrade",
      1
     ],
     [
+     "item",
+     "create:zinc_ingot",
+     16
+    ],
+    [
      "coins",
-     192
+     256
     ],
     [
      "xp",
      200
     ]
-   ]
+   ],
+   "sub": "Chapter 2 complete",
+   "size": 2.0,
+   "shape": "hexagon",
+   "icon": "create:blaze_burner"
   }
  ]
 }

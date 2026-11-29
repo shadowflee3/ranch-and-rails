@@ -1,0 +1,211 @@
+{
+ "name": "guide_ae2",
+ "title": "AE2 Basics",
+ "icon": "ae2:controller",
+ "group": "guides",
+ "order": 8,
+ "subtitle": null,
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "p0",
+   "title": "What is ME storage?",
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "desc": [
+    "ME storage keeps items inside Storage Cells.",
+    "Cells sit in an ME Drive. A Terminal shows everything in one screen.",
+    "Every part must join the same cable network and have power.",
+    "An Energy Acceptor turns power from other mods into AE2 power."
+   ],
+   "icon": "ae2:drive",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p1",
+   "title": "Channels",
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "p0"
+   ],
+   "desc": [
+    "A channel is one device's line to the Controller.",
+    "Terminals, buses, drives and interfaces each use 1 channel.",
+    "Plain cables and Energy Acceptors use none.",
+    "Normal cable: up to 8 channels. Dense cable: up to 32.",
+    "Each Controller face gives 32 channels.",
+    "No Controller? Then the whole network gets 8 devices in total."
+   ],
+   "icon": "ae2:fluix_smart_cable",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p2",
+   "title": "Planning cables",
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "p1"
+   ],
+   "desc": [
+    "Build the network like a tree.",
+    "Trunk: dense cable from a Controller face.",
+    "Branches: normal cable, with up to 8 devices on each.",
+    "Avoid loops. Channels take the shortest path and can crowd one cable.",
+    "Smart Cable shows how many channels a cable is carrying.",
+    "Cable colour changes nothing. Different colours just do not connect."
+   ],
+   "icon": "ae2:fluix_covered_dense_cable",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p3",
+   "title": "You do not need P2P",
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "p2"
+   ],
+   "desc": [
+    "P2P tunnels pack many channels into one cable.",
+    "They are a tool for very large bases.",
+    "A ranch network runs fine without them.",
+    "Need more channels? Add a Controller block and run another dense cable.",
+    "A Controller can be several blocks, up to 7 x 7 x 7."
+   ],
+   "icon": "ae2:me_p2p_tunnel",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p4",
+   "title": "Storage cells: bytes",
+   "pos": [
+    0,
+    2
+   ],
+   "deps": [
+    "p3"
+   ],
+   "desc": [
+    "Cells come in 1k, 4k, 16k, 64k and 256k. That is their size in bytes.",
+    "8 items use 1 byte. A stack of 64 uses 8 bytes.",
+    "A 1k cell holds about 8,000 of one item.",
+    "Each step up holds 4 times more.",
+    "Tip: a cell is a Cell Housing plus a Storage Component."
+   ],
+   "icon": "ae2:item_storage_cell_4k",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p5",
+   "title": "Storage cells: types",
+   "pos": [
+    2,
+    2
+   ],
+   "deps": [
+    "p4"
+   ],
+   "desc": [
+    "Every cell holds at most 63 different kinds of item.",
+    "Each new kind also uses up some bytes.",
+    "So many small cells beat one huge cell for mixed items.",
+    "Use big cells for bulk, like cobblestone or wheat.",
+    "Tip: keep damaged tools and armour out. Each one counts as its own kind."
+   ],
+   "icon": "ae2:cell_workbench",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p6",
+   "title": "Autocrafting basics",
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "p5"
+   ],
+   "desc": [
+    "You need three things.",
+    "Patterns: recipes saved in a Pattern Encoding Terminal.",
+    "A Pattern Provider with a Molecular Assembler touching it.",
+    "A Crafting CPU. It runs one job at a time.",
+    "Order an item by clicking it in a terminal.",
+    "Have some in stock already? Middle-click it to order more."
+   ],
+   "icon": "ae2:pattern_provider",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  },
+  {
+   "key": "p7",
+   "title": "Machines and patterns",
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "p6"
+   ],
+   "desc": [
+    "Crafting Patterns are for crafting table recipes.",
+    "Processing Patterns are for machines, like a furnace or a Mekanism machine.",
+    "The Pattern Provider pushes the ingredients into the machine it touches.",
+    "The result must come back: into the provider, or through an Import Bus.",
+    "Tip: a provider always sends a full set of ingredients at once."
+   ],
+   "icon": "ae2:processing_pattern",
+   "rewards": [
+    [
+     "xp",
+     10
+    ]
+   ]
+  }
+ ]
+}

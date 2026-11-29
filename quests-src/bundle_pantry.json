@@ -4,15 +4,15 @@
  "icon": "minecraft:bread",
  "group": "bundles",
  "order": 1,
- "subtitle": null,
+ "subtitle": "Staples and hot meals for the winter",
  "repeatable": false,
  "quests": [
   {
    "key": "s0",
    "title": "Bread",
    "pos": [
-    -1.5,
-    -2
+    -2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -22,68 +22,13 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
      "coins",
-     64
-    ],
-    [
-     "xp",
-     30
-    ]
-   ]
-  },
-  {
-   "key": "s1",
-   "title": "Beef Stew",
-   "pos": [
-    0.0,
-    -2
-   ],
-   "tasks": [
-    [
-     "give",
-     "farmersdelight:beef_stew",
-     4
-    ]
-   ],
-   "desc": [
-    "Hand in 4. You get paid for it right away."
-   ],
-   "rewards": [
-    [
-     "coins",
-     64
-    ],
-    [
-     "xp",
-     30
-    ]
-   ]
-  },
-  {
-   "key": "s2",
-   "title": "Croissant",
-   "pos": [
-    1.5,
-    -2
-   ],
-   "tasks": [
-    [
-     "give",
-     "bakery:croissant",
-     8
-    ]
-   ],
-   "desc": [
-    "Hand in 8. You get paid for it right away."
-   ],
-   "rewards": [
-    [
-     "coins",
-     64
+     128
     ],
     [
      "xp",
@@ -95,8 +40,8 @@
    "key": "s3",
    "title": "Flour",
    "pos": [
-    -1.5,
-    2
+    -0.75,
+    -4.75
    ],
    "tasks": [
     [
@@ -106,7 +51,39 @@
     ]
    ],
    "desc": [
-    "Hand in 16. You get paid for it right away."
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Grind wheat in a Farm & Charm Mincer."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Egg",
+   "pos": [
+    0.75,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:egg",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
    ],
    "rewards": [
     [
@@ -120,39 +97,11 @@
    ]
   },
   {
-   "key": "s4",
-   "title": "Egg",
-   "pos": [
-    0.0,
-    2
-   ],
-   "tasks": [
-    [
-     "give",
-     "minecraft:egg",
-     16
-    ]
-   ],
-   "desc": [
-    "Hand in 16. You get paid for it right away."
-   ],
-   "rewards": [
-    [
-     "coins",
-     16
-    ],
-    [
-     "xp",
-     30
-    ]
-   ]
-  },
-  {
    "key": "s5",
    "title": "Milk Bucket",
    "pos": [
-    1.5,
-    2
+    2.25,
+    -4.75
    ],
    "tasks": [
     [
@@ -162,12 +111,20 @@
     ]
    ],
    "desc": [
-    "Hand in 1. You get paid for it right away."
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "You get the bucket back."
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:bucket",
+     1
+    ],
+    [
      "coins",
-     8
+     24
     ],
     [
      "xp",
@@ -176,16 +133,367 @@
    ]
   },
   {
-   "key": "hub",
-   "title": "Pantry Bundle",
-   "sub": "Fill every slot",
+   "key": "set_a",
+   "title": "Staples",
+   "sub": "Set bonus",
    "deps": [
     "s0",
-    "s1",
-    "s2",
     "s3",
     "s4",
     "s5"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:bread",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "The basics every kitchen needs.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:butter",
+     8
+    ],
+    [
+     "item",
+     "farm_and_charm:yeast",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Beef Stew",
+   "pos": [
+    -2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:beef_stew",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Vegetable Soup",
+   "pos": [
+    -0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:vegetable_soup",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Fried Rice",
+   "pos": [
+    0.75,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:fried_rice",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Pasta with Meatballs",
+   "pos": [
+    2.25,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:pasta_with_meatballs",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Hot Meals",
+   "sub": "Set bonus",
+   "deps": [
+    "s1",
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "farmersdelight:beef_stew",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Meals from the Farmer's Delight Cooking Pot.",
+    "Put the pot on a lit stove or campfire.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ],
+    [
+     "item",
+     "minecraft:bowl",
+     16
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Croissant",
+   "pos": [
+    6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "bakery:croissant",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Bake sweet dough, yeast and sugar in a Farm & Charm stove."
+   ],
+   "rewards": [
+    [
+     "coins",
+     192
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Farmer Salad",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "farm_and_charm:farmer_salad",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Mix it in a Crafting Bowl."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Goulash",
+   "pos": [
+    6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "farm_and_charm:goulash",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Farm Kitchen",
+   "sub": "Set bonus",
+   "deps": [
+    "s2",
+    "s9",
+    "s10"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "bakery:croissant",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Baking and country cooking from the Let's Do mods.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:cooking_pot",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:crafting_bowl",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Pantry Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
    ],
    "pos": [
     0,
@@ -196,23 +504,20 @@
    "icon": "minecraft:bread",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the bundle prize"
     ]
    ],
    "desc": [
-    "A full pantry for the winter. Reward: a stove, a diamond knife and a backpack that feeds you.",
+    "A full pantry for the winter.",
     "",
-    "Hand in every item around this bundle to claim the big reward."
+    "Prize: an &6Iron Backpack&r with a &6Feeding Upgrade&r. It feeds you from the food inside.",
+    "Also a Stove, a Skillet and a Diamond Knife."
    ],
    "rewards": [
     [
      "item",
-     "farmersdelight:stove",
-     1
-    ],
-    [
-     "item",
-     "farmersdelight:diamond_knife",
+     "sophisticatedbackpacks:iron_backpack",
      1
     ],
     [
@@ -221,12 +526,27 @@
      1
     ],
     [
+     "item",
+     "farmersdelight:stove",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:diamond_knife",
+     1
+    ],
+    [
      "coins",
-     256
+     384
     ],
     [
      "xp",
-     250
+     300
     ]
    ]
   }

@@ -1,0 +1,1146 @@
+{
+ "name": "col_seeds",
+ "title": "Seeds and Saplings",
+ "icon": "minecraft:wheat_seeds",
+ "group": "collection",
+ "order": 7,
+ "subtitle": "One of every seed and sapling",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "c0",
+   "title": "Wheat Seeds",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:wheat_seeds",
+     1
+    ]
+   ],
+   "icon": "minecraft:wheat_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c1",
+   "title": "Beetroot Seeds",
+   "pos": [
+    1.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:beetroot_seeds",
+     1
+    ]
+   ],
+   "icon": "minecraft:beetroot_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c2",
+   "title": "Pumpkin Seeds",
+   "pos": [
+    2.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:pumpkin_seeds",
+     1
+    ]
+   ],
+   "icon": "minecraft:pumpkin_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c3",
+   "title": "Melon Seeds",
+   "pos": [
+    3.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:melon_seeds",
+     1
+    ]
+   ],
+   "icon": "minecraft:melon_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Cabbage Seeds",
+   "pos": [
+    5.0,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:cabbage_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Tomato Seeds",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farmersdelight:tomato_seeds",
+     1
+    ]
+   ],
+   "icon": "farmersdelight:tomato_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "This is the Farmer's Delight seed.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Lettuce Seeds",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:lettuce_seeds",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:lettuce_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c7",
+   "title": "Strawberry Seeds",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:strawberry_seeds",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:strawberry_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Field Seeds",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "pos": [
+    11.0,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "minecraft:bone_meal",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Break grass and wild plants to find seeds.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Barley Seeds",
+   "pos": [
+    0.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:barley_seeds",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:barley_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Oat Seeds",
+   "pos": [
+    1.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:oat_seeds",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:oat_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "This is the Farm & Charm oat.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Corn Kernels",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "farm_and_charm:kernels",
+     1
+    ]
+   ],
+   "icon": "farm_and_charm:kernels",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Red Grape Seeds",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:red_grape_seeds",
+     1
+    ]
+   ],
+   "icon": "vinery:red_grape_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "White Grape Seeds",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:white_grape_seeds",
+     1
+    ]
+   ],
+   "icon": "vinery:white_grape_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Industrial Hemp Seeds",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:seed",
+     1
+    ]
+   ],
+   "icon": "immersiveengineering:seed",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Timothy Seeds",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:timothy_seeds",
+     1
+    ]
+   ],
+   "icon": "swem:timothy_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Alfalfa Seeds",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:alfalfa_seeds",
+     1
+    ]
+   ],
+   "icon": "swem:alfalfa_seeds",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Grain, Vine and Hay",
+   "sub": "Row reward",
+   "deps": [
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15"
+   ],
+   "pos": [
+    11.0,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "farm_and_charm:fertilizer",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Seeds for the brewery, the vineyard and the stable.",
+    "Horse hay seeds drop when you break grass.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:fertilizer",
+     16
+    ],
+    [
+     "item",
+     "vinery:grapevine_stem",
+     8
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Oak Sapling",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:oak_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:oak_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Spruce Sapling",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:spruce_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:spruce_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Birch Sapling",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:birch_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:birch_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Jungle Sapling",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:jungle_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:jungle_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Acacia Sapling",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:acacia_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:acacia_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Dark Oak Sapling",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:dark_oak_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:dark_oak_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Cherry Sapling",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cherry_sapling",
+     1
+    ]
+   ],
+   "icon": "minecraft:cherry_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Mangrove Propagule",
+   "pos": [
+    8.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:mangrove_propagule",
+     1
+    ]
+   ],
+   "icon": "minecraft:mangrove_propagule",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Tree Nursery",
+   "sub": "Row reward",
+   "deps": [
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+   ],
+   "pos": [
+    11.0,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "minecraft:bone_meal",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Most saplings drop from leaves.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "item",
+     "minecraft:iron_axe",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Apple Tree Sapling",
+   "pos": [
+    0.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:apple_tree_sapling",
+     1
+    ]
+   ],
+   "icon": "vinery:apple_tree_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Dark Cherry Sapling",
+   "pos": [
+    1.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "vinery:dark_cherry_sapling",
+     1
+    ]
+   ],
+   "icon": "vinery:dark_cherry_sapling",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Azalea",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:azalea",
+     1
+    ]
+   ],
+   "icon": "minecraft:azalea",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Cactus",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:cactus",
+     1
+    ]
+   ],
+   "icon": "minecraft:cactus",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Kelp",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:kelp",
+     1
+    ]
+   ],
+   "icon": "minecraft:kelp",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Nether Wart",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:nether_wart",
+     1
+    ]
+   ],
+   "icon": "minecraft:nether_wart",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Orchard and Odd Plants",
+   "sub": "Row reward",
+   "deps": [
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29"
+   ],
+   "pos": [
+    11.0,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "minecraft:flower_pot",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Fruit trees from Vinery and a few plants that grow their own way.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:flower_pot",
+     8
+    ],
+    [
+     "item",
+     "minecraft:shears",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "done",
+   "title": "Seeds complete",
+   "sub": "Finish every row",
+   "deps": [
+    "m1",
+    "m2",
+    "m3",
+    "m4"
+   ],
+   "pos": [
+    13.75,
+    1.875
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "minecraft:wheat_seeds",
+   "tasks": [
+    [
+     "check",
+     "Claim the collection prize"
+    ]
+   ],
+   "desc": [
+    "Your seed box has one of everything.",
+    "",
+    "Prize: a &6Market&r from Farming for Blockheads.",
+    "Place it and a merchant sells seeds and saplings for emeralds.",
+    "Also 16 emeralds to spend there and a stack of bone meal."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmingforblockheads:market",
+     1
+    ],
+    [
+     "item",
+     "minecraft:emerald",
+     16
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     64
+    ],
+    [
+     "coins",
+     768
+    ],
+    [
+     "xp",
+     500
+    ]
+   ]
+  }
+ ]
+}

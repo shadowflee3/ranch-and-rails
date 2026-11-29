@@ -1,0 +1,506 @@
+{
+ "name": "bundle_airship",
+ "title": "Airship",
+ "icon": "aeronautics:propeller_bearing",
+ "group": "bundles",
+ "order": 9,
+ "subtitle": "Parts for Create Aeronautics",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Hot Air Burner",
+   "pos": [
+    -1.5,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:adjustable_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Steam Vent",
+   "pos": [
+    0.0,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:steam_vent",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Levitite",
+   "pos": [
+    1.5,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:levitite",
+     4
+    ]
+   ],
+   "desc": [
+    "Hand in 4.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Lift",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "aeronautics:adjustable_burner",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Hot air and levitite keep a ship in the sky.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aeronautics:white_envelope",
+     32
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Propeller Bearing",
+   "pos": [
+    -1.5,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:propeller_bearing",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Wooden Propeller",
+   "pos": [
+    0.0,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:wooden_propeller",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Andesite Propeller",
+   "pos": [
+    1.5,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "aeronautics:andesite_propeller",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Thrust",
+   "sub": "Set bonus",
+   "deps": [
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "aeronautics:propeller_bearing",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Propellers push the ship along.",
+    "A propeller sits on a Propeller Bearing.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aeronautics:smart_propeller",
+     2
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Steering Wheel",
+   "pos": [
+    6.25,
+    -2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "simulated:steering_wheel",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Throttle Lever",
+   "pos": [
+    6.25,
+    -0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "simulated:throttle_lever",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Altitude Sensor",
+   "pos": [
+    6.25,
+    0.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "simulated:altitude_sensor",
+     1
+    ]
+   ],
+   "desc": [
+    "Hand in 1.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Gyroscopic Mechanism",
+   "pos": [
+    6.25,
+    2.25
+   ],
+   "tasks": [
+    [
+     "give",
+     "simulated:gyroscopic_mechanism",
+     2
+    ]
+   ],
+   "desc": [
+    "Hand in 2.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Helm",
+   "sub": "Set bonus",
+   "deps": [
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "simulated:steering_wheel",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "The parts a pilot uses to steer.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "simulated:navigation_table",
+     1
+    ],
+    [
+     "item",
+     "simulated:rope_winch",
+     2
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Airship Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "aeronautics:propeller_bearing",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "Everything you need to leave the ground.",
+    "",
+    "Prize: an &6airship kit&r. A Physics Assembler, 64 envelope blocks and 2 burners.",
+    "Also 2 Gyroscopic Propeller Bearings, Aviator's Goggles and a music disc."
+   ],
+   "rewards": [
+    [
+     "item",
+     "simulated:physics_assembler",
+     1
+    ],
+    [
+     "item",
+     "aeronautics:white_envelope",
+     64
+    ],
+    [
+     "item",
+     "aeronautics:adjustable_burner",
+     2
+    ],
+    [
+     "item",
+     "aeronautics:gyroscopic_propeller_bearing",
+     2
+    ],
+    [
+     "item",
+     "aeronautics:aviators_goggles",
+     1
+    ],
+    [
+     "item",
+     "aeronautics:music_disc_cloud_skipper",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

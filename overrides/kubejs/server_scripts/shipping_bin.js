@@ -21,8 +21,9 @@ const RR_ARTISAN = { 'vinery': 2.0, 'brewery': 1.75, 'herbalbrews': 1.5, 'bakery
 
 // Drinks don't carry normal food values, so they get fixed prices by name.
 const RR_PATTERNS = [
-  [/^vinery:.*_wine$/, 12], [/^brewery:whiskey_/, 20], [/^brewery:beer_/, 8],
-  [/^herbalbrews:.*(tea|coffee)$/, 5]
+  [/^vinery:.*(_wine|mead|cider|eiswein|creepers_crush)$/, 12], [/^brewery:whiskey_/, 20], [/^brewery:beer_/, 8],
+  [/^herbalbrews:(?!dried_).*(tea|coffee)$/, 5],
+  [/^minecraft:.*_wool$/, 0.5]
 ]
 
 const RR_CAP_CROPS = 512   // per item per day for raw crops

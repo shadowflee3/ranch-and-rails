@@ -4,15 +4,15 @@
  "icon": "minecraft:bricks",
  "group": "shop",
  "order": 0,
- "subtitle": null,
+ "subtitle": "Wood, stone, glass and lights by the stack",
  "repeatable": true,
  "quests": [
   {
    "key": "logs",
    "title": "64 Oak Logs",
    "pos": [
-    0,
-    0
+    0.0,
+    0.0
    ],
    "repeat": true,
    "tasks": [
@@ -30,41 +30,134 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:oak_log"
   },
   {
-   "key": "bricks",
-   "title": "64 Bricks",
+   "key": "logs_spruce",
+   "title": "64 Spruce Logs",
    "pos": [
     1.5,
-    0
+    0.0
    ],
    "repeat": true,
    "tasks": [
     [
      "give",
      "numismatics:sprocket",
-     3
+     2
     ]
    ],
    "rewards": [
     [
      "item",
-     "minecraft:bricks",
+     "minecraft:spruce_log",
      64
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:spruce_log"
+  },
+  {
+   "key": "logs_birch",
+   "title": "64 Birch Logs",
+   "pos": [
+    3.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:birch_log",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:birch_log"
+  },
+  {
+   "key": "logs_dark",
+   "title": "64 Dark Oak Logs",
+   "pos": [
+    4.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:dark_oak_log",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:dark_oak_log"
+  },
+  {
+   "key": "cobble",
+   "title": "64 Cobblestone",
+   "pos": [
+    0.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cobblestone",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:cobblestone"
   },
   {
    "key": "stone",
    "title": "64 Stone Bricks",
    "pos": [
-    3,
-    0
+    1.5,
+    1.5
    ],
    "repeat": true,
    "tasks": [
@@ -82,40 +175,18 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Sprockets (32 Spurs).",
+    "The Mason's Table turns these into many styles.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:stone_bricks"
   },
   {
-   "key": "glass",
-   "title": "64 Glass",
+   "key": "bricks",
+   "title": "64 Bricks",
    "pos": [
-    4.5,
-    0
-   ],
-   "repeat": true,
-   "tasks": [
-    [
-     "give",
-     "numismatics:sprocket",
-     2
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:glass",
-     64
-    ]
-   ],
-   "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
-  },
-  {
-   "key": "lantern",
-   "title": "16 Lanterns",
-   "pos": [
-    0,
+    3.0,
     1.5
    ],
    "repeat": true,
@@ -123,25 +194,28 @@
     [
      "give",
      "numismatics:sprocket",
-     2
+     3
     ]
    ],
    "rewards": [
     [
      "item",
-     "minecraft:lantern",
-     16
+     "minecraft:bricks",
+     64
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 3 Sprockets (48 Spurs).",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:bricks"
   },
   {
    "key": "treated",
    "title": "64 Treated Wood",
    "pos": [
-    1.5,
+    4.5,
     1.5
    ],
    "repeat": true,
@@ -160,15 +234,19 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 1 Cog (64 Spurs).",
+    "Dark planks. Great for barns.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "immersiveengineering:treated_wood_horizontal"
   },
   {
    "key": "sand",
    "title": "64 Sand",
    "pos": [
-    3,
-    1.5
+    0.0,
+    3.0
    ],
    "repeat": true,
    "tasks": [
@@ -186,15 +264,19 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 2 Bevels (16 Spurs).",
+    "Smelt it into glass, or make concrete.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:sand"
   },
   {
    "key": "clay",
    "title": "32 Clay",
    "pos": [
-    4.5,
-    1.5
+    1.5,
+    3.0
    ],
    "repeat": true,
    "tasks": [
@@ -212,8 +294,192 @@
     ]
    ],
    "desc": [
-    "Hand in coins, get goods. You can do this as many times as you like."
-   ]
+    "Price: 3 Bevels (24 Spurs).",
+    "Smelt clay balls into bricks.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:clay_ball"
+  },
+  {
+   "key": "concrete",
+   "title": "64 White Concrete",
+   "pos": [
+    3.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:white_concrete",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "The Mason's Table has many concrete patterns.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:white_concrete"
+  },
+  {
+   "key": "terracotta",
+   "title": "64 Terracotta",
+   "pos": [
+    4.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:terracotta",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "Plain terracotta. Dye it any color.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:terracotta"
+  },
+  {
+   "key": "glass",
+   "title": "64 Glass",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glass",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "The Glassblower turns glass into many patterns.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:glass"
+  },
+  {
+   "key": "quartz",
+   "title": "32 Quartz Blocks",
+   "pos": [
+    1.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:quartz_block",
+     32
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Quartz is not found in the overworld.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:quartz_block"
+  },
+  {
+   "key": "lantern",
+   "title": "16 Lanterns",
+   "pos": [
+    3.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lantern",
+     16
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "The Tinkering Table has more lantern styles.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:lantern"
+  },
+  {
+   "key": "glowstone",
+   "title": "16 Glowstone",
+   "pos": [
+    4.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     3
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glowstone",
+     16
+    ]
+   ],
+   "desc": [
+    "Price: 3 Sprockets (48 Spurs).",
+    "A bright light block.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:glowstone"
   }
  ]
 }

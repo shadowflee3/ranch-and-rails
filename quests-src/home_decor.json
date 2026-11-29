@@ -1,0 +1,863 @@
+{
+ "name": "home_decor",
+ "title": "Home Decor",
+ "icon": "handcrafted:oak_couch",
+ "group": "side",
+ "order": 12,
+ "subtitle": "Decorate the inside: kitchen, living room, bedroom, bathroom, lights, art and plants",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "tools",
+   "title": "Decorator's tools",
+   "pos": [
+    0,
+    0.75
+   ],
+   "desc": [
+    "Two hammers change how furniture looks.",
+    "Handcrafted Hammer: right-click furniture to change its look or shape.",
+    "Furniture Hammer: does the same for Another Furniture pieces.",
+    "All furniture comes in every wood. Use the one you like."
+   ],
+   "tasks": [
+    [
+     "item",
+     "handcrafted:hammer",
+     1
+    ],
+    [
+     "item",
+     "another_furniture:furniture_hammer",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:white_cushion",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     4
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Start here",
+   "size": 1.25
+  },
+  {
+   "key": "kitchen",
+   "title": "Kitchen",
+   "pos": [
+    2,
+    -3
+   ],
+   "desc": [
+    "Macaw's Furniture: kitchen cabinets, counters and a sink.",
+    "Handcrafted: counters, cupboards, an oven and a kitchen hood.",
+    "Right-click a Handcrafted counter with wood or stone.",
+    "That changes the counter top.",
+    "Farmer's Delight cabinets hold your food."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a kitchen with a sink, counters and a table"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oven",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:kitchen_hood",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:oven"
+  },
+  {
+   "key": "table",
+   "title": "Set the table",
+   "pos": [
+    4,
+    -3
+   ],
+   "desc": [
+    "Handcrafted plates, cups and bowls sit on top of furniture.",
+    "A Crockery Combo is a full place setting.",
+    "Right-click it with any item to put that item on the plate.",
+    "Right-click a table with a sheet to add a tablecloth."
+   ],
+   "deps": [
+    "kitchen"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Set a table for two with plates and cups"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:wood_crockery_combo",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:berry_jam_jar",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:wood_crockery_combo"
+  },
+  {
+   "key": "pantry",
+   "title": "Pantry",
+   "pos": [
+    6,
+    -3
+   ],
+   "desc": [
+    "A Supplementaries Jar holds cookies, bottles and bowls of food.",
+    "You can see what is inside.",
+    "A Sack keeps its items when you pick it up.",
+    "Item Shelves show one item each on the wall."
+   ],
+   "deps": [
+    "table"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Stock a pantry with 4 jars, sacks or shelves"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:jar",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:sack",
+     2
+    ],
+    [
+     "item",
+     "minecraft:cookie",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:jar"
+  },
+  {
+   "key": "living",
+   "title": "Living room",
+   "pos": [
+    2,
+    -1.5
+   ],
+   "desc": [
+    "Couches and sofas join up when you place them side by side.",
+    "Right-click a Handcrafted couch, chair or bench with a cushion.",
+    "That changes its color.",
+    "Add a low table and a rug to finish the room."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make a living room with a couch and a table"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:white_cushion",
+     8
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_coffee_table",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:oak_couch"
+  },
+  {
+   "key": "books",
+   "title": "Reading corner",
+   "pos": [
+    4,
+    -1.5
+   ],
+   "desc": [
+    "Macaw's Furniture has bookshelves, desks and drawers.",
+    "Many of them open and store items.",
+    "Handcrafted Stackable Books sit on tables and shelves.",
+    "Add a comfy chair and a lamp."
+   ],
+   "deps": [
+    "living"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make a reading corner: bookshelf, seat and lamp"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:stackable_book",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:clock_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:bookshelf",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:stackable_book"
+  },
+  {
+   "key": "display",
+   "title": "Show your treasures",
+   "pos": [
+    6,
+    -1.5
+   ],
+   "desc": [
+    "A Supplementaries Pedestal shows one item on top.",
+    "Item Shelves and item frames work on walls.",
+    "Handcrafted has trophies to hang up.",
+    "Show off a ribbon, a rare fish or your first saddle."
+   ],
+   "deps": [
+    "books"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Display 3 treasures on pedestals, shelves or frames"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:pedestal",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:item_shelf",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:hat_stand",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "supplementaries:pedestal"
+  },
+  {
+   "key": "bedroom",
+   "title": "Bedroom",
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "Handcrafted has fancy beds and nightstands.",
+    "Macaw's Furniture has wardrobes and drawers.",
+    "Right-click a fancy bed with a sheet to change the bedsheets.",
+    "Right-click it with a cushion to change the pillow."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Make a bedroom with a bed, nightstand and wardrobe"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:white_sheet",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:white_cushion",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:oak_fancy_bed"
+  },
+  {
+   "key": "hammock",
+   "title": "Hammock nap",
+   "pos": [
+    4,
+    0
+   ],
+   "desc": [
+    "Comforts adds hammocks and sleeping bags.",
+    "A hammock hangs between two Rope and Nail pieces.",
+    "Put one on each end, then place the hammock on one of them.",
+    "You sleep in a hammock by &eday&r. It skips to the evening.",
+    "A sleeping bag is a bed you can carry on trips."
+   ],
+   "deps": [
+    "bedroom"
+   ],
+   "tasks": [
+    [
+     "item",
+     "comforts:rope_and_nail",
+     2
+    ],
+    [
+     "check",
+     "Hang a hammock of any color"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "comforts:sleeping_bag_white",
+     2
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "comforts:hammock_white"
+  },
+  {
+   "key": "plush",
+   "title": "Plushies",
+   "pos": [
+    6,
+    0
+   ],
+   "desc": [
+    "Plushie Buddies are soft toys of animals and monsters.",
+    "Make them in a Sewing Machine.",
+    "Each one needs Fabric, Stuffing, Thread and a Sewing Needle.",
+    "Put a few on the bed or a shelf.",
+    "The Plushies collection chapter tracks them all."
+   ],
+   "deps": [
+    "hammock"
+   ],
+   "tasks": [
+    [
+     "item",
+     "plushie_buddies:workbench",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     4
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     4
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     4
+    ],
+    [
+     "item",
+     "plushie_buddies:sewing_needle",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "bath",
+   "title": "Bathroom",
+   "pos": [
+    2,
+    1.5
+   ],
+   "desc": [
+    "No mod here adds a full bathroom set, so be creative.",
+    "A Macaw's kitchen sink works as a wash basin.",
+    "A Supplementaries Faucet on the wall looks like a tap.",
+    "A cauldron of water makes a small bath.",
+    "Trapdoors and panes make a shower wall."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Build a bathroom with a basin and a bath or shower"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:faucet",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:soap",
+     4
+    ],
+    [
+     "item",
+     "minecraft:cauldron",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:faucet"
+  },
+  {
+   "key": "floors",
+   "title": "Rugs and floors",
+   "pos": [
+    4,
+    1.5
+   ],
+   "desc": [
+    "Carpet makes a quick rug.",
+    "With Amendments you can put carpet on stairs and slabs too.",
+    "The Chipped Loom Table turns wool and carpet into patterns.",
+    "The Carpenter's Table makes patterned plank floors."
+   ],
+   "deps": [
+    "bath"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Lay rugs or a patterned floor in 2 rooms"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "chipped:loom_table",
+     1
+    ],
+    [
+     "item",
+     "minecraft:white_carpet",
+     32
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "minecraft:white_carpet"
+  },
+  {
+   "key": "lights",
+   "title": "Indoor lighting",
+   "pos": [
+    2,
+    3
+   ],
+   "desc": [
+    "Macaw's Lights has ceiling lights, wall lamps and chandeliers.",
+    "It also has fan lights and paper lamps.",
+    "Another Furniture lamps stand on tables.",
+    "Amendments lets you hang vanilla lanterns on walls.",
+    "Mix a main light with small side lamps."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Light a room with 6 lamps of any kind"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:iron_chandelier",
+     1
+    ],
+    [
+     "item",
+     "mcwlights:wall_lantern",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "mcwlights:iron_chandelier"
+  },
+  {
+   "key": "cozy",
+   "title": "Candle light",
+   "pos": [
+    4,
+    3
+   ],
+   "desc": [
+    "Supplementaries has Sconces and Candle Holders.",
+    "Candle Holders stack. Place more on the same block for a cluster.",
+    "Macaw's Lights has candle holders in gold, copper and iron.",
+    "Warm, low light makes a room feel cozy."
+   ],
+   "deps": [
+    "lights"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Add candles or sconces to a room"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:sconce",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:golden_candle_holder",
+     2
+    ],
+    [
+     "item",
+     "minecraft:candle",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "supplementaries:sconce"
+  },
+  {
+   "key": "art",
+   "title": "Paintings",
+   "pos": [
+    6,
+    3
+   ],
+   "desc": [
+    "Macaw's Paintings adds many new pictures to the normal Painting.",
+    "Place a painting on a wall. The picture is random.",
+    "Break it and place it again to get another one.",
+    "The size of the free wall space limits which pictures fit."
+   ],
+   "deps": [
+    "cozy"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Hang 5 paintings in your home"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:painting",
+     8
+    ],
+    [
+     "item",
+     "minecraft:item_frame",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:fancy_painting",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "minecraft:painting"
+  },
+  {
+   "key": "curtains",
+   "title": "Curtains and blinds",
+   "pos": [
+    2,
+    4.5
+   ],
+   "desc": [
+    "Another Furniture and Macaw's Windows both have curtains.",
+    "They come in every color.",
+    "Right-click a curtain to open or close it.",
+    "Macaw's Windows also has blinds and curtain rods."
+   ],
+   "deps": [
+    "tools"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Hang curtains or blinds on 4 windows"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "another_furniture:white_curtain",
+     8
+    ],
+    [
+     "item",
+     "mcwwindows:metal_curtain_rod",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "another_furniture:white_curtain"
+  },
+  {
+   "key": "shutters",
+   "title": "Shutters and flower boxes",
+   "pos": [
+    4,
+    4.5
+   ],
+   "desc": [
+    "Shutters go on the outside of a window. Right-click to open them.",
+    "A Flower Box sits under a window.",
+    "It holds flowers, and tall plants too.",
+    "Together they make a plain wall look like a cottage."
+   ],
+   "deps": [
+    "curtains"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Add shutters and a flower box to a window"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:flower_box",
+     4
+    ],
+    [
+     "item",
+     "minecraft:poppy",
+     4
+    ],
+    [
+     "item",
+     "minecraft:cornflower",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "another_furniture:oak_shutter"
+  },
+  {
+   "key": "plants",
+   "title": "House plants",
+   "pos": [
+    6,
+    4.5
+   ],
+   "desc": [
+    "Handcrafted pots come in four shapes for big plants.",
+    "With Amendments a flower pot can hang from the ceiling.",
+    "A Supplementaries Planter is a neat box of soil for plants.",
+    "Azaleas, ferns and saplings all look good indoors."
+   ],
+   "deps": [
+    "shutters"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Put 6 plants around your home"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:terracotta_medium_pot",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:terracotta_wide_pot",
+     2
+    ],
+    [
+     "item",
+     "minecraft:flowering_azalea",
+     2
+    ],
+    [
+     "item",
+     "minecraft:flower_pot",
+     4
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "icon": "handcrafted:terracotta_medium_pot"
+  },
+  {
+   "key": "showhome",
+   "title": "A home worth showing",
+   "pos": [
+    9,
+    0.75
+   ],
+   "desc": [
+    "Kitchen, living room, bedroom, bathroom.",
+    "Lights, art and plants in every room.",
+    "",
+    "Give your partner the full tour, then tick the box.",
+    "The Jukebox Upgrade plays music from your backpack."
+   ],
+   "deps": [
+    "pantry",
+    "display",
+    "plush",
+    "floors",
+    "art",
+    "plants"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Every room is furnished and decorated"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:jukebox_upgrade",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_cat",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:safe",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "item",
+     "mcwlights:golden_chandelier",
+     2
+    ],
+    [
+     "coins",
+     320
+    ],
+    [
+     "xp",
+     150
+    ]
+   ],
+   "sub": "Interior designer",
+   "size": 2.25,
+   "shape": "hexagon",
+   "icon": "handcrafted:oak_couch"
+  }
+ ]
+}

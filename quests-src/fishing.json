@@ -1,0 +1,535 @@
+{
+ "name": "fishing",
+ "title": "Fishing",
+ "icon": "aquaculture:iron_fishing_rod",
+ "group": "side",
+ "order": 10,
+ "subtitle": "Rods, hooks, bait, fillets and treasure from the deep",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "first",
+   "title": "Cast a line",
+   "pos": [
+    0,
+    0
+   ],
+   "desc": [
+    "Aquaculture adds dozens of fish.",
+    "Different waters hold different fish.",
+    "Try rivers, oceans, swamps, cold places and warm places.",
+    "Raw fish sell for about 1.5 spurs each.",
+    "You also reel in junk and treasure."
+   ],
+   "tasks": [
+    [
+     "item",
+     "minecraft:fishing_rod",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:worm",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Start here"
+  },
+  {
+   "key": "rod",
+   "title": "Better rod",
+   "pos": [
+    2,
+    0
+   ],
+   "desc": [
+    "Aquaculture rods are made like tools: iron, gold or diamond.",
+    "They can hold a hook, bait, a line and a bobber.",
+    "You add those in a Tackle Box."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:iron_fishing_rod",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_hook",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "first"
+   ]
+  },
+  {
+   "key": "tackle",
+   "title": "Tackle Box",
+   "pos": [
+    4,
+    -1.5
+   ],
+   "desc": [
+    "The Tackle Box stores your fishing gear.",
+    "Put a rod in its rod slot.",
+    "Then add a hook, bait, a Fishing Line and a Bobber to that rod."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:tackle_box",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:fishing_line",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:bobber",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "rod"
+   ]
+  },
+  {
+   "key": "hooks",
+   "title": "Hooks",
+   "pos": [
+    6,
+    -1.5
+   ],
+   "desc": [
+    "Hooks change how you fish. Craft them from an Iron Hook.",
+    "Gold: more luck. Double: a chance to catch two things.",
+    "Redstone: more time to reel in.",
+    "Note: plays a sound when a fish comes near.",
+    "Iron and Diamond: the rod wears out slower.",
+    "Light casts further. Heavy casts shorter."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Put a hook on your rod"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:redstone_hook",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:double_hook",
+     1
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "tackle"
+   ],
+   "icon": "aquaculture:iron_hook"
+  },
+  {
+   "key": "bait",
+   "title": "Worm Farm",
+   "pos": [
+    4,
+    1.5
+   ],
+   "desc": [
+    "Worms are bait for your rod.",
+    "Build a &eWorm Farm&r. Fill it like a composter.",
+    "When it is full, take out the Worms.",
+    "Put bait on your rod in the Tackle Box.",
+    "Leeches and Minnows are bait too."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:worm_farm",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:worm",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:worm",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "rod"
+   ]
+  },
+  {
+   "key": "catch",
+   "title": "River catch",
+   "pos": [
+    4,
+    0
+   ],
+   "desc": [
+    "Each kind of water gives other fish.",
+    "Move around to find new ones.",
+    "They all count for the &6Fish&r collection."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Catch 3 different kinds of fish"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_fillet_knife",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "rod"
+   ],
+   "icon": "aquaculture:brown_trout"
+  },
+  {
+   "key": "fillet",
+   "title": "Fillet Knife",
+   "pos": [
+    6,
+    0
+   ],
+   "desc": [
+    "Craft a fish together with a &eFillet Knife&r.",
+    "You get Raw Fish Fillets.",
+    "Fillets from every kind of fish stack together."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:fish_fillet_raw",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "catch"
+   ]
+  },
+  {
+   "key": "cook",
+   "title": "Fish supper",
+   "pos": [
+    8,
+    0
+   ],
+   "desc": [
+    "Smelt or smoke the fillets.",
+    "Or cook a Fish Stew in the Cooking Pot.",
+    "A fillet and seagrass make Sushi.",
+    "Cooked meals sell for more than raw fish."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:fish_fillet_cooked",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:sushi",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "deps": [
+    "fillet"
+   ]
+  },
+  {
+   "key": "junk",
+   "title": "Not all junk",
+   "pos": [
+    6,
+    1.5
+   ],
+   "desc": [
+    "Not every catch is a fish.",
+    "Smelt a Tin Can for 7 iron nuggets.",
+    "Driftwood crafts into 4 planks.",
+    "Fish Bones craft into bone meal.",
+    "A Goldfish crafts into a gold nugget."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:tin_can",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_nugget",
+     16
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "catch"
+   ]
+  },
+  {
+   "key": "bottle",
+   "title": "Message in a Bottle",
+   "pos": [
+    8,
+    1.5
+   ],
+   "desc": [
+    "Sometimes you hook a Message in a Bottle.",
+    "Right-click to read it."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:message_in_a_bottle",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:paper",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "deps": [
+    "junk"
+   ]
+  },
+  {
+   "key": "boxes",
+   "title": "Boxes and Lockboxes",
+   "pos": [
+    10,
+    1.5
+   ],
+   "desc": [
+    "Boxes, Lockboxes and Treasure Chests come up on the line too.",
+    "Right-click one to open it and take the loot."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Open a Box, Lockbox or Treasure Chest"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "aquaculture:gold_hook",
+     1
+    ]
+   ],
+   "deps": [
+    "bottle"
+   ],
+   "icon": "aquaculture:lockbox"
+  },
+  {
+   "key": "trophy",
+   "title": "Trophy wall",
+   "pos": [
+    10,
+    -1.5
+   ],
+   "desc": [
+    "Proud of a catch?",
+    "Craft a Fish Mount and hang it on a wall.",
+    "Right-click it with a fish to show it off."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Hang a fish on a Fish Mount"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_squid",
+     1
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "deps": [
+    "hooks"
+   ],
+   "icon": "aquaculture:tuna",
+   "optional": true
+  },
+  {
+   "key": "neptune",
+   "title": "Neptune's Bounty",
+   "pos": [
+    10,
+    0
+   ],
+   "desc": [
+    "The rarest catch is Neptune's Bounty.",
+    "Open it for Neptunium ingots or a piece of Neptunium gear.",
+    "Neptunium tools and armor are made for the sea.",
+    "The armor helps you breathe, see and swim underwater."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:neptunes_bounty",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:neptunium_ingot",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "deps": [
+    "cook",
+    "hooks"
+   ]
+  },
+  {
+   "key": "master",
+   "title": "Master angler",
+   "pos": [
+    12.5,
+    0.5
+   ],
+   "desc": [
+    "The Neptunium Fishing Rod makes fish bite more often.",
+    "Craft it from 2 Neptunium Ingots, string and a stick.",
+    "Or get lucky and find one in Neptune's Bounty.",
+    "",
+    "Reward: the Neptunium Fillet Knife. It gives more fillets per fish."
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:neptunium_fishing_rod",
+     1
+    ],
+    [
+     "check",
+     "Caught 10 different kinds of fish"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:neptunium_fillet_knife",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:diamond_hook",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_dolphin",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "deps": [
+    "neptune",
+    "boxes"
+   ],
+   "size": 2.25,
+   "shape": "hexagon",
+   "sub": "Chapter capstone"
+  }
+ ]
+}

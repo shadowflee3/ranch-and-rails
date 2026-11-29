@@ -4,15 +4,22 @@
  "icon": "numismatics:vendor",
  "group": "side",
  "order": 5,
- "subtitle": null,
+ "subtitle": "Earn coins, change them, bank them and open your own shop",
  "repeatable": false,
  "quests": [
   {
    "key": "ship",
-   "title": "First shipment",
+   "title": "The Shipping Bin",
    "pos": [
     0,
     0
+   ],
+   "desc": [
+    "The Shipping Bin is how you earn money.",
+    "Craft it: 3 wooden slabs on top, a chest in the middle, 5 planks around.",
+    "Hold a stack of goods and right-click the bin to sell it.",
+    "You are paid in coins at sunrise.",
+    "Right-click with an empty hand to see what you are owed."
    ],
    "tasks": [
     [
@@ -21,25 +28,188 @@
      1
     ]
    ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:sack",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ],
+   "sub": "Start here",
+   "size": 1.25
+  },
+  {
+   "key": "first_sale",
+   "title": "First sale",
+   "pos": [
+    2,
+    0
+   ],
    "desc": [
-    "Sell anything you grow or cook."
+    "Sell anything the buyer wants: food, crops, drinks.",
+    "The bin also takes eggs, white wool, milk, honey and leather.",
+    "It takes emeralds, diamonds and amethyst too.",
+    "If the buyer does not want an item, you keep it.",
+    "Sleep, and your coins arrive in the morning."
+   ],
+   "deps": [
+    "ship"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Sell something in the Shipping Bin"
+    ]
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:hay_block",
+     8
+    ],
+    [
      "coins",
-     16
+     24
     ]
-   ]
+   ],
+   "icon": "minecraft:wheat"
+  },
+  {
+   "key": "best",
+   "title": "What sells best",
+   "pos": [
+    3,
+    -2
+   ],
+   "desc": [
+    "Raw crops pay very little: 4 crops for 1 Spur.",
+    "Cooked meals pay about 3 to 12 Spurs each.",
+    "Tea and coffee 5. Beer 8. Wine 12. Whiskey 20.",
+    "So cook it, bake it or brew it before you sell it.",
+    "A filling meal sells for more than a snack."
+   ],
+   "deps": [
+    "first_sale"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Sell a cooked meal or a drink"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:lunch_basket",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "icon": "farmersdelight:cooking_pot"
+  },
+  {
+   "key": "cap",
+   "title": "Daily limits",
+   "pos": [
+    5,
+    -2
+   ],
+   "desc": [
+    "The buyer takes 128 of each item per day.",
+    "For raw crops the limit is 512.",
+    "After that the bin says the market is full until tomorrow.",
+    "So sell a mix. Five kinds of meal beat one big pile."
+   ],
+   "deps": [
+    "best"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Sell 3 different kinds of goods in one day"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "minecraft:clock"
+  },
+  {
+   "key": "payday",
+   "title": "A 500 Spur day",
+   "pos": [
+    7,
+    -2
+   ],
+   "desc": [
+    "A good day of cooking earns 300 to 1500 Spurs.",
+    "Plan it: grow in bulk, cook in bulk, sell a mix.",
+    "Create machines can do the chopping and mixing for you.",
+    "The morning chat message tells you what you were paid."
+   ],
+   "deps": [
+    "cap"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Get paid 500 Spurs or more in one morning"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_starter_tier",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:deposit_upgrade",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "icon": "numismatics:crown"
   },
   {
    "key": "cog",
    "title": "Your first Cog",
-   "deps": [
-    "ship"
-   ],
    "pos": [
-    2,
+    4,
     0
+   ],
+   "desc": [
+    "Coins come in six sizes.",
+    "Spur 1. Bevel 8. Sprocket 16.",
+    "Cog 64. Crown 512. Sun 4096.",
+    "The bin always pays in the biggest coins it can.",
+    "Hover over a coin to see what it is worth."
+   ],
+   "deps": [
+    "first_sale"
    ],
    "tasks": [
     [
@@ -48,10 +218,12 @@
      1
     ]
    ],
-   "desc": [
-    "Earn 64 spurs from shipping."
-   ],
    "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1
+    ],
     [
      "coins",
      32
@@ -59,14 +231,50 @@
    ]
   },
   {
-   "key": "crown",
-   "title": "A Crown",
+   "key": "change",
+   "title": "Making change",
+   "pos": [
+    4,
+    2
+   ],
+   "desc": [
+    "Shops want exact coins. A Cog will not pay a 2 Sprocket price.",
+    "You cannot craft coins into other coins.",
+    "Use the square &6coin change&r quests below to swap sizes.",
+    "They are free and you can repeat them.",
+    "Later, a Bank Terminal swaps coins too."
+   ],
    "deps": [
     "cog"
    ],
+   "tasks": [
+    [
+     "check",
+     "I know where to change coins"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     15
+    ]
+   ],
+   "icon": "numismatics:bevel"
+  },
+  {
+   "key": "crown",
+   "title": "A Crown",
    "pos": [
-    4,
+    7,
     0
+   ],
+   "desc": [
+    "A Crown is 512 Spurs, or 8 Cogs.",
+    "Save up for it. This quest does not take the coin.",
+    "The Shop chapters are a good place to spend it."
+   ],
+   "deps": [
+    "cog"
    ],
    "tasks": [
     [
@@ -75,10 +283,17 @@
      1
     ]
    ],
-   "desc": [
-    "Earn 512 spurs."
-   ],
    "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:pickup_upgrade",
+     1
+    ],
     [
      "coins",
      128
@@ -86,44 +301,21 @@
    ]
   },
   {
-   "key": "sun",
-   "title": "A Sun",
-   "sub": "Rich rancher",
-   "deps": [
-    "crown"
-   ],
-   "pos": [
-    6,
-    0
-   ],
-   "size": 1.5,
-   "tasks": [
-    [
-     "item",
-     "numismatics:sun",
-     1
-    ]
-   ],
-   "desc": [
-    "Earn 4096 spurs."
-   ],
-   "rewards": [
-    [
-     "item",
-     "plushie_buddies:plushie_allay",
-     1
-    ]
-   ]
-  },
-  {
    "key": "bank",
    "title": "Open a bank account",
-   "deps": [
-    "cog"
-   ],
    "pos": [
-    4,
-    1.5
+    6,
+    2
+   ],
+   "desc": [
+    "A &6Bank Terminal&r opens your own bank account.",
+    "Put coins in. Take them out as any size of coin you like.",
+    "Money in the bank is not lost when you die.",
+    "It needs brass parts: a Precision Mechanism and an Electron Tube.",
+    "You also need a block of Industrial Iron."
+   ],
+   "deps": [
+    "change"
    ],
    "tasks": [
     [
@@ -132,13 +324,555 @@
      1
     ]
    ],
-   "optional": true,
    "rewards": [
+    [
+     "item",
+     "numismatics:white_card",
+     1
+    ],
     [
      "coins",
      64
     ]
    ]
+  },
+  {
+   "key": "card",
+   "title": "Bank card",
+   "pos": [
+    8,
+    2
+   ],
+   "desc": [
+    "A Bank Card pays straight from your account.",
+    "Right-click with a blank card to bind it to you.",
+    "Hold the card and right-click a Vendor to pay.",
+    "Put a bound card &einside&r your own Vendor.",
+    "Then sales go straight to your account."
+   ],
+   "deps": [
+    "bank"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Bind a Bank Card to your account"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:white_id_card",
+     2
+    ],
+    [
+     "item",
+     "numismatics:brass_depositor",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "numismatics:white_card"
+  },
+  {
+   "key": "banker",
+   "title": "Shared account",
+   "pos": [
+    10,
+    2
+   ],
+   "desc": [
+    "Want one account for both of you?",
+    "Craft a Banking Guide and use it on a Blaze Burner.",
+    "It becomes a &6Blaze Banker&r with its own account.",
+    "Put ID Cards in its trust list to share it.",
+    "An ID Card binds to you when you right-click with it."
+   ],
+   "deps": [
+    "card"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:banking_guide",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ],
+    [
+     "item",
+     "numismatics:white_id_card",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "vendor",
+   "title": "Open a shop",
+   "pos": [
+    6,
+    3.75
+   ],
+   "desc": [
+    "A &6Vendor&r trades for you while you are away.",
+    "Sneak and right-click your Vendor to set it up.",
+    "Sell mode: pick the item and amount, set a price, add stock.",
+    "Buy mode: it buys that item from players. Put coins in to pay them.",
+    "Players right-click to trade. Sneak to trade a whole stack."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:vendor",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:vendor",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:awning",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "stall",
+   "title": "Trade with your partner",
+   "pos": [
+    8,
+    3.75
+   ],
+   "desc": [
+    "Sell the things you are good at making.",
+    "Your partner does the same.",
+    "One of you cooks, the other brews or breeds horses.",
+    "Only the owner can open a Vendor.",
+    "Add an ID Card to its trust list to share it."
+   ],
+   "deps": [
+    "vendor"
+   ],
+   "tasks": [
+    [
+     "check",
+     "Another player buys from your Vendor"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:notice_board",
+     1
+    ],
+    [
+     "item",
+     "numismatics:white_id_card",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "icon": "supplementaries:notice_board"
+  },
+  {
+   "key": "depositor",
+   "title": "Coin-operated",
+   "pos": [
+    10,
+    3.75
+   ],
+   "desc": [
+    "A &6Depositor&r gives a redstone pulse when someone pays.",
+    "Sneak and right-click the top to set the price.",
+    "Wire it to a door or a lamp to make a toll gate.",
+    "Andesite takes one kind of coin.",
+    "Brass takes a mixed price of several coins."
+   ],
+   "deps": [
+    "stall"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:andesite_depositor",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:brass_depositor",
+     1
+    ],
+    [
+     "item",
+     "minecraft:redstone",
+     16
+    ],
+    [
+     "coins",
+     48
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "sun",
+   "title": "A Sun",
+   "pos": [
+    10.5,
+    -0.5
+   ],
+   "desc": [
+    "A Sun is 4096 Spurs, or 8 Crowns.",
+    "It is the biggest coin there is.",
+    "This quest does not take the coin. You keep it.",
+    "",
+    "You run a real business now."
+   ],
+   "deps": [
+    "crown",
+    "payday"
+   ],
+   "tasks": [
+    [
+     "item",
+     "numismatics:sun",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:diamond_backpack",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_magnet_upgrade",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ],
+    [
+     "coins",
+     512
+    ],
+    [
+     "xp",
+     300
+    ]
+   ],
+   "sub": "Rich rancher",
+   "size": 2.25,
+   "shape": "hexagon"
+  },
+  {
+   "key": "x_crown_cogs",
+   "title": "Change: 1 Crown into 8 Cogs",
+   "pos": [
+    0,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:cog",
+     8
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:cog"
+  },
+  {
+   "key": "x_cog_sprockets",
+   "title": "Change: 1 Cog into 4 Sprockets",
+   "pos": [
+    1.5,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:sprocket",
+     4
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:sprocket"
+  },
+  {
+   "key": "x_sprocket_bevels",
+   "title": "Change: 1 Sprocket into 2 Bevels",
+   "pos": [
+    3,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:bevel",
+     2
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:bevel"
+  },
+  {
+   "key": "x_bevel_spurs",
+   "title": "Change: 1 Bevel into 8 Spurs",
+   "pos": [
+    4.5,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:spur",
+     8
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:spur"
+  },
+  {
+   "key": "x_spurs_bevel",
+   "title": "Change: 8 Spurs into 1 Bevel",
+   "pos": [
+    6,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:spur",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:bevel",
+     1
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:bevel"
+  },
+  {
+   "key": "x_bevels_sprocket",
+   "title": "Change: 2 Bevels into 1 Sprocket",
+   "pos": [
+    7.5,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:bevel",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:sprocket"
+  },
+  {
+   "key": "x_sprockets_cog",
+   "title": "Change: 4 Sprockets into 1 Cog",
+   "pos": [
+    9,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:cog"
+  },
+  {
+   "key": "x_cogs_crown",
+   "title": "Change: 8 Cogs into 1 Crown",
+   "pos": [
+    10.5,
+    5.75
+   ],
+   "desc": [
+    "A fair swap. No fee.",
+    "You can do this as many times as you like.",
+    "A Bank Terminal does the same job once you own one."
+   ],
+   "deps": [
+    "change"
+   ],
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "optional": true,
+   "repeat": true,
+   "shape": "square",
+   "icon": "numismatics:crown"
   }
  ]
 }

@@ -1,0 +1,626 @@
+{
+ "name": "bundle_greenhouse",
+ "title": "Greenhouse",
+ "icon": "minecraft:glass",
+ "group": "bundles",
+ "order": 2,
+ "subtitle": "Crops from every season",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "s0",
+   "title": "Potato",
+   "pos": [
+    -1.5,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:potato",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s1",
+   "title": "Carrot",
+   "pos": [
+    0.0,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:carrot",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s2",
+   "title": "Sweet Berries",
+   "pos": [
+    1.5,
+    -4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:sweet_berries",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_a",
+   "title": "Spring Basket",
+   "sub": "Set bonus",
+   "deps": [
+    "s0",
+    "s1",
+    "s2"
+   ],
+   "pos": [
+    0,
+    -2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:potato",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Crops only grow in their own seasons.",
+    "Hold a seed and read its tooltip to see which seasons it likes.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:strawberry_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s3",
+   "title": "Melon",
+   "pos": [
+    6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:melon",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s4",
+   "title": "Rice",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:rice",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "",
+    "Rice grows in shallow water."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s5",
+   "title": "Sugar Cane",
+   "pos": [
+    6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:sugar_cane",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_b",
+   "title": "Summer Basket",
+   "sub": "Set bonus",
+   "deps": [
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "pos": [
+    3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:melon",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Summer is the best time for melons, rice and sugar cane.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:tomato_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s6",
+   "title": "Pumpkin",
+   "pos": [
+    -1.5,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:pumpkin",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s7",
+   "title": "Cabbage",
+   "pos": [
+    0.0,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "farmersdelight:cabbage",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s8",
+   "title": "Beetroot",
+   "pos": [
+    1.5,
+    4.75
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:beetroot",
+     16
+    ]
+   ],
+   "desc": [
+    "Hand in 16.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_c",
+   "title": "Autumn Basket",
+   "sub": "Set bonus",
+   "deps": [
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "pos": [
+    0,
+    2.75
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:pumpkin",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Autumn is harvest time for pumpkins, cabbage and beetroot.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "s9",
+   "title": "Red Mushroom",
+   "pos": [
+    -6.25,
+    -1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:red_mushroom",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s10",
+   "title": "Brown Mushroom",
+   "pos": [
+    -6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:brown_mushroom",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "s11",
+   "title": "Glow Berries",
+   "pos": [
+    -6.25,
+    1.5
+   ],
+   "tasks": [
+    [
+     "give",
+     "minecraft:glow_berries",
+     8
+    ]
+   ],
+   "desc": [
+    "Hand in 8.",
+    "You get paid right away. It pays more than the Shipping Bin."
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "set_d",
+   "title": "Winter Basket",
+   "sub": "Set bonus",
+   "deps": [
+    "s9",
+    "s10",
+    "s11"
+   ],
+   "pos": [
+    -3.75,
+    0
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "icon": "minecraft:red_mushroom",
+   "tasks": [
+    [
+     "check",
+     "Claim the set bonus"
+    ]
+   ],
+   "desc": [
+    "Little grows outside in winter.",
+    "Mushrooms and glow berries grow all year round.",
+    "",
+    "Fill every slot in this row. Then tick the box for a bonus."
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:lettuce_seeds",
+     8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "hub",
+   "title": "Greenhouse Bundle",
+   "sub": "Finish every set",
+   "deps": [
+    "set_a",
+    "set_b",
+    "set_c",
+    "set_d"
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "size": 2.5,
+   "shape": "gear",
+   "icon": "minecraft:glass",
+   "tasks": [
+    [
+     "check",
+     "Claim the bundle prize"
+    ]
+   ],
+   "desc": [
+    "You grew something in every season.",
+    "",
+    "Prize: a &6greenhouse kit&r. Glass, rich soil, two sprinklers and two Garden Cloches.",
+    "Put glass above your crops and they grow in any season.",
+    "A Season Sensor and a Calendar are in the box too."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glass",
+     64
+    ],
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     32
+    ],
+    [
+     "item",
+     "farm_and_charm:water_sprinkler",
+     2
+    ],
+    [
+     "item",
+     "immersiveengineering:cloche",
+     2
+    ],
+    [
+     "item",
+     "sereneseasons:season_sensor",
+     1
+    ],
+    [
+     "item",
+     "sereneseasons:calendar",
+     1
+    ],
+    [
+     "coins",
+     384
+    ],
+    [
+     "xp",
+     300
+    ]
+   ]
+  }
+ ]
+}

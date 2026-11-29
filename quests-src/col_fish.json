@@ -4,15 +4,15 @@
  "icon": "aquaculture:smallmouth_bass",
  "group": "collection",
  "order": 1,
- "subtitle": null,
+ "subtitle": "Catch every fish in the pack",
  "repeatable": false,
  "quests": [
   {
    "key": "c0",
-   "title": "Cod",
+   "title": "Raw Cod",
    "pos": [
     0.0,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -25,20 +25,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c1",
-   "title": "Salmon",
+   "title": "Raw Salmon",
    "pos": [
     1.25,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -51,12 +54,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -64,7 +70,7 @@
    "title": "Tropical Fish",
    "pos": [
     2.5,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -77,12 +83,15 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
     ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
@@ -90,7 +99,7 @@
    "title": "Pufferfish",
    "pos": [
     3.75,
-    2.0
+    0.0
    ],
    "tasks": [
     [
@@ -103,98 +112,23 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c4",
-   "title": "Smallmouth Bass",
-   "pos": [
-    5.0,
-    2.0
-   ],
-   "tasks": [
-    [
-     "item",
-     "aquaculture:smallmouth_bass",
-     1
+     25
     ]
    ],
-   "icon": "aquaculture:smallmouth_bass",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c5",
-   "title": "Brown Trout",
-   "pos": [
-    6.25,
-    2.0
-   ],
-   "tasks": [
-    [
-     "item",
-     "aquaculture:brown_trout",
-     1
-    ]
-   ],
-   "icon": "aquaculture:brown_trout",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
-   ]
-  },
-  {
-   "key": "c6",
-   "title": "Catfish",
-   "pos": [
-    0.0,
-    3.25
-   ],
-   "tasks": [
-    [
-     "item",
-     "aquaculture:catfish",
-     1
-    ]
-   ],
-   "icon": "aquaculture:catfish",
-   "rewards": [
-    [
-     "coins",
-     8
-    ],
-    [
-     "xp",
-     20
-    ]
+   "desc": [
+    "Hold one to tick this off. You keep it."
    ]
   },
   {
    "key": "c7",
    "title": "Jellyfish",
    "pos": [
-    1.25,
-    3.25
+    5.0,
+    0.0
    ],
    "tasks": [
     [
@@ -207,52 +141,1445 @@
    "rewards": [
     [
      "coins",
-     8
+     16
     ],
     [
      "xp",
-     20
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c8",
+   "title": "Red Grouper",
+   "pos": [
+    6.25,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:red_grouper",
+     1
+    ]
+   ],
+   "icon": "aquaculture:red_grouper",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c9",
+   "title": "Tuna",
+   "pos": [
+    7.5,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:tuna",
+     1
+    ]
+   ],
+   "icon": "aquaculture:tuna",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c10",
+   "title": "Atlantic Herring",
+   "pos": [
+    8.75,
+    0.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:atlantic_herring",
+     1
+    ]
+   ],
+   "icon": "aquaculture:atlantic_herring",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Not found in hot oceans.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m1",
+   "title": "Sea and Coast",
+   "sub": "Row reward",
+   "deps": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c7",
+    "c8",
+    "c9",
+    "c10"
+   ],
+   "pos": [
+    12.25,
+    0.0
+   ],
+   "shape": "hexagon",
+   "icon": "aquaculture:iron_fishing_rod",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Fish from oceans and beaches.",
+    "A better rod and hook help a lot.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:iron_fishing_rod",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:iron_hook",
+     1
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c4",
+   "title": "Smallmouth Bass",
+   "pos": [
+    0.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:smallmouth_bass",
+     1
+    ]
+   ],
+   "icon": "aquaculture:smallmouth_bass",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c5",
+   "title": "Brown Trout",
+   "pos": [
+    1.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:brown_trout",
+     1
+    ]
+   ],
+   "icon": "aquaculture:brown_trout",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c6",
+   "title": "Catfish",
+   "pos": [
+    2.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:catfish",
+     1
+    ]
+   ],
+   "icon": "aquaculture:catfish",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c11",
+   "title": "Bluegill",
+   "pos": [
+    3.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:bluegill",
+     1
+    ]
+   ],
+   "icon": "aquaculture:bluegill",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c12",
+   "title": "Carp",
+   "pos": [
+    5.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:carp",
+     1
+    ]
+   ],
+   "icon": "aquaculture:carp",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c13",
+   "title": "Perch",
+   "pos": [
+    6.25,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:perch",
+     1
+    ]
+   ],
+   "icon": "aquaculture:perch",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c14",
+   "title": "Minnow",
+   "pos": [
+    7.5,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:minnow",
+     1
+    ]
+   ],
+   "icon": "aquaculture:minnow",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c15",
+   "title": "Gar",
+   "pos": [
+    8.75,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:gar",
+     1
+    ]
+   ],
+   "icon": "aquaculture:gar",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c16",
+   "title": "Muskellunge",
+   "pos": [
+    10.0,
+    1.25
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:muskellunge",
+     1
+    ]
+   ],
+   "icon": "aquaculture:muskellunge",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m2",
+   "title": "Rivers and Lakes",
+   "sub": "Row reward",
+   "deps": [
+    "c4",
+    "c5",
+    "c6",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16"
+   ],
+   "pos": [
+    12.25,
+    1.25
+   ],
+   "shape": "hexagon",
+   "icon": "aquaculture:worm_farm",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Freshwater fish. Fish away from the ocean.",
+    "They do not bite in deserts or jungles.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:worm_farm",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:worm",
+     16
+    ],
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c17",
+   "title": "Atlantic Cod",
+   "pos": [
+    0.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:atlantic_cod",
+     1
+    ]
+   ],
+   "icon": "aquaculture:atlantic_cod",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c18",
+   "title": "Blackfish",
+   "pos": [
+    1.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:blackfish",
+     1
+    ]
+   ],
+   "icon": "aquaculture:blackfish",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c19",
+   "title": "Pacific Halibut",
+   "pos": [
+    2.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:pacific_halibut",
+     1
+    ]
+   ],
+   "icon": "aquaculture:pacific_halibut",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c20",
+   "title": "Pollock",
+   "pos": [
+    3.75,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:pollock",
+     1
+    ]
+   ],
+   "icon": "aquaculture:pollock",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c21",
+   "title": "Rainbow Trout",
+   "pos": [
+    5.0,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:rainbow_trout",
+     1
+    ]
+   ],
+   "icon": "aquaculture:rainbow_trout",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c22",
+   "title": "Pink Salmon",
+   "pos": [
+    6.25,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:pink_salmon",
+     1
+    ]
+   ],
+   "icon": "aquaculture:pink_salmon",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c23",
+   "title": "Atlantic Halibut",
+   "pos": [
+    7.5,
+    2.5
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:atlantic_halibut",
+     1
+    ]
+   ],
+   "icon": "aquaculture:atlantic_halibut",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Any ocean that is not hot.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m3",
+   "title": "Cold Waters",
+   "sub": "Row reward",
+   "deps": [
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+   ],
+   "pos": [
+    12.25,
+    2.5
+   ],
+   "shape": "hexagon",
+   "icon": "aquaculture:gold_fishing_rod",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Fish in cold oceans and on cold beaches.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:gold_fishing_rod",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:gold_hook",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c24",
+   "title": "Arapaima",
+   "pos": [
+    0.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:arapaima",
+     1
+    ]
+   ],
+   "icon": "aquaculture:arapaima",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Jungle.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c25",
+   "title": "Piranha",
+   "pos": [
+    1.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:piranha",
+     1
+    ]
+   ],
+   "icon": "aquaculture:piranha",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Jungle.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c26",
+   "title": "Tambaqui",
+   "pos": [
+    2.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:tambaqui",
+     1
+    ]
+   ],
+   "icon": "aquaculture:tambaqui",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Jungle.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c27",
+   "title": "Bayad",
+   "pos": [
+    3.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:bayad",
+     1
+    ]
+   ],
+   "icon": "aquaculture:bayad",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Dry biomes like deserts and savannas.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c28",
+   "title": "Boulti",
+   "pos": [
+    5.0,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:boulti",
+     1
+    ]
+   ],
+   "icon": "aquaculture:boulti",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Dry biomes like deserts and savannas.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c29",
+   "title": "Capitaine",
+   "pos": [
+    6.25,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:capitaine",
+     1
+    ]
+   ],
+   "icon": "aquaculture:capitaine",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Dry biomes like deserts and savannas.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c30",
+   "title": "Synodontis",
+   "pos": [
+    7.5,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:synodontis",
+     1
+    ]
+   ],
+   "icon": "aquaculture:synodontis",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Dry biomes like deserts and savannas.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c31",
+   "title": "Leech",
+   "pos": [
+    8.75,
+    3.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:leech",
+     1
+    ]
+   ],
+   "icon": "aquaculture:leech",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Swamp.",
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m4",
+   "title": "Hot Lands",
+   "sub": "Row reward",
+   "deps": [
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31"
+   ],
+   "pos": [
+    12.25,
+    3.75
+   ],
+   "shape": "hexagon",
+   "icon": "aquaculture:tackle_box",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Fish in jungles, dry lands and swamps.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:tackle_box",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:heavy_hook",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c32",
+   "title": "Goldfish",
+   "pos": [
+    0.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:goldfish",
+     1
+    ]
+   ],
+   "icon": "aquaculture:goldfish",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c33",
+   "title": "Tin Can",
+   "pos": [
+    1.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:tin_can",
+     1
+    ]
+   ],
+   "icon": "aquaculture:tin_can",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c34",
+   "title": "Driftwood",
+   "pos": [
+    2.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:driftwood",
+     1
+    ]
+   ],
+   "icon": "aquaculture:driftwood",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c35",
+   "title": "Algae",
+   "pos": [
+    3.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:algae",
+     1
+    ]
+   ],
+   "icon": "aquaculture:algae",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c36",
+   "title": "Fish Bones",
+   "pos": [
+    5.0,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:fish_bones",
+     1
+    ]
+   ],
+   "icon": "aquaculture:fish_bones",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c37",
+   "title": "Message In A Bottle",
+   "pos": [
+    6.25,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:message_in_a_bottle",
+     1
+    ]
+   ],
+   "icon": "aquaculture:message_in_a_bottle",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c38",
+   "title": "Box",
+   "pos": [
+    7.5,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:box",
+     1
+    ]
+   ],
+   "icon": "aquaculture:box",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "c39",
+   "title": "Treasure Chest",
+   "pos": [
+    8.75,
+    5.0
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:treasure_chest",
+     1
+    ]
+   ],
+   "icon": "aquaculture:treasure_chest",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ]
+  },
+  {
+   "key": "m5",
+   "title": "Odd Catches",
+   "sub": "Row reward",
+   "deps": [
+    "c32",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39"
+   ],
+   "pos": [
+    12.25,
+    5.0
+   ],
+   "shape": "hexagon",
+   "icon": "aquaculture:diamond_hook",
+   "tasks": [
+    [
+     "check",
+     "Claim the row reward"
+    ]
+   ],
+   "desc": [
+    "Not everything on the hook is a fish.",
+    "",
+    "Collect every item in this row. Then tick the box."
+   ],
+   "rewards": [
+    [
+     "item",
+     "aquaculture:diamond_hook",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:fishing_line",
+     1
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "c40",
+   "title": "Brown Shrooma",
+   "pos": [
+    0.0,
+    6.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:brown_shrooma",
+     1
+    ]
+   ],
+   "icon": "aquaculture:brown_shrooma",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ],
+   "optional": true
+  },
+  {
+   "key": "c41",
+   "title": "Red Shrooma",
+   "pos": [
+    1.25,
+    6.75
+   ],
+   "tasks": [
+    [
+     "item",
+     "aquaculture:red_shrooma",
+     1
+    ]
+   ],
+   "icon": "aquaculture:red_shrooma",
+   "rewards": [
+    [
+     "coins",
+     16
+    ],
+    [
+     "xp",
+     25
+    ]
+   ],
+   "desc": [
+    "Hold one to tick this off. You keep it."
+   ],
+   "optional": true
+  },
+  {
+   "key": "bonus",
+   "title": "Mushroom Island fish",
+   "sub": "Optional",
+   "deps": [
+    "c40",
+    "c41"
+   ],
+   "pos": [
+    3.0,
+    6.75
+   ],
+   "shape": "diamond",
+   "optional": true,
+   "icon": "plushie_buddies:plushie_mooshroom",
+   "tasks": [
+    [
+     "check",
+     "Claim the bonus"
+    ]
+   ],
+   "desc": [
+    "These two only bite in mushroom fields.",
+    "Mushroom fields are very rare.",
+    "This is a bonus. You do not need it to finish the collection."
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_mooshroom",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     200
     ]
    ]
   },
   {
    "key": "done",
    "title": "Fish complete",
-   "sub": "Collect them all",
+   "sub": "Finish every row",
    "deps": [
-    "c0",
-    "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7"
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5"
    ],
    "pos": [
-    3.125,
-    0
+    15.0,
+    2.5
    ],
-   "size": 2.0,
+   "size": 2.5,
    "shape": "gear",
    "icon": "aquaculture:smallmouth_bass",
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "desc": [
-    "Reward: a diamond rod and hook, and a Heart of the Sea."
+    "You caught every fish in the valley.",
+    "",
+    "Prize: 3 &6Neptune's Bounty&r chests. Open them for Neptunium.",
+    "Also a Nether Star Hook and a Heart of the Sea."
    ],
    "rewards": [
     [
      "item",
-     "aquaculture:diamond_fishing_rod",
-     1
+     "aquaculture:neptunes_bounty",
+     3
     ],
     [
      "item",
-     "aquaculture:diamond_hook",
+     "aquaculture:nether_star_hook",
      1
     ],
     [
@@ -262,7 +1589,7 @@
     ],
     [
      "coins",
-     384
+     1024
     ],
     [
      "xp",
