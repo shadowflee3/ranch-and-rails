@@ -4,7 +4,7 @@
  "icon": "farmersdelight:beef_stew",
  "group": "collection",
  "order": 2,
- "subtitle": "Cook one of every dish",
+ "subtitle": "Cook one of every dish. The Kitchen and Bakery chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -24,8 +24,9 @@
    "icon": "minecraft:bread",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "minecraft:cake",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "minecraft:pumpkin_pie",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "minecraft:cookie",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "minecraft:baked_potato",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "minecraft:cooked_beef",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "minecraft:mushroom_stew",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "minecraft:cooked_chicken",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -308,8 +316,9 @@
    "icon": "farmersdelight:beef_stew",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -337,8 +346,9 @@
    "icon": "farmersdelight:fish_stew",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -366,8 +376,9 @@
    "icon": "farmersdelight:fried_rice",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -395,8 +406,9 @@
    "icon": "farmersdelight:vegetable_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -424,8 +436,9 @@
    "icon": "farmersdelight:chicken_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -453,8 +466,9 @@
    "icon": "farmersdelight:pumpkin_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -482,8 +496,9 @@
    "icon": "farmersdelight:noodle_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -511,8 +526,9 @@
    "icon": "farmersdelight:ratatouille",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -552,6 +568,7 @@
    "desc": [
     "Made in the Farmer's Delight Cooking Pot.",
     "The pot needs heat under it. Most soups need a bowl.",
+    "The &6Kitchen and Bakery&r chapter shows each tool.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -593,8 +610,9 @@
    "icon": "farmersdelight:pasta_with_meatballs",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -622,8 +640,9 @@
    "icon": "farmersdelight:steak_and_potatoes",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -651,8 +670,9 @@
    "icon": "farmersdelight:hamburger",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -680,8 +700,9 @@
    "icon": "farmersdelight:bacon_and_eggs",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -689,6 +710,7 @@
     ]
    ],
    "desc": [
+    "This is the Farmer's Delight plate. Farm & Charm has its own Bacon with Eggs.",
     "Hold one to tick this off. You keep it."
    ]
   },
@@ -709,8 +731,9 @@
    "icon": "farmersdelight:dumplings",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -718,6 +741,7 @@
     ]
    ],
    "desc": [
+    "This is the Farmer's Delight dish. Brewery has another one.",
     "Hold one to tick this off. You keep it."
    ]
   },
@@ -738,8 +762,9 @@
    "icon": "farmersdelight:stuffed_potato",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -767,8 +792,9 @@
    "icon": "farmersdelight:cabbage_rolls",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -796,8 +822,9 @@
    "icon": "farmersdelight:mixed_salad",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -877,8 +904,9 @@
    "icon": "farm_and_charm:barley_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -906,8 +934,9 @@
    "icon": "farm_and_charm:oatmeal_with_strawberries",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -935,8 +964,9 @@
    "icon": "farm_and_charm:farmer_salad",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -964,8 +994,9 @@
    "icon": "farm_and_charm:goulash",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -993,8 +1024,9 @@
    "icon": "farm_and_charm:simple_tomato_soup",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -1022,8 +1054,9 @@
    "icon": "farm_and_charm:oat_pancake",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -1051,8 +1084,9 @@
    "icon": "farm_and_charm:roasted_corn",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -1080,8 +1114,9 @@
    "icon": "farm_and_charm:farmers_breakfast",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -1162,8 +1197,9 @@
    "icon": "bakery:croissant",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -1191,8 +1227,9 @@
    "icon": "bakery:strawberry_cake",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",
@@ -1221,8 +1258,9 @@
    "icon": "bakery:bread_with_jam",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:egg",
+     3
     ],
     [
      "xp",
@@ -1250,8 +1288,9 @@
    "icon": "bakery:baguette",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -1279,8 +1318,9 @@
    "icon": "bakery:waffle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bowl",
+     2
     ],
     [
      "xp",
@@ -1308,8 +1348,9 @@
    "icon": "bakery:linzer_tart",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     3
     ],
     [
      "xp",
@@ -1337,8 +1378,9 @@
    "icon": "bakery:chocolate_truffle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:flour",
+     2
     ],
     [
      "xp",
@@ -1366,8 +1408,9 @@
    "icon": "bakery:sandwich",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:butter",
+     1
     ],
     [
      "xp",

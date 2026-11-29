@@ -19,10 +19,11 @@
 			id: "180E20062C845EB7"
 			rewards: [
 				{
+					count: 2
 					id: "5C53101C17EF4B79"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "72CD6DFD2511F894"
 			rewards: [
 				{
+					count: 2
 					id: "14AE803C49386E31"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "020BBE1948D5E238"
 			rewards: [
 				{
+					count: 2
 					id: "02CF2406D10CC38D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -121,10 +124,11 @@
 			id: "62D46C76F050CE5C"
 			rewards: [
 				{
+					count: 3
 					id: "26DB60215D183453"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -155,10 +159,11 @@
 			id: "0F0F26C253D6E013"
 			rewards: [
 				{
+					count: 2
 					id: "29DF93B10A7DFAA8"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -189,10 +194,11 @@
 			id: "31A26E40755EDFBA"
 			rewards: [
 				{
+					count: 2
 					id: "5B1923E90D792F04"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -223,10 +229,11 @@
 			id: "57C069AFD18EB389"
 			rewards: [
 				{
+					count: 2
 					id: "72EA7220DA47616B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -257,10 +264,11 @@
 			id: "1CCB153D561259FB"
 			rewards: [
 				{
+					count: 3
 					id: "1DCAE306F7986D78"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -341,10 +349,11 @@
 			id: "718F852923CB21DD"
 			rewards: [
 				{
+					count: 2
 					id: "110BE3C7E533F14E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -375,10 +384,11 @@
 			id: "47F69E7EADED4CF7"
 			rewards: [
 				{
+					count: 2
 					id: "7DA55DF1A4FD7C78"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -409,10 +419,11 @@
 			id: "5D155C56C1309A8F"
 			rewards: [
 				{
+					count: 2
 					id: "7C14F6A54D5FFD27"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -443,10 +454,11 @@
 			id: "27CE8B04A8791DBB"
 			rewards: [
 				{
+					count: 3
 					id: "52B2F93BB3EFE656"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -477,10 +489,11 @@
 			id: "12AE948076D84944"
 			rewards: [
 				{
+					count: 2
 					id: "57AB40FD7E82C391"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -511,10 +524,11 @@
 			id: "65427947FF8295BA"
 			rewards: [
 				{
+					count: 2
 					id: "7B843D6ECB110A0F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -545,10 +559,11 @@
 			id: "632FC3B99A760439"
 			rewards: [
 				{
+					count: 2
 					id: "1BF3940B9A0F5201"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -579,10 +594,11 @@
 			id: "10E995B3550EF0F3"
 			rewards: [
 				{
+					count: 3
 					id: "1938651EA6722C49"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -670,10 +686,11 @@
 			id: "5C679772CD155E93"
 			rewards: [
 				{
+					count: 2
 					id: "1FD7289F3E7EBB6B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -704,10 +721,11 @@
 			id: "66A4A6EF6975C163"
 			rewards: [
 				{
+					count: 2
 					id: "4F69301E281057D1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -738,10 +756,11 @@
 			id: "2F6123A465658DC8"
 			rewards: [
 				{
+					count: 2
 					id: "3609DA9A9448CA50"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -772,10 +791,11 @@
 			id: "2906DB9CE0B6468A"
 			rewards: [
 				{
+					count: 3
 					id: "53FCCFC3A490E2D0"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -806,10 +826,11 @@
 			id: "6ECFF77FC56A6868"
 			rewards: [
 				{
+					count: 2
 					id: "7E0290A9D9A10684"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -840,10 +861,11 @@
 			id: "5E9F2728AEEDEE20"
 			rewards: [
 				{
+					count: 2
 					id: "13040F698C13873A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -874,10 +896,11 @@
 			id: "1FBB224CF5AE2FDA"
 			rewards: [
 				{
+					count: 2
 					id: "512F6BE016340343"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
@@ -908,10 +931,11 @@
 			id: "438F4F164E74B3C9"
 			rewards: [
 				{
+					count: 3
 					id: "581FF61630C857DA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -1003,7 +1027,7 @@
 					id: "2765BFBFBF11C7BB"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "brewery:beer_mug"
 					}
 					type: "item"
 				}
@@ -1034,10 +1058,11 @@
 			id: "7038125B196866ED"
 			rewards: [
 				{
+					count: 2
 					id: "2B88E5BF5ECD2B87"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -1071,7 +1096,7 @@
 					id: "74E10B2C6C5AC5F6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "brewery:beer_mug"
 					}
 					type: "item"
 				}
@@ -1102,10 +1127,11 @@
 			id: "17D504EF45B69419"
 			rewards: [
 				{
+					count: 2
 					id: "6A29AAC15CFCD339"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -1139,7 +1165,7 @@
 					id: "18FC5019C96E61B2"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "brewery:beer_mug"
 					}
 					type: "item"
 				}
@@ -1170,10 +1196,11 @@
 			id: "768336A611390011"
 			rewards: [
 				{
+					count: 2
 					id: "1D57CCFAC8D76D4A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}
@@ -1204,10 +1231,11 @@
 			id: "4CA2D58294301465"
 			rewards: [
 				{
+					count: 2
 					id: "4FCCB622597BCEE8"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}
@@ -1238,10 +1266,11 @@
 			id: "6437E6A42E927870"
 			rewards: [
 				{
+					count: 2
 					id: "7099478A05CB09C7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}
@@ -1333,7 +1362,7 @@
 					id: "504C3E7CAABE4A8D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:blaze_powder"
 					}
 					type: "item"
 				}
@@ -1364,10 +1393,11 @@
 			id: "46E50E0E18A74CD0"
 			rewards: [
 				{
+					count: 2
 					id: "77BA3512799590EA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}
@@ -1398,10 +1428,11 @@
 			id: "593B7A5996CB7CC4"
 			rewards: [
 				{
+					count: 2
 					id: "54D84B935AC4AA13"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -1435,7 +1466,7 @@
 					id: "46B2755490019F8F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:blaze_powder"
 					}
 					type: "item"
 				}
@@ -1466,10 +1497,11 @@
 			id: "0A57F3C4C2378CFD"
 			rewards: [
 				{
+					count: 2
 					id: "1CF9312F43D85FB5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}
@@ -1500,10 +1532,11 @@
 			id: "08B39C2AFD27FE11"
 			rewards: [
 				{
+					count: 2
 					id: "710C17508763D9E5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -1537,7 +1570,7 @@
 					id: "2A653256B00DA54C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:blaze_powder"
 					}
 					type: "item"
 				}
@@ -1568,10 +1601,11 @@
 			id: "38CD3AC90ADF112E"
 			rewards: [
 				{
+					count: 2
 					id: "41CF245AEB1D9B17"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}

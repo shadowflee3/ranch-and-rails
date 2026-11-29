@@ -18,9 +18,9 @@
    "desc": [
     "A Waystone is a teleport point.",
     "Right-click one to turn it on for you.",
-    "Then right-click any waystone to jump to another one you have used.",
+    "Then any waystone can send you to another one you have used.",
     "A jump can cost some experience. The list shows the cost.",
-    "You can craft more. The recipe needs a Warp Stone."
+    "Recipe and steps: &aExploring the Valley&r, quest Build a waystone."
    ],
    "rewards": [
     [
@@ -36,15 +36,11 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
     "Create trains carry you and your cargo.",
-    "Lay track, place a Train Station and build the train on it.",
-    "Drive with Train Controls.",
-    "Or give a conductor a Schedule to run it for you.",
-    "See the Brass and Rail chapter."
+    "Drive one yourself, or give a conductor a Schedule.",
+    "Steps: &a3 · Brass and Rail&r."
    ],
    "rewards": [
     [
@@ -61,15 +57,11 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
-    "A horse is the fastest way around the ranch.",
-    "Ride for short trips. No fuel needed.",
-    "Airships cross seas and mountains.",
-    "A big airship can carry a horse.",
-    "See the horse chapters and the Flight chapter."
+    "A horse is the fastest way around the ranch. No fuel needed.",
+    "Airships cross seas and mountains. A big one can carry a horse.",
+    "Steps: the horse chapters and &a5 · Flight&r."
    ],
    "rewards": [
     [
@@ -86,15 +78,13 @@
     0,
     2
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
-    "Warp Stone: jump to any waystone you have used.",
-    "It is never used up. It has a cooldown.",
+    "Warp Stone: jump to any waystone you have used. Never used up.",
     "Warp Scroll: the same, but one use.",
-    "Return Scroll: one use. It takes you back to a waystone.",
-    "Use a Blank Scroll on a waystone to bind it to that one."
+    "Return Scroll: one use. Takes you to the nearest waystone.",
+    "Blank Scroll: use it on a waystone first. Then it takes you there.",
+    "Recipes: &aExploring the Valley&r, quests Warp Stone and Travel scrolls."
    ],
    "rewards": [
     [
@@ -111,15 +101,12 @@
     2,
     2
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "desc": [
     "Warp Plates link two spots. Step on one to go to the other.",
-    "Put a Dormant Shard in a plate to attune it.",
-    "Then put that shard in the other plate.",
-    "Sharestones of the same color link to each other.",
-    "A Portstone only sends you out. You cannot arrive at one."
+    "Sharestones of one color link to each other.",
+    "A Portstone only sends you out. You cannot arrive at one.",
+    "Steps: &aExploring the Valley&r, quests Warp Plates and Sharestones."
    ],
    "rewards": [
     [
@@ -136,15 +123,12 @@
     4,
     2
    ],
-   "deps": [
-    "p4"
-   ],
+   "deps": [],
    "desc": [
     "Press &eM&r for the big map.",
-    "Right-click the map for a menu to add a waypoint.",
-    "Press &eC&r on the map to open the claim screen.",
-    "Drag with left click to claim. Drag with right click to unclaim.",
-    "Shift and left drag keeps chunks loaded while you are away."
+    "Right-click the map to add a waypoint.",
+    "Press &eC&r on the map to claim land.",
+    "Steps: &aGetting Started&r, quest Claim and keep loaded."
    ],
    "rewards": [
     [
@@ -161,15 +145,12 @@
     6,
     2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "A Comforts Sleeping Bag is a bed you carry with you.",
-    "Use it to sleep where you stand.",
-    "Sneak and use it to place it on the ground.",
     "A hammock lets you sleep through the day instead.",
-    "Carry a Return Scroll for the trip home."
+    "Carry a Return Scroll for the trip home.",
+    "Steps: &aHome Decor&r, quest Hammock nap."
    ],
    "rewards": [
     [

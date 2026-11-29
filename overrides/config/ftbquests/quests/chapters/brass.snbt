@@ -12,7 +12,59 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["36DA9BDF13A521B4"]
+			icon: {
+				count: 1
+				id: "create:blaze_burner"
+			}
+			id: "7CA9BBC1854FA455"
+			rewards: [
+				{
+					count: 32
+					id: "665808E5C6500C3C"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5098F343AF6EDF00"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "00A4638F89A9DEF2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3DD9C41CE3EB90D1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4AB68D52C6A0B2B9"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CA9BBC1854FA455"]
 			id: "1D860141D1C729E6"
 			rewards: [
 				{
@@ -396,7 +448,7 @@
 					id: "5001923CA5DA057D"
 					item: {
 						count: 1
-						id: "farmersdelight:cooking_pot"
+						id: "create:mechanical_arm"
 					}
 					type: "item"
 				}
@@ -488,7 +540,7 @@
 				}
 			]
 			x: 2.0d
-			y: -3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["202E2637DCCC0058"]
@@ -547,10 +599,10 @@
 				}
 			]
 			x: 4.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["1C13D4544D51EE7E"]
+			dependencies: ["1C13D4544D51EE7E", "099AE25931E024F2"]
 			id: "5E7F2AE7EA219D54"
 			rewards: [
 				{
@@ -605,7 +657,7 @@
 				}
 			]
 			x: 6.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5E7F2AE7EA219D54"]
@@ -654,7 +706,7 @@
 				}
 			]
 			x: 8.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["385C7839E32DCE63"]
@@ -712,10 +764,10 @@
 				}
 			]
 			x: 10.0d
-			y: -3.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["5941DA3C66E21B39"]
+			dependencies: ["15900844B452E834"]
 			id: "6DB44D1E8B7402B5"
 			rewards: [
 				{
@@ -785,8 +837,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -3.0d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["77B3994CEA377840"]
@@ -861,8 +913,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["4FABF4587683FF21"]
@@ -912,8 +964,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 8.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["118F6B37D03DA12E"]
@@ -970,8 +1022,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 10.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1BAA791ECC5BFE10"]
@@ -1047,11 +1099,11 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 12.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["7AD612E4E04F1E85"]
+			dependencies: ["7AD612E4E04F1E85", "77B3994CEA377840"]
 			id: "099AE25931E024F2"
 			rewards: [
 				{
@@ -1098,7 +1150,7 @@
 				}
 			]
 			x: 4.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["099AE25931E024F2"]
@@ -1157,7 +1209,7 @@
 				}
 			]
 			x: 6.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["75F8D0AB0F29E619"]
@@ -1206,7 +1258,7 @@
 				}
 			]
 			x: 8.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["15900844B452E834"]
@@ -1342,10 +1394,11 @@
 			id: "42DB503AD1A0F03A"
 			rewards: [
 				{
+					count: 64
 					id: "623FC2BDE2AAFE91"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "create:track"
 					}
 					type: "item"
 				}
@@ -1484,15 +1537,20 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["7AD612E4E04F1E85"]
+			dependencies: ["77B3994CEA377840"]
+			icon: {
+				count: 1
+				id: "numismatics:vendor"
+			}
 			id: "3507268AE70C8C4A"
 			optional: true
 			rewards: [
 				{
+					count: 8
 					id: "5E1F00CFEFA34432"
 					item: {
 						count: 1
-						id: "numismatics:andesite_depositor"
+						id: "create:framed_glass"
 					}
 					type: "item"
 				}
@@ -1500,12 +1558,20 @@
 					id: "1181848156AEDC9F"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "46B63A00A820AC1D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "23076CC7167B12D1"
 					type: "xp"
 					xp: 25
 				}
@@ -1515,13 +1581,29 @@
 					id: "0D81898114721B9A"
 					item: {
 						count: 1
-						id: "numismatics:vendor"
+						id: "create:framed_glass"
+					}
+					type: "item"
+				}
+				{
+					id: "23F7BBD6D0360A70"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "5584FB650E85B99E"
+					item: {
+						count: 1
+						id: "create:electron_tube"
 					}
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1D860141D1C729E6"]
@@ -1596,8 +1678,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 0.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1D860141D1C729E6"]
@@ -1655,8 +1737,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.5d
+			x: -2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["17466734EBB1731C"]
@@ -1704,11 +1786,11 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.5d
+			x: -2.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["42DB503AD1A0F03A", "6DB44D1E8B7402B5", "7D1503F1EB35B744"]
+			dependencies: ["6DB44D1E8B7402B5", "3E977416FCD61180"]
 			icon: {
 				count: 1
 				id: "create:steam_engine"
@@ -1725,7 +1807,7 @@
 					id: "459047836646BD71"
 					item: {
 						count: 1
-						id: "swem:horse_armor_gold"
+						id: "swem:adventure_saddle"
 					}
 					type: "item"
 				}
@@ -1733,7 +1815,7 @@
 					id: "7B8D34CD6F270B72"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "swem:adventure_bridle"
 					}
 					type: "item"
 				}
@@ -1741,12 +1823,28 @@
 					id: "7FB05D630A7C8995"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "swem:adventure_blanket"
 					}
 					type: "item"
 				}
 				{
 					id: "2217EF654BC13E4E"
+					item: {
+						count: 1
+						id: "swem:adventure_girth_strap"
+					}
+					type: "item"
+				}
+				{
+					id: "4B9BD1C2A7889C85"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "5A58807018155142"
 					item: {
 						count: 1
 						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
@@ -1755,7 +1853,7 @@
 				}
 				{
 					count: 6
-					id: "4B9BD1C2A7889C85"
+					id: "7F1F090896050C71"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1763,7 +1861,7 @@
 					type: "item"
 				}
 				{
-					id: "5A58807018155142"
+					id: "692A114B7161389C"
 					type: "xp"
 					xp: 300
 				}
@@ -1780,7 +1878,7 @@
 					type: "item"
 				}
 			]
-			x: 16.5d
+			x: 15.0d
 			y: 0.0d
 		}
 	]

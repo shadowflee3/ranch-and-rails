@@ -19,10 +19,11 @@
 			id: "4B37B42B6B294537"
 			rewards: [
 				{
+					count: 2
 					id: "5F11F4445E3AF071"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "42461B4140188E76"
 			rewards: [
 				{
+					count: 2
 					id: "18BCF16B00661DE6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "28675D86C740263B"
 			rewards: [
 				{
+					count: 2
 					id: "3122A81DC9DF6292"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -121,10 +124,11 @@
 			id: "7174EA4FE113CED4"
 			rewards: [
 				{
+					count: 2
 					id: "2B561B95453F318E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -155,10 +159,11 @@
 			id: "43AA331EF73275CC"
 			rewards: [
 				{
+					count: 2
 					id: "19E2650BD28029A9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -189,10 +194,11 @@
 			id: "77B7ECE63394CC8B"
 			rewards: [
 				{
+					count: 2
 					id: "062FC15C9266BF81"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -223,10 +229,11 @@
 			id: "39F34A353EBBBB1A"
 			rewards: [
 				{
+					count: 2
 					id: "0D1BBA94B0E99E8D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -257,10 +264,11 @@
 			id: "532D96F98F97CF85"
 			rewards: [
 				{
+					count: 2
 					id: "5805C9D7E91312F6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -341,10 +349,11 @@
 			id: "65D43AF818767FA0"
 			rewards: [
 				{
+					count: 2
 					id: "5E444B8C86A3BBC3"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -375,10 +384,11 @@
 			id: "1F83ABFA22FDF7A1"
 			rewards: [
 				{
+					count: 2
 					id: "5CE9767F86456687"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -409,10 +419,11 @@
 			id: "2C6AD434ABE3B742"
 			rewards: [
 				{
+					count: 2
 					id: "29C6C170E463DE48"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -443,10 +454,11 @@
 			id: "4A1C25359CE96D5A"
 			rewards: [
 				{
+					count: 2
 					id: "5FA42DB7A61D7D65"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -477,10 +489,11 @@
 			id: "242FA8B09071AF79"
 			rewards: [
 				{
+					count: 2
 					id: "7360ED8661A84623"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -511,10 +524,11 @@
 			id: "6047D3DB27ABC771"
 			rewards: [
 				{
+					count: 2
 					id: "6375B08495B8A8C6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -545,10 +559,11 @@
 			id: "1D9F687E3F4CE1DD"
 			rewards: [
 				{
+					count: 2
 					id: "48B6203E7CB50341"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -579,10 +594,11 @@
 			id: "7F716E5DFFD12124"
 			rewards: [
 				{
+					count: 2
 					id: "4B15FDB6D9D36DB8"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -662,10 +678,11 @@
 			id: "0E9501EBF3829F98"
 			rewards: [
 				{
+					count: 2
 					id: "562A14543AAD74BD"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -696,10 +713,11 @@
 			id: "3E62B59F3827ADF7"
 			rewards: [
 				{
+					count: 2
 					id: "4D97393FD4F460F1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -730,10 +748,11 @@
 			id: "31E63C0F38B44BF3"
 			rewards: [
 				{
+					count: 2
 					id: "67B6A7422F0E37EF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -764,10 +783,11 @@
 			id: "73E5FED6197C7321"
 			rewards: [
 				{
+					count: 2
 					id: "0C1515219B7DAB57"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -798,10 +818,11 @@
 			id: "6CA4868AD211D595"
 			rewards: [
 				{
+					count: 2
 					id: "6CC81602D8723550"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -832,10 +853,11 @@
 			id: "749A6BABEF7DDF56"
 			rewards: [
 				{
+					count: 2
 					id: "339CFD27519C1C36"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -866,10 +888,11 @@
 			id: "126BC5A4E64B634C"
 			rewards: [
 				{
+					count: 2
 					id: "279B32CAF20F3AEB"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -900,10 +923,11 @@
 			id: "426011532E1EB798"
 			rewards: [
 				{
+					count: 2
 					id: "162FE955BCAC7C64"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -995,7 +1019,7 @@
 					id: "66361104C57072AE"
 					item: {
 						count: 1
-						id: "swem:horse_armor_diamond"
+						id: "swem:horse_armor_gold"
 					}
 					type: "item"
 				}
@@ -1018,7 +1042,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "252E7B755753AA4F"
 					item: {
 						count: 1

@@ -616,10 +616,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "07DF4253429070AF"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "supplementaries:safe"
 					}
 					type: "item"
 				}
@@ -627,7 +628,7 @@
 					id: "5663C8B15D4C9AF2"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+						id: "minecraft:totem_of_undying"
 					}
 					type: "item"
 				}
@@ -635,7 +636,7 @@
 					id: "181B8C047CE9C29F"
 					item: {
 						count: 1
-						id: "minecraft:totem_of_undying"
+						id: "minecraft:enchanted_golden_apple"
 					}
 					type: "item"
 				}

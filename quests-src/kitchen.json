@@ -3,7 +3,7 @@
  "title": "Kitchen and Bakery",
  "icon": "farmersdelight:cooking_pot",
  "group": "side",
- "order": 6,
+ "order": 8,
  "subtitle": "Cook, bake and sell: cooked food pays far more than raw crops",
  "repeatable": false,
  "quests": [
@@ -47,13 +47,13 @@
   },
   {
    "key": "pot",
-   "title": "Cooking Pot",
+   "title": "Cooking Pot (Farmer's Delight)",
    "pos": [
     2,
     -0.5
    ],
    "desc": [
-    "The Cooking Pot makes soups, stews and big meals.",
+    "You made this pot in Homestead. Now put it to work.",
     "It needs heat below it: a Stove, a campfire or a fire.",
     "Put in the ingredients.",
     "Most meals also need a &ebowl&r in the small slot.",
@@ -64,6 +64,10 @@
      "item",
      "farmersdelight:cooking_pot",
      1
+    ],
+    [
+     "check",
+     "Cook any meal in the Cooking Pot"
     ]
    ],
    "rewards": [
@@ -83,7 +87,7 @@
   },
   {
    "key": "stove",
-   "title": "Stove",
+   "title": "Stove (Farmer's Delight)",
    "pos": [
     4,
     -3.5
@@ -210,6 +214,7 @@
     -2
    ],
    "desc": [
+    "You sold your first item in Welcome. Now sell cooked food.",
     "Right-click a Shipping Bin while holding a stack of cooked food.",
     "You get paid at sunrise.",
     "The bin takes up to 128 of one item each day.",
@@ -466,7 +471,7 @@
   },
   {
    "key": "fcpot",
-   "title": "Yeast pot",
+   "title": "Yeast pot (Farm & Charm Cooking Pot)",
    "pos": [
     4,
     3.5
@@ -548,13 +553,14 @@
   },
   {
    "key": "dough",
-   "title": "Dough",
+   "title": "Dough (Farm & Charm)",
    "pos": [
     8,
     2.5
    ],
    "desc": [
     "Dough is the base of bread, pasta and pastry.",
+    "This is the Farm & Charm Dough. Create has its own Dough. It is a different item.",
     "Mincer: wheat into Flour.",
     "Cooking Pot: Yeast.",
     "Crafting Bowl: Flour, Yeast and a water bottle.",
@@ -584,7 +590,7 @@
   },
   {
    "key": "bread",
-   "title": "Brick Stove and bread",
+   "title": "Brick Stove (Farm & Charm) and bread",
    "pos": [
     10,
     1.5

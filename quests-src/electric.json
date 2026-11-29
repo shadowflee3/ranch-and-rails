@@ -63,9 +63,8 @@
      8
     ],
     [
-     "item",
-     "mekanism:ingot_lead",
-     8
+     "check",
+     "Have 8 lead ingots (any mod)"
     ],
     [
      "item",
@@ -76,8 +75,9 @@
    "desc": [
     "Mekanism adds four more ores: tin, lead, fluorite and uranium.",
     "Tin and lead go into tanks and late machines.",
+    "Lead from Immersive Engineering is the same metal. It counts.",
     "Fluorite and uranium matter in the &6Endgame&r chapter.",
-    "Tip: no need to hunt them now. Just keep what you find in one chest."
+    "Tip: no need to hunt them now. Keep what you find in one chest."
    ],
    "rewards": [
     [
@@ -153,7 +153,8 @@
     "Machines need power. The Heat Generator is the easiest start.",
     "It burns coal, charcoal or wood, like a furnace.",
     "Lava touching it also makes a little power.",
-    "Tip: join it to your machine with Universal Cable. That is the next quest."
+    "Join it to your machine with Universal Cable. That is the next quest.",
+    "Tip: Modular Accumulators from chapter 3 can store this power too."
    ],
    "rewards": [
     [
@@ -282,7 +283,7 @@
    ],
    "pos": [
     10,
-    -1
+    0.5
    ],
    "tasks": [
     [
@@ -654,7 +655,8 @@
     "Logistical Transporter moves items.",
     "Mechanical Pipe moves liquids.",
     "Pressurized Tube moves chemicals, like oxygen.",
-    "Tip: machines can push items out by themselves. Turn on &eauto-eject&r in Side Config."
+    "Tip: machines can push items out by themselves.",
+    "Turn on &eauto-eject&r in Side Config."
    ],
    "rewards": [
     [
@@ -693,7 +695,8 @@
    "desc": [
     "A Tier Installer upgrades a machine where it stands.",
     "Right-click the machine with it.",
-    "A Basic installer turns a Smelter, Crusher or Enrichment Chamber into a &eFactory&r.",
+    "A Basic installer makes a &eFactory&r.",
+    "It works on a Smelter, Crusher or Enrichment Chamber.",
     "Tiers go in order: Basic, Advanced, Elite, Ultimate."
    ],
    "rewards": [
@@ -784,6 +787,54 @@
    ]
   },
   {
+   "key": "brine",
+   "title": "Brine and chlorine",
+   "sub": "Salt water for the x4 ore line",
+   "pos": [
+    14,
+    -5
+   ],
+   "deps": [
+    "separator"
+   ],
+   "tasks": [
+    [
+     "item",
+     "mekanism:chemical_oxidizer",
+     1
+    ],
+    [
+     "item",
+     "mekanism:rotary_condensentrator",
+     1
+    ]
+   ],
+   "desc": [
+    "Brine is very salty water. Chlorine is made from it.",
+    "Put &eSalt&r in a &eChemical Oxidizer&r. It becomes brine gas.",
+    "A &eRotary Condensentrator&r turns the gas into liquid brine.",
+    "That machine swaps any chemical between gas and liquid.",
+    "An Electrolytic Separator splits brine into sodium and chlorine.",
+    "Tip: salt blocks are found in the ground near water."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "mekanism:salt",
+     32
+    ],
+    [
+     "item",
+     "mekanism:basic_chemical_tank",
+     1
+    ]
+   ]
+  },
+  {
    "key": "purify",
    "title": "Ore tripling",
    "sub": "Three ingots from every ore",
@@ -829,7 +880,7 @@
    "key": "hcl",
    "title": "Hydrogen chloride",
    "deps": [
-    "separator"
+    "brine"
    ],
    "pos": [
     16,
@@ -843,12 +894,12 @@
     ]
    ],
    "desc": [
-    "The Chemical Infuser joins two chemicals into one.",
-    "Hydrogen + chlorine makes hydrogen chloride. The x4 ore machine needs it.",
+    "The &eChemical Infuser&r joins two chemicals into one.",
+    "Hydrogen + chlorine makes hydrogen chloride.",
+    "The x4 ore machine needs it.",
     "Hydrogen: from water in an Electrolytic Separator.",
     "Chlorine: from brine in a second Separator.",
-    "Brine: put Salt in a Chemical Oxidizer. A Rotary Condensentrator makes it liquid.",
-    "Tip: salt blocks are found in the ground near water."
+    "Pipe both in with Pressurized Tubes."
    ],
    "rewards": [
     [
@@ -857,8 +908,8 @@
     ],
     [
      "item",
-     "mekanism:salt",
-     32
+     "mekanism:basic_pressurized_tube",
+     16
     ],
     [
      "item",
@@ -928,27 +979,64 @@
     ]
    ],
    "desc": [
-    "The Digital Miner pulls ores out of the ground from where it stands.",
-    "Open it and add a filter. A tag filter with &ec:ores&r takes every ore.",
-    "Set the radius (up to 32 blocks), then press Start.",
-    "It needs a lot of power. Turn on auto-eject to send ores into pipes.",
-    "It is built from Atomic Alloy, a Robit, Teleportation Cores and Logistical Sorters.",
-    "Tip: look each part up in EMI. Atomic Alloy needs diamond and obsidian."
+    "The &eDigital Miner&r pulls ores out of the ground from where it stands.",
+    "It is a late machine. Look each part up in EMI.",
+    "Parts: Atomic Alloy, a Robit, Teleportation Cores, Logistical Sorters.",
+    "Atomic Alloy needs diamond and obsidian.",
+    "It needs a lot of power to run."
    ],
    "rewards": [
     [
      "coins",
-     256
+     192
     ],
     [
      "item",
      "mekanism:upgrade_speed",
      4
+    ]
+   ],
+   "sub": "Build it"
+  },
+  {
+   "key": "mining",
+   "title": "Set the miner to work",
+   "sub": "Filters, radius, Start",
+   "pos": [
+    18,
+    -1
+   ],
+   "deps": [
+    "miner"
+   ],
+   "icon": "minecraft:diamond_ore",
+   "tasks": [
+    [
+     "check",
+     "Start the Digital Miner and collect its ores"
+    ]
+   ],
+   "desc": [
+    "Open the miner and add a filter.",
+    "Pick 'Tag'. Type &ec:ores&r. That means every ore.",
+    "Set the radius. It goes up to 32 blocks.",
+    "Press Start.",
+    "Turn on auto-eject to send the ores into pipes."
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
     ],
     [
      "item",
      "mekanism:upgrade_energy",
      4
+    ],
+    [
+     "item",
+     "mekanism:basic_logistical_transporter",
+     16
     ]
    ]
   },
@@ -1404,7 +1492,7 @@
     "Each terminal, bus or drive uses 1 channel.",
     "A normal cable carries 8 channels. A dense cable carries 32.",
     "Smart Cable shows lit lines. One line is one channel in use.",
-    "Tip: run dense cable from the Controller, then normal cable to groups of 8 devices.",
+    "Tip: dense cable from the Controller, then normal cable to 8 devices each.",
     "Read more in the guide: &eAE2 Basics&r."
    ],
    "rewards": [
@@ -1580,7 +1668,7 @@
    ],
    "desc": [
     "Let the network craft for you.",
-    "1. In a Pattern Encoding Terminal, lay out a recipe and save it on a Blank Pattern.",
+    "1. Pattern Encoding Terminal: lay out a recipe. Save it on a Blank Pattern.",
     "2. Put the pattern in a Pattern Provider.",
     "3. Put a Molecular Assembler touching the provider. It does the crafting.",
     "4. Build a Crafting CPU. That is the next quest.",
@@ -1686,34 +1774,35 @@
   },
   {
    "key": "gate",
-   "title": "Capstone: The Electric Age",
-   "sub": "Factory and storage, both running",
+   "title": "The Electric Age",
+   "sub": "Chapter 6 complete",
    "deps": [
-    "miner",
-    "inject",
-    "cpu"
+    "enrich",
+    "me"
    ],
    "pos": [
-    20,
+    14,
     0
    ],
    "tasks": [
     [
      "item",
-     "mekanism:digital_miner",
+     "mekanism:enrichment_chamber",
      1
     ],
     [
      "item",
-     "ae2:controller",
+     "ae2:drive",
      1
     ]
    ],
    "desc": [
     "Both branches meet here.",
-    "Mekanism makes your power and metal. AE2 stores and crafts everything.",
-    "Have a Digital Miner and an ME Controller to finish the chapter.",
-    "Next is the &6Endgame&r: fusion power, the MekaSuit and antimatter."
+    "Mekanism makes your power and metal. AE2 stores everything.",
+    "Have an Enrichment Chamber and an ME Drive to finish the chapter.",
+    "The quests to the right are extras: more ore, a miner, autocrafting.",
+    "",
+    "Next on the Main Path: &67 · Endgame&r. Fusion, the MekaSuit, antimatter."
    ],
    "rewards": [
     [

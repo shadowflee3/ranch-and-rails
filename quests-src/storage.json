@@ -10,12 +10,12 @@
   {
    "key": "backpack",
    "title": "Your first backpack",
-   "sub": "Start here",
+   "sub": "Start here: backpacks",
    "desc": [
     "A backpack is a chest you carry.",
-    "Craft it from leather, string and a wooden chest.",
+    "You get your first one in &a1 · Homestead&r or &aGetting Started&r.",
+    "To craft more: leather, string and a wooden chest.",
     "Sneak and right-click the ground to place it.",
-    "The Open Backpack key opens it while you carry it. Find the key in Controls.",
     "Tip: upgrades go in the small slots on the side of the backpack screen."
    ],
    "pos": [
@@ -33,12 +33,12 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:upgrade_base",
+     "minecraft:leather",
      2
     ],
     [
      "coins",
-     32
+     8
     ]
    ],
    "shape": "square",
@@ -104,7 +104,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:pickup_upgrade",
+     "sophisticatedbackpacks:restock_upgrade",
      1
     ],
     [
@@ -137,12 +137,12 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
+     "sophisticatedbackpacks:advanced_pickup_upgrade",
      1
     ],
     [
      "coins",
-     96
+     64
     ]
    ]
   },
@@ -175,7 +175,7 @@
     ],
     [
      "coins",
-     128
+     96
     ]
    ]
   },
@@ -186,11 +186,12 @@
     "Every backpack upgrade starts from this.",
     "Craft it from leather, 4 iron ingots and 4 string.",
     "Put a finished upgrade in a side slot of the backpack.",
-    "Tip: click the upgrade's tab to change its settings."
+    "Tip: click the upgrade's tab to change its settings.",
+    "Three rows start here: pick-up, space, and tools."
    ],
    "pos": [
     2,
-    -2
+    -3.5
    ],
    "deps": [
     "backpack"
@@ -278,8 +279,8 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:void_upgrade",
-     1
+     "minecraft:ender_pearl",
+     4
     ],
     [
      "coins",
@@ -301,7 +302,7 @@
     -2
    ],
    "deps": [
-    "base"
+    "magnet"
    ],
    "tasks": [
     [
@@ -329,24 +330,25 @@
   },
   {
    "key": "refill",
-   "title": "Refill, Restock, Deposit",
+   "title": "Refill Upgrade",
    "desc": [
     "&eRefill&r keeps a stack in your hotbar topped up from the backpack.",
     "&eRestock&r fills the backpack from a chest. Sneak and right-click the chest.",
     "&eDeposit&r empties the backpack into a chest the same way.",
-    "Make any one of them to finish this quest."
+    "Make a Refill Upgrade to finish this quest."
    ],
    "pos": [
-    10,
-    -2
+    6,
+    -5
    ],
    "deps": [
-    "base"
+    "crafting"
    ],
    "tasks": [
     [
-     "check",
-     "Made a Refill, Restock or Deposit Upgrade"
+     "item",
+     "sophisticatedbackpacks:refill_upgrade",
+     1
     ]
    ],
    "rewards": [
@@ -362,10 +364,9 @@
     ],
     [
      "coins",
-     48
+     32
     ]
-   ],
-   "icon": "sophisticatedbackpacks:refill_upgrade"
+   ]
   },
   {
    "key": "stack",
@@ -378,7 +379,7 @@
    ],
    "pos": [
     4,
-    -4
+    -3.5
    ],
    "deps": [
     "base"
@@ -404,26 +405,21 @@
   },
   {
    "key": "crafting",
-   "title": "Workshop on your back",
+   "title": "Smelting Upgrade",
    "desc": [
-    "&eCrafting Upgrade&r: a crafting table in a backpack tab.",
+    "&aGetting Started&r covers the Crafting Upgrade. This is the next one.",
     "&eSmelting Upgrade&r: a furnace in a backpack tab.",
     "There are also Smoking, Blasting, Stonecutter and Anvil upgrades.",
     "Tip: smelt ore while you are still down in the mine."
    ],
    "pos": [
-    6,
-    -4
+    4,
+    -5
    ],
    "deps": [
     "base"
    ],
    "tasks": [
-    [
-     "item",
-     "sophisticatedbackpacks:crafting_upgrade",
-     1
-    ],
     [
      "item",
      "sophisticatedbackpacks:smelting_upgrade",
@@ -443,9 +439,10 @@
     ],
     [
      "coins",
-     48
+     32
     ]
-   ]
+   ],
+   "sub": "A workshop on your back"
   },
   {
    "key": "compact",
@@ -458,11 +455,11 @@
     "&6Careful:&r voided items are gone for good."
    ],
    "pos": [
-    8,
-    -4
+    6,
+    -3.5
    ],
    "deps": [
-    "base"
+    "stack"
    ],
    "tasks": [
     [
@@ -496,11 +493,11 @@
     "Put a music disc in and take your music with you."
    ],
    "pos": [
-    10,
-    -4
+    8,
+    -5
    ],
    "deps": [
-    "base"
+    "refill"
    ],
    "tasks": [
     [
@@ -529,24 +526,25 @@
   },
   {
    "key": "tank",
-   "title": "Tank and Battery",
+   "title": "Tank Upgrade",
    "desc": [
-    "&eTank Upgrade&r swaps part of the backpack for fluid storage.",
-    "&eBattery Upgrade&r swaps part of it for energy storage.",
+    "The &eTank Upgrade&r swaps part of the backpack for fluid storage.",
+    "The &eBattery Upgrade&r does the same for energy.",
     "Both use up some item slots.",
-    "Make either one to finish this quest."
+    "Make a Tank Upgrade to finish this quest."
    ],
    "pos": [
-    12,
-    -4
+    8,
+    -3.5
    ],
    "deps": [
-    "base"
+    "compact"
    ],
    "tasks": [
     [
-     "check",
-     "Made a Tank or Battery Upgrade"
+     "item",
+     "sophisticatedbackpacks:tank_upgrade",
+     1
     ]
    ],
    "rewards": [
@@ -565,29 +563,29 @@
      48
     ]
    ],
-   "optional": true,
-   "icon": "sophisticatedbackpacks:tank_upgrade"
+   "optional": true
   },
   {
    "key": "late_upgrades",
-   "title": "Everlasting and Inception",
+   "title": "Everlasting Upgrade",
    "desc": [
-    "Two late upgrades. Both need a Nether Star.",
-    "&eEverlasting&r: the backpack cannot be destroyed, despawn or fall into the void.",
-    "&eInception&r: lets you put backpacks inside this backpack.",
-    "Make either one to finish this quest."
+    "A late upgrade. It needs a Nether Star.",
+    "&eEverlasting&r: the backpack cannot be destroyed or fall into the void.",
+    "Its sister, &eInception&r, lets you put backpacks inside this backpack.",
+    "No Wither fight for you? &aRare Goods&r sells a Nether Star."
    ],
    "pos": [
-    12,
-    -2
+    10,
+    -3.5
    ],
    "deps": [
-    "refill"
+    "tank"
    ],
    "tasks": [
     [
-     "check",
-     "Made an Everlasting or Inception Upgrade"
+     "item",
+     "sophisticatedbackpacks:everlasting_upgrade",
+     1
     ]
    ],
    "rewards": [
@@ -598,16 +596,15 @@
     ],
     [
      "coins",
-     256
+     128
     ]
    ],
-   "optional": true,
-   "icon": "sophisticatedbackpacks:everlasting_upgrade"
+   "optional": true
   },
   {
    "key": "chest",
    "title": "A better chest",
-   "sub": "Start here for the storage room",
+   "sub": "Second start: the storage room",
    "desc": [
     "Sophisticated Storage chests take upgrades, like backpacks do.",
     "Craft one from 8 planks and a lever.",
@@ -780,13 +777,13 @@
    "rewards": [
     [
      "item",
-     "sophisticatedstorage:storage_link",
+     "sophisticatedstorage:stack_upgrade_tier_1",
      2
     ],
     [
      "item",
-     "sophisticatedstorage:stack_upgrade_tier_1",
-     2
+     "sophisticatedstorage:oak_storage_connector",
+     4
     ],
     [
      "coins",
@@ -826,8 +823,8 @@
    "rewards": [
     [
      "item",
-     "sophisticatedstorage:oak_storage_connector",
-     8
+     "sophisticatedstorage:storage_link",
+     2
     ],
     [
      "coins",
@@ -880,9 +877,9 @@
    "title": "Paintbrush",
    "desc": [
     "Change the look of chests and barrels.",
-    "Pick colours or materials at the &eDecoration Table&r.",
+    "Pick colors or materials at the &eDecoration Table&r.",
     "Then use the paintbrush on storage blocks in the world.",
-    "Tip: colour your barrels by what they hold."
+    "Tip: color your barrels by what they hold."
    ],
    "pos": [
     4,
@@ -933,7 +930,8 @@
     "Moving house? Use packing tape on a chest or barrel.",
     "Then break it. It keeps its items inside.",
     "Place it again in the new spot.",
-    "Craft the tape from a slime ball and paper."
+    "Craft the tape from a slime ball and paper.",
+    "No slimes around? &aRare Goods&r sells slimeballs."
    ],
    "pos": [
     6,
@@ -1015,7 +1013,6 @@
    "deps": [
     "diamond_pack",
     "controller",
-    "magnet",
     "feeding"
    ],
    "tasks": [
@@ -1062,7 +1059,7 @@
     ],
     [
      "coins",
-     512
+     256
     ],
     [
      "xp",
@@ -1108,7 +1105,7 @@
     ],
     [
      "coins",
-     512
+     256
     ]
    ],
    "optional": true,

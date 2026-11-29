@@ -4,7 +4,7 @@
  "icon": "vinery:red_wine",
  "group": "bundles",
  "order": 6,
- "subtitle": "Wine, beer and tea",
+ "subtitle": "Wine, beer and tea. The Winery and Brewery chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -149,14 +149,14 @@
    "desc": [
     "Stomp grapes in a Grapevine Pot to make juice.",
     "Then ferment the juice in a Fermentation Barrel.",
-    "",
+    "The &6Winery and Brewery&r chapter shows each step.",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
     [
      "item",
-     "vinery:grapevine_pot",
-     1
+     "vinery:oak_wine_rack_mid",
+     2
     ],
     [
      "item",
@@ -317,10 +317,16 @@
    "desc": [
     "Beer needs hops, dried grain and yeast.",
     "A Wooden Brewing Station is enough for beer.",
-    "",
+    "The &6Winery and Brewery&r chapter shows each step.",
+    "Bonus: a &eSentry Armor Trim&r template. You need one to make a Copper Station.",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
+    [
+     "item",
+     "minecraft:sentry_armor_trim_smithing_template",
+     1
+    ],
     [
      "item",
      "brewery:beer_mug",
@@ -357,7 +363,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -482,14 +488,14 @@
    ],
    "desc": [
     "Tea and coffee are brewed in a Tea Kettle.",
-    "",
+    "Hibiscus is a wild flower. Honey comes from beehives.",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
     [
      "item",
-     "herbalbrews:tea_kettle",
-     1
+     "herbalbrews:tea_blossom",
+     4
     ],
     [
      "item",
@@ -530,10 +536,10 @@
    ],
    "desc": [
     "Cheers! The cellar is stocked.",
-    "",
     "Prize: a &6Copper Brewing Station&r. You need it to brew whiskey.",
-    "It is hard to make yourself. The recipe needs a rare armor trim.",
-    "Also 2 big wine racks, a Fermentation Barrel and a Brewfest Hat."
+    "To make one yourself you need a Sentry Armor Trim template.",
+    "The &6Winery and Brewery&r chapter shows how.",
+    "Also 2 big wine racks, a Wine Box and a Brewfest Hat."
    ],
    "rewards": [
     [
@@ -548,7 +554,7 @@
     ],
     [
      "item",
-     "vinery:fermentation_barrel",
+     "vinery:wine_box",
      1
     ],
     [

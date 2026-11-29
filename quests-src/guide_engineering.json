@@ -4,7 +4,7 @@
  "icon": "immersiveengineering:hammer",
  "group": "guides",
  "order": 6,
- "subtitle": null,
+ "subtitle": "Short notes on Immersive Engineering",
  "repeatable": false,
  "quests": [
   {
@@ -18,9 +18,10 @@
    "desc": [
     "Craft it from a book and a lever.",
     "It has a page for every machine and every item in the mod.",
-    "Big machines are shown as a 3D picture. You can step through it layer by layer.",
+    "Big machines are shown as a 3D picture.",
+    "You can step through the picture layer by layer.",
     "Click a coloured word to jump to that page.",
-    "When a quest says 'follow the manual', this is the book it means."
+    "When a quest says 'see the manual', this is the book it means."
    ],
    "rewards": [
     [
@@ -37,15 +38,13 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
     "A multiblock is a big machine built from many normal blocks.",
     "1. Place every block just as the manual shows.",
     "2. Right-click one special block with the &eEngineer's Hammer&r.",
     "The blocks then change into the machine.",
-    "If nothing happens, a block is wrong or you hit the wrong block or side.",
+    "Nothing happens? A block is wrong, or you hit the wrong block.",
     "Break any part and the machine turns back into its blocks."
    ],
    "rewards": [
@@ -63,16 +62,14 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
-    "Coke Oven, Blast Furnaces: the middle block of one side.",
-    "Alloy Kiln: any side block. Metal Press: the piston.",
-    "Crusher: the middle fence on the long side with the redstone block.",
+    "Coke Oven and Blast Furnaces: the middle block of one side.",
+    "Alloy Kiln: any side. Metal Press: the piston.",
+    "Crusher: the middle fence on the side with the redstone block.",
     "Squeezer: the middle barrel. Fermenter and Arc Furnace: the cauldron.",
     "Refinery: the Heavy Engineering Block in the middle layer.",
-    "Diesel Generator: the middle Generator Block. Excavator: the back middle Heavy block."
+    "Diesel Generator: the middle Generator Block."
    ],
    "rewards": [
     [
@@ -89,15 +86,14 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "desc": [
-    "&eConnectors&r put power in or out of a block. &eRelays&r only join wires together.",
-    "Right-click the first one with a wire coil. Then right-click the second one.",
+    "&eConnectors&r put power in or out of a block.",
+    "&eRelays&r only join wires together.",
+    "Right-click one with a wire coil. Then right-click the next one.",
     "A block in the way breaks the wire. Wire cutters take a wire down.",
-    "Bare wires with power in them can shock you and your animals.",
-    "Hang them high on posts. LV and MV also come as safe insulated coils."
+    "Bare wires with power can shock you and your animals. Hang them high.",
+    "LV and MV also come as safe insulated coils."
    ],
    "rewards": [
     [
@@ -111,18 +107,16 @@
    "key": "p4",
    "title": "LV, MV and HV",
    "pos": [
-    8,
-    0
+    0,
+    2
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "desc": [
-    "There are three voltages. A wire only fits connectors of its own voltage.",
-    "&eLV&r: copper. 256 per tick per connector. Wires reach 16 blocks.",
+    "There are three voltages. A wire only fits its own kind of connector.",
+    "&eLV&r: copper. 256 per tick. Wires reach 16 blocks.",
     "&eMV&r: electrum. 1,024 per tick. Wires reach 16 blocks.",
     "&eHV&r: steel and aluminium. 4,096 per tick. Wires reach 32 blocks.",
-    "A Transformer joins LV and MV. An HV Transformer joins HV to MV or LV.",
+    "A Transformer joins LV and MV. An HV Transformer joins HV to the others.",
     "Too many connectors feeding one wire can burn it out."
    ],
    "rewards": [
@@ -137,12 +131,10 @@
    "key": "p5",
    "title": "Sides, colours and redstone",
    "pos": [
-    10,
-    0
+    2,
+    2
    ],
-   "deps": [
-    "p4"
-   ],
+   "deps": [],
    "desc": [
     "Accumulators and pumps have sides you set with the hammer.",
     "&9Blue&r means input. &6Orange&r means output. No colour means closed.",
@@ -162,18 +154,16 @@
    "key": "p6",
    "title": "Mineral veins",
    "pos": [
-    12,
-    0
+    4,
+    2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "A mineral vein is a huge patch of thin ore hidden in the ground.",
     "You never see it. Only the &eExcavator&r can dig it out.",
-    "&eSurvey Tools&r: use on stone or dirt to get a hint where a vein is.",
-    "&eCore Sample Drill&r: tells you which ores are there and how rich it is.",
-    "Place the core sample and right-click it with a map to mark the spot.",
+    "&eSurvey Tools&r: use on stone or dirt for a hint.",
+    "&eCore Sample Drill&r: shows which ores are there.",
+    "Right-click a placed core sample with a map to mark the spot.",
     "A vein holds a lot of ore, but it does run out."
    ],
    "rewards": [
@@ -188,12 +178,10 @@
    "key": "p7",
    "title": "Power for the ranch",
    "pos": [
-    14,
-    0
+    6,
+    2
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "desc": [
     "A windmill or water wheel on a dynamo is enough for a small workshop.",
     "A Garden Cloche grows wheat or carrots for the horses in any season.",

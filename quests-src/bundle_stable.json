@@ -23,7 +23,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Craft timothy bushels and string into a bale."
    ],
@@ -54,7 +54,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -83,7 +83,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -112,7 +112,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Made from timothy and alfalfa together."
    ],
@@ -193,7 +193,7 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -222,7 +222,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -251,7 +251,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -280,7 +280,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Craft sugar cubes from sugar."
    ],
@@ -360,7 +360,7 @@
    ],
    "desc": [
     "Hand in 2.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Sweet feed is made from oat bushels, sugar, an egg and an iron nugget."
    ],
@@ -391,7 +391,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -420,7 +420,8 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full.",
+    "No slimeball? 4 string and 1 Star Worm Goop make 2 leads. The Feed and Tack Shop sells leads too."
    ],
    "rewards": [
     [
@@ -505,25 +506,26 @@
    ],
    "desc": [
     "A full stable, ready for any season.",
-    "",
-    "Prize: &6Iron Horse Armor&r, a horse whistle and a tracker.",
-    "Also 3 XP potions for your horse and a stack of Quality Bales."
+    "Prize: &eCopper Horse Armor&r. It heals a badly hurt horse.",
+    "A horse needs the full Adventure tack set to wear it.",
+    "Also 2 Shining Amethyst Shards and 2 ender pearls. That is most of a whistle and a tracker.",
+    "And 3 XP potions and a stack of Quality Bales."
    ],
    "rewards": [
     [
      "item",
-     "swem:horse_armor_iron",
+     "swem:horse_armor_copper",
      1
     ],
     [
      "item",
-     "swem:whistle",
-     1
+     "swem:shining_amethyst_shard",
+     2
     ],
     [
      "item",
-     "swem:tracker",
-     1
+     "minecraft:ender_pearl",
+     2
     ],
     [
      "item",

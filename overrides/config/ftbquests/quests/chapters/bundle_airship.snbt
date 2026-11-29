@@ -78,6 +78,7 @@
 			id: "004B2838D28A4BDC"
 			rewards: [
 				{
+					count: 2
 					id: "3336F89DDC245A51"
 					item: {
 						count: 1
@@ -90,7 +91,7 @@
 					id: "490B4C6D0C359DFB"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bucket"
 					}
 					type: "item"
 				}
@@ -103,11 +104,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 4L
+					count: 2L
 					id: "30B117F36939377B"
 					item: {
 						count: 1
-						id: "aeronautics:levitite"
+						id: "aeronautics:levitite_blend_bucket"
 					}
 					type: "item"
 				}

@@ -120,7 +120,6 @@
 			id: "595944A4263A964A"
 			rewards: [
 				{
-					count: 2
 					id: "6627404B35309BF3"
 					item: {
 						count: 1
@@ -129,7 +128,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "45ED191B29A4E733"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7B7D984F706DDEB8"
 					type: "xp"
 					xp: 30
 				}
@@ -137,11 +145,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 16L
+					count: 8L
 					id: "3CB39E39395ACB4B"
 					item: {
 						count: 1
-						id: "create:brass_ingot"
+						id: "minecraft:gold_ingot"
 					}
 					type: "item"
 				}
@@ -158,11 +166,10 @@
 			id: "4B8E16EA51B5BE49"
 			rewards: [
 				{
-					count: 2
 					id: "46AB8F822F774E83"
 					item: {
 						count: 1
-						id: "create:crushing_wheel"
+						id: "create:brown_toolbox"
 					}
 					type: "item"
 				}
@@ -349,23 +356,41 @@
 			id: "7AFBD1726AD50EA2"
 			rewards: [
 				{
+					count: 4
 					id: "3B0F51B0DD1C8BCB"
 					item: {
 						count: 1
-						id: "create:wrench"
+						id: "create:gearbox"
 					}
 					type: "item"
 				}
 				{
+					count: 8
 					id: "3A71FE11BBF95D6A"
 					item: {
 						count: 1
-						id: "create:goggles"
+						id: "create:encased_chain_drive"
 					}
 					type: "item"
 				}
 				{
 					id: "04BB4AB4D54F107E"
+					item: {
+						count: 1
+						id: "create:clutch"
+					}
+					type: "item"
+				}
+				{
+					id: "44C26FE8A9FEC294"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+					type: "item"
+				}
+				{
+					id: "232895DDD67DCD3C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -374,7 +399,7 @@
 				}
 				{
 					count: 2
-					id: "44C26FE8A9FEC294"
+					id: "689C8DE2ED4524D3"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -382,7 +407,7 @@
 					type: "item"
 				}
 				{
-					id: "232895DDD67DCD3C"
+					id: "03347CD6FE0A7E3D"
 					type: "xp"
 					xp: 60
 				}
@@ -515,11 +540,11 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 4L
+					count: 16L
 					id: "3A9923D65EA512DF"
 					item: {
 						count: 1
-						id: "create:electron_tube"
+						id: "create:copper_sheet"
 					}
 					type: "item"
 				}
@@ -536,10 +561,11 @@
 			id: "543BD02AF22F371B"
 			rewards: [
 				{
+					count: 4
 					id: "4D4780688E8348EA"
 					item: {
 						count: 1
-						id: "create:mechanical_arm"
+						id: "create:andesite_tunnel"
 					}
 					type: "item"
 				}
@@ -548,7 +574,7 @@
 					id: "6E72A8B652C1AE8A"
 					item: {
 						count: 1
-						id: "create:precision_mechanism"
+						id: "create:weighted_ejector"
 					}
 					type: "item"
 				}
@@ -595,20 +621,18 @@
 			id: "044848536A0C9C01"
 			rewards: [
 				{
-					count: 64
 					id: "4252303071C82D63"
 					item: {
 						count: 1
-						id: "create:track"
+						id: "create:wand_of_symmetry"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "79B4608B2A8CA3D8"
 					item: {
 						count: 1
-						id: "create:track_station"
+						id: "create:extendo_grip"
 					}
 					type: "item"
 				}
@@ -616,47 +640,13 @@
 					id: "7F5941A24AA784C4"
 					item: {
 						count: 1
-						id: "create:controls"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1236C8D08FAFF71C"
-					item: {
-						count: 1
-						id: "create:schedule"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "4B766312053CFB9C"
-					item: {
-						count: 1
-						id: "create:railway_casing"
-					}
-					type: "item"
-				}
-				{
-					id: "21806C79FFFDBD5E"
-					item: {
-						count: 1
-						id: "create:blaze_burner"
-					}
-					type: "item"
-				}
-				{
-					id: "65F42EDA3F371A8A"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:magnet_upgrade"
+						id: "sophisticatedbackpacks:advanced_pickup_upgrade"
 					}
 					type: "item"
 				}
 				{
 					count: 6
-					id: "248A6C7AF746D2CE"
+					id: "1236C8D08FAFF71C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -664,7 +654,7 @@
 					type: "item"
 				}
 				{
-					id: "76792A085AAA9B85"
+					id: "4B766312053CFB9C"
 					type: "xp"
 					xp: 300
 				}

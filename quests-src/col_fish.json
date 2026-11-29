@@ -4,7 +4,7 @@
  "icon": "aquaculture:smallmouth_bass",
  "group": "collection",
  "order": 1,
- "subtitle": "Catch every fish in the pack",
+ "subtitle": "Catch every fish in the pack. The Fishing chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -24,8 +24,9 @@
    "icon": "minecraft:cod",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "minecraft:salmon",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "minecraft:tropical_fish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "minecraft:pufferfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "aquaculture:jellyfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "aquaculture:red_grouper",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:light_hook",
+     1
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "aquaculture:tuna",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "aquaculture:atlantic_herring",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -269,6 +277,7 @@
    "desc": [
     "Fish from oceans and beaches.",
     "A better rod and hook help a lot.",
+    "The &6Fishing&r chapter shows rods, hooks and bait.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -310,8 +319,9 @@
    "icon": "aquaculture:smallmouth_bass",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -339,8 +349,9 @@
    "icon": "aquaculture:brown_trout",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -368,8 +379,9 @@
    "icon": "aquaculture:catfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -397,8 +409,9 @@
    "icon": "aquaculture:bluegill",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:redstone_hook",
+     1
     ],
     [
      "xp",
@@ -426,8 +439,9 @@
    "icon": "aquaculture:carp",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -455,8 +469,9 @@
    "icon": "aquaculture:perch",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -484,8 +499,9 @@
    "icon": "aquaculture:minnow",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -513,8 +529,9 @@
    "icon": "aquaculture:gar",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -542,8 +559,9 @@
    "icon": "aquaculture:muskellunge",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -625,8 +643,9 @@
    "icon": "aquaculture:atlantic_cod",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:heavy_hook",
+     1
     ],
     [
      "xp",
@@ -654,8 +673,9 @@
    "icon": "aquaculture:blackfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -683,8 +703,9 @@
    "icon": "aquaculture:pacific_halibut",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -712,8 +733,9 @@
    "icon": "aquaculture:pollock",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -741,8 +763,9 @@
    "icon": "aquaculture:rainbow_trout",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -770,8 +793,9 @@
    "icon": "aquaculture:pink_salmon",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -799,8 +823,9 @@
    "icon": "aquaculture:atlantic_halibut",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:note_hook",
+     1
     ],
     [
      "xp",
@@ -880,8 +905,9 @@
    "icon": "aquaculture:arapaima",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -910,8 +936,9 @@
    "icon": "aquaculture:piranha",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -940,8 +967,9 @@
    "icon": "aquaculture:tambaqui",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -970,8 +998,9 @@
    "icon": "aquaculture:bayad",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -1000,8 +1029,9 @@
    "icon": "aquaculture:boulti",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -1030,8 +1060,9 @@
    "icon": "aquaculture:capitaine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:iron_hook",
+     1
     ],
     [
      "xp",
@@ -1060,8 +1091,9 @@
    "icon": "aquaculture:synodontis",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -1090,8 +1122,9 @@
    "icon": "aquaculture:leech",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -1172,8 +1205,9 @@
    "icon": "aquaculture:goldfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -1201,8 +1235,9 @@
    "icon": "aquaculture:tin_can",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -1230,8 +1265,9 @@
    "icon": "aquaculture:driftwood",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -1259,8 +1295,9 @@
    "icon": "aquaculture:algae",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:bobber",
+     1
     ],
     [
      "xp",
@@ -1288,8 +1325,9 @@
    "icon": "aquaculture:fish_bones",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -1317,8 +1355,9 @@
    "icon": "aquaculture:message_in_a_bottle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:seagrass",
+     2
     ],
     [
      "xp",
@@ -1346,8 +1385,9 @@
    "icon": "aquaculture:box",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -1375,8 +1415,9 @@
    "icon": "aquaculture:treasure_chest",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:charcoal",
+     2
     ],
     [
      "xp",
@@ -1456,8 +1497,9 @@
    "icon": "aquaculture:brown_shrooma",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:worm",
+     3
     ],
     [
      "xp",
@@ -1486,8 +1528,9 @@
    "icon": "aquaculture:red_shrooma",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "aquaculture:fishing_line",
+     1
     ],
     [
      "xp",

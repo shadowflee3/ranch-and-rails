@@ -8,7 +8,7 @@
 		id: "swem:saddle_rack"
 	}
 	id: "0AD2F052E5E1673B"
-	order_index: 8
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
@@ -101,7 +101,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4E78FE32922C673D"]
+			dependencies: ["2AE08A27938AAC25"]
 			id: "254D9077254800C4"
 			optional: true
 			rewards: [
@@ -142,7 +142,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
+			x: 4.0d
 			y: -1.5d
 		}
 		{
@@ -289,7 +289,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 2.0d
 			y: -3.0d
 		}
 		{
@@ -301,7 +301,7 @@
 					id: "1ABFD4CB78414969"
 					item: {
 						count: 1
-						id: "swem:horse_armor_cloth"
+						id: "swem:horse_armor_leather"
 					}
 					type: "item"
 				}
@@ -346,8 +346,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: 2.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["6B7A4B44CF5C7F69"]
@@ -390,7 +390,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
+			x: 4.0d
 			y: -3.0d
 		}
 		{
@@ -440,7 +440,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 4.0d
 			y: -4.5d
 		}
 		{
@@ -543,8 +543,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.5d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["1BD2EEF3E8ABB1BA"]
@@ -587,8 +587,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 6.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["00026FAB1768A205"]
@@ -651,32 +651,42 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.0d
+			x: 6.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["086D63560AAFF322"]
+			dependencies: ["086D63560AAFF322", "00026FAB1768A205"]
 			id: "5702472304EA036B"
 			rewards: [
 				{
+					count: 64
 					id: "6678402C14213645"
 					item: {
 						count: 1
-						id: "swem:measurement_tool"
+						id: "minecraft:sand"
 					}
 					type: "item"
 				}
 				{
-					count: 3
+					count: 8
 					id: "19ADF2452EA3B5A9"
 					item: {
 						count: 1
-						id: "swem:western_barrel"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
 				{
+					count: 6
 					id: "213585BBA6B8EB9A"
+					item: {
+						count: 1
+						id: "swem:western_pole"
+					}
+					type: "item"
+				}
+				{
+					id: "75CBF62F20B0458F"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -685,7 +695,7 @@
 				}
 				{
 					count: 2
-					id: "75CBF62F20B0458F"
+					id: "779D2B5C84134704"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -693,7 +703,7 @@
 					type: "item"
 				}
 				{
-					id: "779D2B5C84134704"
+					id: "5167A9190FBF7620"
 					type: "xp"
 					xp: 25
 				}
@@ -746,32 +756,24 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 1.5d
+			x: 8.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["086D63560AAFF322", "742C38C4234EB39D", "00026FAB1768A205", "5702472304EA036B"]
+			dependencies: ["5702472304EA036B", "742C38C4234EB39D"]
 			id: "6B4769B0A12BC30B"
 			rewards: [
 				{
 					id: "56E049D2D54EF2FC"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
-					}
-					type: "item"
-				}
-				{
-					id: "6060824707A50CBE"
-					item: {
-						count: 1
-						id: "waystones:waystone"
+						id: "swem:horse_armor_iron"
 					}
 					type: "item"
 				}
 				{
 					count: 2
-					id: "7035A6F855821846"
+					id: "6060824707A50CBE"
 					item: {
 						count: 1
 						id: "swem:all_xp_potion"
@@ -779,10 +781,19 @@
 					type: "item"
 				}
 				{
+					id: "7035A6F855821846"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 6
 					id: "55BBE395534C1277"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -800,8 +811,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
-			y: -1.5d
+			x: 10.5d
+			y: 0.0d
 		}
 	]
 }

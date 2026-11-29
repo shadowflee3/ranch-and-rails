@@ -4,7 +4,7 @@
  "icon": "ae2:controller",
  "group": "guides",
  "order": 8,
- "subtitle": null,
+ "subtitle": "Short notes on AE2 storage, channels and autocrafting",
  "repeatable": false,
  "quests": [
   {
@@ -36,9 +36,7 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
     "A channel is one device's line to the Controller.",
     "Terminals, buses, drives and interfaces each use 1 channel.",
@@ -62,9 +60,7 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
     "Build the network like a tree.",
     "Trunk: dense cable from a Controller face.",
@@ -88,9 +84,7 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "desc": [
     "P2P tunnels pack many channels into one cable.",
     "They are a tool for very large bases.",
@@ -113,9 +107,7 @@
     0,
     2
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "desc": [
     "Cells come in 1k, 4k, 16k, 64k and 256k. That is their size in bytes.",
     "8 items use 1 byte. A stack of 64 uses 8 bytes.",
@@ -138,9 +130,7 @@
     2,
     2
    ],
-   "deps": [
-    "p4"
-   ],
+   "deps": [],
    "desc": [
     "Every cell holds at most 63 different kinds of item.",
     "Each new kind also uses up some bytes.",
@@ -163,9 +153,7 @@
     4,
     2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "You need three things.",
     "Patterns: recipes saved in a Pattern Encoding Terminal.",
@@ -189,9 +177,7 @@
     6,
     2
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "desc": [
     "Crafting Patterns are for crafting table recipes.",
     "Processing Patterns are for machines, like a furnace or a Mekanism machine.",

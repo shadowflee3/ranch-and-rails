@@ -4,7 +4,7 @@
  "icon": "plushie_buddies:plushie_cat",
  "group": "collection",
  "order": 4,
- "subtitle": "Sew a shelf full of plushies",
+ "subtitle": "Sew a shelf full of plushies at the Sewing Machine",
  "repeatable": false,
  "quests": [
   {
@@ -24,8 +24,9 @@
    "icon": "plushie_buddies:plushie_cat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "plushie_buddies:plushie_cow",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "plushie_buddies:plushie_chicken",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "plushie_buddies:plushie_donkey",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "plushie_buddies:plushie_pig",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "plushie_buddies:plushie_sheep",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "plushie_buddies:plushie_rabbit",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "plushie_buddies:plushie_goat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -266,9 +274,9 @@
     ]
    ],
    "desc": [
-    "Plushies are sewn at the plushie Workbench.",
+    "Plushies are sewn at the &eSewing Machine&r.",
     "Each one needs fabric, stuffing, thread and a sewing needle.",
-    "",
+    "The &6Home Decor&r chapter shows the Sewing Machine.",
     "Collect every item in this row. Then tick the box."
    ],
    "rewards": [
@@ -314,8 +322,9 @@
    "icon": "plushie_buddies:plushie_horse",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -343,8 +352,9 @@
    "icon": "plushie_buddies:plushie_mule",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -372,8 +382,9 @@
    "icon": "plushie_buddies:plushie_llama",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -401,8 +412,9 @@
    "icon": "plushie_buddies:plushie_camel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -430,8 +442,9 @@
    "icon": "plushie_buddies:plushie_wolf",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -459,8 +472,9 @@
    "icon": "plushie_buddies:plushie_fox",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -488,8 +502,9 @@
    "icon": "plushie_buddies:plushie_bee",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -517,8 +532,9 @@
    "icon": "plushie_buddies:plushie_parrot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -603,8 +619,9 @@
    "icon": "plushie_buddies:plushie_allay",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -632,8 +649,9 @@
    "icon": "plushie_buddies:plushie_axolotl",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -661,8 +679,9 @@
    "icon": "plushie_buddies:plushie_dolphin",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -690,8 +709,9 @@
    "icon": "plushie_buddies:plushie_armadillo",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -719,8 +739,9 @@
    "icon": "plushie_buddies:plushie_bat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -748,8 +769,9 @@
    "icon": "plushie_buddies:plushie_panda",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -777,8 +799,9 @@
    "icon": "plushie_buddies:plushie_polar_bear",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -806,8 +829,9 @@
    "icon": "plushie_buddies:plushie_frog",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -892,8 +916,9 @@
    "icon": "plushie_buddies:plushie_turtle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -921,8 +946,9 @@
    "icon": "plushie_buddies:plushie_squid",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -950,8 +976,9 @@
    "icon": "plushie_buddies:plushie_glow_squid",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -979,8 +1006,9 @@
    "icon": "plushie_buddies:plushie_pufferfish",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -1008,8 +1036,9 @@
    "icon": "plushie_buddies:plushie_sniffer",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -1037,8 +1066,9 @@
    "icon": "plushie_buddies:plushie_mooshroom",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -1066,8 +1096,9 @@
    "icon": "plushie_buddies:plushie_villager",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -1095,8 +1126,9 @@
    "icon": "plushie_buddies:plushie_iron_golem",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -1181,8 +1213,9 @@
    "icon": "plushie_buddies:plushie_creeper",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -1210,8 +1243,9 @@
    "icon": "plushie_buddies:plushie_zombie",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -1239,8 +1273,9 @@
    "icon": "plushie_buddies:plushie_skeleton",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",
@@ -1268,8 +1303,9 @@
    "icon": "plushie_buddies:plushie_spider",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:thread",
+     1
     ],
     [
      "xp",
@@ -1297,8 +1333,9 @@
    "icon": "plushie_buddies:plushie_enderman",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:fabric",
+     1
     ],
     [
      "xp",
@@ -1326,8 +1363,9 @@
    "icon": "plushie_buddies:plushie_witch",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "plushie_buddies:stuffing",
+     1
     ],
     [
      "xp",
@@ -1355,8 +1393,9 @@
    "icon": "plushie_buddies:plushie_slime",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:string",
+     2
     ],
     [
      "xp",
@@ -1384,8 +1423,9 @@
    "icon": "plushie_buddies:plushie_phantom",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:white_wool",
+     1
     ],
     [
      "xp",

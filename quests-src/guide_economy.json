@@ -37,15 +37,12 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
-    "Right-click a Shipping Bin with a stack to sell it.",
-    "You are paid at sunrise, in the biggest coins.",
-    "If you were offline, you are paid when you log in.",
-    "Right-click with an empty hand to see what you are owed.",
-    "Each item has a daily limit: 128, or 512 for raw crops."
+    "Sell at the Shipping Bin. You are paid at sunrise.",
+    "Daily limit per item: 128. Raw crops: 512.",
+    "Offline at sunrise? You are paid when you log in.",
+    "How to: &aMarket and Trade&r, quest The Shipping Bin."
    ],
    "rewards": [
     [
@@ -62,15 +59,13 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
     "Raw crops: 4 for 1 Spur.",
     "Cooked meals: about 3 to 12 Spurs each.",
-    "Tea 5. Beer 8. Wine 12. Whiskey 20.",
-    "Also sold: eggs, white wool, milk, honey, leather, pumpkins, melons.",
-    "Emeralds pay 4 and diamonds 16.",
+    "Tea and coffee 5. Beer 8. Wine, mead and cider 12. Whiskey 20.",
+    "Also sold: eggs, wool, honey, leather, pumpkins, melons.",
+    "Milk 2, and you get the bucket back. Emeralds 4. Diamonds 16.",
     "Blocks, tools and furniture do not sell."
    ],
    "rewards": [
@@ -88,16 +83,14 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "desc": [
-    "The &6Shop&r chapters sell goods for coins.",
-    "Building Shop: wood, stone, glass, lights.",
+    "The &6Shop&r chapters sell goods for coins. You can repeat them.",
+    "Building Shop: wood, stone, glass, a Blaze Burner.",
     "Feed and Tack Shop: hay, feed, saddles.",
     "Decor Shop: furniture sets, lamps, plants.",
-    "Seed and Sapling Shop: seeds, trees, flowers.",
-    "Shop quests take the coins and can be repeated."
+    "Seed and Sapling Shop: seeds, trees, kelp, soil.",
+    "Rare Goods: hard-to-find items, and big prizes for big coins."
    ],
    "rewards": [
     [
@@ -114,15 +107,12 @@
     0,
     2
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
-    "Shops want exact coins.",
-    "You cannot craft one coin into another.",
-    "Early on: use the coin change quests in &aMarket and Trade&r.",
-    "Later: put coins in a Bank Terminal.",
-    "Take them out as the size you need."
+    "Shops want exact coins. Quest rewards pay in big coins.",
+    "Swap them for free in &aMarket and Trade&r.",
+    "Look for the square coin change quests at the start.",
+    "A Bank Terminal swaps coins too."
    ],
    "rewards": [
     [
@@ -139,15 +129,12 @@
     2,
     2
    ],
-   "deps": [
-    "p4"
-   ],
+   "deps": [],
    "desc": [
-    "A Bank Terminal opens your own account.",
-    "Money in the bank is safe if you die.",
-    "A Bank Card binds to you when you right-click with it.",
-    "Hold the card and right-click a Vendor to pay from the bank.",
-    "A Blaze Banker is an extra account you can share."
+    "Bank Terminal: your own account. Safe if you die.",
+    "Bank Card: pays a Vendor straight from your account.",
+    "Blaze Banker: an extra account you can share.",
+    "Steps: &aMarket and Trade&r, quests Open a bank account to Shared account."
    ],
    "rewards": [
     [
@@ -164,16 +151,11 @@
     4,
     2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "A Vendor is your own small shop block.",
-    "Sneak and right-click it to set it up.",
     "Sell mode sells your stock. Buy mode buys from players.",
-    "Players right-click to trade. Sneak to trade a full stack.",
-    "Put your bound Bank Card inside to bank the takings.",
-    "ID Cards in the trust list let a friend manage it."
+    "Steps: &aMarket and Trade&r, quest Open a shop."
    ],
    "rewards": [
     [
@@ -190,15 +172,11 @@
     6,
     2
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "desc": [
     "A Depositor gives a redstone pulse when someone pays.",
-    "Sneak and right-click the top to set the price.",
-    "Use it for a toll gate, a paid door or a ride.",
     "Andesite: one kind of coin. Brass: mixed prices.",
-    "A redstone signal locks it."
+    "Steps: &aMarket and Trade&r, quest Coin-operated."
    ],
    "rewards": [
     [

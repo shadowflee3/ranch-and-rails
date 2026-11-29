@@ -40,9 +40,9 @@
     "You collected everything the valley has to offer.",
     "That is all ten collections. Crops, Seeds, Fish, Foods, Drinks,",
     "Plushies, Tack, Horse Care, Minerals and Machines.",
-    "",
     "Grand prize: an &6Elytra&r, a &6Netherite Backpack&r and a &6Beacon&r.",
-    "Also Netherite Horse Armor, 2 Totems, the Wither plushie and 8 Suns."
+    "Also Netherite Horse Armor and 2 Totems.",
+    "To show off: gold, silver and bronze trophies, a Champion ribbon and 3 rare plushies."
    ],
    "rewards": [
     [
@@ -82,8 +82,33 @@
     ],
     [
      "item",
-     "numismatics:sun",
-     8
+     "swem:trophy_gold",
+     1
+    ],
+    [
+     "item",
+     "swem:trophy_silver",
+     1
+    ],
+    [
+     "item",
+     "swem:trophy_bronze",
+     1
+    ],
+    [
+     "item",
+     "swem:ribbon_champion",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_ghast",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_shulker",
+     1
     ],
     [
      "xp",

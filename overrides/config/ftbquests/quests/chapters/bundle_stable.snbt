@@ -553,23 +553,25 @@
 					id: "7AD6A5B1C9383A78"
 					item: {
 						count: 1
-						id: "swem:horse_armor_iron"
+						id: "swem:horse_armor_copper"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "621F10FABA11E94F"
 					item: {
 						count: 1
-						id: "swem:whistle"
+						id: "swem:shining_amethyst_shard"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "51442AAF9C77962D"
 					item: {
 						count: 1
-						id: "swem:tracker"
+						id: "minecraft:ender_pearl"
 					}
 					type: "item"
 				}

@@ -166,10 +166,11 @@
 			id: "5922B28D74F6C279"
 			rewards: [
 				{
+					count: 2
 					id: "783E0247EAEDC7BE"
 					item: {
 						count: 1
-						id: "vinery:grapevine_pot"
+						id: "vinery:oak_wine_rack_mid"
 					}
 					type: "item"
 				}
@@ -364,8 +365,16 @@
 			id: "254DA9A62EEF01C8"
 			rewards: [
 				{
-					count: 4
 					id: "0E94196BED2858F8"
+					item: {
+						count: 1
+						id: "minecraft:sentry_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "263563DDCDE664AE"
 					item: {
 						count: 1
 						id: "brewery:beer_mug"
@@ -374,7 +383,7 @@
 				}
 				{
 					count: 8
-					id: "263563DDCDE664AE"
+					id: "3A1ADBD42C4A3EA9"
 					item: {
 						count: 1
 						id: "farm_and_charm:yeast"
@@ -382,7 +391,7 @@
 					type: "item"
 				}
 				{
-					id: "3A1ADBD42C4A3EA9"
+					id: "02036F333CC98FA8"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -391,7 +400,7 @@
 				}
 				{
 					count: 2
-					id: "02036F333CC98FA8"
+					id: "2ABA7D1C9A1E286C"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -399,7 +408,7 @@
 					type: "item"
 				}
 				{
-					id: "2ABA7D1C9A1E286C"
+					id: "6A0BDDCFBF892E65"
 					type: "xp"
 					xp: 60
 				}
@@ -556,10 +565,11 @@
 			id: "7D6B1F95F72128CD"
 			rewards: [
 				{
+					count: 4
 					id: "5685F539901EF9CD"
 					item: {
 						count: 1
-						id: "herbalbrews:tea_kettle"
+						id: "herbalbrews:tea_blossom"
 					}
 					type: "item"
 				}
@@ -635,7 +645,7 @@
 					id: "7F3D9D4B7DBC8BF8"
 					item: {
 						count: 1
-						id: "vinery:fermentation_barrel"
+						id: "vinery:wine_box"
 					}
 					type: "item"
 				}

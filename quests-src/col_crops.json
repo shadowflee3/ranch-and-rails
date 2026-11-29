@@ -4,7 +4,7 @@
  "icon": "minecraft:wheat",
  "group": "collection",
  "order": 0,
- "subtitle": "Grow one of every crop in the valley",
+ "subtitle": "Grow one of every crop. The Farm and Garden chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -24,8 +24,9 @@
    "icon": "minecraft:wheat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "minecraft:carrot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "minecraft:potato",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "minecraft:beetroot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "minecraft:pumpkin",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "minecraft:melon",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "minecraft:sugar_cane",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "minecraft:bamboo",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -300,16 +308,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "farmersdelight:tomato",
-     1
+     "check",
+     "Hold a tomato (either kind)"
     ]
    ],
    "icon": "farmersdelight:tomato",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:tomato_seeds",
+     3
     ],
     [
      "xp",
@@ -317,8 +325,8 @@
     ]
    ],
    "desc": [
-    "This is the Farmer's Delight tomato.",
-    "Hold one to tick this off. You keep it."
+    "Farmer's Delight and Farm & Charm both add a tomato.",
+    "Either kind counts. Tick the box when you have one."
    ]
   },
   {
@@ -338,8 +346,9 @@
    "icon": "farmersdelight:cabbage",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",
@@ -359,16 +368,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "farmersdelight:onion",
-     1
+     "check",
+     "Hold an onion (either kind)"
     ]
    ],
    "icon": "farmersdelight:onion",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -376,8 +385,8 @@
     ]
    ],
    "desc": [
-    "This is the Farmer's Delight onion.",
-    "Hold one to tick this off. You keep it."
+    "Farmer's Delight and Farm & Charm both add an onion.",
+    "Either kind counts. Tick the box when you have one."
    ]
   },
   {
@@ -397,8 +406,9 @@
    "icon": "farmersdelight:rice",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
     ],
     [
      "xp",
@@ -427,8 +437,9 @@
    "icon": "farm_and_charm:lettuce",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -456,8 +467,9 @@
    "icon": "farm_and_charm:strawberry",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -485,8 +497,9 @@
    "icon": "farm_and_charm:corn",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -514,8 +527,9 @@
    "icon": "farm_and_charm:barley",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",
@@ -555,6 +569,7 @@
    "desc": [
     "Vegetables from Farmer's Delight and Farm & Charm.",
     "Look for wild plants in the world and break them for seeds.",
+    "The &6Farm and Garden&r chapter shows soil, seasons and sprinklers.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -588,16 +603,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "farm_and_charm:oat",
-     1
+     "check",
+     "Hold oat (Farm & Charm oat or a SWEM Oat Bushel)"
     ]
    ],
    "icon": "farm_and_charm:oat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -605,7 +620,8 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Farm & Charm oat is for the kitchen. SWEM oat is for horses.",
+    "Either kind counts. Tick the box when you have one."
    ]
   },
   {
@@ -625,8 +641,9 @@
    "icon": "brewery:hops",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
     ],
     [
      "xp",
@@ -655,8 +672,9 @@
    "icon": "herbalbrews:green_tea_leaf",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -684,8 +702,9 @@
    "icon": "herbalbrews:coffee_beans",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -713,8 +732,9 @@
    "icon": "herbalbrews:rooibos_leaf",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -742,8 +762,9 @@
    "icon": "herbalbrews:yerba_mate_leaf",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",
@@ -771,8 +792,9 @@
    "icon": "herbalbrews:lavender",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -800,8 +822,9 @@
    "icon": "herbalbrews:hibiscus",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
     ],
     [
      "xp",
@@ -840,6 +863,7 @@
    ],
    "desc": [
     "Plants for beer, tea and coffee.",
+    "The &6Winery and Brewery&r chapter shows what to brew from them.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -881,8 +905,9 @@
    "icon": "vinery:red_grape",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -910,8 +935,9 @@
    "icon": "vinery:white_grape",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -939,8 +965,9 @@
    "icon": "vinery:savanna_grapes_red",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:savanna_grape_seeds_red",
+     2
     ],
     [
      "xp",
@@ -968,8 +995,9 @@
    "icon": "vinery:savanna_grapes_white",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:savanna_grape_seeds_white",
+     2
     ],
     [
      "xp",
@@ -997,8 +1025,9 @@
    "icon": "vinery:taiga_grapes_red",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:taiga_grape_seeds_red",
+     2
     ],
     [
      "xp",
@@ -1026,8 +1055,9 @@
    "icon": "vinery:taiga_grapes_white",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:taiga_grape_seeds_white",
+     2
     ],
     [
      "xp",
@@ -1055,8 +1085,9 @@
    "icon": "vinery:jungle_grapes_red",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:jungle_grape_seeds_red",
+     2
     ],
     [
      "xp",
@@ -1084,8 +1115,9 @@
    "icon": "vinery:jungle_grapes_white",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:jungle_grape_seeds_white",
+     2
     ],
     [
      "xp",
@@ -1125,6 +1157,7 @@
    "desc": [
     "Grapes come in red and white.",
     "Savanna, taiga and jungle each have their own grapes.",
+    "Grow them on Grapevine Stems. See the &6Winery and Brewery&r chapter.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -1136,8 +1169,8 @@
     ],
     [
      "item",
-     "vinery:grapevine_pot",
-     1
+     "vinery:oak_lattice",
+     8
     ],
     [
      "coins",
@@ -1166,8 +1199,9 @@
    "icon": "vinery:cherry",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -1196,8 +1230,9 @@
    "icon": "minecraft:apple",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",
@@ -1225,8 +1260,9 @@
    "icon": "minecraft:sweet_berries",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -1254,8 +1290,9 @@
    "icon": "minecraft:glow_berries",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
     ],
     [
      "xp",
@@ -1283,8 +1320,9 @@
    "icon": "minecraft:cocoa_beans",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -1312,8 +1350,9 @@
    "icon": "swem:timothy_bushel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -1341,8 +1380,9 @@
    "icon": "swem:alfalfa_bushel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -1370,8 +1410,9 @@
    "icon": "immersiveengineering:hemp_fiber",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
     ],
     [
      "xp",

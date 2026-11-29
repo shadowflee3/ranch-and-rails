@@ -24,8 +24,9 @@
    "icon": "swem:timothy_bale",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "swem:alfalfa_bale",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "swem:oat_bale",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "swem:quality_bale",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "swem:sweet_feed",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "swem:sugar_cube",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "swem:paddock_feeder",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "swem:water_trough",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -308,8 +316,9 @@
    "icon": "swem:brush",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -337,8 +346,9 @@
    "icon": "swem:hose",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -366,8 +376,9 @@
    "icon": "swem:whistle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -395,8 +406,9 @@
    "icon": "swem:tracker",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -424,8 +436,9 @@
    "icon": "swem:vet_check_bag",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -453,8 +466,9 @@
    "icon": "swem:measurement_tool",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -482,8 +496,9 @@
    "icon": "swem:fence_tool",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -511,8 +526,9 @@
    "icon": "swem:helmet_riding",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -592,8 +608,9 @@
    "icon": "swem:toy_jolly_ball",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -621,8 +638,9 @@
    "icon": "swem:toy_lick_salt",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -650,8 +668,9 @@
    "icon": "swem:toy_scratchy_pole",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -679,8 +698,9 @@
    "icon": "swem:toy_string_treats",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -708,8 +728,9 @@
    "icon": "swem:saddle_rack",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -737,8 +758,9 @@
    "icon": "swem:bridle_rack",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -766,8 +788,9 @@
    "icon": "swem:horse_armor_rack",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -795,8 +818,9 @@
    "icon": "swem:hitching_ring",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:carrot",
+     2
     ],
     [
      "xp",
@@ -861,7 +885,7 @@
   },
   {
    "key": "done",
-   "title": "Horse Care complete",
+   "title": "Horse Supplies complete",
    "sub": "Finish every row",
    "deps": [
     "m1",
@@ -883,14 +907,14 @@
    ],
    "desc": [
     "Your horses have everything they need.",
-    "",
-    "Prize: &6Diamond Horse Armor&r and 4 XP potions for your horse.",
+    "Prize: &eGold Horse Armor&r and 4 XP potions for your horse.",
+    "A horse needs the full Adventure tack set to wear it.",
     "Also a stack of Quality Bales."
    ],
    "rewards": [
     [
      "item",
-     "swem:horse_armor_diamond",
+     "swem:horse_armor_gold",
      1
     ],
     [
@@ -905,7 +929,7 @@
     ],
     [
      "coins",
-     1024
+     512
     ],
     [
      "xp",

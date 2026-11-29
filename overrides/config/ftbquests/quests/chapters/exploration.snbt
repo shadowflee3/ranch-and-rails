@@ -8,7 +8,7 @@
 		id: "minecraft:spyglass"
 	}
 	id: "1A3A4A359C3A11A0"
-	order_index: 15
+	order_index: 16
 	quest_links: [ ]
 	quests: [
 		{
@@ -35,7 +35,7 @@
 					id: "1081D52C31E5FA76"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -73,20 +73,12 @@
 					id: "3BF0D09607BD214F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "2D5FCFF44417F74D"
-					item: {
-						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					id: "509FE6432C47864D"
+					id: "2D5FCFF44417F74D"
 					type: "xp"
 					xp: 25
 				}
@@ -122,7 +114,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "4AC1EEAFDCA6149D"
 					item: {
 						count: 1
@@ -158,7 +149,7 @@
 			id: "35179E1CCA6C0280"
 			rewards: [
 				{
-					count: 8
+					count: 4
 					id: "02BD9937CAC2CC60"
 					item: {
 						count: 1
@@ -175,10 +166,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "73067CE062EF0AC1"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -191,7 +183,11 @@
 			tasks: [
 				{
 					id: "6D6E1DD4815B8CB1"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -221,16 +217,15 @@
 					id: "7B5A8AE36E62AE3A"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "36F25F6CA136A746"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -272,7 +267,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "7CFFBCB4E7222330"
 					item: {
 						count: 1
@@ -321,10 +315,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6ED2734FF24355D5"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -353,16 +348,15 @@
 			id: "6CE6B82CA6119B63"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "0FF0883DEAEB1ADF"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "waystones:blank_scroll"
 					}
 					type: "item"
 				}
 				{
-					count: 3
 					id: "692DDFFC726878CE"
 					item: {
 						count: 1
@@ -399,20 +393,18 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "36F682696B3A74D4"
 					item: {
 						count: 1
-						id: "waystones:blank_scroll"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "168A7482F4C84E20"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -445,10 +437,11 @@
 			optional: true
 			rewards: [
 				{
+					count: 3
 					id: "17ABCF6CC1F09F0D"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "waystones:warp_scroll"
 					}
 					type: "item"
 				}
@@ -456,16 +449,15 @@
 					id: "68540D01A003BCC0"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7B628156A559AF69"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -508,16 +500,8 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "103B8843E7568A23"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6AA3349D4BC90C6B"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -525,7 +509,7 @@
 					type: "item"
 				}
 				{
-					id: "3AE23069490A3567"
+					id: "6AA3349D4BC90C6B"
 					type: "xp"
 					xp: 25
 				}
@@ -541,8 +525,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 8.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["734EB71966EC3CD3"]
@@ -651,39 +635,20 @@
 					id: "7497384CC63516B6"
 					item: {
 						count: 1
-						id: "minecraft:cooked_chicken"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "657699D6D243B7A0"
-					item: {
-						count: 1
-						id: "minecraft:pumpkin_pie"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "60E93A95E7C242DE"
-					item: {
-						count: 1
 						id: "minecraft:cookie"
 					}
 					type: "item"
 				}
 				{
-					count: 2
-					id: "2625293895AB067B"
+					id: "657699D6D243B7A0"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					id: "6AE1E478AA18BCFF"
+					id: "60E93A95E7C242DE"
 					type: "xp"
 					xp: 25
 				}
@@ -724,7 +689,7 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "7206DC18ADDEA695"
 					item: {
 						count: 1
@@ -757,7 +722,7 @@
 			optional: true
 			rewards: [
 				{
-					count: 64
+					count: 16
 					id: "4A07D1E0E12FC706"
 					item: {
 						count: 1
@@ -769,21 +734,12 @@
 					id: "3A71453A61F9EC5A"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "0CA0180E3F537E05"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "2600CFECE26E1608"
 					type: "xp"
 					xp: 25
 				}
@@ -824,10 +780,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "63A8DD6E0D4A01E4"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -868,11 +825,10 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "18376111A7F581C9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -893,6 +849,10 @@
 		}
 		{
 			dependencies: ["0B714D9AFBB9C372"]
+			icon: {
+				count: 1
+				id: "sereneseasons:calendar"
+			}
 			id: "3B3008576062EBA5"
 			rewards: [
 				{
@@ -913,11 +873,11 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 3
 					id: "073A27C9EEC71C7E"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -930,14 +890,6 @@
 			tasks: [
 				{
 					id: "43B257289FC0154B"
-					item: {
-						count: 1
-						id: "sereneseasons:calendar"
-					}
-					type: "item"
-				}
-				{
-					id: "713E91A4EE2ADDF6"
 					type: "checkmark"
 				}
 			]
@@ -946,10 +898,6 @@
 		}
 		{
 			dependencies: ["3B3008576062EBA5"]
-			icon: {
-				count: 1
-				id: "aquaculture:message_in_a_bottle"
-			}
 			id: "4A35EF996B74BE03"
 			optional: true
 			rewards: [
@@ -988,7 +936,11 @@
 			tasks: [
 				{
 					id: "336CE0519B606AD8"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "aquaculture:message_in_a_bottle"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -1008,17 +960,7 @@
 					type: "item"
 				}
 				{
-					count: 16
 					id: "4E3FD1EA009A5583"
-					item: {
-						count: 1
-						id: "ae2:sky_stone_block"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1D820B836180F12B"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1026,30 +968,27 @@
 					type: "item"
 				}
 				{
-					id: "30F721EF3A9B035D"
+					id: "1D820B836180F12B"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "12B71653EB3693BF"
 					item: {
 						count: 1
-						id: "ae2:meteorite_compass"
+						id: "ae2:sky_stone_block"
 					}
 					type: "item"
 				}
-				{
-					id: "4BCEC9652EFD4E9E"
-					type: "checkmark"
-				}
 			]
-			x: 8.0d
+			x: 6.0d
 			y: -4.0d
 		}
 		{
-			dependencies: ["04329C2564348549", "425F98A603336FDA", "61CE59949ABBF566"]
+			dependencies: ["04329C2564348549"]
 			icon: {
 				count: 1
 				id: "minecraft:filled_map"
@@ -1057,7 +996,7 @@
 			id: "748B14EDB29A29A8"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "5FA5F3E4B066CBCC"
 					item: {
 						count: 1
@@ -1066,10 +1005,11 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "4BDAA013AE58CC10"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "waystones:warp_scroll"
 					}
 					type: "item"
 				}
@@ -1077,7 +1017,7 @@
 					id: "0C9CB55041D324A2"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "sophisticatedbackpacks:anvil_upgrade"
 					}
 					type: "item"
 				}
@@ -1090,10 +1030,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "40F74EB6625F0B3A"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -1115,16 +1056,14 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.5d
+			x: 11.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["748B14EDB29A29A8"]
 			id: "0488D8838BCDDA07"
-			optional: true
 			rewards: [
 				{
-					count: 4
+					count: 2
 					id: "37040F78799EE74A"
 					item: {
 						count: 1
@@ -1142,7 +1081,6 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "4C46F4276AC15CFD"
 					item: {
 						count: 1
@@ -1156,14 +1094,71 @@
 					xp: 25
 				}
 			]
+			shape: "square"
+			size: 1.5d
 			tasks: [
 				{
+					count: 8L
 					id: "1BD36765B026345E"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 0.0d
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0488D8838BCDDA07"]
+			id: "5B635E412F492023"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "1E6E5DD03946C7C9"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "7C7E2502EE3E2DD4"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_blaze"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "291EFBF36989F136"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "243AECF12F08468D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5412E698731F9FD0"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["748B14EDB29A29A8"]
@@ -1188,10 +1183,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "76388B899EBD4C06"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -1204,14 +1200,18 @@
 			tasks: [
 				{
 					id: "05FAC5225EBC8694"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
 				}
 			]
-			x: 15.0d
-			y: -2.0d
+			x: 13.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["0488D8838BCDDA07"]
+			dependencies: ["5B635E412F492023"]
 			id: "2B7FA0364450CB22"
 			optional: true
 			rewards: [
@@ -1233,11 +1233,11 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "717C013C29D0185F"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -1250,11 +1250,57 @@
 			tasks: [
 				{
 					id: "65F802DCD7A4BC06"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:chorus_fruit"
+					}
+					type: "item"
 				}
 			]
-			x: 15.0d
-			y: 2.0d
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["748B14EDB29A29A8"]
+			id: "59540C7DF3A79723"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "3FC2C3380FA739D9"
+					item: {
+						count: 1
+						id: "minecraft:nautilus_shell"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17090EDA3F79B279"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2FD795EE5C6EA9FF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "79E699B3EDCDB714"
+					item: {
+						count: 1
+						id: "minecraft:heart_of_the_sea"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.5d
 		}
 	]
 }

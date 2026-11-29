@@ -3,7 +3,7 @@
  "title": "Winery and Brewery",
  "icon": "vinery:red_wine",
  "group": "side",
- "order": 10,
+ "order": 9,
  "subtitle": "Wine 12, beer 8, whiskey 20, tea 5 spurs: drinks are good money",
  "repeatable": false,
  "quests": [
@@ -29,8 +29,13 @@
    "rewards": [
     [
      "item",
-     "vinery:grapevine_stem",
+     "vinery:red_grape_seeds",
      4
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     8
     ],
     [
      "coins",
@@ -110,7 +115,7 @@
     ],
     [
      "item",
-     "vinery:fermentation_barrel",
+     "minecraft:barrel",
      1
     ],
     [
@@ -131,7 +136,8 @@
    ],
    "desc": [
     "The Fermentation Barrel turns juice into wine.",
-    "Put grape juice in to fill the barrel. One bottle fills a quarter.",
+    "Craft it from a barrel and 2 sticks. The last quest gave you a barrel.",
+    "Put grape juice in to fill it. One bottle fills a quarter.",
     "Add the extra item and empty Wine Bottles.",
     "&eRed Wine&r: red grape juice and sugar.",
     "One wine takes 5 minutes. EMI lists every wine."
@@ -372,7 +378,7 @@
   },
   {
    "key": "pint",
-   "title": "A cold one",
+   "title": "Brew a beer",
    "pos": [
     6,
     0
@@ -382,8 +388,8 @@
     "Add Hops, a dried grain and Yeast. Press the timer button.",
     "Brewing takes 1 minute. Parts act up while it brews.",
     "Right-click them fast to fix them. Good care means better beer.",
-    "Then right-click the kettle with a Beer Mug.",
-    "Beer sells for &68 spurs&r."
+    "Then right-click the kettle with a Beer Mug. Beer sells for &68 spurs&r.",
+    "Reward: a &eSentry Armor Trim&r template. You need it for whiskey."
    ],
    "tasks": [
     [
@@ -409,31 +415,35 @@
   },
   {
    "key": "whiskey",
-   "title": "Copper still",
+   "title": "Copper Brewing Station",
    "pos": [
     8,
     0
    ],
    "desc": [
-    "Whiskey needs the Copper Brewing Station.",
-    "Upgrade in a Smithing Table.",
-    "Use the Wooden Station, a copper ingot and a Sentry trim template.",
+    "Whiskey needs the &eCopper Brewing Station&r.",
+    "Make it in a Smithing Table. There is no other recipe.",
+    "Put in a Wooden Station, a copper ingot and a &eSentry Armor Trim&r template.",
     "The beer quest gave you one template. More are in pillager outposts.",
-    "Whiskey: two dried grains and Yeast. Fill it into a glass bottle.",
-    "Whiskey sells for &620 spurs&r."
+    "Or win a Copper Station in the &6Brewery&r bundle.",
+    "Whiskey: two dried grains and Yeast, in a glass bottle. It sells for &620 spurs&r."
    ],
    "tasks": [
     [
      "item",
      "brewery:copper_brewingstation",
      1
+    ],
+    [
+     "check",
+     "Brew any whiskey"
     ]
    ],
    "rewards": [
     [
      "item",
-     "brewery:barrel_main",
-     1
+     "minecraft:barrel",
+     4
     ],
     [
      "coins",
@@ -442,7 +452,8 @@
    ],
    "deps": [
     "pint"
-   ]
+   ],
+   "sub": "Needs a Sentry Armor Trim template"
   },
   {
    "key": "barrel",
@@ -453,6 +464,7 @@
    ],
    "desc": [
     "The Big Barrel ages drinks.",
+    "Craft it from 4 barrels. The last quest gave you 4.",
     "Right-click it with a drink to store it.",
     "Look at it to see how far it has aged.",
     "Shift right-click to take the drink out."
@@ -536,8 +548,8 @@
    "rewards": [
     [
      "item",
-     "herbalbrews:tea_kettle",
-     1
+     "minecraft:iron_ingot",
+     4
     ],
     [
      "coins",
@@ -557,6 +569,7 @@
    ],
    "desc": [
     "The Tea Kettle brews tea and coffee.",
+    "Craft it from 4 iron ingots and 2 sticks.",
     "Add water. Add Blaze Powder to raise the heat.",
     "Put in the tea and a glass bottle. Some recipes want sugar.",
     "Hibiscus Tea and Lavender Tea need no heat at all."
@@ -633,9 +646,9 @@
    "desc": [
     "Wine, beer, whiskey and tea, all made at home.",
     "Tick the box when you have made one of each.",
-    "",
     "Drinks are your steadiest income. They need no season.",
-    "The template in the reward upgrades a Copper Station to Netherite."
+    "The template in the reward upgrades a Copper Station to Netherite.",
+    "That upgrade also needs a Netherite Ingot."
    ],
    "tasks": [
     [

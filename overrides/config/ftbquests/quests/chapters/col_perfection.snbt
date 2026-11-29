@@ -77,16 +77,55 @@
 					type: "item"
 				}
 				{
-					count: 8
 					id: "2CC1E6479D7D072F"
 					item: {
 						count: 1
-						id: "numismatics:sun"
+						id: "swem:trophy_gold"
 					}
 					type: "item"
 				}
 				{
 					id: "070F0D960711D36E"
+					item: {
+						count: 1
+						id: "swem:trophy_silver"
+					}
+					type: "item"
+				}
+				{
+					id: "1BD0B97C21CC747F"
+					item: {
+						count: 1
+						id: "swem:trophy_bronze"
+					}
+					type: "item"
+				}
+				{
+					id: "7CC4375DF4F6F8A8"
+					item: {
+						count: 1
+						id: "swem:ribbon_champion"
+					}
+					type: "item"
+				}
+				{
+					id: "3A9694154522504B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_ghast"
+					}
+					type: "item"
+				}
+				{
+					id: "420CCB3A5F08E159"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_shulker"
+					}
+					type: "item"
+				}
+				{
+					id: "55DD4A1697581E05"
 					type: "xp"
 					xp: 3000
 				}

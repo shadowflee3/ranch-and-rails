@@ -202,10 +202,10 @@
 				}
 			]
 			x: 5.0d
-			y: -3.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["3442A8CDFF4EF38D"]
+			dependencies: ["4A9502AD6BB92240"]
 			icon: {
 				count: 1
 				id: "minecraft:cooked_beef"
@@ -257,11 +257,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: -5.0d
+			x: 5.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["5FDBD537F30E8F9C"]
+			dependencies: ["5FDBD537F30E8F9C", "1C41405A2E9AA25F"]
 			id: "209FD86716E46C16"
 			rewards: [
 				{
@@ -292,7 +292,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "11921ADDAC7765A2"
 					item: {
 						count: 1
@@ -316,8 +315,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -5.0d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["209FD86716E46C16"]
@@ -339,7 +338,7 @@
 					id: "6358A6F84BD1CEA8"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -355,8 +354,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.5d
-			y: -5.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3442A8CDFF4EF38D"]
@@ -499,7 +498,7 @@
 				}
 			]
 			x: 5.0d
-			y: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["471C6DEC4A8A1132"]
@@ -556,18 +555,18 @@
 				}
 			]
 			x: 7.5d
-			y: 4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["471C6DEC4A8A1132"]
 			id: "1C41405A2E9AA25F"
 			rewards: [
 				{
-					count: 16
+					count: 8
 					id: "4EC350EB71C86944"
 					item: {
 						count: 1
-						id: "minecraft:dried_kelp"
+						id: "minecraft:kelp"
 					}
 					type: "item"
 				}
@@ -602,22 +601,14 @@
 					}
 					type: "item"
 				}
-				{
-					count: 8L
-					id: "47EA93568FDF01D1"
-					item: {
-						count: 1
-						id: "minecraft:dried_kelp"
-					}
-					type: "item"
-				}
 			]
 			x: 7.5d
-			y: 3.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["1C41405A2E9AA25F"]
 			id: "36252989EEDA8E9E"
+			optional: true
 			rewards: [
 				{
 					count: 6
@@ -663,7 +654,7 @@
 				}
 			]
 			x: 10.0d
-			y: 3.0d
+			y: 4.25d
 		}
 		{
 			dependencies: ["350A4C8CCDCF317A"]
@@ -674,8 +665,34 @@
 			id: "48753D5F6307FE79"
 			rewards: [
 				{
-					count: 16
 					id: "571C6E0224F1C6FE"
+					item: {
+						count: 1
+						id: "swem:halter_brown"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5971886CEA5053FE"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6387D7E07698CD82"
+					item: {
+						count: 1
+						id: "minecraft:dried_kelp"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "611667D9D09E8843"
 					item: {
 						count: 1
 						id: "swem:timothy_bushel"
@@ -684,7 +701,7 @@
 				}
 				{
 					count: 8
-					id: "5971886CEA5053FE"
+					id: "3B49FBDC5A4A3005"
 					item: {
 						count: 1
 						id: "swem:sugar_cube"
@@ -693,7 +710,7 @@
 				}
 				{
 					count: 3
-					id: "6387D7E07698CD82"
+					id: "7BBB21050C7B5F72"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -701,7 +718,7 @@
 					type: "item"
 				}
 				{
-					id: "611667D9D09E8843"
+					id: "19496934494AD57B"
 					type: "xp"
 					xp: 25
 				}
@@ -734,7 +751,7 @@
 					id: "60D87126E220F3A4"
 					item: {
 						count: 1
-						id: "minecraft:name_tag"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -742,20 +759,12 @@
 					id: "0D29CFE92DE68FD1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "16F0413530FCD97F"
-					item: {
-						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					id: "70BE7B071C345BEF"
+					id: "16F0413530FCD97F"
 					type: "xp"
 					xp: 25
 				}
@@ -782,11 +791,10 @@
 			id: "4B19B03ADF2550C3"
 			rewards: [
 				{
-					count: 2
 					id: "6B68B3888CAD7BA4"
 					item: {
 						count: 1
-						id: "minecraft:lead"
+						id: "minecraft:name_tag"
 					}
 					type: "item"
 				}
@@ -817,11 +825,7 @@
 			tasks: [
 				{
 					id: "7DFF9F6AF9F9BFE1"
-					item: {
-						count: 1
-						id: "minecraft:lead"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 				{
 					id: "3D7A8D19B454788E"
@@ -840,8 +844,16 @@
 			id: "1C378674D1B32381"
 			rewards: [
 				{
-					count: 2
 					id: "0225B301026A2E52"
+					item: {
+						count: 1
+						id: "swem:water_trough"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08B21D2127F47FE4"
 					item: {
 						count: 1
 						id: "swem:timothy_bale"
@@ -850,7 +862,7 @@
 				}
 				{
 					count: 4
-					id: "08B21D2127F47FE4"
+					id: "2F688A5A5FED62D1"
 					item: {
 						count: 1
 						id: "minecraft:lantern"
@@ -859,7 +871,7 @@
 				}
 				{
 					count: 2
-					id: "2F688A5A5FED62D1"
+					id: "7EB5C78D54FC6FD3"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -867,7 +879,7 @@
 					type: "item"
 				}
 				{
-					id: "7EB5C78D54FC6FD3"
+					id: "7E919750DC9FE17A"
 					type: "xp"
 					xp: 25
 				}
@@ -932,6 +944,10 @@
 		}
 		{
 			dependencies: ["1C378674D1B32381"]
+			icon: {
+				count: 1
+				id: "swem:water_trough"
+			}
 			id: "3C19405FEE59B743"
 			rewards: [
 				{
@@ -944,10 +960,11 @@
 					type: "item"
 				}
 				{
+					count: 16
 					id: "17317F3C2EC81ECB"
 					item: {
 						count: 1
-						id: "minecraft:water_bucket"
+						id: "minecraft:iron_bars"
 					}
 					type: "item"
 				}
@@ -969,18 +986,14 @@
 			tasks: [
 				{
 					id: "4163F160D17EA5D7"
-					item: {
-						count: 1
-						id: "swem:water_trough"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 15.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["4B19B03ADF2550C3", "36252989EEDA8E9E"]
+			dependencies: ["4B19B03ADF2550C3"]
 			icon: {
 				count: 1
 				id: "swem:western_saddle_brown"
@@ -1154,7 +1167,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2C8503173496B254", "078E17A8A4A2D85F", "69848293FDBCB7C8"]
+			dependencies: ["2C8503173496B254", "078E17A8A4A2D85F"]
 			icon: {
 				count: 1
 				id: "swem:western_saddle_brown"
@@ -1168,15 +1181,8 @@
 					type: "stage"
 				}
 				{
+					count: 2
 					id: "0C8354084C00468C"
-					item: {
-						count: 1
-						id: "waystones:waystone"
-					}
-					type: "item"
-				}
-				{
-					id: "521FF4255C40C871"
 					item: {
 						count: 1
 						id: "swem:all_xp_potion"
@@ -1184,10 +1190,19 @@
 					type: "item"
 				}
 				{
+					id: "521FF4255C40C871"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
 					id: "4CCF4291FCA3C37D"
 					item: {
 						count: 1
-						id: "create:wrench"
+						id: "minecraft:andesite"
 					}
 					type: "item"
 				}

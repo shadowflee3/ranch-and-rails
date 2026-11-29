@@ -4,7 +4,7 @@
  "icon": "minecraft:flower_pot",
  "group": "bundles",
  "order": 10,
- "subtitle": "Make the ranch house a home",
+ "subtitle": "Make the ranch house a home. The Home Decor chapter has ideas",
  "repeatable": false,
  "quests": [
   {
@@ -23,7 +23,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -52,7 +52,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -81,7 +81,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -110,7 +110,7 @@
    ],
    "desc": [
     "Hand in 2.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -188,7 +188,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -217,7 +217,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -246,7 +246,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -275,7 +275,7 @@
    ],
    "desc": [
     "Hand in 1.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -353,7 +353,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -382,7 +382,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Stuffing also needs white wool."
    ],
@@ -413,7 +413,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -449,9 +449,9 @@
     ]
    ],
    "desc": [
-    "Plushies are sewn from these at the plushie Workbench.",
+    "Plushies are sewn from these at the &eSewing Machine&r.",
     "All three are crafted from string.",
-    "",
+    "The &6Home Decor&r chapter shows the Sewing Machine.",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
@@ -499,16 +499,12 @@
    ],
    "desc": [
     "The house looks lovely.",
-    "",
-    "Prize: a plushie &6Workbench&r and a Panda and a Cat plushie to start your shelf.",
-    "Also a Globe, a Carpenter's Table upgrade for your backpack and a hammock."
+    "Prize: a Panda and a Cat plushie to start your shelf.",
+    "Also fabric, stuffing and thread. Sew more at a &6Sewing Machine&r.",
+    "And an hourglass, a wind vane, flower boxes and a hammock.",
+    "The backpack upgrade is a Carpenter's Table you can carry."
    ],
    "rewards": [
-    [
-     "item",
-     "plushie_buddies:workbench",
-     1
-    ],
     [
      "item",
      "plushie_buddies:plushie_panda",
@@ -521,8 +517,33 @@
     ],
     [
      "item",
-     "supplementaries:globe",
+     "plushie_buddies:fabric",
+     16
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     16
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     16
+    ],
+    [
+     "item",
+     "supplementaries:hourglass",
      1
+    ],
+    [
+     "item",
+     "supplementaries:wind_vane",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:flower_box",
+     4
     ],
     [
      "item",

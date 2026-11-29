@@ -46,7 +46,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "75F4D1809C811A7B"
 					item: {
 						count: 1
@@ -100,12 +99,20 @@
 					id: "6B1293D02A9E9A3E"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5028D239E41D920E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "51EB539D084700C1"
 					type: "xp"
 					xp: 25
 				}
@@ -148,7 +155,7 @@
 					id: "7751F8C602234000"
 					item: {
 						count: 1
-						id: "swem:wheel_barrow_brown"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -156,7 +163,7 @@
 					id: "2E3237ABE116292B"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -179,7 +186,7 @@
 			dependencies: ["7B17F76EF12A4919"]
 			icon: {
 				count: 1
-				id: "swem:saddle_rack"
+				id: "swem:western_hitching_post"
 			}
 			id: "22BC5B9B6941A844"
 			rewards: [
@@ -188,39 +195,12 @@
 					id: "66F2197D85C75FF1"
 					item: {
 						count: 1
-						id: "swem:saddle_rack"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "3752B6B3BFCB3A3D"
-					item: {
-						count: 1
-						id: "swem:bridle_rack"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "35578C7A7C5F7DFA"
-					item: {
-						count: 1
 						id: "swem:western_hitching_post"
 					}
 					type: "item"
 				}
 				{
-					id: "471D00A9A27670CA"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "421F399F59460C41"
+					id: "3752B6B3BFCB3A3D"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -228,7 +208,7 @@
 					type: "item"
 				}
 				{
-					id: "2BF9FFBB7A32AD26"
+					id: "35578C7A7C5F7DFA"
 					type: "xp"
 					xp: 25
 				}
@@ -246,39 +226,12 @@
 			dependencies: ["22BC5B9B6941A844"]
 			icon: {
 				count: 1
-				id: "swem:western_barrel"
+				id: "swem:ribbon_champion"
 			}
 			id: "3DACF8B9752860AB"
 			rewards: [
 				{
-					count: 3
 					id: "5AE29D6BEAD95D37"
-					item: {
-						count: 1
-						id: "swem:western_barrel"
-					}
-					type: "item"
-				}
-				{
-					count: 6
-					id: "38737C277E61E7D1"
-					item: {
-						count: 1
-						id: "swem:western_pole"
-					}
-					type: "item"
-				}
-				{
-					count: 4
-					id: "58AA3C4C8ABBD49A"
-					item: {
-						count: 1
-						id: "swem:orange_cone"
-					}
-					type: "item"
-				}
-				{
-					id: "5289C2C101103C45"
 					item: {
 						count: 1
 						id: "swem:ribbon_champion"
@@ -286,16 +239,16 @@
 					type: "item"
 				}
 				{
-					id: "040755E4F56B6E93"
+					count: 4
+					id: "38737C277E61E7D1"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "another_furniture:oak_bench"
 					}
 					type: "item"
 				}
 				{
-					count: 2
-					id: "417D59FD22111487"
+					id: "58AA3C4C8ABBD49A"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -303,7 +256,15 @@
 					type: "item"
 				}
 				{
-					id: "604F45BC0DC7CD38"
+					id: "5289C2C101103C45"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "040755E4F56B6E93"
 					type: "xp"
 					xp: 25
 				}
@@ -346,12 +307,20 @@
 					id: "32C909BA892E0439"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5678151E645CCBED"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "359457F210009B3F"
 					type: "xp"
 					xp: 25
 				}
@@ -370,10 +339,11 @@
 			id: "1FE85D692507D2BC"
 			rewards: [
 				{
+					count: 2
 					id: "0E4046D8CE20F662"
 					item: {
 						count: 1
-						id: "numismatics:vendor"
+						id: "numismatics:white_id_card"
 					}
 					type: "item"
 				}
@@ -382,12 +352,21 @@
 					id: "0161FE42850355C5"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "supplementaries:awning"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "2E7BEA216EAD6A6E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0C6BD258B1E00AC8"
 					type: "xp"
 					xp: 25
 				}
@@ -412,6 +391,10 @@
 		}
 		{
 			dependencies: ["1FE85D692507D2BC"]
+			icon: {
+				count: 1
+				id: "numismatics:bank_terminal"
+			}
 			id: "6AD60226506D8AFE"
 			rewards: [
 				{
@@ -432,16 +415,23 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "5E366CDCA6772BED"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "00E750BEBBCAAF16"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2CA8721C44F2835C"
 					type: "xp"
 					xp: 25
 				}
@@ -449,14 +439,6 @@
 			tasks: [
 				{
 					id: "6F1ED940A2827211"
-					item: {
-						count: 1
-						id: "numismatics:bank_terminal"
-					}
-					type: "item"
-				}
-				{
-					id: "7FCEE351B022BD00"
 					type: "checkmark"
 				}
 			]
@@ -500,16 +482,15 @@
 					id: "08A9E3097A686AE9"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "471C7CCF1DDF192D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -566,16 +547,15 @@
 					id: "560BB448444E7818"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "6458DB88E61420D2"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -642,7 +622,7 @@
 					id: "64DD9565715ED0DA"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -693,7 +673,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "21BDBCD4445B23CF"
 					item: {
 						count: 1
@@ -751,16 +730,23 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "2B8731C952888BA9"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
 					id: "5A768D55E8910AA6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "79CD138EEC2E7087"
 					type: "xp"
 					xp: 25
 				}
@@ -783,20 +769,20 @@
 			id: "2BE7C0C0FD122B13"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "56538520CBE899B9"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "supplementaries:way_sign_oak"
 					}
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "2858C45E2A2CB1B2"
 					item: {
 						count: 1
-						id: "waystones:return_scroll"
+						id: "mcwlights:classic_street_lamp"
 					}
 					type: "item"
 				}
@@ -804,7 +790,7 @@
 					id: "6CE87B67C86FE235"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -835,15 +821,16 @@
 					id: "188A46A2F238D32F"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+						id: "sophisticatedbackpacks:restock_upgrade"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "74A4132E612F2EB5"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+						id: "supplementaries:statue"
 					}
 					type: "item"
 				}
@@ -852,21 +839,12 @@
 					id: "3565B3EC753DA602"
 					item: {
 						count: 1
-						id: "waystones:waystone"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1DAA3C84F23E022E"
-					item: {
-						count: 1
 						id: "numismatics:vendor"
 					}
 					type: "item"
 				}
 				{
-					id: "63D80DD74D542442"
+					id: "1DAA3C84F23E022E"
 					item: {
 						count: 1
 						id: "plushie_buddies:plushie_villager"
@@ -874,10 +852,20 @@
 					type: "item"
 				}
 				{
+					count: 2
+					id: "63D80DD74D542442"
+					item: {
+						count: 1
+						id: "mcwlights:golden_chandelier"
+					}
+					type: "item"
+				}
+				{
+					count: 2
 					id: "58A3874C4AA07EA7"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}

@@ -12,7 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["7ADAD63ED9B04823"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:manual"
@@ -177,22 +176,13 @@
 					id: "3BE6ED14E202AA8D"
 					item: {
 						count: 1
-						id: "immersiveengineering:raw_lead"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "30DC1E8606356C08"
-					item: {
-						count: 1
 						id: "immersiveengineering:raw_silver"
 					}
 					type: "item"
 				}
 				{
 					count: 4L
-					id: "2DA042B071EF6464"
+					id: "30DC1E8606356C08"
 					item: {
 						count: 1
 						id: "immersiveengineering:raw_nickel"
@@ -250,25 +240,20 @@
 					id: "1818E3E02D2FEC85"
 					item: {
 						count: 1
-						id: "immersiveengineering:ingot_electrum"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "617468F996DB253D"
-					item: {
-						count: 1
 						id: "immersiveengineering:ingot_constantan"
 					}
 					type: "item"
 				}
+				{
+					id: "617468F996DB253D"
+					type: "checkmark"
+				}
 			]
-			x: 6.0d
+			x: 8.0d
 			y: -4.0d
 		}
 		{
-			dependencies: ["34457D198CB456CF"]
+			dependencies: ["34457D198CB456CF", "520AA7A9177CAEDC"]
 			id: "2D10AF124F532EB9"
 			rewards: [
 				{
@@ -321,7 +306,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 10.0d
 			y: -4.0d
 		}
 		{
@@ -528,13 +513,8 @@
 			]
 			tasks: [
 				{
-					count: 32L
 					id: "54BF731B56A2C02E"
-					item: {
-						count: 1
-						id: "immersiveengineering:ingot_steel"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 10.0d
@@ -549,19 +529,20 @@
 			id: "37FDDC08B86BD2D3"
 			rewards: [
 				{
+					count: 2
 					id: "2FEE69794D241F0C"
 					item: {
 						count: 1
-						id: "immersiveengineering:blastfurnace_preheater"
+						id: "minecraft:hopper"
 					}
 					type: "item"
 				}
 				{
-					count: 2
+					count: 8
 					id: "226FE47670EFC95E"
 					item: {
 						count: 1
-						id: "minecraft:hopper"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -601,6 +582,54 @@
 			]
 			x: 12.0d
 			y: -4.0d
+		}
+		{
+			dependencies: ["37FDDC08B86BD2D3"]
+			id: "57E2E72552176E86"
+			rewards: [
+				{
+					id: "06DB513470AE2BCD"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastfurnace_preheater"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "33AA7C060F13CAB4"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+				{
+					id: "719E822CB6E6A942"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "04DCAA2DB0A9062C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0C84AC42DC06B8DB"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastfurnace_preheater"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -6.0d
 		}
 		{
 			dependencies: ["6C08677DAA5E2DF5"]
@@ -727,7 +756,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3A02F806B57616F4"]
+			dependencies: ["3A02F806B57616F4", "520AA7A9177CAEDC"]
 			id: "1906B2BB59F2F154"
 			rewards: [
 				{
@@ -902,7 +931,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["5EAAEC1D93DC63E1"]
+			dependencies: ["5A862B4615018F9A"]
 			id: "5C1597AC39D46C9E"
 			rewards: [
 				{
@@ -956,7 +985,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 10.0d
 			y: 6.0d
 		}
 		{
@@ -1020,7 +1049,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["4D951B0AD8A2E83A", "5EAAEC1D93DC63E1"]
+			dependencies: ["3A02F806B57616F4", "5EAAEC1D93DC63E1"]
 			id: "772F028C4C127A42"
 			rewards: [
 				{
@@ -1179,7 +1208,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["64CE2D32A03E83B2"]
+			dependencies: ["64CE2D32A03E83B2", "1906B2BB59F2F154"]
 			id: "1DA9DE2784EAC23A"
 			rewards: [
 				{
@@ -1224,11 +1253,61 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 8.0d
 			y: 4.0d
 		}
 		{
-			dependencies: ["31910EC807F5DEDE"]
+			dependencies: ["64CE2D32A03E83B2"]
+			icon: {
+				count: 1
+				id: "immersiveengineering:plate_lead"
+			}
+			id: "49F1DC32B9CEE5CD"
+			rewards: [
+				{
+					count: 4
+					id: "7C098E33459E3817"
+					item: {
+						count: 1
+						id: "immersiveengineering:plate_lead"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2F38C1E4047BCCF2"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EC3F0FD6036A040"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6EE36A9288BC9DBF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "762B8A7079E6C863"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["31910EC807F5DEDE", "49F1DC32B9CEE5CD"]
 			id: "7AC7B74BCBA3A098"
 			rewards: [
 				{
@@ -1277,7 +1356,7 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7AC7B74BCBA3A098"]
+			dependencies: ["7AC7B74BCBA3A098", "14AC005C5FE7FC41"]
 			id: "28D1D32437230C62"
 			rewards: [
 				{
@@ -1349,7 +1428,7 @@
 				}
 			]
 			x: 16.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["28D1D32437230C62"]
@@ -1416,10 +1495,10 @@
 				}
 			]
 			x: 18.0d
-			y: 4.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["520AA7A9177CAEDC"]
+			dependencies: ["520AA7A9177CAEDC", "34457D198CB456CF"]
 			id: "14AC005C5FE7FC41"
 			rewards: [
 				{
@@ -1594,7 +1673,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "06F666883E9F3CBB"
 					item: {
 						count: 1
@@ -1603,7 +1681,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "2B3CE7299221825E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "38EEC93897AA8B9E"
 					type: "xp"
 					xp: 25
 				}
@@ -1618,7 +1705,56 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["64CE2D32A03E83B2"]
+			dependencies: ["462A0564E0C7CA91"]
+			icon: {
+				count: 1
+				id: "immersiveengineering:dust_iron"
+			}
+			id: "08654DB198E6F695"
+			rewards: [
+				{
+					count: 8
+					id: "307BC6B1F051A5B7"
+					item: {
+						count: 1
+						id: "immersiveengineering:conveyor_basic"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "111C64F19D1581A4"
+					item: {
+						count: 1
+						id: "minecraft:hopper"
+					}
+					type: "item"
+				}
+				{
+					id: "65128233080F523F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "18104336201EA617"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "72B89A23B812A474"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7AC7B74BCBA3A098"]
 			id: "3FB642DE7FA81701"
 			rewards: [
 				{
@@ -1682,10 +1818,10 @@
 				}
 			]
 			x: 14.0d
-			y: 4.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["5C1597AC39D46C9E"]
+			dependencies: ["5C1597AC39D46C9E", "462A0564E0C7CA91"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:squeezer"
@@ -1752,7 +1888,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 16.0d
 			y: 6.0d
 		}
 		{
@@ -1806,7 +1942,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 18.0d
 			y: 6.0d
 		}
 		{
@@ -1864,7 +2000,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 18.0d
+			x: 20.0d
 			y: 6.0d
 		}
 		{
@@ -1915,18 +2051,19 @@
 					type: "checkmark"
 				}
 			]
-			x: 22.0d
-			y: -1.0d
+			x: 21.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["14AC005C5FE7FC41"]
 			id: "05D9A65AC8DC1085"
 			rewards: [
 				{
+					count: 8
 					id: "0B35ACECD0309AA0"
 					item: {
 						count: 1
-						id: "immersiveengineering:capacitor_lv"
+						id: "immersiveengineering:wirecoil_copper"
 					}
 					type: "item"
 				}
@@ -2079,18 +2216,14 @@
 			tasks: [
 				{
 					id: "551FD96ACDEEAD8A"
-					item: {
-						count: 1
-						id: "immersiveengineering:toolbox"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 22.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["071E4F84FE095E9B", "462A0564E0C7CA91", "7AC7B74BCBA3A098", "3FB642DE7FA81701"]
+			dependencies: ["071E4F84FE095E9B", "08654DB198E6F695", "3FB642DE7FA81701"]
 			icon: {
 				count: 1
 				id: "immersiveengineering:storage_steel"
@@ -2107,7 +2240,7 @@
 					id: "7F92A94105398275"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
 					}
 					type: "item"
 				}
@@ -2115,13 +2248,21 @@
 					id: "30CFBED32D71F49B"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:magnet_upgrade"
+						id: "sophisticatedbackpacks:tool_swapper_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "131AA9BB7C631FC0"
+					item: {
+						count: 1
+						id: "immersiveengineering:toolbox"
 					}
 					type: "item"
 				}
 				{
 					count: 6
-					id: "131AA9BB7C631FC0"
+					id: "0184FFB602BC7C03"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -2129,7 +2270,7 @@
 					type: "item"
 				}
 				{
-					id: "0184FFB602BC7C03"
+					id: "12317D93848F7637"
 					type: "xp"
 					xp: 400
 				}
@@ -2147,7 +2288,7 @@
 					type: "item"
 				}
 			]
-			x: 17.0d
+			x: 24.0d
 			y: 0.0d
 		}
 	]

@@ -8,7 +8,7 @@
 		id: "swem:feed_rose"
 	}
 	id: "262B053E7448837D"
-	order_index: 7
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -88,8 +88,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: -1.5d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5D1AF0A1B2564CF5"]
@@ -137,8 +137,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.5d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5B67825433D31E22"]
@@ -179,8 +179,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5B67825433D31E22"]
@@ -229,7 +229,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -266,7 +266,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -310,7 +310,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -365,7 +365,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
+			x: 8.5d
 			y: 0.0d
 		}
 		{
@@ -417,8 +417,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: -1.5d
+			x: 10.5d
+			y: -1.25d
 		}
 		{
 			dependencies: ["62B0ED8E1FDCAEC9"]
@@ -463,8 +463,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: 1.5d
+			x: 10.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["72B53D3645B2F364"]
@@ -499,7 +499,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
+			x: 2.0d
 			y: 2.0d
 		}
 		{
@@ -541,8 +541,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5EF013822B585B32", "7C31A5DF5A9AD301"]
@@ -586,8 +586,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 8.5d
+			y: 2.75d
 		}
 		{
 			dependencies: ["3C5067B034E11F8D"]
@@ -597,15 +597,16 @@
 					id: "0D9D8D7A11A7D60E"
 					item: {
 						count: 1
-						id: "plushie_buddies:plushie_horse"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
 					}
 					type: "item"
 				}
 				{
+					count: 3
 					id: "59E79F3B26711A42"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "swem:all_xp_potion"
 					}
 					type: "item"
 				}
@@ -619,15 +620,25 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "3DF0B01DFF5E3EE4"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "swem:paddock_feeder"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "202A3A572A4981B2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6F92A66BAAB97F57"
 					type: "xp"
 					xp: 25
 				}
@@ -640,8 +651,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 5.5d
+			y: 2.75d
 		}
 	]
 }

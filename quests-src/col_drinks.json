@@ -4,7 +4,7 @@
  "icon": "vinery:red_wine",
  "group": "collection",
  "order": 3,
- "subtitle": "Brew one of every drink",
+ "subtitle": "Brew one of every drink. The Winery and Brewery chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -24,8 +24,9 @@
    "icon": "vinery:red_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "vinery:cherry_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "vinery:noir_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "vinery:apple_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "vinery:mead",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "vinery:solaris_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "vinery:glowing_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "vinery:strad_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -268,6 +276,7 @@
    "desc": [
     "Wine is made in a Fermentation Barrel.",
     "It needs grape juice, a wine bottle and the extra item in the recipe.",
+    "The &6Winery and Brewery&r chapter shows each step.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -309,8 +318,9 @@
    "icon": "vinery:chenet_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -338,8 +348,9 @@
    "icon": "vinery:bolvar_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -367,8 +378,9 @@
    "icon": "vinery:eiswein",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -396,8 +408,9 @@
    "icon": "vinery:clark_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -425,8 +438,9 @@
    "icon": "vinery:lilitu_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -454,8 +468,9 @@
    "icon": "vinery:magnetic_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -483,8 +498,9 @@
    "icon": "vinery:aegis_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -512,8 +528,9 @@
    "icon": "vinery:stal_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -594,8 +611,9 @@
    "icon": "vinery:creepers_crush",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -623,8 +641,9 @@
    "icon": "vinery:villagers_fright",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -652,8 +671,9 @@
    "icon": "vinery:jo_special_mixture",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -681,8 +701,9 @@
    "icon": "vinery:mellohi_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -710,8 +731,9 @@
    "icon": "vinery:kelp_cider",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -739,8 +761,9 @@
    "icon": "vinery:apple_cider",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -769,8 +792,9 @@
    "icon": "vinery:cristel_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "vinery:wine_bottle",
+     2
     ],
     [
      "xp",
@@ -798,8 +822,9 @@
    "icon": "vinery:jellie_wine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     3
     ],
     [
      "xp",
@@ -880,8 +905,9 @@
    "icon": "brewery:beer_wheat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "brewery:beer_mug",
+     1
     ],
     [
      "xp",
@@ -909,8 +935,9 @@
    "icon": "brewery:beer_barley",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -938,8 +965,9 @@
    "icon": "brewery:beer_hops",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "brewery:beer_mug",
+     1
     ],
     [
      "xp",
@@ -967,8 +995,9 @@
    "icon": "brewery:beer_oat",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:yeast",
+     2
     ],
     [
      "xp",
@@ -996,8 +1025,9 @@
    "icon": "brewery:beer_nettle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "brewery:beer_mug",
+     1
     ],
     [
      "xp",
@@ -1026,8 +1056,9 @@
    "icon": "brewery:whiskey_jojannik",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1055,8 +1086,9 @@
    "icon": "brewery:whiskey_maggoallan",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1084,8 +1116,9 @@
    "icon": "brewery:whiskey_lilitusinglemalt",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1125,8 +1158,9 @@
    "desc": [
     "Beer is brewed in a Wooden Brewing Station.",
     "Whiskey needs a Copper Brewing Station.",
-    "The Brewery bundle gives you a copper one.",
-    "",
+    "To make one you need a &eSentry Armor Trim&r template.",
+    "The beer quest in &6Winery and Brewery&r gives you a template.",
+    "The Brewery bundle gives you a finished copper station.",
     "Collect every item in this row. Then tick the box."
    ],
    "rewards": [
@@ -1167,8 +1201,9 @@
    "icon": "minecraft:honey_bottle",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:blaze_powder",
+     1
     ],
     [
      "xp",
@@ -1196,8 +1231,9 @@
    "icon": "herbalbrews:green_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1225,8 +1261,9 @@
    "icon": "herbalbrews:black_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -1254,8 +1291,9 @@
    "icon": "herbalbrews:hibiscus_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:blaze_powder",
+     1
     ],
     [
      "xp",
@@ -1283,8 +1321,9 @@
    "icon": "herbalbrews:lavender_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1312,8 +1351,9 @@
    "icon": "herbalbrews:rooibos_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:sugar",
+     2
     ],
     [
      "xp",
@@ -1341,8 +1381,9 @@
    "icon": "herbalbrews:yerba_mate_tea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:blaze_powder",
+     1
     ],
     [
      "xp",
@@ -1370,8 +1411,9 @@
    "icon": "herbalbrews:coffee",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:glass_bottle",
+     2
     ],
     [
      "xp",
@@ -1411,6 +1453,7 @@
    "desc": [
     "Brewed in a Tea Kettle.",
     "Green and black tea leaves must be dried first.",
+    "See the tea quests in the &6Winery and Brewery&r chapter.",
     "",
     "Collect every item in this row. Then tick the box."
    ],

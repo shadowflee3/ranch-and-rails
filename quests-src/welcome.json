@@ -28,7 +28,7 @@
     "Raise horses. Grow food. Build a ranch.",
     "Later come machines, trains and airships.",
     "",
-    "Every mod is open from the start. Nothing is locked.",
+    "Every mod and every chapter is open from the start.",
     "Tick the box to get a starter kit."
    ],
    "rewards": [
@@ -73,7 +73,7 @@
    ],
    "desc": [
     "&6Main Path&r: the story, in a good order. Start with Homestead.",
-    "&aSide Chapters&r: horses, cooking, farming, building. Do them any time.",
+    "&aSide Chapters&r: keys, horses, cooking, farming, building. Do them any time.",
     "&eBundles&r: collect themed sets of goods for big prizes.",
     "&eCollections&r: find one of everything.",
     "&eShop&r: trade coins for goods. You can buy again and again.",
@@ -93,8 +93,8 @@
   },
   {
    "key": "stages",
-   "title": "Nothing is locked",
-   "sub": "Play in any order",
+   "title": "Play in any order",
+   "sub": "Every chapter is open",
    "icon": "create:cogwheel",
    "deps": [
     "book"
@@ -111,9 +111,9 @@
    ],
    "desc": [
     "You can craft and use every mod right away.",
-    "The &6Main Path&r is a guide, not a gate.",
-    "It teaches each mod step by step.",
-    "Skip ahead any time you like."
+    "Every chapter is open from the start.",
+    "The &6Main Path&r is a guide. It teaches each mod step by step.",
+    "Skip ahead or jump around any time you like."
    ],
    "rewards": [
     [
@@ -255,7 +255,8 @@
     "Create a party, then invite your partner.",
     "You can also type &e/ftbteams party create <name>&r.",
     "",
-    "A team shares quest progress and land claims."
+    "A team shares quest progress and land claims.",
+    "Rewards are per player. Each of you can claim every quest."
    ],
    "rewards": [
     [
@@ -332,7 +333,7 @@
     "Open &61 · Homestead&r on the Main Path.",
     "It walks you through your first days and your first horse.",
     "",
-    "Open &aGetting Started&r in Side Chapters too.",
+    "Open &aGetting Started&r too. It is the first Side Chapter.",
     "It lists the handy keys. Have fun!"
    ],
    "rewards": [

@@ -598,23 +598,25 @@
 					id: "48FA87E4D38C20DA"
 					item: {
 						count: 1
-						id: "bakery:baker_station"
+						id: "sophisticatedbackpacks:smoking_upgrade"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "46DD6CEDBBAF6E7C"
 					item: {
 						count: 1
-						id: "farm_and_charm:stove"
+						id: "bakery:wall_display"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "0C99586F1F383C82"
 					item: {
 						count: 1
-						id: "bakery:rolling_pin"
+						id: "bakery:bread_crate"
 					}
 					type: "item"
 				}
@@ -622,7 +624,7 @@
 					id: "19EF246F12A814C1"
 					item: {
 						count: 1
-						id: "bakery:bread_knife"
+						id: "bakery:breadbox"
 					}
 					type: "item"
 				}
@@ -630,7 +632,7 @@
 					id: "7C309E19BC526E55"
 					item: {
 						count: 1
-						id: "bakery:breadbox"
+						id: "bakery:street_sign"
 					}
 					type: "item"
 				}
@@ -638,7 +640,7 @@
 					id: "7773251B2717F44F"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:smoking_upgrade"
+						id: "bakery:chocolate_box"
 					}
 					type: "item"
 				}

@@ -4,7 +4,7 @@
  "icon": "minecraft:bricks",
  "group": "shop",
  "order": 0,
- "subtitle": "Wood, stone, glass and lights by the stack",
+ "subtitle": "Wood, stone, glass and lights by the stack. Nether blocks, a Blaze Burner and bulk pallets",
  "repeatable": true,
  "quests": [
   {
@@ -32,7 +32,8 @@
    "desc": [
     "Price: 2 Sprockets (32 Spurs).",
     "You can buy this as often as you like.",
-    "Wrong coins? See &aMarket and Trade&r: coin change."
+    "Shops want exact coins. Quest rewards pay in big coins.",
+    "Swap them for free in &aMarket and Trade&r: the square coin change quests."
    ],
    "icon": "minecraft:oak_log"
   },
@@ -252,8 +253,8 @@
    "tasks": [
     [
      "give",
-     "numismatics:bevel",
-     2
+     "numismatics:sprocket",
+     1
     ]
    ],
    "rewards": [
@@ -264,7 +265,7 @@
     ]
    ],
    "desc": [
-    "Price: 2 Bevels (16 Spurs).",
+    "Price: 1 Sprocket (16 Spurs).",
     "Smelt it into glass, or make concrete.",
     "You can buy this as often as you like.",
     "Wrong coins? See &aMarket and Trade&r: coin change."
@@ -273,7 +274,7 @@
   },
   {
    "key": "clay",
-   "title": "32 Clay",
+   "title": "48 Clay",
    "pos": [
     1.5,
     3.0
@@ -282,19 +283,19 @@
    "tasks": [
     [
      "give",
-     "numismatics:bevel",
-     3
+     "numismatics:sprocket",
+     2
     ]
    ],
    "rewards": [
     [
      "item",
      "minecraft:clay_ball",
-     32
+     48
     ]
    ],
    "desc": [
-    "Price: 3 Bevels (24 Spurs).",
+    "Price: 2 Sprockets (32 Spurs).",
     "Smelt clay balls into bricks.",
     "You can buy this as often as you like.",
     "Wrong coins? See &aMarket and Trade&r: coin change."
@@ -480,6 +481,240 @@
     "Wrong coins? See &aMarket and Trade&r: coin change."
    ],
    "icon": "minecraft:glowstone"
+  },
+  {
+   "key": "netherrack",
+   "title": "32 Netherrack",
+   "pos": [
+    0.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:netherrack",
+     32
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "From the Nether. An Empty Blaze Burner needs one block.",
+    "Smelt it into nether brick. Steel making needs that.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:netherrack"
+  },
+  {
+   "key": "end_stone",
+   "title": "32 End Stone",
+   "pos": [
+    1.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:end_stone",
+     32
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "From the End. Levitite Blend for airships needs it.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:end_stone"
+  },
+  {
+   "key": "blaze_burner",
+   "title": "Blaze Burner",
+   "pos": [
+    3.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "A Blaze Burner with the Blaze already inside.",
+    "It heats a Create Basin. Feed it coal or wood.",
+    "Not ready for a Nether fortress? Buy this.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "create:blaze_burner"
+  },
+  {
+   "key": "pallet_timber",
+   "title": "Timber pallet: 16 stacks of logs",
+   "pos": [
+    0.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:oak_log",
+     256
+    ],
+    [
+     "item",
+     "minecraft:spruce_log",
+     256
+    ],
+    [
+     "item",
+     "minecraft:birch_log",
+     256
+    ],
+    [
+     "item",
+     "minecraft:dark_oak_log",
+     256
+    ],
+    [
+     "item",
+     "immersiveengineering:treated_wood_horizontal",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "4 stacks each of oak, spruce, birch and dark oak.",
+    "A free stack of Treated Wood on top.",
+    "Pay with one Crown. Empty your inventory first.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:oak_log"
+  },
+  {
+   "key": "pallet_stone",
+   "title": "Stone pallet: 16 stacks",
+   "pos": [
+    1.5,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:stone_bricks",
+     512
+    ],
+    [
+     "item",
+     "minecraft:bricks",
+     256
+    ],
+    [
+     "item",
+     "minecraft:cobblestone",
+     256
+    ],
+    [
+     "item",
+     "minecraft:smooth_stone",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "8 stacks of Stone Bricks, 4 of Bricks, 4 of Cobblestone.",
+    "A free stack of Smooth Stone on top.",
+    "Pay with one Crown. Empty your inventory first.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:stone_bricks"
+  },
+  {
+   "key": "pallet_glass",
+   "title": "Glass and color pallet: 16 stacks",
+   "pos": [
+    3.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glass",
+     512
+    ],
+    [
+     "item",
+     "minecraft:white_concrete",
+     256
+    ],
+    [
+     "item",
+     "minecraft:terracotta",
+     256
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "8 stacks of Glass, 4 of White Concrete, 4 of Terracotta.",
+    "Cheaper than buying them one by one.",
+    "Pay with one Crown. Empty your inventory first.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:glass"
   }
  ]
 }

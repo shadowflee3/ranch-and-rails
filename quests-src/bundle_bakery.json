@@ -4,7 +4,7 @@
  "icon": "bakery:croissant",
  "group": "bundles",
  "order": 4,
- "subtitle": "Fresh bread, sweets and cakes",
+ "subtitle": "Fresh bread, sweets and cakes. The Kitchen and Bakery chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -149,6 +149,7 @@
    "desc": [
     "Most Bakery breads are baked in the Farm & Charm stove.",
     "You need dough and yeast first.",
+    "The &6Kitchen and Bakery&r chapter shows each step.",
     "",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
@@ -398,7 +399,7 @@
   },
   {
    "key": "s10",
-   "title": "Apple Pie",
+   "title": "Apple Pie (Bakery)",
    "pos": [
     6.25,
     1.5
@@ -412,7 +413,8 @@
    ],
    "desc": [
     "Hand in 1.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get paid right away. It pays more than the Shipping Bin.",
+    "This is the Bakery mod pie, baked in the Farm & Charm stove."
    ],
    "rewards": [
     [
@@ -497,30 +499,25 @@
    ],
    "desc": [
     "The whole street smells of fresh bread.",
-    "",
-    "Prize: a &6Caking Station&r and a stove, with a rolling pin and a bread knife.",
-    "Also a Smoking Upgrade. It cooks food inside your backpack."
+    "Prize: a &6Smoking Upgrade&r. It cooks food inside your backpack.",
+    "Also a shop set: 2 wall displays, 2 bread crates, a breadbox and a street sign.",
+    "And a box of chocolates."
    ],
    "rewards": [
     [
      "item",
-     "bakery:baker_station",
+     "sophisticatedbackpacks:smoking_upgrade",
      1
     ],
     [
      "item",
-     "farm_and_charm:stove",
-     1
+     "bakery:wall_display",
+     2
     ],
     [
      "item",
-     "bakery:rolling_pin",
-     1
-    ],
-    [
-     "item",
-     "bakery:bread_knife",
-     1
+     "bakery:bread_crate",
+     2
     ],
     [
      "item",
@@ -529,7 +526,12 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:smoking_upgrade",
+     "bakery:street_sign",
+     1
+    ],
+    [
+     "item",
+     "bakery:chocolate_box",
      1
     ],
     [

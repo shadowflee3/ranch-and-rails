@@ -37,12 +37,12 @@
    "key": "p1",
    "title": "Daily care",
    "desc": [
-    "Food: one full meal a day. One Quality Bale, or four timothy or alfalfa bales.",
-    "Grain: one serving of Sweet Feed a day keeps a horse Fully Fed.",
+    "Food: one full meal a day. One Quality Bale, or four plain bales.",
+    "A horse eats at most 3 plain bales of one kind a day. Mix timothy and alfalfa.",
+    "Grain: one serving of Sweet Feed a day turns Fed into &eFully Fed&r.",
     "Water: two drinks a day from a trough, half barrel or pond.",
     "Horses find food and water on their own within 15 blocks.",
-    "A neglected horse gets slow and loses max health. Good care fixes it.",
-    "Hunger and thirst cannot kill a horse."
+    "A neglected horse gets slow and loses max health. Hunger and thirst cannot kill it."
    ],
    "pos": [
     2,
@@ -64,10 +64,10 @@
    "key": "p2",
    "title": "Skills and levels",
    "desc": [
-    "&6Speed&r: ride. More blocks covered means more XP.",
-    "&6Jump&r: jump over things.",
-    "&6Health&r: eat well every day. Each level adds hearts.",
-    "&6Affinity&r: ride, brush and give treats. It means fewer refusals.",
+    "&eSpeed&r: ride. More blocks covered means more XP.",
+    "&eJump&r: jump over things.",
+    "&eHealth&r: eat well every day. Each level adds hearts.",
+    "&eAffinity&r: ride, brush and give treats. 7 brushes a day count. It means fewer refusals.",
     "Speed, Jump and Health go to level 5. Affinity goes higher.",
     "An XP potion adds a big chunk of XP to one skill."
    ],
@@ -118,11 +118,11 @@
    "key": "p4",
    "title": "Riding controls",
    "desc": [
-    "&6H&r: one gait faster. &6G&r: one gait slower.",
-    "&6S&r: back to a walk. &6Space&r: hold and let go to jump.",
-    "&6N&r: tank controls. A and D turn the horse, the mouse looks around.",
-    "&6Left Alt&r: camera lock. &6K&r: open the saddle bag while riding.",
-    "&6E&r while riding: the horse inventory.",
+    "&eH&r: one gait faster. &eG&r: one gait slower.",
+    "&eS&r: back to a walk. &eSpace&r: hold and let go to jump.",
+    "&eN&r: steer with A and D. The mouse then only looks around.",
+    "&eLeft Alt&r: camera lock. &eK&r: open the saddle bag while riding.",
+    "&eE&r while riding: the horse inventory.",
     "Change any of these in Options, Controls, under SWEM."
    ],
    "pos": [
@@ -145,8 +145,8 @@
    "key": "p5",
    "title": "Leading and finding",
    "desc": [
-    "Halter: goes in the bridle slot. Use it for leading, not riding.",
-    "Lead: right-click the horse, then right-click a block or post to tie up.",
+    "Lead: right-click the horse with it. Then right-click a fence or post to tie up.",
+    "Halter: only for looks. It has its own slot. You do not need one to lead.",
     "Reins: sneak + left-click a bridled horse to lead it by the reins.",
     "Whistle: calls the horse you paired it with.",
     "Tracker: shows the last known spot of your horses.",
@@ -172,7 +172,7 @@
    "key": "p6",
    "title": "Horse armor",
    "desc": [
-    "Armor needs a full set of &6Adventure&r tack on the horse first.",
+    "Armor needs a full set of &eAdventure&r tack on the horse first.",
     "Each tier is crafted from the one before it.",
     "Leather and Cloth: basic protection. Copper: heals when badly hurt.",
     "Iron: no damage from cactus or berry bushes. Gold: frost walk on water.",
@@ -200,10 +200,10 @@
    "title": "Flying",
    "desc": [
     "You need a bridle, a saddle and Amethyst Horse Armor.",
-    "&6J&r: take off. &6Space&r: climb. &6Left Shift&r: go down.",
+    "&eJ&r: take off. &eSpace&r: climb. &eLeft Shift&r: go down.",
     "W moves you forward. A and D turn. S stops and hovers.",
     "The horse lands when it touches a block.",
-    "The &6.&r key shows or hides the wings.",
+    "The &e.&r key shows or hides the wings.",
     "Amethyst armor also gives slow falling, so a bad landing is gentle."
    ],
    "pos": [
@@ -251,13 +251,13 @@
   },
   {
    "key": "p9",
-   "title": "Coats and colours",
+   "title": "Coats and colors",
    "desc": [
     "SWEM has more than 100 horse coats.",
     "Right-click your own tamed horse with lapis to step to the next coat.",
     "Redstone steps back. Each click uses one.",
     "Most tack can be re-dyed. Craft it with a dye.",
-    "&6Tre's Tack Shop&r adds 14 extra colours and new styles.",
+    "&eTre's Tack Shop&r adds 14 extra colors and new styles.",
     "Look for bareback, bitless, dressage and racing tack in EMI."
    ],
    "pos": [
@@ -307,11 +307,11 @@
    "key": "p11",
    "title": "Materials",
    "desc": [
-    "&6Refined Leather&r: 1 leather, 1 water bucket, 1 dried kelp make 4.",
-    "&6Star Worm&r: mine Star Worm Cobble underground. 4 cobble make 16 worms.",
-    "&6Shining Amethyst&r: found in amethyst geodes. Look for clusters with blue streaks.",
-    "&6Cantazarite&r: an ore found deep underground.",
-    "&6Plates&r: 4 ingots make 4. &6Rivets&r: 2 ingots make 16.",
+    "&eRefined Leather&r: 1 leather, 1 water bucket, 1 dried kelp make 4.",
+    "&eStar Worm&r: mine Star Worm Cobble underground. 4 cobble make 16 worms.",
+    "&eShining Amethyst&r: found in amethyst geodes. Look for clusters with blue streaks.",
+    "&eCantazarite&r: an ore found deep underground.",
+    "&ePlates&r: 4 ingots make 4. &eRivets&r: 2 ingots make 16.",
     "Dried kelp is in almost every recipe. Start a kelp farm."
    ],
    "pos": [

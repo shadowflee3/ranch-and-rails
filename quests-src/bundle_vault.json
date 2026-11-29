@@ -23,7 +23,7 @@
    ],
    "desc": [
     "Hand in 1.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -52,7 +52,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -81,7 +81,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -110,7 +110,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -271,7 +271,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -349,7 +349,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -378,7 +378,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -407,7 +407,7 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -436,7 +436,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -517,8 +517,8 @@
    ],
    "desc": [
     "The vault is full. You are rich.",
-    "",
-    "Prize: 4 Crowns, a &6Gold Backpack&r with a stack upgrade, and a Totem of Undying.",
+    "Prize: 4 Crowns, 2 &6Safes&r and a Totem of Undying.",
+    "A Safe is a chest only its owner can open.",
     "An Allay plushie guards the door."
    ],
    "rewards": [
@@ -529,17 +529,17 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
-     1
-    ],
-    [
-     "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
-     1
+     "supplementaries:safe",
+     2
     ],
     [
      "item",
      "minecraft:totem_of_undying",
+     1
+    ],
+    [
+     "item",
+     "minecraft:enchanted_golden_apple",
      1
     ],
     [

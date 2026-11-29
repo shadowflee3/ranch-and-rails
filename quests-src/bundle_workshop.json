@@ -4,7 +4,7 @@
  "icon": "create:cogwheel",
  "group": "bundles",
  "order": 7,
- "subtitle": "Metal and parts for Create",
+ "subtitle": "Metal and parts from early Create. No Nether needed",
  "repeatable": false,
  "quests": [
   {
@@ -23,7 +23,8 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -52,7 +53,8 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -81,7 +83,10 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full.",
+    "",
+    "Zinc ore is found underground, like iron."
    ],
    "rewards": [
     [
@@ -96,7 +101,7 @@
   },
   {
    "key": "s6",
-   "title": "Brass Ingot",
+   "title": "Gold Ingot",
    "pos": [
     2.25,
     -4.75
@@ -104,18 +109,19 @@
    "tasks": [
     [
      "give",
-     "create:brass_ingot",
-     16
+     "minecraft:gold_ingot",
+     8
     ]
    ],
    "desc": [
-    "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "Hand in 8.",
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
      "coins",
-     128
+     96
     ],
     [
      "xp",
@@ -148,15 +154,16 @@
    ],
    "desc": [
     "Raw metal for the workshop.",
-    "Zinc ore is found underground. Brass is copper and zinc mixed with heat.",
+    "Gold is pressed into golden sheets for goggles and wrenches.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Bonus: a Toolbox. Dye it any color."
    ],
    "rewards": [
     [
      "item",
-     "create:crushing_wheel",
-     2
+     "create:brown_toolbox",
+     1
     ],
     [
      "coins",
@@ -184,7 +191,8 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -213,7 +221,8 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -242,7 +251,8 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -271,7 +281,8 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -310,17 +321,28 @@
    "desc": [
     "The parts that every Create build uses.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Bonus: gearboxes, chain drives, a Clutch and a Gearshift."
    ],
    "rewards": [
     [
      "item",
-     "create:wrench",
+     "create:gearbox",
+     4
+    ],
+    [
+     "item",
+     "create:encased_chain_drive",
+     8
+    ],
+    [
+     "item",
+     "create:clutch",
      1
     ],
     [
      "item",
-     "create:goggles",
+     "create:gearshift",
      1
     ],
     [
@@ -349,7 +371,8 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away.",
+    "The big prize comes when the bundle is full.",
     "",
     "Press iron ingots in a Mechanical Press."
    ],
@@ -380,7 +403,10 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full.",
+    "",
+    "Craft a belt from 6 dried kelp."
    ],
    "rewards": [
     [
@@ -409,7 +435,10 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away.",
+    "The big prize comes when the bundle is full.",
+    "",
+    "Use Andesite Alloy on a stripped log."
    ],
    "rewards": [
     [
@@ -424,7 +453,7 @@
   },
   {
    "key": "s11",
-   "title": "Electron Tube",
+   "title": "Copper Sheet",
    "pos": [
     6.25,
     2.25
@@ -432,13 +461,16 @@
    "tasks": [
     [
      "give",
-     "create:electron_tube",
-     4
+     "create:copper_sheet",
+     16
     ]
    ],
    "desc": [
-    "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "Hand in 16.",
+    "You get coins right away.",
+    "The big prize comes when the bundle is full.",
+    "",
+    "Press copper ingots in a Mechanical Press."
    ],
    "rewards": [
     [
@@ -477,17 +509,18 @@
    "desc": [
     "Parts that need a machine to make.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Bonus: belt tunnels and Weighted Ejectors that throw items across a gap."
    ],
    "rewards": [
     [
      "item",
-     "create:mechanical_arm",
-     1
+     "create:andesite_tunnel",
+     4
     ],
     [
      "item",
-     "create:precision_mechanism",
+     "create:weighted_ejector",
      2
     ],
     [
@@ -525,43 +558,25 @@
    "desc": [
     "The workshop shelves are full.",
     "",
-    "Prize: a &6train starter kit&r. 64 track, 2 stations, train controls and 2 schedules.",
-    "Also a Blaze Burner and a Magnet Upgrade for your backpack."
+    "Prize: &6builder's tools&r.",
+    "A Wand of Symmetry mirrors every block you place.",
+    "An Extendo Grip in your other hand lets you reach much further.",
+    "Also an Advanced Pickup Upgrade for your backpack."
    ],
    "rewards": [
     [
      "item",
-     "create:track",
-     64
-    ],
-    [
-     "item",
-     "create:track_station",
-     2
-    ],
-    [
-     "item",
-     "create:controls",
+     "create:wand_of_symmetry",
      1
     ],
     [
      "item",
-     "create:schedule",
-     2
-    ],
-    [
-     "item",
-     "create:railway_casing",
-     8
-    ],
-    [
-     "item",
-     "create:blaze_burner",
+     "create:extendo_grip",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:magnet_upgrade",
+     "sophisticatedbackpacks:advanced_pickup_upgrade",
      1
     ],
     [

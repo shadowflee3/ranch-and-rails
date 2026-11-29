@@ -1,0 +1,821 @@
+{
+ "name": "rare_shop",
+ "title": "Rare Goods",
+ "icon": "minecraft:beacon",
+ "group": "shop",
+ "order": 4,
+ "subtitle": "Hard-to-find things for small coins. Treasures and big prizes for Crowns and Suns",
+ "repeatable": true,
+ "quests": [
+  {
+   "key": "slime",
+   "title": "8 Slimeballs",
+   "pos": [
+    0.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:slime_ball",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "For leads, sticky pistons and Packing Tape.",
+    "Slimes are hard to find near a new ranch.",
+    "You can buy this as often as you like.",
+    "Shops want exact coins. Quest rewards pay in big coins.",
+    "Swap them for free in &aMarket and Trade&r: the square coin change quests."
+   ],
+   "icon": "minecraft:slime_ball"
+  },
+  {
+   "key": "leads",
+   "title": "4 Leads",
+   "pos": [
+    1.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:lead",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "Lead a horse or tie it to a fence.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:lead"
+  },
+  {
+   "key": "tags",
+   "title": "2 Name Tags",
+   "pos": [
+    3.0,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:name_tag",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Name it at an anvil. Then use it on an animal.",
+    "You cannot craft name tags.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:name_tag"
+  },
+  {
+   "key": "saddle",
+   "title": "Plain Saddle",
+   "pos": [
+    4.5,
+    0.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:saddle",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "The vanilla saddle, for pigs, striders and camels.",
+    "SWEM horses need SWEM tack. See the Feed and Tack Shop.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:saddle"
+  },
+  {
+   "key": "pearls",
+   "title": "4 Ender Pearls",
+   "pos": [
+    0.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "For Warp Stones, Magnet Upgrades and more.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:ender_pearl"
+  },
+  {
+   "key": "quiver",
+   "title": "Quiver",
+   "pos": [
+    1.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:quiver",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Holds stacks of arrows in one slot.",
+    "You cannot craft it.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:quiver"
+  },
+  {
+   "key": "sentry",
+   "title": "Sentry Armor Trim",
+   "pos": [
+    3.0,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sentry_armor_trim_smithing_template",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Cogs (256 Spurs).",
+    "A smithing template from pillager outposts.",
+    "The Copper Brewing Station upgrade needs one.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:sentry_armor_trim_smithing_template"
+  },
+  {
+   "key": "xp",
+   "title": "16 Bottles o' Enchanting",
+   "pos": [
+    4.5,
+    1.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:experience_bottle",
+     16
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Throw them for XP. Good for enchanting and the anvil.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:experience_bottle"
+  },
+  {
+   "key": "starworm",
+   "title": "8 Star Worms",
+   "pos": [
+    0.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:star_worm",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "A SWEM material from Star Worm Cobble underground.",
+    "The horse Whistle needs one.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:star_worm"
+  },
+  {
+   "key": "horse_xp",
+   "title": "All XP Potion",
+   "pos": [
+    1.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:all_xp_potion",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Cogs (256 Spurs).",
+    "A SWEM potion for your horse.",
+    "It gives your horse skill XP.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "swem:all_xp_potion"
+  },
+  {
+   "key": "discs",
+   "title": "Record box",
+   "pos": [
+    3.0,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:music_disc_blocks",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_far",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_mall",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_mellohi",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "4 music discs: Blocks, Far, Mall and Mellohi.",
+    "Play them in a jukebox or a Jukebox Upgrade.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:music_disc_blocks"
+  },
+  {
+   "key": "discs_rare",
+   "title": "Rare record box",
+   "pos": [
+    4.5,
+    3.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:music_disc_pigstep",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_otherside",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_relic",
+     1
+    ],
+    [
+     "item",
+     "minecraft:music_disc_strad",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Crowns (1024 Spurs).",
+    "4 music discs: Pigstep, Otherside, Relic and Strad.",
+    "These are hard to find in the wild.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:music_disc_pigstep"
+  },
+  {
+   "key": "plush",
+   "title": "Plushie gift box",
+   "pos": [
+    0.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:plushie_bee",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_panda",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_rabbit",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "A Bee, a Panda and a Rabbit plushie.",
+    "A present for your partner.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "plushie_buddies:plushie_bee"
+  },
+  {
+   "key": "shells",
+   "title": "2 Shulker Shells",
+   "pos": [
+    1.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:shulker_shell",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "Enough for one shulker box.",
+    "Shulkers live in End cities.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:shulker_shell"
+  },
+  {
+   "key": "sniffer",
+   "title": "Sniffer Egg",
+   "pos": [
+    3.0,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:sniffer_egg",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Crowns (1024 Spurs).",
+    "Place it and wait. A Sniffer hatches. Moss makes it faster.",
+    "Sniffers dig up seeds for rare flowers.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:sniffer_egg"
+  },
+  {
+   "key": "trident",
+   "title": "Trident",
+   "pos": [
+    4.5,
+    4.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:trident",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Crowns (1024 Spurs).",
+    "A spear you can throw. You cannot craft it.",
+    "Only Drowned carry them.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:trident"
+  },
+  {
+   "key": "gapple",
+   "title": "Enchanted Golden Apple",
+   "pos": [
+    0.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:enchanted_golden_apple",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "The strongest food in the game. You cannot craft it.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:enchanted_golden_apple"
+  },
+  {
+   "key": "template",
+   "title": "Netherite Upgrade Template",
+   "pos": [
+    1.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:netherite_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 2 Crowns (1024 Spurs).",
+    "Needed for each netherite tool, armor piece or backpack.",
+    "It is used up each time.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:netherite_upgrade_smithing_template"
+  },
+  {
+   "key": "stack2",
+   "title": "Stack Upgrade Tier 2",
+   "pos": [
+    3.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_2",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "A backpack upgrade. Each slot holds 4 times as much.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "sophisticatedbackpacks:stack_upgrade_tier_2"
+  },
+  {
+   "key": "stack3",
+   "title": "Stack Upgrade Tier 3",
+   "pos": [
+    4.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Crowns (2048 Spurs).",
+    "A backpack upgrade. Each slot holds 8 times as much.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "sophisticatedbackpacks:stack_upgrade_tier_3"
+  },
+  {
+   "key": "totem",
+   "title": "Totem of Undying",
+   "pos": [
+    0.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:totem_of_undying",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Crowns (2048 Spurs).",
+    "Hold it when you take a deadly hit. You live.",
+    "It is used up.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:totem_of_undying"
+  },
+  {
+   "key": "dragon_head",
+   "title": "Dragon Head",
+   "pos": [
+    1.5,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:dragon_head",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 4 Crowns (2048 Spurs).",
+    "A trophy for the town hall wall.",
+    "Power it with redstone and the jaw moves.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:dragon_head"
+  },
+  {
+   "key": "star",
+   "title": "Nether Star",
+   "pos": [
+    3.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     6
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:nether_star",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 6 Crowns (3072 Spurs).",
+    "Dropped by the Wither. Buy it and skip the fight.",
+    "For a Beacon or the Everlasting backpack upgrade.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:nether_star"
+  },
+  {
+   "key": "stack4",
+   "title": "Stack Upgrade Tier 4",
+   "pos": [
+    4.5,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sun",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:stack_upgrade_tier_4",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sun (4096 Spurs).",
+    "The biggest normal backpack upgrade. 16 times per slot.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "sophisticatedbackpacks:stack_upgrade_tier_4"
+  },
+  {
+   "key": "beacon",
+   "title": "Beacon",
+   "pos": [
+    0.0,
+    9.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sun",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:beacon",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sun (4096 Spurs).",
+    "Stand it on a pyramid of iron, gold, emerald or diamond blocks.",
+    "It gives everyone nearby speed, haste or strength.",
+    "The grandest light a ranch town can have.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:beacon"
+  }
+ ]
+}

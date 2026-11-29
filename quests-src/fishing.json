@@ -3,7 +3,7 @@
  "title": "Fishing",
  "icon": "aquaculture:iron_fishing_rod",
  "group": "side",
- "order": 9,
+ "order": 10,
  "subtitle": "Rods, hooks, bait, fillets and treasure from the deep",
  "repeatable": false,
  "quests": [
@@ -302,7 +302,7 @@
   },
   {
    "key": "junk",
-   "title": "Not all junk",
+   "title": "Tin cans and driftwood",
    "pos": [
     6,
     1.5
@@ -334,7 +334,8 @@
    ],
    "deps": [
     "catch"
-   ]
+   ],
+   "sub": "Use your junk catches"
   },
   {
    "key": "bottle",
@@ -482,9 +483,9 @@
    ],
    "desc": [
     "The Neptunium Fishing Rod makes fish bite more often.",
-    "Craft it from 2 Neptunium Ingots, string and a stick.",
-    "Or get lucky and find one in Neptune's Bounty.",
-    "",
+    "Craft it from 2 Neptunium Ingots, 2 string and a stick.",
+    "The Neptune's Bounty quest gave you 2 ingots.",
+    "Or get lucky and find the rod in a Neptune's Bounty.",
     "Reward: the Neptunium Fillet Knife. It gives more fillets per fish."
    ],
    "tasks": [

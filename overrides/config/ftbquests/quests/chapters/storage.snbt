@@ -8,7 +8,7 @@
 		id: "sophisticatedbackpacks:backpack"
 	}
 	id: "436506238C8DB822"
-	order_index: 14
+	order_index: 15
 	quest_links: [ ]
 	quests: [
 		{
@@ -19,16 +19,15 @@
 					id: "73D68879CC1BEADD"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:upgrade_base"
+						id: "minecraft:leather"
 					}
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7BA65464468CBDF2"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -109,7 +108,7 @@
 					id: "5729908DFDE99843"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:pickup_upgrade"
+						id: "sophisticatedbackpacks:restock_upgrade"
 					}
 					type: "item"
 				}
@@ -149,7 +148,7 @@
 					id: "46DED7BD82D76435"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "sophisticatedbackpacks:advanced_pickup_upgrade"
 					}
 					type: "item"
 				}
@@ -162,16 +161,7 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "01EBC5ABC85130A4"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "64110C44787B55A7"
 					type: "xp"
 					xp: 25
 				}
@@ -202,7 +192,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "016D09566CBE7A6E"
 					item: {
 						count: 1
@@ -211,7 +200,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "74E3D66B73B2ACF4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "74AC9360D0A0D4B8"
 					type: "xp"
 					xp: 25
 				}
@@ -276,7 +274,7 @@
 				}
 			]
 			x: 2.0d
-			y: -2.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["57CD2661E5BA8D35"]
@@ -324,10 +322,11 @@
 			id: "5427677A1E4D2230"
 			rewards: [
 				{
+					count: 4
 					id: "7D23D8C35A8BB00C"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:void_upgrade"
+						id: "minecraft:ender_pearl"
 					}
 					type: "item"
 				}
@@ -360,7 +359,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["57CD2661E5BA8D35"]
+			dependencies: ["5427677A1E4D2230"]
 			id: "20B56ECAA4155B78"
 			rewards: [
 				{
@@ -410,11 +409,7 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["57CD2661E5BA8D35"]
-			icon: {
-				count: 1
-				id: "sophisticatedbackpacks:refill_upgrade"
-			}
+			dependencies: ["1E52B9609A6CC8BC"]
 			id: "5784601F256B3566"
 			rewards: [
 				{
@@ -436,7 +431,7 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "20F67265B6D8269B"
 					item: {
 						count: 1
@@ -453,11 +448,15 @@
 			tasks: [
 				{
 					id: "2CBAAF6A41599B60"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 6.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["57CD2661E5BA8D35"]
@@ -497,7 +496,7 @@
 				}
 			]
 			x: 4.0d
-			y: -4.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["57CD2661E5BA8D35"]
@@ -521,7 +520,7 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "21858637C03E24AB"
 					item: {
 						count: 1
@@ -540,24 +539,16 @@
 					id: "4C5F2CD3FD4CB582"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:crafting_upgrade"
-					}
-					type: "item"
-				}
-				{
-					id: "253DED92E35A3BBB"
-					item: {
-						count: 1
 						id: "sophisticatedbackpacks:smelting_upgrade"
 					}
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -4.0d
+			x: 4.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["57CD2661E5BA8D35"]
+			dependencies: ["38ACA5964F2C38A2"]
 			id: "53B7675E8E93B579"
 			rewards: [
 				{
@@ -601,11 +592,11 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -4.0d
+			x: 6.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["57CD2661E5BA8D35"]
+			dependencies: ["5784601F256B3566"]
 			id: "004275AE200E4F51"
 			optional: true
 			rewards: [
@@ -657,15 +648,11 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -4.0d
+			x: 8.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["57CD2661E5BA8D35"]
-			icon: {
-				count: 1
-				id: "sophisticatedbackpacks:tank_upgrade"
-			}
+			dependencies: ["53B7675E8E93B579"]
 			id: "7226EC4FB93F5BF4"
 			optional: true
 			rewards: [
@@ -705,18 +692,18 @@
 			tasks: [
 				{
 					id: "27ABDFA64B749BAE"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tank_upgrade"
+					}
+					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -4.0d
+			x: 8.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["5784601F256B3566"]
-			icon: {
-				count: 1
-				id: "sophisticatedbackpacks:everlasting_upgrade"
-			}
+			dependencies: ["7226EC4FB93F5BF4"]
 			id: "628B2E7806E26C95"
 			optional: true
 			rewards: [
@@ -729,7 +716,7 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "767EB4A583424859"
 					item: {
 						count: 1
@@ -746,11 +733,15 @@
 			tasks: [
 				{
 					id: "3D324E89A21FA046"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:everlasting_upgrade"
+					}
+					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -2.0d
+			x: 10.0d
+			y: -3.5d
 		}
 		{
 			id: "37C604F677BF5B25"
@@ -955,16 +946,16 @@
 					id: "24501D53C10ECAD8"
 					item: {
 						count: 1
-						id: "sophisticatedstorage:storage_link"
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
 					}
 					type: "item"
 				}
 				{
-					count: 2
+					count: 4
 					id: "3FE208748DEB337E"
 					item: {
 						count: 1
-						id: "sophisticatedstorage:stack_upgrade_tier_1"
+						id: "sophisticatedstorage:oak_storage_connector"
 					}
 					type: "item"
 				}
@@ -1010,11 +1001,11 @@
 			id: "1BE833509E94C02E"
 			rewards: [
 				{
-					count: 8
+					count: 2
 					id: "32B11977F39C3BB0"
 					item: {
 						count: 1
-						id: "sophisticatedstorage:oak_storage_connector"
+						id: "sophisticatedstorage:storage_link"
 					}
 					type: "item"
 				}
@@ -1254,7 +1245,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["175E61E84B8EAC43", "43134D1808C1BCE8", "5427677A1E4D2230", "20B56ECAA4155B78"]
+			dependencies: ["175E61E84B8EAC43", "43134D1808C1BCE8", "20B56ECAA4155B78"]
 			icon: {
 				count: 1
 				id: "sophisticatedbackpacks:netherite_backpack"
@@ -1303,10 +1294,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "749B1F0C14D3BC7E"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -1365,10 +1357,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "532F0E188CDCEAE4"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}

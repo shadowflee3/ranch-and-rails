@@ -356,6 +356,7 @@
 		{
 			dependencies: ["0CF9B3F46C1C4EC2"]
 			id: "062CCF49073E09F5"
+			optional: true
 			rewards: [
 				{
 					id: "7134A5A2684EB77E"
@@ -407,8 +408,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5FD2B67300DD6E84"]
@@ -464,16 +465,8 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "512E2E111EC6C619"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6B29A483356F6271"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -481,14 +474,13 @@
 					type: "item"
 				}
 				{
-					id: "7D7E6EFE224E9C71"
+					id: "6B29A483356F6271"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					count: 2L
 					id: "69B340817D4A2F3C"
 					item: {
 						count: 1
@@ -581,7 +573,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
+			x: 2.0d
 			y: 3.0d
 		}
 		{
@@ -716,18 +708,19 @@
 		{
 			dependencies: ["0CF9B3F46C1C4EC2"]
 			id: "3F4659FF7B97D00E"
+			optional: true
 			rewards: [
 				{
-					count: 2
+					count: 4
 					id: "21700C1B55B30A0B"
 					item: {
 						count: 1
-						id: "swem:bridle_rack"
+						id: "swem:leather_refined"
 					}
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "4F2BA0B63C131D6D"
 					item: {
 						count: 1
@@ -746,21 +739,12 @@
 					id: "7F1595C8C186AE29"
 					type: "checkmark"
 				}
-				{
-					count: 2L
-					id: "4D5DE8EA8255FB79"
-					item: {
-						count: 1
-						id: "swem:saddle_rack"
-					}
-					type: "item"
-				}
 			]
 			x: 2.0d
 			y: -3.0d
 		}
 		{
-			dependencies: ["6023F627ECE0F3BA", "236F541096E96332", "062CCF49073E09F5", "36F466B270599F03", "245C1B26E1D0455D"]
+			dependencies: ["6023F627ECE0F3BA", "236F541096E96332", "36F466B270599F03", "245C1B26E1D0455D"]
 			id: "59678AC378B33DA4"
 			rewards: [
 				{
@@ -793,7 +777,7 @@
 					id: "27243AF4581C4F38"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:backpack"
+						id: "sophisticatedbackpacks:pickup_upgrade"
 					}
 					type: "item"
 				}
@@ -830,21 +814,22 @@
 		{
 			dependencies: ["59678AC378B33DA4"]
 			id: "0FFAB941AD4F9FCE"
+			optional: true
 			rewards: [
 				{
+					count: 8
 					id: "3321C9DBF7C712AB"
 					item: {
 						count: 1
-						id: "plushie_buddies:plushie_donkey"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
 				{
-					count: 4
 					id: "2ED247D3C9BE9A9C"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -854,7 +839,6 @@
 					xp: 25
 				}
 			]
-			size: 1.5d
 			tasks: [
 				{
 					id: "4C702C3D71B69AE2"

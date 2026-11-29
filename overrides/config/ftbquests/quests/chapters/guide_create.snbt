@@ -34,7 +34,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AC4E77081615973"]
 			icon: {
 				count: 1
 				id: "create:goggles"
@@ -57,7 +56,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["68A654B463F77D90"]
 			icon: {
 				count: 1
 				id: "create:clipboard"
@@ -80,7 +78,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4EE342E6525EF360"]
 			icon: {
 				count: 1
 				id: "create:large_cogwheel"
@@ -103,7 +100,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["30E996E0376CA21A"]
 			icon: {
 				count: 1
 				id: "create:blaze_burner"
@@ -126,7 +122,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AC4E77081615973"]
 			icon: {
 				count: 1
 				id: "create:encased_fan"
@@ -149,7 +144,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["3EE67D8FD9660B85"]
 			icon: {
 				count: 1
 				id: "create:precision_mechanism"
@@ -172,7 +166,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["11C903C4CA2C4F32"]
 			icon: {
 				count: 1
 				id: "create:super_glue"
@@ -195,7 +188,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["301765A0052565FD"]
 			icon: {
 				count: 1
 				id: "create:track"
@@ -218,7 +210,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["328DDD6EC7D45F25"]
 			icon: {
 				count: 1
 				id: "create:cardboard_package_12x12"

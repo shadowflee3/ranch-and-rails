@@ -12,7 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["459397C0DBC88008"]
 			id: "791AAC18B84BB3DF"
 			rewards: [
 				{
@@ -741,7 +740,7 @@
 				}
 			]
 			x: 16.0d
-			y: -2.0d
+			y: -1.75d
 		}
 		{
 			dependencies: ["658C33BE91A1ED75"]
@@ -791,10 +790,10 @@
 				}
 			]
 			x: 18.0d
-			y: -2.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["6AFF971EA70FD72B"]
+			dependencies: ["4F559E7B691FCAE6"]
 			id: "5BC0C179B3235CB4"
 			rewards: [
 				{
@@ -839,7 +838,7 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 16.0d
 			y: 0.0d
 		}
 		{
@@ -889,7 +888,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.0d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -957,6 +956,57 @@
 			y: 2.0d
 		}
 		{
+			dependencies: ["6AFF971EA70FD72B"]
+			id: "4F559E7B691FCAE6"
+			rewards: [
+				{
+					count: 16
+					id: "0BFADBF5D6C14ED8"
+					item: {
+						count: 1
+						id: "minecraft:end_stone"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0A9FFD8254A3A9BA"
+					item: {
+						count: 1
+						id: "create:zinc_nugget"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "448BAC07A040BDF1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "05F9A2C53F2243C0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "186D1B6D9E310958"
+					item: {
+						count: 1
+						id: "aeronautics:end_stone_powder"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
 			dependencies: ["2EB6DEA778988C53"]
 			id: "598CE263978C89D8"
 			rewards: [
@@ -964,7 +1014,7 @@
 					id: "7BDC65AC596034B5"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+						id: "sophisticatedbackpacks:refill_upgrade"
 					}
 					type: "item"
 				}
@@ -1014,10 +1064,11 @@
 			id: "18CC1A83C19E850E"
 			rewards: [
 				{
+					count: 3
 					id: "014592495C8DB2FE"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "waystones:warp_scroll"
 					}
 					type: "item"
 				}
@@ -1214,7 +1265,7 @@
 					id: "4EA981CC525CB7DE"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+						id: "sophisticatedbackpacks:restock_upgrade"
 					}
 					type: "item"
 				}
@@ -1371,7 +1422,7 @@
 					id: "60BF87E0ADCDC1CA"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
 					}
 					type: "item"
 				}
@@ -1421,7 +1472,7 @@
 			dependencies: ["42C58385704EF2CB"]
 			icon: {
 				count: 1
-				id: "mekanism:metallurgic_infuser"
+				id: "aeronautics:propeller_bearing"
 			}
 			id: "6FB305A3F246C92F"
 			rewards: [
@@ -1432,18 +1483,20 @@
 					type: "stage"
 				}
 				{
+					count: 64
 					id: "660C96C9C1A955FC"
 					item: {
 						count: 1
-						id: "minecraft:elytra"
+						id: "aeronautics:white_envelope"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "7E6B8D80AE887E24"
 					item: {
 						count: 1
-						id: "swem:horse_armor_diamond"
+						id: "aeronautics:adjustable_burner"
 					}
 					type: "item"
 				}
@@ -1451,12 +1504,29 @@
 					id: "5FE9B6CAC968366B"
 					item: {
 						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6583DD5E9C9104C6"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "25DA90D47AF140AA"
+					item: {
+						count: 1
 						id: "numismatics:crown"
 					}
 					type: "item"
 				}
 				{
-					id: "6583DD5E9C9104C6"
+					id: "2AAF9469ABDE3FC1"
 					type: "xp"
 					xp: 500
 				}
@@ -1465,13 +1535,8 @@
 			size: 2.0d
 			tasks: [
 				{
-					count: 4L
 					id: "3B45E606A24E4131"
-					item: {
-						count: 1
-						id: "createaddition:modular_accumulator"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 22.5d

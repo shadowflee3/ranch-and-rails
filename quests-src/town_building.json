@@ -16,7 +16,7 @@
    ],
    "desc": [
     "Pick a wide, flat place near your ranch.",
-    "Claim the land on the map (&eM&r, then &eC&r).",
+    "Need more land? Press &eM&r, then &eC&r, and drag to claim it.",
     "Mark where the square, the barn and the station will go.",
     "Give the town a name. A Way Sign at the entrance can show it."
    ],
@@ -44,7 +44,7 @@
     ],
     [
      "coins",
-     48
+     16
     ]
    ],
    "sub": "Start here",
@@ -85,7 +85,7 @@
     ],
     [
      "coins",
-     64
+     24
     ]
    ],
    "icon": "mcwlights:classic_street_lamp"
@@ -124,29 +124,24 @@
      1
     ],
     [
-     "item",
-     "swem:wheel_barrow_brown",
-     1
-    ],
-    [
      "coins",
-     64
+     24
     ]
    ],
    "icon": "swem:timothy_bale"
   },
   {
    "key": "stable",
-   "title": "Stable yard",
+   "title": "Road to the stables",
    "pos": [
     6,
     -3
    ],
    "desc": [
-    "Give every horse its own stall with water and feed.",
-    "Add a tack room with saddle and bridle racks.",
-    "A hitching post by the door is handy when you tack up.",
-    "The horse chapters explain stalls and care."
+    "You build stalls and a tack room in &aStable and Arena&r.",
+    "Here you tie the stable yard into the town.",
+    "Lay a road from the yard to the square.",
+    "Put a hitching post by the town hall or the inn."
    ],
    "deps": [
     "barn"
@@ -154,20 +149,10 @@
    "tasks": [
     [
      "check",
-     "Build a stable yard with 4 stalls and a tack room"
+     "Link the stable yard to the square with a road"
     ]
    ],
    "rewards": [
-    [
-     "item",
-     "swem:saddle_rack",
-     2
-    ],
-    [
-     "item",
-     "swem:bridle_rack",
-     2
-    ],
     [
      "item",
      "swem:western_hitching_post",
@@ -175,22 +160,23 @@
     ],
     [
      "coins",
-     96
+     16
     ]
    ],
-   "icon": "swem:saddle_rack"
+   "icon": "swem:western_hitching_post"
   },
   {
    "key": "arena",
-   "title": "Riding arena",
+   "title": "Grandstand",
    "pos": [
     8,
     -3
    ],
    "desc": [
-    "Fence a big flat ring with a sand or dirt floor.",
-    "Set up barrels, poles, cones or jumps to practise.",
-    "Leave room for people to watch."
+    "The riding arena itself is in &aStable and Arena&r.",
+    "Here you make it a place for shows.",
+    "Build stands or benches along one side.",
+    "Add a wide gate for riders."
    ],
    "deps": [
     "stable"
@@ -198,36 +184,26 @@
    "tasks": [
     [
      "check",
-     "Build a fenced riding arena"
+     "Build stands for people to watch at the arena"
     ]
    ],
    "rewards": [
-    [
-     "item",
-     "swem:western_barrel",
-     3
-    ],
-    [
-     "item",
-     "swem:western_pole",
-     6
-    ],
-    [
-     "item",
-     "swem:orange_cone",
-     4
-    ],
     [
      "item",
      "swem:ribbon_champion",
      1
     ],
     [
+     "item",
+     "another_furniture:oak_bench",
+     4
+    ],
+    [
      "coins",
-     96
+     24
     ]
    ],
-   "icon": "swem:western_barrel"
+   "icon": "swem:ribbon_champion"
   },
   {
    "key": "market",
@@ -264,7 +240,7 @@
     ],
     [
      "coins",
-     64
+     24
     ]
    ],
    "icon": "supplementaries:awning"
@@ -278,10 +254,9 @@
    ],
    "desc": [
     "A Numismatics &6Vendor&r sells your goods while you are away.",
-    "Sneak and right-click your Vendor to set it up.",
-    "Choose the item, the amount and the price. Then fill it with stock.",
-    "Buyers right-click it with coins or a bank card.",
-    "The &aMarket and Trade&r chapter has the details."
+    "&aMarket and Trade&r teaches how to make one and set it up.",
+    "For a town market you want two.",
+    "Stand one in each stall and fill it with stock."
    ],
    "deps": [
     "market"
@@ -294,18 +269,23 @@
     ],
     [
      "check",
-     "Set up a Vendor that sells something"
+     "Both Vendors stand in your market stalls"
     ]
    ],
    "rewards": [
     [
      "item",
-     "numismatics:vendor",
-     1
+     "numismatics:white_id_card",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:awning",
+     2
     ],
     [
      "coins",
-     128
+     48
     ]
    ]
   },
@@ -317,9 +297,9 @@
     -1.25
    ],
    "desc": [
-    "Put a &6Bank Terminal&r in a small bank building.",
-    "At the terminal you put coins in and take coins out.",
-    "You can take them out as any size of coin.",
+    "You opened a bank account in &aMarket and Trade&r.",
+    "Now give the Bank Terminal a proper home.",
+    "Build a small bank with a counter and a vault room.",
     "A Safe from Supplementaries locks to its owner."
    ],
    "deps": [
@@ -327,13 +307,8 @@
    ],
    "tasks": [
     [
-     "item",
-     "numismatics:bank_terminal",
-     1
-    ],
-    [
      "check",
-     "Build a bank around it"
+     "Build a bank building around your Bank Terminal"
     ]
    ],
    "rewards": [
@@ -349,9 +324,10 @@
     ],
     [
      "coins",
-     128
+     24
     ]
-   ]
+   ],
+   "icon": "numismatics:bank_terminal"
   },
   {
    "key": "hall",
@@ -393,7 +369,7 @@
     ],
     [
      "coins",
-     96
+     24
     ]
    ],
    "icon": "supplementaries:clock_block"
@@ -438,7 +414,7 @@
     ],
     [
      "coins",
-     96
+     24
     ]
    ],
    "icon": "another_furniture:service_bell"
@@ -487,7 +463,7 @@
     ],
     [
      "coins",
-     64
+     16
     ]
    ],
    "icon": "mcwlights:garden_light"
@@ -537,7 +513,7 @@
     ],
     [
      "coins",
-     128
+     64
     ]
    ]
   },
@@ -576,7 +552,7 @@
     ],
     [
      "coins",
-     128
+     24
     ]
    ],
    "icon": "aeronautics:white_envelope"
@@ -589,9 +565,10 @@
     3.5
    ],
    "desc": [
-    "Place a Waystone in the square and give it the town's name.",
-    "Now you can hop between home and town.",
-    "Warp Scrolls take you to any waystone you have used. One use each."
+    "A second waystone lets you hop between home and town.",
+    "&aExploring the Valley&r shows the recipe (quest: Build a waystone).",
+    "Place it in the square and give it the town's name.",
+    "Right-click it once to turn it on."
    ],
    "deps": [
     "dock"
@@ -605,17 +582,17 @@
    "rewards": [
     [
      "item",
-     "waystones:warp_scroll",
-     3
+     "supplementaries:way_sign_oak",
+     2
     ],
     [
      "item",
-     "waystones:return_scroll",
-     3
+     "mcwlights:classic_street_lamp",
+     2
     ],
     [
      "coins",
-     64
+     16
     ]
    ],
    "icon": "waystones:waystone"
@@ -629,7 +606,7 @@
    ],
    "desc": [
     "A square, a market, a bank and a town hall.",
-    "Barn, stables and arena. Trains and airships come and go.",
+    "Barn, stables and a grandstand. Trains and airships come and go.",
     "",
     "You built a whole town. Well done, both of you.",
     "Tick the box and enjoy the view from the town hall steps."
@@ -649,17 +626,12 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     "sophisticatedbackpacks:restock_upgrade",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:advanced_magnet_upgrade",
-     1
-    ],
-    [
-     "item",
-     "waystones:waystone",
+     "supplementaries:statue",
      2
     ],
     [
@@ -673,8 +645,13 @@
      1
     ],
     [
+     "item",
+     "mcwlights:golden_chandelier",
+     2
+    ],
+    [
      "coins",
-     512
+     128
     ],
     [
      "xp",

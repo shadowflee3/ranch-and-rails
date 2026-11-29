@@ -12,7 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3FBD01ADAD6E257A"]
 			id: "7C6B9451E5C434A1"
 			rewards: [
 				{
@@ -1012,7 +1011,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3FBD01ADAD6E257A"]
 			id: "45D483C0E75B57F8"
 			rewards: [
 				{

@@ -60,7 +60,7 @@
     ]
    ],
    "desc": [
-    "The &6Physics Assembler&r turns a build into a moving object.",
+    "The &ePhysics Assembler&r turns a build into a moving object.",
     "The mod calls that a Simulated Contraption.",
     "Recipe: a Lever on top of an Andesite Casing.",
     "Put Andesite Alloy on both sides of the casing.",
@@ -97,7 +97,7 @@
    ],
    "desc": [
     "The Assembler takes the blocks you glued together.",
-    "Super Glue works. &6Honey Glue&r is made for this mod.",
+    "Super Glue works. &eHoney Glue&r is made for this mod.",
     "Make it in a Spout: fill an Iron Sheet with honey.",
     "Click two corners to mark a box of blocks.",
     "Hold Ctrl and scroll to grow or shrink the box.",
@@ -117,8 +117,8 @@
   },
   {
    "key": "firstmove",
-   "title": "It moves!",
-   "sub": "Your first Simulated Contraption",
+   "title": "Assemble your first contraption",
+   "sub": "It moves!",
    "deps": [
     "glue"
    ],
@@ -172,7 +172,7 @@
    ],
    "desc": [
     "Craft Paper with a Physics Assembler.",
-    "Hang the &6Diagram&r on your contraption and right-click it.",
+    "Hang the &eDiagram&r on your contraption and right-click it.",
     "It shows the total weight and the center of mass.",
     "Arrows show every force on the build.",
     "Use it to find out why a ship tips or will not lift."
@@ -191,7 +191,7 @@
   },
   {
    "key": "handle",
-   "title": "Hold on tight",
+   "title": "Craft a Handle and hold on",
    "deps": [
     "firstmove"
    ],
@@ -207,7 +207,7 @@
    ],
    "desc": [
     "A moving ship can throw you off.",
-    "A &6Handle&r is an Iron Nugget on top of Andesite Alloy.",
+    "A &eHandle&r is an Iron Nugget on top of Andesite Alloy.",
     "Stick it on any block. Hold right-click to grab on.",
     "Scroll while holding to move closer or further away.",
     "Sneak and hold to pull the contraption around instead."
@@ -242,7 +242,7 @@
     ]
    ],
    "desc": [
-    "&6Envelope&r blocks are the skin of a balloon.",
+    "&eEnvelope&r blocks are the skin of a balloon.",
     "Craft 2 Wool and 2 Sticks in a checker pattern. You get 4.",
     "Build a hollow shell with them. Hot air leaks out through gaps.",
     "More space inside means more lift.",
@@ -279,10 +279,10 @@
     ]
    ],
    "desc": [
-    "The &6Hot Air Burner&r fills the balloon above it.",
-    "It only runs with a redstone signal. A stronger signal makes more hot air.",
-    "Lift gets weaker the higher you go.",
-    "So the ship stops rising and floats at one height.",
+    "The &eHot Air Burner&r fills the balloon above it.",
+    "It only runs with a redstone signal.",
+    "A stronger signal makes more hot air.",
+    "Lift gets weaker the higher you go. So the ship floats at one height.",
     "More heat means higher. Less heat means lower.",
     "Recipe: Iron Sheets, a Block of Coal, Andesite Alloy and Redstone."
    ],
@@ -322,7 +322,7 @@
     ]
    ],
    "desc": [
-    "A &6Steam Vent&r fills a balloon with steam instead of hot air.",
+    "A &eSteam Vent&r fills a balloon with steam instead of hot air.",
     "It needs a boiler, like a Steam Engine: heat, water and tank space.",
     "Power it with redstone to open it.",
     "Several vents can fill the same balloon.",
@@ -363,9 +363,9 @@
     ]
    ],
    "desc": [
-    "The &6Throttle Lever&r gives a redstone signal you can set by hand.",
+    "The &eThrottle Lever&r gives a redstone signal you can set by hand.",
     "Right-click and drag it. Wire it to your burner to go up and down.",
-    "The &6Steering Wheel&r turns a shaft by hand.",
+    "The &eSteering Wheel&r turns a shaft by hand.",
     "Hold right-click on it and move the mouse.",
     "Lever recipe: a Stick on top of a Brass Casing.",
     "Wheel recipe: Large Cogwheel, Andesite Casing, Shaft, top to bottom."
@@ -460,8 +460,8 @@
    ],
    "desc": [
     "A spinning propeller pushes your ship. That push is called thrust.",
-    "The &6Andesite Propeller&r is one block. Small and simple.",
-    "A &6Propeller Bearing&r spins a big propeller that you build from Sails.",
+    "The &eAndesite Propeller&r is one block. Small and simple.",
+    "A &ePropeller Bearing&r spins a big propeller that you build from Sails.",
     "It needs at least 2 Sails. More Sails push harder.",
     "Click it with a Wrench to flip the push the other way.",
     "On a ship, a Portable Engine gives the rotation."
@@ -502,7 +502,7 @@
    ],
    "desc": [
     "A ship held up by propellers can tip over.",
-    "A &6Gyroscopic Propeller Bearing&r tilts its propeller to stay upright.",
+    "A &eGyroscopic Propeller Bearing&r tilts its propeller to stay upright.",
     "Use it for helicopters.",
     "It needs a Gyroscopic Mechanism: an Iron Sheet on a belt.",
     "Deployers add a Cogwheel, a Shaft and a Brass Nugget. That repeats 5 times.",
@@ -533,13 +533,13 @@
    "tasks": [
     [
      "check",
-     "Make sails of any color"
+     "Make sails of any colour"
     ]
    ],
    "desc": [
     "Normal Create Sails make lift when the ship moves fast.",
     "That is how wings work.",
-    "&6Symmetric Sails&r only make drag.",
+    "&eSymmetric Sails&r only make drag.",
     "Turn one across the airflow to turn or steady the ship. That is a rudder.",
     "Craft 2 Sails together to get 2 Symmetric Sails.",
     "Right-click with Dye to paint them."
@@ -558,7 +558,7 @@
   },
   {
    "key": "altitude",
-   "title": "How high am I?",
+   "title": "Altitude Sensor",
    "deps": [
     "balloon"
    ],
@@ -574,11 +574,11 @@
     ]
    ],
    "desc": [
-    "The &6Altitude Sensor&r gives a redstone signal based on height.",
-    "Higher up means a stronger signal. You can flip that in its menu.",
-    "You can also set the lowest and highest height there.",
+    "The &eAltitude Sensor&r gives a redstone signal based on height.",
+    "Higher up means a stronger signal.",
+    "Its menu can flip that. It also sets the lowest and highest height.",
     "Wear goggles and look at it to read your exact height.",
-    "Idea: flip it and wire it to the burner so the ship holds one height.",
+    "Idea: flip it and wire it to the burner. The ship holds one height.",
     "Recipe: Paper, Iron Sheet, Andesite Casing, top to bottom."
    ],
    "rewards": [
@@ -596,17 +596,18 @@
      "coins",
      48
     ]
-   ]
+   ],
+   "sub": "How high am I?"
   },
   {
    "key": "nav",
-   "title": "Find the way",
+   "title": "Navigation Table",
    "deps": [
     "altitude"
    ],
    "pos": [
     16,
-    -2
+    -1.75
    ],
    "tasks": [
     [
@@ -616,7 +617,7 @@
     ]
    ],
    "desc": [
-    "Put a Compass, Recovery Compass or Map on the &6Navigation Table&r.",
+    "Put a Compass, Recovery Compass or Map on the &eNavigation Table&r.",
     "It gives a redstone signal on the side that points to the target.",
     "The signal is strongest when the ship faces straight at it.",
     "Idea: a Redstone Lamp on each side makes a simple pointer.",
@@ -637,7 +638,8 @@
      "coins",
      64
     ]
-   ]
+   ],
+   "sub": "Find the way"
   },
   {
    "key": "name",
@@ -647,7 +649,7 @@
    ],
    "pos": [
     18,
-    -2
+    -3
    ],
    "icon": "simulated:white_nameplate",
    "tasks": [
@@ -657,7 +659,7 @@
     ]
    ],
    "desc": [
-    "Craft Paper, a Stick and Andesite Alloy. You get 4 &6Nameplates&r.",
+    "Craft Paper, a Stick and Andesite Alloy. You get 4 &eNameplates&r.",
     "Place one on your ship. Right-click it to type a name.",
     "Every Nameplate on the same ship shows that name.",
     "Dye changes the text colour.",
@@ -684,10 +686,10 @@
    "key": "blend",
    "title": "Levitite Blend",
    "deps": [
-    "balloon"
+    "powder"
    ],
    "pos": [
-    14,
+    16,
     0
    ],
    "tasks": [
@@ -698,12 +700,11 @@
     ]
    ],
    "desc": [
-    "&6Levitite&r is a floating crystal. It starts as a liquid.",
-    "Crush End Stone in Crushing Wheels to get End Stone Powder.",
-    "Use a Basin with a lit Blaze Burner under it.",
+    "Now turn the powder into a liquid.",
+    "Put a Basin over a lit Blaze Burner.",
     "Mix 4 Powder, 2 Zinc Nuggets and half a bucket of Water.",
-    "One mix gives half a bucket of Blend. Mix twice to fill a bucket.",
-    "End Stone comes from the End. The balloon quest gave you some to start."
+    "One mix gives half a bucket of &eLevitite Blend&r.",
+    "Mix twice to fill a bucket."
    ],
    "rewards": [
     [
@@ -724,7 +725,7 @@
     "blend"
    ],
    "pos": [
-    16,
+    18,
     0
    ],
    "icon": "aeronautics:levitite",
@@ -738,9 +739,9 @@
     "Pour the Blend into a mould, right where you want the Levitite.",
     "Light it with Flint and Steel, a Torch or a Campfire.",
     "The whole pool turns into crystal.",
-    "Moulds made of Clay, Mud or Coarse Dirt break away by themselves.",
-    "&eWarning:&r you cannot pick Levitite up again. Make it in place, then glue it on.",
-    "Levitite holds a ship up but cannot make it climb. Add a balloon or propellers."
+    "Moulds of Clay, Mud or Coarse Dirt break away by themselves.",
+    "&eWarning:&r you cannot pick Levitite up. Make it in place.",
+    "It holds a ship up but cannot make it climb."
    ],
    "rewards": [
     [
@@ -788,7 +789,7 @@
    ],
    "desc": [
     "Ropes tie contraptions together.",
-    "Craft a &6Rope Coupling&r from String and Iron Nuggets.",
+    "Craft a &eRope Coupling&r from String and Iron Nuggets.",
     "Right-click a Rope Winch with it, then a Rope Connector.",
     "Spin the Winch to pull the rope in or let it out.",
     "Shears cut the rope.",
@@ -812,6 +813,49 @@
    ]
   },
   {
+   "key": "powder",
+   "title": "End Stone Powder",
+   "sub": "The first step to Levitite",
+   "pos": [
+    14,
+    0
+   ],
+   "deps": [
+    "balloon"
+   ],
+   "tasks": [
+    [
+     "item",
+     "aeronautics:end_stone_powder",
+     8
+    ]
+   ],
+   "desc": [
+    "&eLevitite&r is a floating crystal. It starts as a powder.",
+    "Crush End Stone in Crushing Wheels.",
+    "You get &eEnd Stone Powder&r. Half the time the stone comes back too.",
+    "End Stone comes from the End.",
+    "No trip needed. The balloon quest gave you 16.",
+    "The next two quests give more."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:end_stone",
+     16
+    ],
+    [
+     "item",
+     "create:zinc_nugget",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
    "key": "dock",
    "title": "Docking",
    "deps": [
@@ -829,7 +873,7 @@
     ]
    ],
    "desc": [
-    "&6Docking Connectors&r work in pairs.",
+    "&eDocking Connectors&r work in pairs.",
     "When two extended connectors get close, they line up and lock.",
     "The lock is stiff. It holds the two sides together.",
     "Items and fluids can pass through a locked pair.",
@@ -839,7 +883,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_starter_tier",
+     "sophisticatedbackpacks:refill_upgrade",
      1
     ],
     [
@@ -876,8 +920,8 @@
    "rewards": [
     [
      "item",
-     "waystones:waystone",
-     1
+     "waystones:warp_scroll",
+     3
     ],
     [
      "item",
@@ -912,12 +956,12 @@
     ]
    ],
    "desc": [
-    "The &6Portable Engine&r burns fuel to make rotation. It rides on your vehicle.",
-    "First make an Engine Assembly from an Iron Sheet on a belt.",
-    "A Mechanical Saw cuts it, then a Press presses it. That repeats 8 times.",
+    "The &ePortable Engine&r burns fuel to make rotation.",
+    "It rides on your vehicle.",
+    "First make an &eEngine Assembly&r. Start with an Iron Sheet on a belt.",
+    "A Mechanical Saw cuts it, then a Press presses it. 8 rounds.",
     "Only about half come out as an engine. Make a few.",
-    "Then craft Iron Sheet, Engine Assembly, Blast Furnace, top to bottom.",
-    "Feed it a Blaze Cake for extra power."
+    "Then craft: Iron Sheet, Engine Assembly, Blast Furnace, top to bottom."
    ],
    "rewards": [
     [
@@ -934,7 +978,8 @@
      "coins",
      64
     ]
-   ]
+   ],
+   "sub": "Blaze Cake gives it extra power"
   },
   {
    "key": "spring",
@@ -954,7 +999,7 @@
     ]
    ],
    "desc": [
-    "A &6Spring&r joins two blocks with a bouncy link.",
+    "A &eSpring&r joins two blocks with a bouncy link.",
     "Craft 2 Iron Sheets with an Iron Nugget between them. You get 2.",
     "Click it with a Wrench to set how strong it is.",
     "Click it with another Spring to make it longer.",
@@ -995,7 +1040,7 @@
     ]
    ],
    "desc": [
-    "A &6Wheel Mount&r holds one wheel.",
+    "A &eWheel Mount&r holds one wheel.",
     "Recipe: Andesite Casing, Spring, Iron Sheet, top to bottom.",
     "A Tire is a Shaft with 4 Dried Kelp around it.",
     "Right-click the front of the mount with a tire to fit it.",
@@ -1050,7 +1095,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
+     "sophisticatedbackpacks:restock_upgrade",
      1
     ],
     [
@@ -1082,7 +1127,7 @@
     ]
    ],
    "desc": [
-    "A &6Swivel Bearing&r is a joint between two moving parts.",
+    "A &eSwivel Bearing&r is a joint between two moving parts.",
     "It holds the block in front of it. Glue the rest of that part together.",
     "Turn its cog and that part becomes its own contraption.",
     "A redstone signal unlocks the joint so it swings freely.",
@@ -1130,7 +1175,7 @@
     ]
    ],
    "desc": [
-    "A &6Borehead Bearing&r spins a drill head made of Rock Cutting Wheels.",
+    "A &eBorehead Bearing&r spins a drill head made of Rock Cutting Wheels.",
     "The head also needs a chest or barrel. The drops go in there.",
     "The wheels stick to each other without glue.",
     "They break blocks in an area around them, not just in front.",
@@ -1181,7 +1226,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_2",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
      1
     ],
     [
@@ -1206,8 +1251,8 @@
   },
   {
    "key": "gate",
-   "title": "Capstone: Battery bank",
-   "sub": "Ready for the Electric Age",
+   "title": "Sky Captain",
+   "sub": "Chapter 5 complete",
    "deps": [
     "horsebox"
    ],
@@ -1217,20 +1262,20 @@
    ],
    "size": 2.0,
    "shape": "hexagon",
-   "icon": "mekanism:metallurgic_infuser",
+   "icon": "aeronautics:propeller_bearing",
    "tasks": [
     [
-     "item",
-     "createaddition:modular_accumulator",
-     4
+     "check",
+     "Land your airship at home with a horse on board"
     ]
    ],
    "desc": [
-    "You can fly. Next comes electricity.",
-    "Build 4 &6Modular Accumulators&r from Create Crafts & Additions.",
-    "They are big batteries. Place them together and they join into one.",
-    "You keep them. They will run your first machines in the next chapter.",
-    "Well flown, pilot!"
+    "You can fly, and your horses can fly with you.",
+    "Bring the airship home and park it by the barn.",
+    "Tick the box when you have landed with a horse on board.",
+    "The prize is a kit for a second, bigger ship.",
+    "",
+    "Next on the Main Path: &66 · Electric Age&r."
    ],
    "rewards": [
     [
@@ -1239,13 +1284,23 @@
     ],
     [
      "item",
-     "minecraft:elytra",
+     "aeronautics:white_envelope",
+     64
+    ],
+    [
+     "item",
+     "aeronautics:adjustable_burner",
+     2
+    ],
+    [
+     "item",
+     "waystones:waystone",
      1
     ],
     [
      "item",
-     "swem:horse_armor_diamond",
-     1
+     "swem:all_xp_potion",
+     4
     ],
     [
      "coins",

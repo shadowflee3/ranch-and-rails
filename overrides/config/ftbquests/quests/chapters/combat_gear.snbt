@@ -8,7 +8,7 @@
 		id: "minecraft:shield"
 	}
 	id: "3DA6772C4A5CA91F"
-	order_index: 16
+	order_index: 17
 	quest_links: [ ]
 	quests: [
 		{
@@ -127,6 +127,62 @@
 			]
 			x: 2.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["7B67161907298A4F"]
+			icon: {
+				count: 1
+				id: "minecraft:golden_helmet"
+			}
+			id: "5A19D6D61BF5788F"
+			rewards: [
+				{
+					id: "2703B6D289D8EC5A"
+					item: {
+						count: 1
+						id: "minecraft:golden_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "350693388388BD67"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "3D21A18023EAAC8E"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "6A57EAE86335E029"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "16484A0EB76C3BC3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1DA1EEE5A808429E"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 1.75d
 		}
 		{
 			dependencies: ["160A2D027F71B7A3"]
@@ -465,20 +521,12 @@
 					id: "5A558E3553453D6A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "113ABC4D840A82DB"
-					item: {
-						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					id: "02EC0F52DC19F9ED"
+					id: "113ABC4D840A82DB"
 					type: "xp"
 					xp: 25
 				}
@@ -490,7 +538,7 @@
 				}
 			]
 			x: 0.0d
-			y: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["545E9C0C1DB6480A"]
@@ -509,7 +557,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "007454B69263B176"
 					item: {
 						count: 1
@@ -530,7 +577,7 @@
 				}
 			]
 			x: 2.0d
-			y: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["05BC147D874EDDDC"]
@@ -547,7 +594,7 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 2
 					id: "3CD006D86B7A7DFA"
 					item: {
 						count: 1
@@ -572,7 +619,7 @@
 				}
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5E32A941BEDD638A"]
@@ -642,16 +689,8 @@
 			optional: true
 			rewards: [
 				{
+					count: 2
 					id: "5AE0BA3EB3DAD436"
-					item: {
-						count: 1
-						id: "aquaculture:neptunium_sword"
-					}
-					type: "item"
-				}
-				{
-					count: 3
-					id: "5D73009CCCDBBA99"
 					item: {
 						count: 1
 						id: "aquaculture:neptunium_ingot"
@@ -660,15 +699,15 @@
 				}
 				{
 					count: 2
-					id: "6B61D3FDF5C7ABB1"
+					id: "5D73009CCCDBBA99"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					id: "20E45025FCC04375"
+					id: "6B61D3FDF5C7ABB1"
 					type: "xp"
 					xp: 25
 				}
@@ -741,10 +780,6 @@
 		}
 		{
 			dependencies: ["7925952700691C23"]
-			icon: {
-				count: 1
-				id: "create:potato_cannon"
-			}
 			id: "692CCF811BC13E65"
 			optional: true
 			rewards: [
@@ -767,16 +802,8 @@
 					type: "item"
 				}
 				{
+					count: 3
 					id: "6C1E76F6F7759536"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6E94CFB3286EEE33"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -784,7 +811,7 @@
 					type: "item"
 				}
 				{
-					id: "2A9ACE049F2B1E63"
+					id: "6E94CFB3286EEE33"
 					type: "xp"
 					xp: 25
 				}
@@ -792,18 +819,18 @@
 			tasks: [
 				{
 					id: "02A8CED11B1EF164"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "create:extendo_grip"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
 			y: -4.0d
 		}
 		{
-			dependencies: ["1F16A307487F39F7"]
-			icon: {
-				count: 1
-				id: "immersiveengineering:armor_steel_chestplate"
-			}
+			dependencies: ["5A5B68338071C182"]
 			id: "618CC72D194C4C44"
 			optional: true
 			rewards: [
@@ -832,7 +859,11 @@
 			tasks: [
 				{
 					id: "6A0F623A2CACA6DE"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "immersiveengineering:armor_steel_chestplate"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -840,10 +871,6 @@
 		}
 		{
 			dependencies: ["618CC72D194C4C44"]
-			icon: {
-				count: 1
-				id: "mekanism:jetpack"
-			}
 			id: "47884DC93898A518"
 			optional: true
 			rewards: [
@@ -872,14 +899,18 @@
 			tasks: [
 				{
 					id: "1F1DC989DE042AFD"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "mekanism:free_runners"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
-			y: 2.0d
+			y: 2.25d
 		}
 		{
-			dependencies: ["5A5B68338071C182", "0E0896634B2B896F", "545E9C0C1DB6480A"]
+			dependencies: ["5A5B68338071C182", "0E0896634B2B896F"]
 			icon: {
 				count: 1
 				id: "minecraft:diamond_chestplate"
@@ -920,10 +951,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "5F91E9553989DEE2"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
@@ -982,10 +1014,11 @@
 					type: "item"
 				}
 				{
+					count: 4
 					id: "5C440E42845DDD25"
 					item: {
 						count: 1
-						id: "numismatics:crown"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}

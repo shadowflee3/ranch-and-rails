@@ -23,12 +23,21 @@
 					id: "7AC9E1AA739EDE5C"
 					item: {
 						count: 1
-						id: "vinery:grapevine_stem"
+						id: "vinery:red_grape_seeds"
 					}
 					type: "item"
 				}
 				{
+					count: 8
 					id: "794EC465F45F42FA"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "24166A58C9923981"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -36,7 +45,7 @@
 					type: "item"
 				}
 				{
-					id: "24166A58C9923981"
+					id: "522471AA6CBB4898"
 					type: "xp"
 					xp: 25
 				}
@@ -116,7 +125,7 @@
 					id: "698C803FB7B22CB5"
 					item: {
 						count: 1
-						id: "vinery:fermentation_barrel"
+						id: "minecraft:barrel"
 					}
 					type: "item"
 				}
@@ -511,10 +520,11 @@
 			id: "0B24AB759B01C6D8"
 			rewards: [
 				{
+					count: 4
 					id: "637AF4EA7BA49EEB"
 					item: {
 						count: 1
-						id: "brewery:barrel_main"
+						id: "minecraft:barrel"
 					}
 					type: "item"
 				}
@@ -541,6 +551,10 @@
 						id: "brewery:copper_brewingstation"
 					}
 					type: "item"
+				}
+				{
+					id: "127EE389D5D1DA54"
+					type: "checkmark"
 				}
 			]
 			x: 8.0d
@@ -631,10 +645,11 @@
 			id: "4F389D20ED261CB5"
 			rewards: [
 				{
+					count: 4
 					id: "793AEB7637E06A13"
 					item: {
 						count: 1
-						id: "herbalbrews:tea_kettle"
+						id: "minecraft:iron_ingot"
 					}
 					type: "item"
 				}

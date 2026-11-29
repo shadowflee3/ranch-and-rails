@@ -59,11 +59,10 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 2L
 					id: "1B7D3ED357C46EDF"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -882,6 +881,178 @@
 			]
 			x: 4.5d
 			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			id: "36AE69530C2CCAFC"
+			rewards: [
+				{
+					count: 16
+					id: "4982F37C840CE07F"
+					item: {
+						count: 1
+						id: "minecraft:kelp"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "38C6C5016494AF03"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:dried_kelp"
+			}
+			id: "598B595D2AE40CD0"
+			rewards: [
+				{
+					count: 32
+					id: "7BF7A2782EB26769"
+					item: {
+						count: 1
+						id: "minecraft:dried_kelp"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "25DC5EC385BB97A3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "farm_and_charm:dungarees"
+			}
+			id: "04017895817B9B6E"
+			rewards: [
+				{
+					id: "6CB6D78CCF229C35"
+					item: {
+						count: 1
+						id: "farm_and_charm:dungarees"
+					}
+					type: "item"
+				}
+				{
+					id: "005FAE73F0F97F4B"
+					item: {
+						count: 1
+						id: "farm_and_charm:scarecrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "7793FCD6D3D7E277"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "farmersdelight:rich_soil"
+			}
+			id: "1479FCEEDC0EA614"
+			rewards: [
+				{
+					count: 64
+					id: "3711C00521CAB916"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3F241EBDD707126A"
+					item: {
+						count: 1
+						id: "farmingforblockheads:green_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "72B45D7FB80188AE"
+					item: {
+						count: 1
+						id: "farmingforblockheads:red_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1214A8E1A9D1C703"
+					item: {
+						count: 1
+						id: "farmingforblockheads:yellow_fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4F50E5878C8CEF33"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "3A89096053DAB1A1"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
 		}
 	]
 }

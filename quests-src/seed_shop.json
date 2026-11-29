@@ -4,7 +4,7 @@
  "icon": "minecraft:wheat_seeds",
  "group": "shop",
  "order": 3,
- "subtitle": "Seeds, saplings, flowers and soil",
+ "subtitle": "Seeds, saplings, flowers, kelp and soil",
  "repeatable": true,
  "quests": [
   {
@@ -18,8 +18,8 @@
    "tasks": [
     [
      "give",
-     "numismatics:bevel",
-     2
+     "numismatics:sprocket",
+     1
     ]
    ],
    "rewards": [
@@ -45,10 +45,11 @@
     ]
    ],
    "desc": [
-    "Price: 2 Bevels (16 Spurs).",
+    "Price: 1 Sprocket (16 Spurs).",
     "Carrots, potatoes, beetroot and wheat.",
     "You can buy this as often as you like.",
-    "Wrong coins? See &aMarket and Trade&r: coin change."
+    "Shops want exact coins. Quest rewards pay in big coins.",
+    "Swap them for free in &aMarket and Trade&r: the square coin change quests."
    ],
    "icon": "minecraft:carrot"
   },
@@ -676,6 +677,155 @@
    "desc": [
     "Price: 1 Cog (64 Spurs).",
     "Use fertilizer on farmland. Each color gives a different bonus.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "farmersdelight:rich_soil"
+  },
+  {
+   "key": "kelp",
+   "title": "16 Kelp",
+   "pos": [
+    0.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:kelp",
+     16
+    ]
+   ],
+   "desc": [
+    "Price: 1 Sprocket (16 Spurs).",
+    "Kelp grows in water. Plant it to grow your own.",
+    "Smelt it into Dried Kelp for SWEM leather and troughs.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:kelp"
+  },
+  {
+   "key": "dried_kelp",
+   "title": "32 Dried Kelp",
+   "pos": [
+    1.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:sprocket",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:dried_kelp",
+     32
+    ]
+   ],
+   "desc": [
+    "Price: 2 Sprockets (32 Spurs).",
+    "No ocean nearby? This is for Refined Leather and the Water Trough.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "minecraft:dried_kelp"
+  },
+  {
+   "key": "farmer",
+   "title": "Farmer's outfit and Scarecrow",
+   "pos": [
+    3.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farm_and_charm:dungarees",
+     1
+    ],
+    [
+     "item",
+     "farm_and_charm:scarecrow",
+     1
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Farm & Charm Dungarees to wear.",
+    "And a Scarecrow to stand in your field.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "farm_and_charm:dungarees"
+  },
+  {
+   "key": "bulk_soil",
+   "title": "Greenhouse pallet",
+   "pos": [
+    4.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     64
+    ],
+    [
+     "item",
+     "farmingforblockheads:green_fertilizer",
+     16
+    ],
+    [
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     16
+    ],
+    [
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     16
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     64
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "A stack of Rich Soil and 16 of each fertilizer.",
+    "A free stack of bone meal on top.",
+    "Enough for a whole greenhouse.",
     "You can buy this as often as you like.",
     "Wrong coins? See &aMarket and Trade&r: coin change."
    ],

@@ -23,7 +23,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -38,7 +38,7 @@
   },
   {
    "key": "s1",
-   "title": "Steel Ingot",
+   "title": "Steel Rod",
    "pos": [
     -0.75,
     -4.75
@@ -46,13 +46,16 @@
    "tasks": [
     [
      "give",
-     "immersiveengineering:ingot_steel",
+     "immersiveengineering:stick_steel",
      16
     ]
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full.",
+    "",
+    "Two steel ingots, one above the other, make 4 rods.",
+    "Steel from any mod works."
    ],
    "rewards": [
     [
@@ -63,7 +66,8 @@
      "xp",
      30
     ]
-   ]
+   ],
+   "icon": "immersiveengineering:stick_steel"
   },
   {
    "key": "s2",
@@ -81,7 +85,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Hit an ingot with the Engineer's Hammer in the crafting grid."
    ],
@@ -112,7 +116,10 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full.",
+    "",
+    "Craft the Engineer's Hammer with a steel ingot.",
+    "Steel from any mod works."
    ],
    "rewards": [
     [
@@ -150,7 +157,7 @@
    ],
    "desc": [
     "Coal coke comes from a Coke Oven.",
-    "Steel comes from a Blast Furnace.",
+    "Steel comes from a Blast Furnace. Any mod's steel makes the rods and plates.",
     "",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
@@ -177,7 +184,7 @@
   },
   {
    "key": "s4",
-   "title": "Copper Wire",
+   "title": "LV Wire Relay",
    "pos": [
     -2.25,
     4.75
@@ -185,13 +192,16 @@
    "tasks": [
     [
      "give",
-     "immersiveengineering:wire_copper",
-     16
+     "immersiveengineering:connector_lv_relay",
+     8
     ]
    ],
    "desc": [
-    "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "Hand in 8.",
+    "You get coins right away. The big prize comes when the bundle is full.",
+    "",
+    "One craft gives 8: a copper ingot on top,",
+    "then terracotta, copper ingot, terracotta."
    ],
    "rewards": [
     [
@@ -202,7 +212,8 @@
      "xp",
      30
     ]
-   ]
+   ],
+   "icon": "immersiveengineering:connector_lv_relay"
   },
   {
    "key": "s5",
@@ -220,7 +231,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -249,7 +260,7 @@
    ],
    "desc": [
     "Hand in 2.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -278,7 +289,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -307,7 +318,7 @@
    ],
    "size": 1.5,
    "shape": "hexagon",
-   "icon": "immersiveengineering:wire_copper",
+   "icon": "immersiveengineering:wirecoil_copper",
    "tasks": [
     [
      "check",
@@ -316,6 +327,7 @@
    ],
    "desc": [
     "Wires carry power between connectors.",
+    "Relays join wires on the way.",
     "",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
@@ -356,7 +368,7 @@
    ],
    "desc": [
     "Hand in 32.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -385,7 +397,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Grow Industrial Hemp. The seeds drop when you break grass."
    ],
@@ -416,7 +428,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -445,7 +457,7 @@
    ],
    "desc": [
     "Hand in 2.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -489,8 +501,8 @@
    "rewards": [
     [
      "item",
-     "immersiveengineering:toolbox",
-     1
+     "immersiveengineering:crate",
+     2
     ],
     [
      "item",

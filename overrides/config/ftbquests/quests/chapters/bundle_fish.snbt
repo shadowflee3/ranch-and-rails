@@ -155,7 +155,7 @@
 					id: "1140EA869D1610F3"
 					item: {
 						count: 1
-						id: "aquaculture:iron_fishing_rod"
+						id: "aquaculture:light_hook"
 					}
 					type: "item"
 				}
@@ -532,7 +532,7 @@
 					id: "2194A612EE5C0999"
 					item: {
 						count: 1
-						id: "aquaculture:neptunium_fishing_rod"
+						id: "aquaculture:diamond_fishing_rod"
 					}
 					type: "item"
 				}
@@ -540,7 +540,7 @@
 					id: "61777BD37AE5890B"
 					item: {
 						count: 1
-						id: "aquaculture:tackle_box"
+						id: "aquaculture:gold_hook"
 					}
 					type: "item"
 				}
@@ -556,13 +556,21 @@
 					id: "3F34F1215D6FCE67"
 					item: {
 						count: 1
-						id: "aquaculture:worm_farm"
+						id: "aquaculture:fishing_line"
+					}
+					type: "item"
+				}
+				{
+					id: "4F58AAB79B9B5783"
+					item: {
+						count: 1
+						id: "aquaculture:bobber"
 					}
 					type: "item"
 				}
 				{
 					count: 32
-					id: "4F58AAB79B9B5783"
+					id: "2BC182A14507098B"
 					item: {
 						count: 1
 						id: "aquaculture:worm"
@@ -570,8 +578,16 @@
 					type: "item"
 				}
 				{
+					id: "6C411075D857C7AA"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_axolotl"
+					}
+					type: "item"
+				}
+				{
 					count: 6
-					id: "2BC182A14507098B"
+					id: "1EFEB2ECA3A9189E"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -579,7 +595,7 @@
 					type: "item"
 				}
 				{
-					id: "6C411075D857C7AA"
+					id: "4CB24C63CA18E6EC"
 					type: "xp"
 					xp: 300
 				}

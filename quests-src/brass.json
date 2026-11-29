@@ -8,9 +8,53 @@
  "repeatable": false,
  "quests": [
   {
+   "key": "burner",
+   "title": "Catch a Blaze",
+   "sub": "Start of chapter 3: a trip to the Nether",
+   "deps": [],
+   "pos": [
+    -2,
+    0
+   ],
+   "tasks": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ]
+   ],
+   "desc": [
+    "Brass is made with &6heat&r. Heat comes from a Blaze Burner.",
+    "Craft an Empty Blaze Burner: 4 iron sheets around 1 netherrack.",
+    "Right-click a Blaze in a Nether fortress with it. A Blaze spawner works too, and is safer.",
+    "Bring fire resistance. Blazes hit hard.",
+    "Place the burner under a Basin. Right-click it with coal or wood to heat it.",
+    "Tip: mine nether quartz while you are there. Rose Quartz needs it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     16
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "create:blaze_burner"
+  },
+  {
    "key": "brass",
    "title": "Brass",
-   "deps": [],
+   "deps": [
+    "burner"
+   ],
    "pos": [
     0,
     0
@@ -45,7 +89,7 @@
      32
     ]
    ],
-   "sub": "Start of chapter 3"
+   "sub": "Copper and zinc"
   },
   {
    "key": "bcasing",
@@ -320,7 +364,7 @@
     ],
     [
      "item",
-     "farmersdelight:cooking_pot",
+     "create:mechanical_arm",
      1
     ],
     [
@@ -344,7 +388,7 @@
    ],
    "pos": [
     2,
-    -3
+    1.5
    ],
    "tasks": [
     [
@@ -386,7 +430,7 @@
    ],
    "pos": [
     4,
-    -3
+    3
    ],
    "tasks": [
     [
@@ -428,11 +472,12 @@
    "key": "alt",
    "title": "Alternator",
    "deps": [
-    "wire"
+    "wire",
+    "crafter"
    ],
    "pos": [
     6,
-    -3
+    3
    ],
    "tasks": [
     [
@@ -444,7 +489,7 @@
    "desc": [
     "The Alternator turns &6rotation into FE&r, the power other tech mods use.",
     "It needs at least 32 RPM. Faster spin makes more FE.",
-    "It is built in Mechanical Crafters, so make those first.",
+    "It is built in Mechanical Crafters. Check the shape in EMI.",
     "Take the power out with Connectors.",
     "Right-click one connector, then another, with a spool to run a wire."
    ],
@@ -474,7 +519,7 @@
    ],
    "pos": [
     8,
-    -3
+    3
    ],
    "tasks": [
     [
@@ -515,7 +560,7 @@
    ],
    "pos": [
     10,
-    -3
+    3
    ],
    "tasks": [
     [
@@ -547,17 +592,18 @@
      96
     ]
    ],
-   "optional": true
+   "optional": true,
+   "sub": "Optional battery"
   },
   {
    "key": "boiler",
    "title": "Build a boiler",
    "deps": [
-    "accu"
+    "sturdy"
    ],
    "pos": [
-    12,
-    -3
+    10,
+    0
    ],
    "tasks": [
     [
@@ -581,7 +627,8 @@
     "A boiler is a block of &6Fluid Tanks&r. The smallest one is 4 tanks.",
     "Pump water into it and put Blaze Burners under it.",
     "More heat, more water and a bigger tank give more power.",
-    "Wear goggles and look at the tank to see its power level."
+    "Wear goggles and look at the tank to see its power level.",
+    "Tanks and pumps are from chapter 2. You do not need electricity for this."
    ],
    "rewards": [
     [
@@ -613,8 +660,8 @@
     "tube"
    ],
    "pos": [
-    4,
-    0
+    6,
+    -3
    ],
    "tasks": [
     [
@@ -670,8 +717,8 @@
     "bfunnel"
    ],
    "pos": [
-    6,
-    0
+    8,
+    -3
    ],
    "tasks": [
     [
@@ -712,8 +759,8 @@
     "packager"
    ],
    "pos": [
-    8,
-    0
+    10,
+    -3
    ],
    "tasks": [
     [
@@ -758,8 +805,8 @@
     "stock"
    ],
    "pos": [
-    10,
-    0
+    12,
+    -3
    ],
    "tasks": [
     [
@@ -807,11 +854,12 @@
    "key": "crafter",
    "title": "Mechanical Crafter",
    "deps": [
-    "bcasing"
+    "bcasing",
+    "tube"
    ],
    "pos": [
     4,
-    1.5
+    0
    ],
    "tasks": [
     [
@@ -852,7 +900,7 @@
    ],
    "pos": [
     6,
-    1.5
+    0
    ],
    "tasks": [
     [
@@ -893,7 +941,7 @@
    ],
    "pos": [
     8,
-    1.5
+    0
    ],
    "tasks": [
     [
@@ -1045,8 +1093,8 @@
    "rewards": [
     [
      "item",
-     "waystones:warp_stone",
-     1
+     "create:track",
+     64
     ],
     [
      "item",
@@ -1151,41 +1199,52 @@
   },
   {
    "key": "vendor",
-   "title": "Open a shop",
+   "title": "Shop parts",
    "deps": [
-    "bcasing"
+    "tube"
    ],
    "pos": [
-    2,
-    1.5
+    4,
+    -3
    ],
    "tasks": [
     [
      "item",
-     "numismatics:vendor",
+     "create:framed_glass",
+     1
+    ],
+    [
+     "item",
+     "create:brass_casing",
+     1
+    ],
+    [
+     "item",
+     "create:electron_tube",
      1
     ]
    ],
    "desc": [
-    "A &6Vendor&r from Numismatics is a shop that runs while you are away.",
-    "Craft it from Framed Glass, Brass Casing and an Electron Tube.",
-    "Put your goods inside and set the item and its price in coins.",
-    "Other players pay coins and take the goods.",
-    "Collect your coins from the Vendor later."
+    "A &6Vendor&r is a shop that runs while you are away.",
+    "It is made from parts of this chapter.",
+    "Top to bottom: Framed Glass, Brass Casing, Electron Tube.",
+    "Cut Framed Glass from glass in a stonecutter.",
+    "The Market chapter shows how to run the shop. See Open a shop there."
    ],
    "rewards": [
     [
      "item",
-     "numismatics:andesite_depositor",
-     1
+     "create:framed_glass",
+     8
     ],
     [
      "coins",
-     64
+     24
     ]
    ],
    "optional": true,
-   "sub": "Numismatics"
+   "sub": "For the Numismatics Vendor",
+   "icon": "numismatics:vendor"
   },
   {
    "key": "piston",
@@ -1194,8 +1253,8 @@
     "brass"
    ],
    "pos": [
-    2,
-    3
+    0,
+    -1.5
    ],
    "tasks": [
     [
@@ -1251,8 +1310,8 @@
     "brass"
    ],
    "pos": [
-    2,
-    4.5
+    -2,
+    1.5
    ],
    "tasks": [
     [
@@ -1298,8 +1357,8 @@
     "schem"
    ],
    "pos": [
-    4,
-    4.5
+    -2,
+    3
    ],
    "tasks": [
     [
@@ -1337,12 +1396,11 @@
    "key": "gate",
    "title": "Full Steam Ahead",
    "deps": [
-    "ranchline",
     "boiler",
-    "frog"
+    "station"
    ],
    "pos": [
-    16.5,
+    15,
     0
    ],
    "tasks": [
@@ -1353,11 +1411,12 @@
     ]
    ],
    "desc": [
-    "Chapter capstone. Brass, logistics, trains and electricity are yours.",
+    "Chapter capstone. Brass, trains and steam are yours.",
     "Place a &6Steam Engine&r on the side of your boiler.",
     "Right-click the engine with a shaft to give it an output.",
     "One engine can run a whole workshop.",
-    "Next up: Immersive Engineering and steel."
+    "Prize: Adventure tack. It is what lets a horse wear armor.",
+    "Next on the Main Path: &64 · Steam and Steel&r."
    ],
    "rewards": [
     [
@@ -1366,12 +1425,22 @@
     ],
     [
      "item",
-     "swem:horse_armor_gold",
+     "swem:adventure_saddle",
      1
     ],
     [
      "item",
-     "waystones:warp_stone",
+     "swem:adventure_bridle",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_blanket",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_girth_strap",
      1
     ],
     [

@@ -4,7 +4,7 @@
  "icon": "aquaculture:smallmouth_bass",
  "group": "bundles",
  "order": 5,
- "subtitle": "Catches from rivers and the sea",
+ "subtitle": "Catches from rivers and the sea. The Fishing chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -149,13 +149,13 @@
    "desc": [
     "These bite in rivers and lakes.",
     "Different fish live in different biomes.",
-    "",
+    "The &6Fishing&r chapter shows rods, hooks and bait.",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
     [
      "item",
-     "aquaculture:iron_fishing_rod",
+     "aquaculture:light_hook",
      1
     ],
     [
@@ -416,7 +416,7 @@
    ],
    "desc": [
     "Hand in 8.",
-    "You get paid right away. It pays more than the Shipping Bin."
+    "You get coins right away. The big prize comes when the bundle is full."
    ],
    "rewards": [
     [
@@ -501,19 +501,19 @@
    ],
    "desc": [
     "The fish tank is full.",
-    "",
-    "Prize: the &6Neptunium Fishing Rod&r. It is the best rod in the pack.",
-    "Also a Tackle Box, a Double Hook and a Worm Farm for bait."
+    "Prize: a &6Diamond Fishing Rod&r. It lasts far longer than an iron rod.",
+    "Also a Gold Hook, a Double Hook, a line, a bobber and worms.",
+    "The best rod is the Neptunium Rod. That one is the goal of the &6Fishing&r chapter."
    ],
    "rewards": [
     [
      "item",
-     "aquaculture:neptunium_fishing_rod",
+     "aquaculture:diamond_fishing_rod",
      1
     ],
     [
      "item",
-     "aquaculture:tackle_box",
+     "aquaculture:gold_hook",
      1
     ],
     [
@@ -523,13 +523,23 @@
     ],
     [
      "item",
-     "aquaculture:worm_farm",
+     "aquaculture:fishing_line",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:bobber",
      1
     ],
     [
      "item",
      "aquaculture:worm",
      32
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_axolotl",
+     1
     ],
     [
      "coins",

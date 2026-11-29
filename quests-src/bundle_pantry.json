@@ -4,7 +4,7 @@
  "icon": "minecraft:bread",
  "group": "bundles",
  "order": 1,
- "subtitle": "Staples and hot meals for the winter",
+ "subtitle": "Staples and hot meals. The Kitchen and Bakery chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -38,7 +38,7 @@
   },
   {
    "key": "s3",
-   "title": "Flour",
+   "title": "Flour (Farm & Charm)",
    "pos": [
     -0.75,
     -4.75
@@ -52,7 +52,7 @@
    ],
    "desc": [
     "Hand in 16.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Grind wheat in a Farm & Charm Mincer."
    ],
@@ -323,14 +323,15 @@
    "desc": [
     "Meals from the Farmer's Delight Cooking Pot.",
     "Put the pot on a lit stove or campfire.",
+    "New to cooking? See the &6Kitchen and Bakery&r chapter.",
     "",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
     [
      "item",
-     "farmersdelight:cooking_pot",
-     1
+     "farmersdelight:oak_cabinet",
+     2
     ],
     [
      "item",
@@ -468,13 +469,13 @@
    "rewards": [
     [
      "item",
-     "farm_and_charm:cooking_pot",
+     "bakery:breadbox",
      1
     ],
     [
      "item",
-     "farm_and_charm:crafting_bowl",
-     1
+     "bakery:tray",
+     2
     ],
     [
      "coins",
@@ -510,35 +511,29 @@
    ],
    "desc": [
     "A full pantry for the winter.",
-    "",
-    "Prize: an &6Iron Backpack&r with a &6Feeding Upgrade&r. It feeds you from the food inside.",
-    "Also a Stove, a Skillet and a Diamond Knife."
+    "Prize: 2 &6Iron Barrels&r from Sophisticated Storage. They hold more than a normal barrel.",
+    "Also 4 kitchen Cabinets, a Golden Knife and golden carrots."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:iron_backpack",
+     "sophisticatedstorage:iron_barrel",
+     2
+    ],
+    [
+     "item",
+     "farmersdelight:oak_cabinet",
+     4
+    ],
+    [
+     "item",
+     "farmersdelight:golden_knife",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
-     1
-    ],
-    [
-     "item",
-     "farmersdelight:stove",
-     1
-    ],
-    [
-     "item",
-     "farmersdelight:skillet",
-     1
-    ],
-    [
-     "item",
-     "farmersdelight:diamond_knife",
-     1
+     "minecraft:golden_carrot",
+     16
     ],
     [
      "coins",

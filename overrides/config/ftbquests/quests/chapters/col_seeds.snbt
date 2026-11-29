@@ -19,10 +19,11 @@
 			id: "49578D1D72879D63"
 			rewards: [
 				{
+					count: 4
 					id: "12B6C4029A10058F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "7ED99C8514C1E72C"
 			rewards: [
 				{
+					count: 2
 					id: "1D868D9164E17E19"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -90,7 +92,7 @@
 					id: "0C3B6ED62A3CB997"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -124,7 +126,7 @@
 					id: "0CD7E9DF7964EC1A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -158,7 +160,7 @@
 					id: "2B8BA8AF7B676A63"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}
@@ -189,10 +191,11 @@
 			id: "32C73172EF585B7B"
 			rewards: [
 				{
+					count: 4
 					id: "443041EC1CEFA890"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -205,11 +208,7 @@
 			tasks: [
 				{
 					id: "18D293B68CB5EBCC"
-					item: {
-						count: 1
-						id: "farmersdelight:tomato_seeds"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 6.25d
@@ -223,10 +222,11 @@
 			id: "1C1AAB1D86931C52"
 			rewards: [
 				{
+					count: 2
 					id: "3D2E119FB8B2F113"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -260,7 +260,7 @@
 					id: "70F6A41EC9105927"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -344,7 +344,7 @@
 					id: "49DC5A59C595715A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -378,7 +378,7 @@
 					id: "4BB4D0C369A81069"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}
@@ -391,11 +391,7 @@
 			tasks: [
 				{
 					id: "5538075D31FC0EB9"
-					item: {
-						count: 1
-						id: "farm_and_charm:oat_seeds"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 1.25d
@@ -409,10 +405,11 @@
 			id: "2C6335B2355C3BAE"
 			rewards: [
 				{
+					count: 4
 					id: "3A0DF3E184231075"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -443,10 +440,11 @@
 			id: "0EBCC45425048724"
 			rewards: [
 				{
+					count: 2
 					id: "5B1FD8ADC60B7714"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -480,7 +478,7 @@
 					id: "4E9FD0BC958FED23"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -514,7 +512,7 @@
 					id: "730FA489A98A88D5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -548,7 +546,7 @@
 					id: "323D29B0EB3D2B7F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}
@@ -579,10 +577,11 @@
 			id: "0FC9A218FF41048E"
 			rewards: [
 				{
+					count: 4
 					id: "020800937DD8BBFA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -663,10 +662,11 @@
 			id: "37DFB5E67C75100E"
 			rewards: [
 				{
+					count: 2
 					id: "445EE3189FAF0545"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -700,7 +700,7 @@
 					id: "3ACB8F9A7BCB7E4B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -734,7 +734,7 @@
 					id: "4D6553B45829CE2F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -768,7 +768,7 @@
 					id: "5FBEBCECD324EBC7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}
@@ -799,10 +799,11 @@
 			id: "6E42739C02EA10C5"
 			rewards: [
 				{
+					count: 4
 					id: "19CFE05EDCC26B2E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -833,10 +834,11 @@
 			id: "04A435B09B8AAFC6"
 			rewards: [
 				{
+					count: 2
 					id: "1DEF4AF8DA6170DF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -870,7 +872,7 @@
 					id: "527504D0C99DBA35"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -904,7 +906,7 @@
 					id: "356A95AB5A4E116A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -987,7 +989,7 @@
 					id: "73BBA981EB5954B4"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}
@@ -1018,10 +1020,11 @@
 			id: "0F5C17572BAAD583"
 			rewards: [
 				{
+					count: 4
 					id: "302B30B1D3B52B1B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -1052,10 +1055,11 @@
 			id: "215D542A1275074F"
 			rewards: [
 				{
+					count: 2
 					id: "7C00388A097FB1BE"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -1089,7 +1093,7 @@
 					id: "51E2215DD2438FC4"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:flower_pot"
 					}
 					type: "item"
 				}
@@ -1123,7 +1127,7 @@
 					id: "21569FE2D332B37B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:rich_soil"
 					}
 					type: "item"
 				}
@@ -1157,7 +1161,7 @@
 					id: "60A4E772BDC78E7F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farmersdelight:organic_compost"
 					}
 					type: "item"
 				}

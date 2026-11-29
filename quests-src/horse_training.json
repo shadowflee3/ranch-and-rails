@@ -9,13 +9,14 @@
  "quests": [
   {
    "key": "halter",
-   "title": "Halter and lead",
+   "title": "Leading",
    "desc": [
-    "A &6halter&r is for leading and tying up. It is not for riding.",
-    "Recipe: 4 carpets of one colour and 1 iron nugget. Any colour works.",
-    "Right-click your tamed horse with it to put it on.",
-    "Then right-click the horse with a &6lead&r and walk.",
-    "Tip: SWEM adds a lead recipe. 4 string and 1 Star Worm Goop make 2 leads."
+    "You did this in Homestead. Here is the short version.",
+    "Right-click your tamed horse with a &elead&r and walk.",
+    "Right-click a fence or post to tie it up.",
+    "A &ehalter&r is only for looks. The lead does the leading.",
+    "Halter: 4 carpets of one color and 1 iron nugget. Any color works.",
+    "No slimeball? 4 string and 1 Star Worm Goop make 2 leads."
    ],
    "pos": [
     0,
@@ -24,20 +25,10 @@
    "tasks": [
     [
      "check",
-     "Make any halter"
-    ],
-    [
-     "item",
-     "minecraft:lead",
-     1
+     "Lead your horse on a lead"
     ]
    ],
    "rewards": [
-    [
-     "item",
-     "minecraft:lead",
-     2
-    ],
     [
      "item",
      "minecraft:apple",
@@ -47,18 +38,21 @@
      "coins",
      16
     ]
+   ],
+   "deps": [
+    "brush"
    ]
   },
   {
    "key": "brush",
    "title": "Grooming",
    "desc": [
-    "Recipe: 1 wooden slab and 1 dried kelp.",
+    "You made a brush in Homestead. Now use it every day.",
+    "Recipe, if you lost it: 1 wooden slab and 1 dried kelp.",
     "Right-click your horse with the brush.",
-    "Each brush gives a little &6Affinity&r. That is how much your horse trusts you.",
-    "Purple and green sparkles mean it worked.",
-    "Red sparkles mean the horse has had enough for today.",
-    "You get 7 good brushes per horse each day."
+    "Each brush gives a little &eAffinity&r. That is how much your horse trusts you.",
+    "The first 7 brushes each day count.",
+    "Red sparkles mean the horse has had enough for today."
    ],
    "pos": [
     0,
@@ -74,14 +68,15 @@
    "rewards": [
     [
      "item",
-     "swem:sugar_cube",
+     "minecraft:sugar",
      8
     ],
     [
      "coins",
      16
     ]
-   ]
+   ],
+   "sub": "Start here"
   },
   {
    "key": "treats",
@@ -129,11 +124,11 @@
    "title": "Learn the gaits",
    "desc": [
     "A gait is how fast the horse moves.",
-    "Press &6H&r to go one gait faster. Press &6G&r to go one slower.",
+    "&eH&r: one gait faster. &eG&r: one gait slower. &eS&r: back to a walk.",
     "The order is Walk, Trot, Canter, Extended Canter, Gallop.",
-    "Press &6S&r, or let go of W, to drop back to a walk.",
-    "A gallop only lasts a short time. Then it needs a rest before you can gallop again.",
-    "You need a bridle to steer."
+    "A gallop only lasts a short time. Then the horse needs a rest.",
+    "You need a bridle to steer.",
+    "G and H are also voice chat keys. Change one set in Options, Controls, Key Binds."
    ],
    "pos": [
     2,
@@ -169,7 +164,7 @@
     "Right-click your horse with it to pair them.",
     "Tap right-click to call at a trot. Hold it longer to call at a canter.",
     "The horse must be awake and in a loaded area to hear you.",
-    "See the Horses guide for where Star Worms and shards come from."
+    "Star Worm Cobble is underground. See the Horses guide, page Materials."
    ],
    "pos": [
     2,
@@ -236,14 +231,13 @@
   },
   {
    "key": "trail",
-   "title": "Trail ride",
-   "sub": "Go exploring",
+   "title": "Go for a ride",
+   "sub": "More in Trail Riding",
    "desc": [
-    "Take your horse out and see the world.",
+    "Take your horse out of the arena.",
     "Horses swim on their own in deep water. Swimming is slow.",
     "A fall of 9 blocks or more hurts the horse.",
-    "Horses do not eat or drink while they are on a lead or tied up.",
-    "Plant the waystone at the far end. Then you can warp home and back."
+    "The &eTrail Riding&r chapter has the long rides. It pays for them too."
    ],
    "pos": [
     4,
@@ -255,23 +249,18 @@
    "tasks": [
     [
      "check",
-     "Ride 1,000 blocks away from home and back"
+     "Ride out of sight of home and back"
     ]
    ],
    "rewards": [
     [
      "item",
-     "waystones:waystone",
-     1
-    ],
-    [
-     "item",
-     "waystones:warp_stone",
-     1
+     "minecraft:carrot",
+     8
     ],
     [
      "coins",
-     64
+     24
     ]
    ]
   },
@@ -280,10 +269,10 @@
    "title": "Practice course",
    "desc": [
     "Cones mark out a riding pattern.",
-    "Recipe: 3 dried kelp and 1 dye make 4 cones. Any colour works.",
+    "Recipe: 3 dried kelp and 1 dye make 4 cones. Any color works.",
     "Try a line of cones and weave through them at a trot.",
     "Then try it at a canter.",
-    "Tip: press &6N&r for tank controls. A and D then turn the horse and the mouse just looks around."
+    "Tip: press &eN&r to steer with A and D. The mouse then only looks around."
    ],
    "pos": [
     4,
@@ -318,7 +307,7 @@
     "Place three barrels in a triangle.",
     "Ride a loop around each one as fast as you can. That is a barrel race.",
     "Time each other and see who wins.",
-    "Tip: use shears on a barrel to cut it into 2 half barrels. Those hold water."
+    "Tip: half barrels hold water. Cut a vanilla barrel with shears to get 2."
    ],
    "pos": [
     6,
@@ -350,7 +339,7 @@
    "key": "speed",
    "title": "Speed training",
    "desc": [
-    "Your horse earns &6Speed&r XP for every block you ride.",
+    "Your horse earns &eSpeed&r XP for every block you ride.",
     "Faster gaits cover more ground, so they earn XP faster.",
     "Walk, trot and canter never change speed.",
     "A higher Speed level makes the extended canter and the gallop faster.",
@@ -385,9 +374,9 @@
    "key": "jump",
    "title": "Jump training",
    "desc": [
-    "Hold &6Space&r to fill the jump bar. Let go to jump.",
+    "Hold &eSpace&r to fill the jump bar. Let go to jump.",
     "Hold W as well, or the horse only hops on the spot.",
-    "Each jump gives &6Jump&r XP.",
+    "Each jump gives &eJump&r XP.",
     "Level 1 clears under 2 blocks. Level 5 clears almost 6.",
     "A horse with low Affinity may refuse a jump. Keep brushing."
    ],
@@ -420,7 +409,7 @@
    "key": "affinity",
    "title": "Building trust",
    "desc": [
-    "&6Affinity&r is the bond between you and your horse.",
+    "&eAffinity&r is the bond between you and your horse.",
     "It goes up when you ride, brush and give treats.",
     "High Affinity means fewer refused jumps and gait changes.",
     "Hurting your horse lowers it. Never hit your horse.",
@@ -581,10 +570,10 @@
    "title": "Build a show jump",
    "desc": [
     "In the Jump Builder you pick what the jump looks like.",
-    "&6Add Layer&r makes it one block taller. A jump can have up to 5 layers.",
-    "Click the buttons to change rails, planks, colours and the side posts.",
+    "&eAdd Layer&r makes it one block taller. A jump can have up to 5 layers.",
+    "Click the buttons to change rails, planks, colors and the side posts.",
     "Right-click a jump with the tool to edit it again.",
-    "To remove a jump, use the &6Destroy&r button. Do not break it by hand."
+    "To remove a jump, use the &eDestroy&r button. Do not break it by hand."
    ],
    "pos": [
     10,
@@ -644,7 +633,12 @@
    "rewards": [
     [
      "item",
-     "waystones:waystone",
+     "swem:speed_xp_potion",
+     1
+    ],
+    [
+     "item",
+     "swem:jump_xp_potion",
      1
     ],
     [
@@ -782,11 +776,12 @@
    "title": "Host a horse show",
    "sub": "Invite your friends",
    "desc": [
-    "Time for the big event.",
-    "Gold XC jumps are the fanciest set.",
+    "Time for the big event. Gold XC jumps are the fanciest set.",
     "Recipe: 4 wooden fences, 2 gold ingots, 2 logs, 1 Shining Amethyst Shard.",
     "Build a ring, set your course and invite a friend.",
-    "Hand out the trophy to the winner."
+    "Hand out the trophy to the winner.",
+    "Prize: a full &eAdventure&r tack set. A horse needs that set to wear horse armor.",
+    "Next: &eHorse Breeding&r."
    ],
    "pos": [
     12,
@@ -817,7 +812,22 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:iron_backpack",
+     "swem:adventure_saddle",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_bridle",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_blanket",
+     1
+    ],
+    [
+     "item",
+     "swem:adventure_girth_strap",
      1
     ],
     [

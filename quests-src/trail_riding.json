@@ -15,7 +15,8 @@
     "Time to see the valley from the saddle.",
     "Tack up a horse you trust and ride out of the ranch.",
     "Stay at a walk or trot until you both feel ready.",
-    "Tip: mark the ranch on your map before you leave."
+    "Tip: mark the ranch on your map before you leave.",
+    "New to riding? Do &eHorse Training&r first."
    ],
    "pos": [
     0,
@@ -54,7 +55,8 @@
     "A saddle bag gives your horse its own storage.",
     "Put it in the Saddle Bag slot of the horse's tack screen.",
     "Craft: 3 carpet, 3 refined leather and 2 chests.",
-    "Any colour is fine. Pick one you like."
+    "Any color is fine. Pick one you like.",
+    "The &eFeed and Tack Shop&r sells one too."
    ],
    "pos": [
     2,
@@ -86,41 +88,6 @@
     ]
    ],
    "icon": "swem:saddle_bag_brown"
-  },
-  {
-   "key": "whistle",
-   "title": "Horse whistle",
-   "desc": [
-    "The whistle calls your own horse to you.",
-    "Handy when it wanders off at a rest stop.",
-    "Look up the recipe in EMI. It needs a star worm."
-   ],
-   "pos": [
-    2,
-    -2
-   ],
-   "deps": [
-    "start"
-   ],
-   "tasks": [
-    [
-     "item",
-     "swem:whistle",
-     1
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "swem:sweet_feed",
-     1
-    ],
-    [
-     "coins",
-     64
-    ]
-   ],
-   "optional": true
   },
   {
    "key": "lunch",
@@ -168,10 +135,10 @@
   },
   {
    "key": "km1",
-   "title": "One kilometre",
+   "title": "One kilometer",
    "desc": [
     "Ride 1000 blocks from home.",
-    "Check the distance on your map or with F3.",
+    "Check the distance on your map.",
     "Gallop has a cooldown. Save it for open ground."
    ],
    "pos": [
@@ -238,7 +205,7 @@
     ],
     [
      "coins",
-     32
+     24
     ]
    ]
   },
@@ -276,7 +243,7 @@
     ],
     [
      "coins",
-     64
+     48
     ]
    ]
   },
@@ -287,7 +254,7 @@
     "A sleeping bag is a bed for the road.",
     "It does not change your spawn point. Home stays home.",
     "Sneak and use it to lay it out. Light a campfire next to it.",
-    "Any colour of sleeping bag is fine."
+    "Any color of sleeping bag is fine."
    ],
    "pos": [
     4,
@@ -371,7 +338,7 @@
    "key": "markers",
    "title": "Mark the trail",
    "desc": [
-    "Make your favourite route easy to follow.",
+    "Make your favorite route easy to follow.",
     "Use way signs, lanterns or map waypoints.",
     "Tip: a way sign is made from any wooden sign."
    ],
@@ -439,13 +406,13 @@
     ],
     [
      "coins",
-     96
+     48
     ]
    ]
   },
   {
    "key": "km5",
-   "title": "Five kilometres",
+   "title": "Five kilometers",
    "desc": [
     "A real journey. 5000 blocks from home.",
     "Pack food, a sleeping bag and feed for the horse.",
@@ -477,7 +444,7 @@
     ],
     [
      "coins",
-     128
+     96
     ]
    ],
    "size": 1.5
@@ -516,17 +483,17 @@
     ],
     [
      "coins",
-     96
+     48
     ]
    ]
   },
   {
    "key": "visit",
-   "title": "Visit each other's ranch",
+   "title": "Day trip for two",
    "desc": [
-    "Ride over to see each other's place.",
-    "Bring a small gift for the horses.",
-    "Tip: a pair of sharestones makes the trip home quick."
+    "Pick a village and ride there together.",
+    "Trade, look around and ride home before dark.",
+    "Tip: bring a small treat for the horses."
    ],
    "pos": [
     10,
@@ -538,7 +505,7 @@
    "tasks": [
     [
      "check",
-     "Rode to the other ranch"
+     "Rode to a village and back together"
     ]
    ],
    "rewards": [
@@ -554,7 +521,7 @@
     ],
     [
      "coins",
-     96
+     48
     ]
    ],
    "optional": true
@@ -566,8 +533,9 @@
    "desc": [
     "The big one. Go together.",
     "Ride far, camp overnight and ride home the next day.",
-    "&6Reward:&r an Iron Backpack, a Warp Stone, horse potions, feed and a Crown.",
-    "Your horses earned it too."
+    "&eReward:&r a Feeding Upgrade for your backpack, warp scrolls, horse potions and feed.",
+    "Your horses earned it too.",
+    "That was the last horse chapter. The rest of the book is yours to pick from."
    ],
    "pos": [
     11,
@@ -595,13 +563,13 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:iron_backpack",
+     "sophisticatedbackpacks:feeding_upgrade",
      1
     ],
     [
      "item",
-     "waystones:warp_stone",
-     1
+     "waystones:warp_scroll",
+     3
     ],
     [
      "item",
@@ -620,7 +588,7 @@
     ],
     [
      "coins",
-     512
+     256
     ],
     [
      "xp",
@@ -629,7 +597,7 @@
    ],
    "size": 2.5,
    "shape": "hexagon",
-   "icon": "swem:horse_armor_leather"
+   "icon": "minecraft:campfire"
   }
  ]
 }

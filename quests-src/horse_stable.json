@@ -11,6 +11,7 @@
    "key": "plan",
    "title": "Plan your barn",
    "desc": [
+    "You built a first barn in Homestead. This chapter makes it a real stable.",
     "SWEM horses are big.",
     "One is about 3 blocks long and 3 blocks tall to the ears.",
     "A stall of 4 by 4 with a ceiling 4 high gives room to turn.",
@@ -42,7 +43,8 @@
      "coins",
      24
     ]
-   ]
+   ],
+   "sub": "Start here"
   },
   {
    "key": "doors",
@@ -90,11 +92,11 @@
     "Use them for the top half of stall walls."
    ],
    "pos": [
-    2,
+    4,
     -1.5
    ],
    "deps": [
-    "plan"
+    "doors"
    ],
    "tasks": [
     [
@@ -202,7 +204,7 @@
     "Right-click a rack with a saddle or bridle to hang it up."
    ],
    "pos": [
-    4,
+    2,
     -3
    ],
    "deps": [
@@ -239,11 +241,12 @@
     "There is a rack for everything.",
     "Horse Armor Rack: 3 iron ingots, 3 stone, 3 stone slabs.",
     "Blanket Rack: 3 sticks, 3 stone buttons, 1 stone.",
-    "Halter and Lead Rack: 1 Bridle Rack, 1 stick, 1 stone button."
+    "Halter and Lead Rack: 1 Bridle Rack, 1 stick, 1 stone button.",
+    "Prize: Leather Horse Armor. A horse needs the full Adventure tack set to wear it."
    ],
    "pos": [
-    6,
-    -3
+    2,
+    -4.5
    ],
    "deps": [
     "tackroom"
@@ -268,7 +271,7 @@
    "rewards": [
     [
      "item",
-     "swem:horse_armor_cloth",
+     "swem:horse_armor_leather",
      1
     ],
     [
@@ -282,7 +285,7 @@
    "key": "tackbox",
    "title": "Tack box",
    "desc": [
-    "A tack box belongs to one horse.",
+    "A tack box belongs to one horse. The recipe is in Horse Care.",
     "Right-click your tamed horse with the box to link them.",
     "Then place it like a chest. It will not open until it is linked.",
     "It holds three sets of tack, a halter, armor and spare items.",
@@ -290,7 +293,7 @@
     "It keeps its items when you break it, so you can move it."
    ],
    "pos": [
-    8,
+    4,
     -3
    ],
    "deps": [
@@ -328,7 +331,7 @@
     "Each locker has a left side and a right side. One side each."
    ],
    "pos": [
-    8,
+    4,
     -4.5
    ],
    "deps": [
@@ -405,15 +408,15 @@
    "title": "Wash bay",
    "desc": [
     "Running water makes chores quick.",
-    "Put a Block O'Water somewhere in the barn.",
+    "Put a Block O'Water in the barn. The Feed and Tack Shop sells a kit.",
     "A spigot or hose works within 15 blocks of it.",
     "The hose fills troughs and half barrels.",
     "It also washes pee puddles away.",
     "Tip: right-click a spigot with Treated Leather to make Refined Leather."
    ],
    "pos": [
-    4,
-    1.5
+    2,
+    3
    ],
    "deps": [
     "hitch"
@@ -453,8 +456,8 @@
     "Rain slowly refills an open trough."
    ],
    "pos": [
-    2,
-    3
+    6,
+    2
    ],
    "deps": [
     "hitch"
@@ -493,8 +496,8 @@
     "Right-click a wall to hang a toy, or the ground to set it down."
    ],
    "pos": [
-    4,
-    3
+    6,
+    3.5
    ],
    "deps": [
     "paddock"
@@ -544,24 +547,30 @@
     0
    ],
    "deps": [
-    "stallkit"
+    "stallkit",
+    "paddock"
    ],
    "tasks": [
     [
      "check",
-     "Build a fenced riding arena"
+     "Build a fenced arena with a flat sand or grass floor"
     ]
    ],
    "rewards": [
     [
      "item",
-     "swem:measurement_tool",
-     1
+     "minecraft:sand",
+     64
     ],
     [
      "item",
-     "swem:western_barrel",
-     3
+     "minecraft:lantern",
+     8
+    ],
+    [
+     "item",
+     "swem:western_pole",
+     6
     ],
     [
      "coins",
@@ -578,8 +587,8 @@
     "Stack them in rows beside the arena."
    ],
    "pos": [
-    10,
-    1.5
+    8,
+    2
    ],
    "deps": [
     "arena"
@@ -607,22 +616,21 @@
   {
    "key": "opening",
    "title": "Grand opening",
-   "sub": "Your own equestrian centre",
+   "sub": "Your own equestrian center",
    "desc": [
     "Stalls, a tack room, a paddock and an arena.",
-    "That is a proper equestrian centre.",
+    "That is a proper equestrian center.",
     "Hang a sign with its name over the door.",
-    "Then go for a ride. You have earned it."
+    "Prize: Iron Horse Armor. A horse needs the full Adventure tack set to wear it.",
+    "Next: &eTrail Riding&r. You have earned a long ride."
    ],
    "pos": [
-    10,
-    -1.5
+    10.5,
+    0
    ],
    "deps": [
-    "stallkit",
-    "tackbox",
-    "paddock",
-    "arena"
+    "arena",
+    "tackbox"
    ],
    "tasks": [
     [
@@ -633,12 +641,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
-     1
-    ],
-    [
-     "item",
-     "waystones:waystone",
+     "swem:horse_armor_iron",
      1
     ],
     [
@@ -647,8 +650,13 @@
      2
     ],
     [
+     "item",
+     "sophisticatedbackpacks:refill_upgrade",
+     1
+    ],
+    [
      "coins",
-     512
+     384
     ]
    ],
    "size": 2,

@@ -4,7 +4,7 @@
  "icon": "swem:adventure_saddle",
  "group": "collection",
  "order": 5,
- "subtitle": "One of every type of tack. Any colour counts.",
+ "subtitle": "One of every type of tack. Any color counts.",
  "repeatable": false,
  "quests": [
   {
@@ -12,7 +12,7 @@
    "title": "Western Saddle",
    "desc": [
     "Recipe: 7 Refined Leather, 1 iron nugget, 1 dye.",
-    "Any colour counts."
+    "Any color counts."
    ],
    "pos": [
     0,
@@ -21,13 +21,14 @@
    "tasks": [
     [
      "check",
-     "Own a Western saddle in any colour"
+     "Own a Western saddle in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -41,7 +42,7 @@
    "title": "Western Bridle",
    "desc": [
     "Recipe: 3 Refined Leather, 1 iron nugget, 1 tripwire hook, 1 dye.",
-    "Any colour counts."
+    "Any color counts."
    ],
    "pos": [
     1.5,
@@ -50,13 +51,14 @@
    "tasks": [
     [
      "check",
-     "Own a Western bridle in any colour"
+     "Own a Western bridle in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -69,8 +71,8 @@
    "key": "c2",
    "title": "Western Blanket",
    "desc": [
-    "Recipe: 5 carpets of one colour and 1 Refined Leather.",
-    "Any colour counts."
+    "Recipe: 5 carpets of one color and 1 Refined Leather.",
+    "Any color counts."
    ],
    "pos": [
     3,
@@ -79,13 +81,14 @@
    "tasks": [
     [
      "check",
-     "Own a Western blanket in any colour"
+     "Own a Western blanket in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -99,7 +102,7 @@
    "title": "English Saddle",
    "desc": [
     "Recipe: 5 Refined Leather, 1 tripwire hook, 1 dye.",
-    "Any colour counts."
+    "Any color counts."
    ],
    "pos": [
     4.5,
@@ -108,13 +111,14 @@
    "tasks": [
     [
      "check",
-     "Own an English saddle in any colour"
+     "Own an English saddle in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -128,7 +132,7 @@
    "title": "English Bridle",
    "desc": [
     "Recipe: 2 Refined Leather, 1 iron nugget, 1 tripwire hook, 1 dye.",
-    "Any colour counts."
+    "Any color counts."
    ],
    "pos": [
     6,
@@ -137,13 +141,14 @@
    "tasks": [
     [
      "check",
-     "Own an English bridle in any colour"
+     "Own an English bridle in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -156,8 +161,8 @@
    "key": "c5",
    "title": "English Blanket",
    "desc": [
-    "Recipe: 4 carpets of one colour and 1 Refined Leather.",
-    "Any colour counts."
+    "Recipe: 4 carpets of one color and 1 Refined Leather.",
+    "Any color counts."
    ],
    "pos": [
     7.5,
@@ -166,13 +171,14 @@
    "tasks": [
     [
      "check",
-     "Own an English blanket in any colour"
+     "Own an English blanket in any color"
     ]
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -188,7 +194,7 @@
     "It goes on after the saddle. It is for looks.",
     "English: 3 Refined Leather and 1 dye.",
     "Western: 3 Refined Leather and 1 carpet.",
-    "Any style and colour counts."
+    "Any style and color counts."
    ],
    "pos": [
     0,
@@ -202,8 +208,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -219,7 +226,7 @@
     "It holds the saddle on. Without it the saddle can slip and you fall off.",
     "English: 2 iron nuggets, 2 Refined Leather, 1 carpet.",
     "Western: 2 iron nuggets, 1 Refined Leather, 2 carpets.",
-    "Any style and colour counts."
+    "Any style and color counts."
    ],
    "pos": [
     1.5,
@@ -233,8 +240,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -250,7 +258,7 @@
     "They are for looks.",
     "English: 4 carpets and 2 dried kelp.",
     "Western: 4 carpets and 1 dried kelp.",
-    "Any style and colour counts."
+    "Any style and color counts."
    ],
    "pos": [
     3,
@@ -264,8 +272,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -278,9 +287,9 @@
    "key": "c15",
    "title": "Halter",
    "desc": [
-    "For leading and tying up.",
-    "Recipe: 4 carpets of one colour and 1 iron nugget.",
-    "Any colour counts."
+    "A halter is only for looks. A lead does the leading.",
+    "Recipe: 4 carpets of one color and 1 iron nugget.",
+    "Any color counts."
    ],
    "pos": [
     4.5,
@@ -294,8 +303,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -309,9 +319,9 @@
    "title": "Saddle Bag",
    "desc": [
     "Storage on your horse. It needs a saddle.",
-    "Recipe: 2 chests, 3 Refined Leather, 3 carpets of one colour.",
-    "Press &6K&r while riding to open it.",
-    "Any colour counts."
+    "Recipe: 2 chests, 3 Refined Leather, 3 carpets of one color.",
+    "Press &eK&r while riding to open it.",
+    "Any color counts."
    ],
    "pos": [
     6,
@@ -325,8 +335,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -340,9 +351,9 @@
    "title": "Pasture Blanket",
    "desc": [
     "A rug for a horse that is resting. It is not riding tack.",
-    "Recipe: 7 carpets of one colour and 1 dried kelp.",
+    "Recipe: 7 carpets of one color and 1 dried kelp.",
     "Add an iron chestplate to make the Armored one.",
-    "Any colour counts."
+    "Any color counts."
    ],
    "pos": [
     7.5,
@@ -356,8 +367,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -386,8 +398,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -415,8 +428,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -444,8 +458,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -473,8 +488,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -502,8 +518,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -531,8 +548,9 @@
    ],
    "rewards": [
     [
-     "coins",
-     8
+     "item",
+     "swem:leather_refined",
+     1
     ],
     [
      "xp",
@@ -546,11 +564,10 @@
    "title": "Tack complete",
    "sub": "One of every type",
    "desc": [
-    "Collect one of every kind of tack. Colour never matters.",
+    "Collect one of every kind of tack. Color never matters.",
     "Tick a box when you own that piece.",
-    "The full Adventure set is what lets a horse wear armor.",
-    "",
-    "Reward: Diamond Horse Armor and the Elven Adventure Saddle."
+    "Prize: Diamond Horse Armor and the Elven Adventure Saddle.",
+    "A horse needs the full Adventure tack set to wear armor."
    ],
    "pos": [
     3.75,
@@ -578,7 +595,8 @@
    ],
    "tasks": [
     [
-     "check"
+     "check",
+     "Claim the collection prize"
     ]
    ],
    "rewards": [
@@ -903,7 +921,7 @@
    "sub": "Your horse can fly",
    "desc": [
     "Recipe: 8 Shining Amethyst Shards around Netherite Horse Armor.",
-    "Perk: &6flight&r. Press &6J&r to take off.",
+    "Perk: &eflight&r. Press &eJ&r to take off.",
     "Space climbs. Left Shift goes down.",
     "It also gives slow falling.",
     "It keeps the perks of every tier below it.",

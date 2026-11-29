@@ -8,7 +8,7 @@
 		id: "mcwroofs:oak_roof"
 	}
 	id: "3E359B7DD13F804D"
-	order_index: 4
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -40,20 +40,12 @@
 					id: "221F9C7F3DCF48D1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "2F407E4CC2FC414E"
-					item: {
-						count: 1
 						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
 				{
-					id: "47705EFAE4DA91C1"
+					id: "2F407E4CC2FC414E"
 					type: "xp"
 					xp: 25
 				}
@@ -300,7 +292,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "4406B79585A84FE6"
 					item: {
 						count: 1
@@ -349,7 +340,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "32261D1A1A4370FD"
 					item: {
 						count: 1
@@ -398,7 +388,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1614708C5BC29A75"
 					item: {
 						count: 1
@@ -446,7 +435,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "6D9A321ABE1BB5FA"
 					item: {
 						count: 1
@@ -473,144 +461,6 @@
 			dependencies: ["0184122FF92A0636"]
 			icon: {
 				count: 1
-				id: "farmersdelight:skillet"
-			}
-			id: "61579A36C6A68F57"
-			rewards: [
-				{
-					id: "6E7A83947777DA14"
-					item: {
-						count: 1
-						id: "farmersdelight:cutting_board"
-					}
-					type: "item"
-				}
-				{
-					id: "03E1731AA620E68A"
-					item: {
-						count: 1
-						id: "farmersdelight:skillet"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "04895680C09BBC88"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "3211E9BEC5CD8920"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "0FCFCECB545A958A"
-					type: "checkmark"
-				}
-			]
-			x: 6.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["3FEAA0E9181D0C41"]
-			icon: {
-				count: 1
-				id: "handcrafted:white_cushion"
-			}
-			id: "147E28433A906076"
-			rewards: [
-				{
-					count: 8
-					id: "416D30EFB2F234C7"
-					item: {
-						count: 1
-						id: "handcrafted:white_cushion"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "7A2D288E4D96703B"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "5B28472C9653611C"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "5A48A3986EA87C61"
-					type: "checkmark"
-				}
-			]
-			x: 6.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["147E28433A906076"]
-			icon: {
-				count: 1
-				id: "comforts:hammock_white"
-			}
-			id: "3AA143AA17707A35"
-			rewards: [
-				{
-					id: "2DA4CA83395C80D4"
-					item: {
-						count: 1
-						id: "comforts:hammock_white"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "29D58FFFAAAF0C7B"
-					item: {
-						count: 1
-						id: "comforts:rope_and_nail"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "2F69CD0CFADD92B9"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "0EA63E001E70C54E"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "60D7876D4BE8AE3B"
-					type: "checkmark"
-				}
-			]
-			x: 8.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["61579A36C6A68F57"]
-			icon: {
-				count: 1
 				id: "mcwlights:covered_lantern"
 			}
 			id: "2450DC28DE7F67E8"
@@ -634,7 +484,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7F7C7DD21FC92703"
 					item: {
 						count: 1
@@ -654,7 +503,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
+			x: 6.0d
 			y: 0.5d
 		}
 		{
@@ -669,7 +518,7 @@
 					id: "7DBDC92272F8E49A"
 					item: {
 						count: 1
-						id: "supplementaries:globe"
+						id: "supplementaries:wind_vane"
 					}
 					type: "item"
 				}
@@ -683,7 +532,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "41F98654C4C8AD0C"
 					item: {
 						count: 1
@@ -733,7 +581,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "63E52E29E12076F7"
 					item: {
 						count: 1
@@ -783,7 +630,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "4FB64E48ECE79780"
 					item: {
 						count: 1
@@ -807,7 +653,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["3AA143AA17707A35"]
+			dependencies: ["3FEAA0E9181D0C41"]
 			icon: {
 				count: 1
 				id: "another_furniture:oak_bench"
@@ -833,7 +679,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "5A14FBB97746B5B3"
 					item: {
 						count: 1
@@ -843,6 +688,14 @@
 				}
 				{
 					id: "11C86888A4FD26CE"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "3787B6419B9C0B12"
 					type: "xp"
 					xp: 25
 				}
@@ -853,15 +706,19 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
+			x: 6.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["2450DC28DE7F67E8"]
+			icon: {
+				count: 1
+				id: "waystones:waystone"
+			}
 			id: "6A16B019D7364BB9"
 			rewards: [
 				{
-					count: 3
+					count: 2
 					id: "0AC1E6EEF3DFE60F"
 					item: {
 						count: 1
@@ -870,11 +727,10 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "4ECAAD84A9F83032"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -887,14 +743,10 @@
 			tasks: [
 				{
 					id: "7455D9EAF1DCAD32"
-					item: {
-						count: 1
-						id: "waystones:waystone"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
-			x: 10.0d
+			x: 8.0d
 			y: 0.5d
 		}
 		{
@@ -909,7 +761,7 @@
 					id: "5C800A774EF2202D"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:copper_backpack"
+						id: "sophisticatedbackpacks:chipped/carpenters_table_upgrade"
 					}
 					type: "item"
 				}
@@ -917,7 +769,7 @@
 					id: "141A16D961BFBEF6"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "plushie_buddies:plushie_cat"
 					}
 					type: "item"
 				}
@@ -925,20 +777,20 @@
 					id: "0583F3174DF3AA59"
 					item: {
 						count: 1
-						id: "plushie_buddies:plushie_cat"
-					}
-					type: "item"
-				}
-				{
-					id: "6F11D5324782CBC2"
-					item: {
-						count: 1
 						id: "mcwlights:golden_chandelier"
 					}
 					type: "item"
 				}
 				{
-					count: 4
+					count: 16
+					id: "6F11D5324782CBC2"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+				{
 					id: "2DEBC91224934689"
 					item: {
 						count: 1
@@ -947,7 +799,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5D752EB573BC2F42"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6A834B006E5F9FE3"
 					type: "xp"
 					xp: 100
 				}
@@ -960,8 +821,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.5d
-			y: 2.0d
+			x: 11.0d
+			y: 1.75d
 		}
 	]
 }

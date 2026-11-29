@@ -19,10 +19,11 @@
 			id: "1039D9B3BF75BC3F"
 			rewards: [
 				{
+					count: 2
 					id: "1316A0E8D97149F2"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "20637B112FE11ED2"
 			rewards: [
 				{
+					count: 3
 					id: "6B6D95D7387DC82A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "0039A77CCB43A842"
 			rewards: [
 				{
+					count: 2
 					id: "0943E90B9529953A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -124,7 +127,7 @@
 					id: "2F75904988370514"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -155,10 +158,11 @@
 			id: "373389F37E365153"
 			rewards: [
 				{
+					count: 3
 					id: "722D84AD024B007D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -189,10 +193,11 @@
 			id: "4A11E9D22809901B"
 			rewards: [
 				{
+					count: 2
 					id: "763CCC58A7E456E1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -223,10 +228,11 @@
 			id: "2516FBA59930BB58"
 			rewards: [
 				{
+					count: 2
 					id: "55C9AE13DA45CB89"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -257,10 +263,11 @@
 			id: "1E0665A9D04BAF93"
 			rewards: [
 				{
+					count: 3
 					id: "3E5ED201D8D29730"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -339,10 +346,11 @@
 			id: "20432CA2614093DE"
 			rewards: [
 				{
+					count: 2
 					id: "0AF1FA7B5CF581B0"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -376,7 +384,7 @@
 					id: "7FAB3943E7D19C98"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -407,10 +415,11 @@
 			id: "7B3A2018B0087C28"
 			rewards: [
 				{
+					count: 3
 					id: "7915BC9E362E860D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -441,10 +450,11 @@
 			id: "189EA92D9EAAF9EA"
 			rewards: [
 				{
+					count: 2
 					id: "601B386DE400EE6A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -475,10 +485,11 @@
 			id: "6FFB1097E1F5C3C5"
 			rewards: [
 				{
+					count: 2
 					id: "3626697CCDBFF0F9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -509,10 +520,11 @@
 			id: "6CFAD45B8CAC2ECF"
 			rewards: [
 				{
+					count: 3
 					id: "4B06FEE757F67CDD"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -543,10 +555,11 @@
 			id: "48B33964244B6707"
 			rewards: [
 				{
+					count: 2
 					id: "0DB7701D827E7900"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -580,7 +593,7 @@
 					id: "4A7D80EE9D2D6D61"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -660,10 +673,11 @@
 			id: "048E44D9465EB872"
 			rewards: [
 				{
+					count: 3
 					id: "559D3E581A2A7873"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -694,10 +708,11 @@
 			id: "47161EFACA972B5C"
 			rewards: [
 				{
+					count: 2
 					id: "6688A1A2306ABCC6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -728,10 +743,11 @@
 			id: "27999BAC48F4670B"
 			rewards: [
 				{
+					count: 2
 					id: "4DA235E0B7C21019"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -762,10 +778,11 @@
 			id: "2156F10C6677F6F6"
 			rewards: [
 				{
+					count: 3
 					id: "2F10EA1F38AA365C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -796,10 +813,11 @@
 			id: "6AC2E7FD4C3F7440"
 			rewards: [
 				{
+					count: 2
 					id: "53CB440FF29F9E1F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -833,7 +851,7 @@
 					id: "5B59BD1496037543"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -864,10 +882,11 @@
 			id: "07ABD1EE65D89BF1"
 			rewards: [
 				{
+					count: 3
 					id: "4D1CE773959E39D4"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -898,10 +917,11 @@
 			id: "4430A6617CEB76F8"
 			rewards: [
 				{
+					count: 2
 					id: "5F15F5FAA0146BC9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -989,10 +1009,11 @@
 			id: "7488B812FD579244"
 			rewards: [
 				{
+					count: 2
 					id: "558032BCE977BF96"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -1023,10 +1044,11 @@
 			id: "450D63B3131E9463"
 			rewards: [
 				{
+					count: 3
 					id: "788B9E2B1FE87C24"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -1057,10 +1079,11 @@
 			id: "4A820BE0D9A60C7C"
 			rewards: [
 				{
+					count: 2
 					id: "15E30273C648025D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -1094,7 +1117,7 @@
 					id: "377509DCEEEA8C31"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -1125,10 +1148,11 @@
 			id: "38901804DEA28840"
 			rewards: [
 				{
+					count: 3
 					id: "16E35DCD365DBB5C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -1159,10 +1183,11 @@
 			id: "7690B1C9F9BF4400"
 			rewards: [
 				{
+					count: 2
 					id: "418617724733BBDA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -1193,10 +1218,11 @@
 			id: "5CE898DEA2662A8C"
 			rewards: [
 				{
+					count: 2
 					id: "48963A102619ACCF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -1227,10 +1253,11 @@
 			id: "5ACEA005EA803219"
 			rewards: [
 				{
+					count: 3
 					id: "01ED2A4234DD1E5C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -1318,10 +1345,11 @@
 			id: "48CF97282437FB80"
 			rewards: [
 				{
+					count: 2
 					id: "785C3BEB371D484E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -1355,7 +1383,7 @@
 					id: "4919E04ABDC00A7A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}
@@ -1386,10 +1414,11 @@
 			id: "46CF4F8905867150"
 			rewards: [
 				{
+					count: 3
 					id: "0B0923A54A9EE728"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:egg"
 					}
 					type: "item"
 				}
@@ -1420,10 +1449,11 @@
 			id: "564A27644C189658"
 			rewards: [
 				{
+					count: 2
 					id: "5EF7DEBE00608E69"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:yeast"
 					}
 					type: "item"
 				}
@@ -1454,10 +1484,11 @@
 			id: "60BCB488BC01B6AE"
 			rewards: [
 				{
+					count: 2
 					id: "3FC6FE7DBF829C1B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -1488,10 +1519,11 @@
 			id: "7BE0ABDE6DA9F936"
 			rewards: [
 				{
+					count: 3
 					id: "6C8262A1AD8A75EA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -1522,10 +1554,11 @@
 			id: "23A887F1A49CCD9F"
 			rewards: [
 				{
+					count: 2
 					id: "1901ED23433849C3"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:flour"
 					}
 					type: "item"
 				}
@@ -1559,7 +1592,7 @@
 					id: "534E2C7653FACF0A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "farm_and_charm:butter"
 					}
 					type: "item"
 				}

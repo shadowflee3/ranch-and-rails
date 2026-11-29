@@ -4,7 +4,7 @@
  "icon": "mekanism:configurator",
  "group": "guides",
  "order": 7,
- "subtitle": null,
+ "subtitle": "Short notes on Mekanism power, pipes and ore lines",
  "repeatable": false,
  "quests": [
   {
@@ -36,9 +36,7 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
     "Every machine has a &eSide Config&r tab in its screen.",
     "It shows the six sides of the block.",
@@ -61,15 +59,13 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
     "Pipes do not pull by themselves.",
     "Sneak + right-click a pipe end with a Configurator to change it.",
     "&ePull&r takes things out of the block. &ePush&r only puts things in.",
     "Or skip pulling: let the machine auto-eject into the pipe.",
-    "Transporter for items. Mechanical Pipe for liquids. Pressurized Tube for chemicals."
+    "Transporter: items. Mechanical Pipe: liquids. Pressurized Tube: chemicals."
    ],
    "icon": "mekanism:basic_logistical_transporter",
    "rewards": [
@@ -86,9 +82,7 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "desc": [
     "Most things come in 4 tiers: Basic, Advanced, Elite, Ultimate.",
     "Higher tiers hold more and move more.",
@@ -111,9 +105,7 @@
     0,
     2
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "desc": [
     "Machines have an &eUpgrades&r tab in their screen.",
     "Speed Upgrade: works faster, but uses more power.",
@@ -137,9 +129,7 @@
     2,
     2
    ],
-   "deps": [
-    "p4"
-   ],
+   "deps": [],
    "desc": [
     "x2: Enrichment Chamber, then Smelter.",
     "x3: Purification Chamber (oxygen), Crusher, Enrichment Chamber, Smelter.",
@@ -162,9 +152,7 @@
     4,
     2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "Mekanism calls gases and similar stuff &echemicals&r.",
     "They move in Pressurized Tubes and are stored in Chemical Tanks.",
@@ -188,15 +176,14 @@
     6,
     2
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "desc": [
     "Nuclear waste, polonium and plutonium are radioactive.",
     "Radiation leaks if you break a block that holds them.",
-    "It also leaks if a fission reactor melts down or its waste tank is full.",
+    "It also leaks if a fission reactor melts down.",
     "A Geiger Counter shows the radiation where you stand.",
-    "A full Hazmat Suit protects you. So does a MekaSuit with Radiation Shielding Units."
+    "A full Hazmat Suit protects you.",
+    "So does a MekaSuit with Radiation Shielding Units."
    ],
    "icon": "mekanism:geiger_counter",
    "rewards": [

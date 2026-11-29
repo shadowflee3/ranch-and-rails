@@ -193,8 +193,8 @@
   },
   {
    "key": "claim",
-   "title": "Claim and keep loaded",
-   "sub": "FTB Chunks claims",
+   "title": "Keep land loaded",
+   "sub": "FTB Chunks force-loading",
    "icon": "minecraft:oak_fence",
    "deps": [
     "map"
@@ -206,26 +206,25 @@
    "tasks": [
     [
      "check",
-     "Claim the land around your home"
+     "Force-load the land around your home"
     ]
    ],
    "desc": [
+    "You claimed land in the Welcome chapter.",
+    "Next step: keep it running while you are away.",
     "Open the map with &eM&r, then press &eC&r.",
-    "Drag with left-click to claim land for your team.",
-    "Drag with right-click to unclaim.",
-    "",
-    "&eShift + left-click&r drag force-loads land.",
+    "&eShift + left-click&r drag force-loads claimed land.",
     "Force-loaded land keeps running when you are far away."
    ],
    "rewards": [
     [
      "item",
-     "minecraft:lantern",
-     4
+     "waystones:waystone",
+     1
     ],
     [
      "coins",
-     32
+     16
     ]
    ]
   },
@@ -249,11 +248,11 @@
    ],
    "desc": [
     "A waystone is a teleport point.",
-    "Recipe: 3 stone bricks, 1 warp stone, 3 obsidian.",
-    "Place it and right-click it to activate it.",
+    "You got one from the last quest. Place it at home.",
+    "Right-click it to activate it.",
     "Then you can teleport between waystones you have activated.",
     "",
-    "Put one at home first."
+    "To make more: 3 stone bricks, 1 warp stone, 3 obsidian."
    ],
    "rewards": [
     [
@@ -307,7 +306,7 @@
   },
   {
    "key": "bag",
-   "title": "Backpack",
+   "title": "Backpack key",
    "sub": "Sophisticated Backpacks",
    "icon": "sophisticatedbackpacks:backpack",
    "deps": [
@@ -319,14 +318,14 @@
    ],
    "tasks": [
     [
-     "item",
-     "sophisticatedbackpacks:backpack",
-     1
+     "check",
+     "Open a backpack with B"
     ]
    ],
    "desc": [
     "A backpack is extra inventory you wear.",
-    "Recipe: leather, string and a wooden chest. Check EMI.",
+    "The barn quest in &61 · Homestead&r gives you one.",
+    "Or craft one. The &aStorage&r chapter shows how.",
     "Press &eB&r to open it while you wear it.",
     "Sneak and right-click the ground to set it down as a block.",
     "&eMiddle-click&r inside it to sort."
@@ -334,19 +333,24 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:upgrade_base",
-     2
+     "minecraft:leather",
+     4
+    ],
+    [
+     "item",
+     "minecraft:string",
+     4
     ],
     [
      "coins",
-     32
+     16
     ]
    ]
   },
   {
    "key": "bag_up",
    "title": "Backpack upgrades",
-   "sub": "What to make first",
+   "sub": "Where they go",
    "icon": "sophisticatedbackpacks:crafting_upgrade",
    "deps": [
     "bag"
@@ -357,28 +361,26 @@
    ],
    "tasks": [
     [
-     "item",
-     "sophisticatedbackpacks:crafting_upgrade",
-     1
+     "check",
+     "Got it"
     ]
    ],
    "desc": [
     "Upgrades go in the slots on the left side of the backpack.",
-    "Most start from an &eUpgrade Base&r.",
-    "Good first picks:",
-    "&eCrafting&r: a crafting table inside your pack.",
-    "&ePickup&r: drops go straight into the pack.",
-    "&e8 copper ingots&r around the pack make it bigger."
+    "Most are crafted from an &eUpgrade Base&r.",
+    "Here are 2 bases to start with.",
+    "",
+    "The &aStorage&r chapter teaches each upgrade."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:pickup_upgrade",
-     1
+     "sophisticatedbackpacks:upgrade_base",
+     2
     ],
     [
      "coins",
-     48
+     16
     ]
    ]
   },
@@ -653,6 +655,11 @@
      8
     ],
     [
+     "item",
+     "comforts:rope_and_nail",
+     2
+    ],
+    [
      "coins",
      16
     ]
@@ -681,14 +688,14 @@
     "You wake up at night. Handy if you like the dark.",
     "",
     "Recipe: wool in the middle, sticks and string around it.",
-    "It hangs between two &eRope and Nail&r pieces.",
+    "It hangs between two &eRope and Nail&r pieces. You got 2 from the last quest.",
     "Like the sleeping bag, it does not move your spawn point."
    ],
    "rewards": [
     [
      "item",
-     "comforts:rope_and_nail",
-     2
+     "minecraft:white_wool",
+     6
     ],
     [
      "coins",
@@ -775,8 +782,13 @@
     ],
     [
      "item",
-     "waystones:waystone",
-     1
+     "minecraft:golden_carrot",
+     16
+    ],
+    [
+     "item",
+     "minecraft:lantern",
+     8
     ],
     [
      "coins",

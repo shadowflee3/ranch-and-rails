@@ -24,10 +24,11 @@
     ]
    ],
    "desc": [
-    "Welcome to &6Immersive Engineering&r. It is about steel, wires and big machines.",
+    "Welcome to &6Immersive Engineering&r.",
+    "It is about steel, wires and big machines.",
     "Craft the manual: a &ebook&r and a &elever&r.",
     "It shows every recipe and every big machine, layer by layer.",
-    "Tip: when you get stuck, look the thing up in the manual first."
+    "Tip: stuck? Look the thing up in the manual first."
    ],
    "rewards": [
     [
@@ -97,7 +98,7 @@
   {
    "key": "ores",
    "title": "New ores",
-   "sub": "Bauxite, lead, silver, nickel",
+   "sub": "Bauxite, silver, nickel",
    "deps": [
     "hammer"
    ],
@@ -113,11 +114,6 @@
     ],
     [
      "item",
-     "immersiveengineering:raw_lead",
-     4
-    ],
-    [
-     "item",
      "immersiveengineering:raw_silver",
      4
     ],
@@ -128,10 +124,11 @@
     ]
    ],
    "desc": [
-    "This mod adds four ores you will need.",
-    "&eBauxite&r smelts into aluminium. &eLead&r, &esilver&r and &enickel&r are the others.",
-    "There is also uranium. You can skip it.",
-    "Bauxite needs a stone pickaxe. The others need an iron pickaxe.",
+    "This mod adds new ores. You need three of them soon.",
+    "&eBauxite&r smelts into aluminium.",
+    "&eSilver&r and &enickel&r go into the Alloy Kiln.",
+    "Bauxite needs a stone pickaxe. The others need iron.",
+    "&eLead&r has its own quest, next to the battery.",
     "Tip: the manual page 'Ores' lists the height for each one."
    ],
    "rewards": [
@@ -159,27 +156,27 @@
     "ores"
    ],
    "pos": [
-    6,
+    8,
     -4
    ],
    "tasks": [
     [
      "item",
-     "immersiveengineering:ingot_electrum",
+     "immersiveengineering:ingot_constantan",
      4
     ],
     [
-     "item",
-     "immersiveengineering:ingot_constantan",
-     4
+     "check",
+     "Have 4 electrum ingots (any mod)"
     ]
    ],
    "desc": [
     "The kiln melts two metals into one new metal.",
     "Craft 8 &eKiln Bricks&r from sandstone and bricks.",
-    "Stack them as a 2x2x2 cube. Right-click a side with the hammer.",
+    "Stack them 2x2x2. Right-click a side with the hammer.",
     "Gold + silver = &eelectrum&r. Copper + nickel = &econstantan&r.",
-    "It burns normal furnace fuel. Each mix gives 2 ingots."
+    "It burns furnace fuel. Each mix gives 2 ingots.",
+    "Electrum from Crafts & Additions works in recipes too."
    ],
    "rewards": [
     [
@@ -204,10 +201,11 @@
    "title": "Thermoelectric Generator",
    "sub": "Power from hot and cold",
    "deps": [
-    "kiln"
+    "kiln",
+    "steel"
    ],
    "pos": [
-    8,
+    10,
     -4
    ],
    "tasks": [
@@ -219,10 +217,11 @@
    ],
    "desc": [
     "This makes power from hot and cold. It has no moving parts.",
-    "Craft it from steel ingots, constantan plates and an LV coil block.",
-    "Put something hot on one side and something cold on the &eopposite&r side.",
-    "Easy pair: a &emagma block&r and &epacked ice&r. Lava and water work too.",
-    "A bigger gap in heat gives more power. It is a small, steady supply."
+    "Craft it: 3 steel ingots, 5 constantan plates, 1 LV coil block.",
+    "LV coil block: 8 copper wire coils around an iron ingot.",
+    "Put something hot on one side.",
+    "Put something cold on the &eopposite&r side.",
+    "Easy pair: a &emagma block&r and &epacked ice&r."
    ],
    "rewards": [
     [
@@ -266,10 +265,11 @@
    ],
    "desc": [
     "Your first big machine. It bakes coal into &ecoal coke&r.",
-    "Craft 27 &eCoke Bricks&r. One craft gives 3: clay balls, bricks and sandstone.",
-    "Build a solid 3x3x3 cube. No gaps and no hole in the middle.",
-    "Right-click the &emiddle block of one side&r with the hammer.",
-    "It needs no fuel and no power."
+    "Craft 27 &eCoke Bricks&r. One craft gives 3.",
+    "Recipe: clay, bricks and sandstone.",
+    "&eHold all 27 before you build.&r The quest counts them.",
+    "Build a solid 3x3x3 cube. No hole in the middle.",
+    "Hammer the &emiddle block of one side&r. It needs no fuel."
    ],
    "rewards": [
     [
@@ -304,7 +304,7 @@
    ],
    "desc": [
     "Open the oven and put coal in the top slot.",
-    "It bakes up to 16 coal in one batch. It is slow, so fill it and walk away.",
+    "It is slow. Fill it and walk away.",
     "You also get &ecreosote oil&r in the tank. Keep it for treated wood.",
     "Logs turn into charcoal the same way.",
     "Tip: two or three ovens side by side help a lot."
@@ -346,10 +346,11 @@
    ],
    "desc": [
     "This furnace turns iron into steel.",
-    "Craft 27 &eBlast Bricks&r. One craft gives 3: nether bricks, bricks and a magma block.",
-    "Build a solid 3x3x3 cube, same as the coke oven.",
-    "Right-click the middle block of one side with the hammer.",
-    "Tip: smelt netherrack to get the single nether brick items."
+    "Craft 27 &eBlast Bricks&r. One craft gives 3.",
+    "Recipe: nether bricks, bricks and a magma block.",
+    "&eHold all 27 before you build.&r The quest counts them.",
+    "Build a solid 3x3x3 cube. Hammer the middle block of one side.",
+    "Tip: smelt netherrack to get nether brick items."
    ],
    "rewards": [
     [
@@ -382,15 +383,15 @@
    ],
    "tasks": [
     [
-     "item",
-     "immersiveengineering:ingot_steel",
-     32
+     "check",
+     "Make 32 steel ingots (any mod's steel counts)"
     ]
    ],
    "desc": [
-    "Put iron ingots in the top slot. Put coal coke or charcoal in the fuel slot.",
-    "One coal coke makes one steel ingot. Each ingot takes about a minute.",
-    "You also get &eslag&r. Take it out, or the furnace stops when the slot is full.",
+    "Put iron ingots in the top slot.",
+    "Put coal coke or charcoal in the fuel slot.",
+    "One coal coke makes one steel ingot. It takes about a minute.",
+    "You also get &eslag&r. Take it out, or the furnace stops.",
     "Steel goes into almost every machine from here on.",
     "Tip: an iron block in gives a steel block out."
    ],
@@ -414,7 +415,7 @@
   {
    "key": "improved",
    "title": "Improved Blast Furnace",
-   "sub": "3x3x3 plus a hopper on top",
+   "sub": "27 Reinforced Blast Bricks and a hopper",
    "deps": [
     "steel"
    ],
@@ -435,11 +436,55 @@
     ]
    ],
    "desc": [
-    "The crude furnace must be filled by hand. This one can be automated.",
-    "Craft a Blast Brick with a steel plate to get a &eReinforced Blast Brick&r. You need 27.",
-    "Build the 3x3x3 cube and put a &ehopper&r on the top middle. Hammer a side.",
-    "Iron and coke go in the top. Steel comes out the front. Slag comes out the back.",
-    "A &ePreheater&r on the left or right side makes it faster. Preheaters need power."
+    "The crude furnace is filled by hand. This one can be automated.",
+    "Craft a Blast Brick with a steel plate.",
+    "That makes a &eReinforced Blast Brick&r. You need 27.",
+    "&eHold all 27 before you build.&r The quest counts them.",
+    "Build the 3x3x3 cube. Put a &ehopper&r on the top middle.",
+    "Hammer a side to form it."
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:hopper",
+     2
+    ],
+    [
+     "item",
+     "immersiveengineering:plate_steel",
+     8
+    ],
+    [
+     "coins",
+     128
+    ]
+   ],
+   "icon": "immersiveengineering:advanced_blast_furnace"
+  },
+  {
+   "key": "preheater",
+   "title": "Feed it and heat it",
+   "sub": "Hoppers and Preheaters",
+   "pos": [
+    12,
+    -6
+   ],
+   "deps": [
+    "improved"
+   ],
+   "tasks": [
+    [
+     "item",
+     "immersiveengineering:blastfurnace_preheater",
+     1
+    ]
+   ],
+   "desc": [
+    "Iron and coke go in the top, through the hopper.",
+    "Steel comes out the front. Slag comes out the back.",
+    "Put a chest or a conveyor at each.",
+    "A &ePreheater&r on the left or right side makes it faster.",
+    "Preheaters need power. See the quest &ePower lines&r."
    ],
    "rewards": [
     [
@@ -449,15 +494,14 @@
     ],
     [
      "item",
-     "minecraft:hopper",
-     2
+     "immersiveengineering:coal_coke",
+     16
     ],
     [
      "coins",
-     128
+     64
     ]
-   ],
-   "icon": "immersiveengineering:advanced_blast_furnace"
+   ]
   },
   {
    "key": "wood",
@@ -504,7 +548,7 @@
   {
    "key": "bench",
    "title": "Engineer's Workbench",
-   "sub": "Blueprints live here",
+   "sub": "Blueprints go here",
    "deps": [
     "wood"
    ],
@@ -525,11 +569,12 @@
     ]
    ],
    "desc": [
-    "A two-block table for &eblueprints&r and for upgrading tools.",
-    "Put a blueprint in the left slot and the materials in the middle slots.",
+    "A two-block table for &eblueprints&r and tool upgrades.",
+    "Blueprint in the left slot. Materials in the middle.",
     "Take the finished item from the right side.",
-    "Craft the &eCrafting Components&r blueprint first: paper, blue dye, copper, lead, iron.",
-    "It makes machine parts cheaper and makes light bulbs."
+    "First craft the &eMetal Press Molds&r blueprint.",
+    "It is an iron plate, 3 blue dye and 3 paper.",
+    "Iron plate: craft the hammer with an iron ingot."
    ],
    "rewards": [
     [
@@ -558,7 +603,8 @@
    "title": "Press molds",
    "sub": "Plate, rod, wire, gear",
    "deps": [
-    "bench"
+    "bench",
+    "steel"
    ],
    "pos": [
     10,
@@ -573,8 +619,8 @@
    ],
    "desc": [
     "Molds tell the Metal Press what shape to make.",
-    "Craft the &eMetal Press Molds&r blueprint: an iron plate, 3 blue dye and 3 paper.",
-    "Use it in the workbench with steel plates and your wire cutters.",
+    "Put the Molds blueprint in the workbench.",
+    "Add 3 &esteel plates&r and your wire cutters.",
     "Make a &ePlate Mold&r first. Plates are what you need most.",
     "Each mold uses up a bit of the wire cutters."
    ],
@@ -694,10 +740,10 @@
    "title": "Pipes and pump",
    "sub": "Move fluids around",
    "deps": [
-    "parts"
+    "conveyor"
    ],
    "pos": [
-    6,
+    10,
     6
    ],
    "tasks": [
@@ -713,11 +759,12 @@
     ]
    ],
    "desc": [
-    "&eFluid Pipes&r carry water, creosote and fuel. Six iron plates make 8.",
-    "A &eFluid Pump&r pulls fluid out of tanks, barrels and the coke oven.",
+    "&eFluid Pipes&r carry water, creosote and fuel.",
+    "Six iron plates make 8 pipes.",
+    "A &eFluid Pump&r pulls fluid out of tanks and the coke oven.",
     "Set it next to water to pump from a pond.",
-    "Give the pump a redstone signal to make it run. Power makes it faster.",
-    "Hammer the lower half to set each side: input, output or closed."
+    "A redstone signal makes it run. Power makes it faster.",
+    "Hammer the lower half to set each side: in, out or closed."
    ],
    "rewards": [
     [
@@ -788,7 +835,7 @@
    "title": "Power lines",
    "sub": "Copper wire and LV connectors",
    "deps": [
-    "wood",
+    "bench",
     "parts"
    ],
    "pos": [
@@ -810,7 +857,8 @@
    "desc": [
     "Power travels through wires you hang in the air.",
     "A &eConnector&r puts power into a machine or takes it out.",
-    "Cut a copper plate with wire cutters to get wire. Wind it into a &ecoil&r.",
+    "Cut a copper plate with wire cutters to get wire.",
+    "Wires around a stick make a &ecoil&r.",
     "Right-click one connector with the coil, then the next one.",
     "Connectors are made of copper and any terracotta."
    ],
@@ -898,10 +946,11 @@
    ],
    "desc": [
     "Free power from the wind.",
-    "Craft 8 blades around an iron ingot. Place it on the front of a dynamo.",
+    "This is not the Create windmill. It only fits a dynamo.",
+    "Craft 8 blades around an iron ingot. Place it on the dynamo.",
     "It needs open air in front. Blocks in the way slow it down.",
     "It spins faster in rain and storms.",
-    "Right-click it with &esails&r made of Tough Fabric for more power."
+    "Right-click it with &esails&r of Tough Fabric for more power."
    ],
    "rewards": [
     [
@@ -920,10 +969,11 @@
    "title": "Water Wheel",
    "sub": "Needs flowing water",
    "deps": [
-    "dynamo"
+    "dynamo",
+    "molds"
    ],
    "pos": [
-    10,
+    8,
     4
    ],
    "tasks": [
@@ -935,8 +985,9 @@
    ],
    "desc": [
     "Steady power from flowing water.",
-    "Craft 4 wheel segments around a steel ingot. Place it on a dynamo.",
-    "Let water flow around the wheel. More flowing water means more speed.",
+    "This is not the Create water wheel. It only fits a dynamo.",
+    "Craft 4 wheel segments around a &esteel ingot&r.",
+    "Let water flow around the wheel. More flow means more speed.",
     "It works day and night, in any weather.",
     "Up to three wheels in a row can share one dynamo."
    ],
@@ -958,11 +1009,55 @@
    ]
   },
   {
+   "key": "lead",
+   "title": "Lead",
+   "sub": "For batteries and blueprints",
+   "pos": [
+    12,
+    4
+   ],
+   "deps": [
+    "dynamo"
+   ],
+   "icon": "immersiveengineering:plate_lead",
+   "tasks": [
+    [
+     "check",
+     "Smelt 8 lead ingots (any mod)"
+    ]
+   ],
+   "desc": [
+    "Lead is a soft grey metal. Batteries need it.",
+    "Mine &elead ore&r underground with an iron pickaxe.",
+    "Mekanism adds a lead ore too. Both kinds work in recipes.",
+    "Hammer ingots into &elead plates&r for the next quest.",
+    "One ingot also goes into the &eCrafting Components&r blueprint.",
+    "That blueprint makes light bulbs and cheaper machine parts."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:plate_lead",
+     4
+    ],
+    [
+     "item",
+     "minecraft:redstone",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
    "key": "capacitor",
    "title": "Store your power",
    "sub": "LV Accumulator",
    "deps": [
-    "windmill"
+    "windmill",
+    "lead"
    ],
    "pos": [
     14,
@@ -976,11 +1071,12 @@
     ]
    ],
    "desc": [
-    "An &eLV Accumulator&r is a battery block. It holds 100,000 units of power.",
-    "You need lead plates, copper, a Basic Engineering Block and redstone acid.",
-    "Redstone acid: craft 4 redstone with a water bucket.",
-    "Hammer a side to set it. &9Blue&r takes power in. &6Orange&r sends power out.",
-    "Wire the mill to a blue side. Wire your machines to an orange side."
+    "An &eLV Accumulator&r is a battery block.",
+    "Craft it: 2 lead plates, 2 copper, a Basic Engineering Block",
+    "and a bucket of redstone acid (4 redstone + a water bucket).",
+    "Hammer a side to set it.",
+    "&9Blue&r takes power in. &6Orange&r sends power out.",
+    "Wire the mill to blue. Wire your machines to orange."
    ],
    "rewards": [
     [
@@ -1004,11 +1100,12 @@
    "title": "Medium voltage",
    "sub": "Electrum wire",
    "deps": [
-    "capacitor"
+    "capacitor",
+    "light"
    ],
    "pos": [
     16,
-    4
+    2
    ],
    "tasks": [
     [
@@ -1029,7 +1126,8 @@
    ],
    "desc": [
     "LV connectors pass 256 power per tick. Big machines want more.",
-    "&eMV&r uses electrum wire and electrum connectors. It passes 1,024 per tick.",
+    "&eMV&r passes 1,024 per tick.",
+    "It uses electrum wire and electrum connectors.",
     "Electrum is gold + silver from the Alloy Kiln.",
     "Wires only fit connectors of the same voltage.",
     "A &eTransformer&r joins an LV wire and an MV wire."
@@ -1060,7 +1158,7 @@
    ],
    "pos": [
     18,
-    4
+    2
    ],
    "tasks": [
     [
@@ -1108,7 +1206,8 @@
    "title": "Engineering blocks",
    "sub": "Machine bodies",
    "deps": [
-    "steel"
+    "steel",
+    "kiln"
    ],
    "pos": [
     12,
@@ -1171,7 +1270,8 @@
    "desc": [
     "The press stamps ingots into plates, rods, wire and gears.",
     "Bottom row: scaffolding, Redstone Engineering Block, scaffolding.",
-    "Middle row: conveyor, &episton&r facing down, conveyor. Top: a Heavy Engineering Block.",
+    "Middle row: conveyor, &episton&r facing down, conveyor.",
+    "Top: a Heavy Engineering Block.",
     "Right-click the &episton&r with the hammer.",
     "Right-click the press with a mold to load it. Power goes in at the top."
    ],
@@ -1206,7 +1306,7 @@
   {
    "key": "crusher",
    "title": "Crusher",
-   "sub": "More metal from every ore",
+   "sub": "Build the big grinder",
    "deps": [
     "light"
    ],
@@ -1221,12 +1321,11 @@
     ]
    ],
    "desc": [
-    "The crusher grinds ore into dust. Smelt the dust into ingots.",
-    "Raw ore gives about a third more metal. Ore blocks give double.",
-    "Parts: 10 Light Engineering, 10 scaffolding, 8 steel fences, 9 hoppers, 1 Redstone block.",
-    "Follow the manual layer by layer. It is 5 long, 3 deep and 3 tall.",
-    "Hammer the &emiddle fence&r on the long side that has the redstone block.",
-    "Drop items in the top. Do not fall in. It hurts."
+    "The crusher grinds ore into dust. You get more metal from every ore.",
+    "It is 5 long, 3 deep and 3 tall.",
+    "The manual lists the blocks and shows each layer.",
+    "Hammer the &emiddle fence&r on the long side.",
+    "Pick the side that has the redstone block."
    ],
    "rewards": [
     [
@@ -1246,21 +1345,63 @@
     ],
     [
      "coins",
-     128
+     96
     ]
    ],
    "icon": "immersiveengineering:crusher"
+  },
+  {
+   "key": "crushing",
+   "title": "Crush some ore",
+   "sub": "More metal from every ore",
+   "pos": [
+    16,
+    -2
+   ],
+   "deps": [
+    "crusher"
+   ],
+   "icon": "immersiveengineering:dust_iron",
+   "tasks": [
+    [
+     "check",
+     "Crush ore and smelt the dust into ingots"
+    ]
+   ],
+   "desc": [
+    "Give the crusher power. Drop ore in the top.",
+    "Raw ore gives about a third more metal.",
+    "Ore blocks give double.",
+    "Smelt the dust into ingots.",
+    "Do not fall in. It hurts."
+   ],
+   "rewards": [
+    [
+     "item",
+     "immersiveengineering:conveyor_basic",
+     8
+    ],
+    [
+     "item",
+     "minecraft:hopper",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
   },
   {
    "key": "cloche",
    "title": "Garden Cloche",
    "sub": "Crops all year, indoors",
    "deps": [
-    "dynamo"
+    "capacitor"
    ],
    "pos": [
     14,
-    4
+    5
    ],
    "tasks": [
     [
@@ -1272,10 +1413,10 @@
    "desc": [
     "A glass dome that grows one crop very fast. Great for &ahorse feed&r.",
     "It needs power, water, a soil block and one seed.",
-    "Dirt works for wheat, carrots, potatoes and beetroot. The seed is not used up.",
-    "The harvest comes out of the front. Put a chest there.",
+    "Dirt works for wheat, carrots, potatoes and beetroot.",
+    "The seed is not used up. The harvest comes out the front.",
     "Bone meal or &eIndustrial Fertilizer&r makes it faster.",
-    "The light bulbs for it come from the Crafting Components blueprint."
+    "Its light bulb comes from the Crafting Components blueprint."
    ],
    "rewards": [
     [
@@ -1310,10 +1451,11 @@
    "title": "Plant oil and ethanol",
    "sub": "Squeezer and Fermenter",
    "deps": [
-    "pipes"
+    "pipes",
+    "crusher"
    ],
    "pos": [
-    8,
+    16,
     6
    ],
    "tasks": [
@@ -1330,10 +1472,10 @@
    ],
    "desc": [
     "Two machines make the two halves of biodiesel. Both need power.",
-    "The &eSqueezer&r presses seeds into &eplant oil&r. Hemp seeds give the most.",
-    "The &eFermenter&r turns sugar cane, potatoes, apples or beetroot into &eethanol&r.",
+    "The &eSqueezer&r presses seeds into &eplant oil&r.",
+    "The &eFermenter&r turns sugar cane or potatoes into &eethanol&r.",
     "Both are 3x3x3. The manual shows each layer.",
-    "Squeezer: hammer the middle barrel. Fermenter: hammer the middle cauldron.",
+    "Squeezer: hammer the middle barrel. Fermenter: the middle cauldron.",
     "Use the side that has the redstone block."
    ],
    "rewards": [
@@ -1367,7 +1509,7 @@
     "biofuel"
    ],
    "pos": [
-    10,
+    18,
     6
    ],
    "tasks": [
@@ -1379,9 +1521,9 @@
    ],
    "desc": [
     "The refinery mixes plant oil and ethanol into &ebiodiesel&r.",
-    "It is 5 long, 3 deep and 3 tall. The manual shows each layer.",
+    "It is 5 long, 3 deep and 3 tall. See the manual.",
     "Hammer the &eHeavy Engineering Block&r in the middle layer.",
-    "It needs &enitrate dust&r in its slot as a helper. The dust is not used up.",
+    "Put &enitrate dust&r in its slot. It is not used up.",
     "Crush sandstone in the Crusher to get nitrate dust.",
     "Pipe the two fluids into the sides. Biodiesel comes out the front."
    ],
@@ -1412,7 +1554,7 @@
     "hv"
    ],
    "pos": [
-    18,
+    20,
     6
    ],
    "tasks": [
@@ -1422,10 +1564,10 @@
     ]
    ],
    "desc": [
-    "The big engine. It burns biodiesel and makes 4,096 power per tick.",
-    "Parts: 13 Heavy Engineering, 9 Radiator Blocks, 4 Generator Blocks,",
-    "6 scaffolding, 5 pipes and 1 Redstone Engineering Block.",
-    "Follow the manual layer by layer. Hammer the &emiddle Generator Block&r.",
+    "The big engine. It burns biodiesel.",
+    "It makes 4,096 power per tick. That is HV.",
+    "The manual lists the blocks and shows each layer.",
+    "Hammer the &emiddle Generator Block&r.",
     "Fuel goes into the bottom corners at the generator end.",
     "Power comes out of the bar on top. Use HV connectors."
    ],
@@ -1466,8 +1608,8 @@
     "hv"
    ],
    "pos": [
-    22,
-    -1
+    21,
+    -2
    ],
    "tasks": [
     [
@@ -1476,11 +1618,12 @@
     ]
    ],
    "desc": [
-    "A huge electric furnace. It has 12 input slots and also makes alloys.",
-    "It turns iron and &ecoke dust&r into steel fast. It also smelts ore dust.",
-    "It is 5x5x5 with 27 Reinforced Blast Bricks. Follow the manual.",
+    "A huge electric furnace with 12 input slots.",
+    "It turns iron and &ecoke dust&r into steel fast.",
+    "It also makes alloys and smelts ore dust.",
+    "It is 5x5x5. It needs 27 Reinforced Blast Bricks. See the manual.",
     "Hammer the &ecauldron&r to form it. Power goes into the back.",
-    "It needs 3 &eGraphite Electrodes&r to run. They wear out slowly."
+    "It needs 3 &eGraphite Electrodes&r. They wear out slowly."
    ],
    "rewards": [
     [
@@ -1534,17 +1677,18 @@
     ]
    ],
    "desc": [
-    "Huge hidden ore veins lie under the ground. You cannot see or mine them by hand.",
-    "Use &eSurvey Tools&r on stone or dirt. They point you toward a vein.",
-    "Walk a little and test again to close in on it.",
-    "Then place a &eCore Sample Drill&r and give it power. An accumulator works.",
-    "Right-click the drill to take the &ecore sample&r. It lists the ores in the vein."
+    "Huge ore veins hide under the ground. You cannot mine them by hand.",
+    "Use &eSurvey Tools&r on stone or dirt. They point toward a vein.",
+    "Walk a little and test again to close in.",
+    "Then place a &eCore Sample Drill&r and give it power.",
+    "Right-click the drill to take the &ecore sample&r.",
+    "It lists the ores in the vein."
    ],
    "rewards": [
     [
      "item",
-     "immersiveengineering:capacitor_lv",
-     1
+     "immersiveengineering:wirecoil_copper",
+     8
     ],
     [
      "item",
@@ -1576,9 +1720,10 @@
     ]
    ],
    "desc": [
-    "A giant bucket wheel that digs ore out of a mineral vein. It does not dig a hole.",
-    "Build it on top of a good vein. It uses 4,096 power per tick.",
-    "It has two parts: the engine and the 7x7 bucket wheel. Follow the manual.",
+    "A giant bucket wheel. It digs ore out of a mineral vein.",
+    "It does not dig a hole. Build it on top of a good vein.",
+    "It uses 4,096 power per tick. That is HV.",
+    "Two parts: the engine and the 7x7 bucket wheel. See the manual.",
     "Hammer the &eHeavy Engineering Block&r at the middle of the back.",
     "Ore comes out the back. Put a chest or a conveyor there."
    ],
@@ -1608,7 +1753,7 @@
   {
    "key": "gadgets",
    "title": "Engineer's gadgets",
-   "sub": "Toolbox, drill, revolver, railgun",
+   "sub": "Drill, revolver, railgun",
    "deps": [
     "hv"
    ],
@@ -1618,17 +1763,17 @@
    ],
    "tasks": [
     [
-     "item",
-     "immersiveengineering:toolbox",
-     1
+     "check",
+     "Build any gadget: drill, revolver or railgun"
     ]
    ],
    "desc": [
-    "Some fun extras. None of them are needed.",
-    "The &eToolbox&r carries tools, wires and food. Sneak + right-click to set it down.",
-    "The &eMining Drill&r runs on biodiesel. Upgrade it in the workbench.",
-    "The &eRevolver&r is loud. Its bullets need the Common Projectiles blueprint.",
-    "The &eRailgun&r needs power. Hold right-click to charge, then let go. It shoots metal rods."
+    "Fun extras. None of them are needed.",
+    "&eMining Drill&r: runs on biodiesel.",
+    "&eRevolver&r: loud. Its bullets need their own blueprint.",
+    "&eRailgun&r: needs power. Hold right-click, then let go.",
+    "Upgrade them in the Engineer's Workbench.",
+    "The &eToolbox&r carries tools, wires and food. The capstone gives one."
    ],
    "rewards": [
     [
@@ -1651,15 +1796,14 @@
   {
    "key": "gate",
    "title": "Master Engineer",
-   "sub": "Chapter 4 capstone",
+   "sub": "Chapter 4 complete",
    "deps": [
     "press",
-    "crusher",
-    "capacitor",
+    "crushing",
     "cloche"
    ],
    "pos": [
-    17,
+    24,
     0
    ],
    "tasks": [
@@ -1673,8 +1817,9 @@
     "You have steel, power lines and working machines.",
     "The workshop is running. The feed grows by itself.",
     "Bring 16 steel plates to finish the chapter.",
+    "Plates hammered from any mod's steel count.",
     "",
-    "Next on the path: &65 · Flight&r."
+    "Next on the Main Path: &65 · Flight&r."
    ],
    "rewards": [
     [
@@ -1683,12 +1828,17 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
+     "sophisticatedbackpacks:stack_upgrade_tier_2",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:magnet_upgrade",
+     "sophisticatedbackpacks:tool_swapper_upgrade",
+     1
+    ],
+    [
+     "item",
+     "immersiveengineering:toolbox",
      1
     ],
     [

@@ -101,7 +101,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7A00541F85DAB854"
 					item: {
 						count: 1
@@ -151,7 +150,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "487900871A6AE09C"
 					item: {
 						count: 1
@@ -210,7 +208,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "662E276F13225587"
 					item: {
 						count: 1
@@ -259,7 +256,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "3EFD8B845A52BBB8"
 					item: {
 						count: 1
@@ -317,7 +313,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "720EED2665678F83"
 					item: {
 						count: 1
@@ -375,7 +370,6 @@
 					type: "item"
 				}
 				{
-					count: 3
 					id: "484086B7116A3CC7"
 					item: {
 						count: 1
@@ -385,6 +379,14 @@
 				}
 				{
 					id: "2D6CEB6E9F03AB43"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B25636403AC3C86"
 					type: "xp"
 					xp: 25
 				}
@@ -425,7 +427,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "253E2D749007A19C"
 					item: {
 						count: 1
@@ -466,7 +467,7 @@
 					type: "item"
 				}
 				{
-					count: 3
+					count: 2
 					id: "5665429AB89263A9"
 					item: {
 						count: 1
@@ -601,7 +602,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "1E0899AB2C092956"
 					item: {
 						count: 1
@@ -650,7 +650,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "137FDC56CA47846C"
 					item: {
 						count: 1
@@ -699,7 +698,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "656618F97363D79B"
 					item: {
 						count: 1
@@ -758,7 +756,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "130E582AF8F2A7CA"
 					item: {
 						count: 1
@@ -816,7 +813,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "4E81212C3D3B6D7F"
 					item: {
 						count: 1
@@ -866,7 +862,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "579A170466E7B047"
 					item: {
 						count: 1
@@ -925,7 +920,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "2342D38C4FD0F87E"
 					item: {
 						count: 1
@@ -993,7 +987,6 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "229867472B3B5969"
 					item: {
 						count: 1
@@ -1028,7 +1021,7 @@
 					id: "58042CA65558DC87"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:jukebox_upgrade"
+						id: "minecraft:jukebox"
 					}
 					type: "item"
 				}
@@ -1036,7 +1029,7 @@
 					id: "17711A393412090F"
 					item: {
 						count: 1
-						id: "minecraft:music_disc_cat"
+						id: "minecraft:music_disc_chirp"
 					}
 					type: "item"
 				}
@@ -1066,7 +1059,6 @@
 					type: "item"
 				}
 				{
-					count: 5
 					id: "19A3107BAA96B020"
 					item: {
 						count: 1
@@ -1075,7 +1067,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "1248097CDD6167D3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2DD8FA7D4AAF2695"
 					type: "xp"
 					xp: 150
 				}

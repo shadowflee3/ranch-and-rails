@@ -543,7 +543,7 @@
 					id: "750F77BC94F5F3D8"
 					item: {
 						count: 1
-						id: "plushie_buddies:workbench"
+						id: "plushie_buddies:plushie_panda"
 					}
 					type: "item"
 				}
@@ -551,28 +551,64 @@
 					id: "7F03533F75288EE7"
 					item: {
 						count: 1
-						id: "plushie_buddies:plushie_panda"
-					}
-					type: "item"
-				}
-				{
-					id: "5CEE9B002E5B07C6"
-					item: {
-						count: 1
 						id: "plushie_buddies:plushie_cat"
 					}
 					type: "item"
 				}
 				{
-					id: "302F6AA8592E6519"
+					count: 16
+					id: "5CEE9B002E5B07C6"
 					item: {
 						count: 1
-						id: "supplementaries:globe"
+						id: "plushie_buddies:fabric"
 					}
 					type: "item"
 				}
 				{
+					count: 16
+					id: "302F6AA8592E6519"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 16
 					id: "00A0F742C523BAA5"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "33873970A5D3900E"
+					item: {
+						count: 1
+						id: "supplementaries:hourglass"
+					}
+					type: "item"
+				}
+				{
+					id: "6E558BBF68FDF000"
+					item: {
+						count: 1
+						id: "supplementaries:wind_vane"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3AA90E164C19E3E5"
+					item: {
+						count: 1
+						id: "supplementaries:flower_box"
+					}
+					type: "item"
+				}
+				{
+					id: "2C4BA5D8C0BDFFB6"
 					item: {
 						count: 1
 						id: "sophisticatedbackpacks:chipped/carpenters_table_upgrade"
@@ -580,7 +616,7 @@
 					type: "item"
 				}
 				{
-					id: "33873970A5D3900E"
+					id: "52257321D2659910"
 					item: {
 						count: 1
 						id: "comforts:hammock_white"
@@ -589,7 +625,7 @@
 				}
 				{
 					count: 2
-					id: "6E558BBF68FDF000"
+					id: "1285DE8369E5F361"
 					item: {
 						count: 1
 						id: "comforts:rope_and_nail"
@@ -598,7 +634,7 @@
 				}
 				{
 					count: 6
-					id: "3AA90E164C19E3E5"
+					id: "1BFB06111B975762"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -606,7 +642,7 @@
 					type: "item"
 				}
 				{
-					id: "2C4BA5D8C0BDFFB6"
+					id: "7DCE814F6570BAFD"
 					type: "xp"
 					xp: 300
 				}

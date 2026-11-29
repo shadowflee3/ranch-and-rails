@@ -8,24 +8,16 @@
 		id: "swem:jump_xc_gold"
 	}
 	id: "6BEC02E2B6CCD6C8"
-	order_index: 0
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["08A70AFAA608D7F9"]
 			id: "3ED7120F47252608"
 			rewards: [
 				{
-					count: 2
-					id: "723DEE64164A4768"
-					item: {
-						count: 1
-						id: "minecraft:lead"
-					}
-					type: "item"
-				}
-				{
 					count: 4
-					id: "4DD93B7C15FDD023"
+					id: "723DEE64164A4768"
 					item: {
 						count: 1
 						id: "minecraft:apple"
@@ -33,7 +25,7 @@
 					type: "item"
 				}
 				{
-					id: "168AB56542EBB186"
+					id: "4DD93B7C15FDD023"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -41,7 +33,7 @@
 					type: "item"
 				}
 				{
-					id: "1EB0435CDED9D094"
+					id: "168AB56542EBB186"
 					type: "xp"
 					xp: 25
 				}
@@ -50,14 +42,6 @@
 				{
 					id: "534616B6CACF3F12"
 					type: "checkmark"
-				}
-				{
-					id: "24BF277DA51CB4C1"
-					item: {
-						count: 1
-						id: "minecraft:lead"
-					}
-					type: "item"
 				}
 			]
 			x: 0.0d
@@ -71,7 +55,7 @@
 					id: "0A2CA3884A072E41"
 					item: {
 						count: 1
-						id: "swem:sugar_cube"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
@@ -283,10 +267,11 @@
 			id: "196A8E6D19D9B263"
 			rewards: [
 				{
+					count: 8
 					id: "1DF120822DAC2707"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "minecraft:carrot"
 					}
 					type: "item"
 				}
@@ -294,7 +279,7 @@
 					id: "454A7E840C9D0A08"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
@@ -302,7 +287,7 @@
 					id: "6BB41CB922C3D944"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "numismatics:bevel"
 					}
 					type: "item"
 				}
@@ -710,7 +695,7 @@
 					id: "65F1E5FC52F4BBC4"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "swem:speed_xp_potion"
 					}
 					type: "item"
 				}
@@ -718,12 +703,20 @@
 					id: "282CB99003ABC84E"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "swem:jump_xp_potion"
 					}
 					type: "item"
 				}
 				{
 					id: "29D04A50E176DADD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5730BA95FF7B77D2"
 					type: "xp"
 					xp: 25
 				}
@@ -916,13 +909,37 @@
 					id: "2434E14200F7E993"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
+						id: "swem:adventure_saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "2F4DF2AD6607F3BE"
+					item: {
+						count: 1
+						id: "swem:adventure_bridle"
+					}
+					type: "item"
+				}
+				{
+					id: "013260CC8DEDC13B"
+					item: {
+						count: 1
+						id: "swem:adventure_blanket"
+					}
+					type: "item"
+				}
+				{
+					id: "448402A03B340F00"
+					item: {
+						count: 1
+						id: "swem:adventure_girth_strap"
 					}
 					type: "item"
 				}
 				{
 					count: 4
-					id: "2F4DF2AD6607F3BE"
+					id: "3F164AE794AB386C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -930,7 +947,7 @@
 					type: "item"
 				}
 				{
-					id: "013260CC8DEDC13B"
+					id: "55F19C2F4716E9B4"
 					type: "xp"
 					xp: 25
 				}

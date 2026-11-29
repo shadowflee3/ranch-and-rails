@@ -3,7 +3,7 @@
  "title": "Farm Animals",
  "icon": "farm_and_charm:chicken_coop",
  "group": "side",
- "order": 8,
+ "order": 7,
  "subtitle": "Troughs, coops, milk, eggs, wool and honey",
  "repeatable": false,
  "quests": [
@@ -58,15 +58,16 @@
   },
   {
    "key": "water",
-   "title": "Water Trough",
+   "title": "Water Trough (Farm & Charm)",
    "pos": [
     2,
     -1.5
    ],
    "desc": [
-    "Farm animals drink from a Water Trough.",
+    "Farm animals drink from the Farm & Charm Water Trough.",
     "Drinking shortens the wait before they can breed again.",
-    "Craft it from planks and slabs. Keep it filled with water."
+    "Craft it from planks and slabs. Keep it filled with water.",
+    "The SWEM Water Trough is a different block. That one is for horses."
    ],
    "tasks": [
     [
@@ -88,7 +89,8 @@
    ],
    "deps": [
     "breed"
-   ]
+   ],
+   "sub": "For farm animals"
   },
   {
    "key": "well",
@@ -168,7 +170,8 @@
    ],
    "desc": [
     "Right-click a cow with a bucket.",
-    "A bucket of milk sells for 2 spurs.",
+    "A bucket of milk sells for 2 spurs in the Shipping Bin.",
+    "The bin gives the empty bucket back.",
     "Stir milk in the Crafting Bowl to get 4 &eButter&r.",
     "Every Roaster meal needs Butter."
    ],
@@ -208,7 +211,7 @@
    ],
    "desc": [
     "Use shears on a sheep for wool. Any color is fine.",
-    "White wool sells for half a spur.",
+    "Wool of any color sells for half a spur.",
     "Chop wool on the Farm & Charm Cutting Board for 4 string."
    ],
    "tasks": [
@@ -277,7 +280,7 @@
   },
   {
    "key": "fctrough",
-   "title": "Feeding Trough",
+   "title": "Feeding Trough (Farm & Charm)",
    "pos": [
     2,
     1.5
@@ -351,7 +354,8 @@
    ],
    "deps": [
     "fctrough"
-   ]
+   ],
+   "sub": "Feeding Trough (Farming for Blockheads)"
   },
   {
    "key": "pets",
@@ -396,16 +400,17 @@
   },
   {
    "key": "nest",
-   "title": "Chicken Nest",
+   "title": "Chicken Nest (Farming for Blockheads)",
    "pos": [
     2,
     3
    ],
    "desc": [
-    "The Chicken Nest picks up eggs that chickens lay nearby.",
+    "This Chicken Nest picks up eggs that chickens lay nearby.",
     "Right-click it to take the eggs.",
     "No more eggs lost in the grass.",
-    "Recipe: planks and a hay bale."
+    "Recipe: planks and a hay bale.",
+    "Farm & Charm has a Chicken Nest too. That one is a part for the Coop."
    ],
    "tasks": [
     [
@@ -431,7 +436,7 @@
   },
   {
    "key": "coop",
-   "title": "Chicken Coop",
+   "title": "Chicken Coop (Farm & Charm)",
    "pos": [
     4,
     3

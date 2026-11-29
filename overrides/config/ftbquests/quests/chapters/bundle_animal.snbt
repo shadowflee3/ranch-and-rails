@@ -160,11 +160,11 @@
 			id: "35948DA6F654ADD0"
 			rewards: [
 				{
-					count: 2
+					count: 16
 					id: "79049775CF0E0343"
 					item: {
 						count: 1
-						id: "farmingforblockheads:chicken_nest"
+						id: "minecraft:wheat"
 					}
 					type: "item"
 				}
@@ -549,20 +549,20 @@
 					type: "item"
 				}
 				{
-					count: 2
+					count: 16
 					id: "60B57BF3A3B06BCB"
 					item: {
 						count: 1
-						id: "farmingforblockheads:feeding_trough"
+						id: "minecraft:hay_block"
 					}
 					type: "item"
 				}
 				{
-					count: 2
+					count: 16
 					id: "08678062E4AAAC48"
 					item: {
 						count: 1
-						id: "farmingforblockheads:chicken_nest"
+						id: "minecraft:golden_carrot"
 					}
 					type: "item"
 				}
@@ -585,8 +585,16 @@
 					type: "item"
 				}
 				{
-					count: 6
 					id: "5E826886B49499BB"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_goat"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "2EA8C20D74905F49"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -594,7 +602,7 @@
 					type: "item"
 				}
 				{
-					id: "2EA8C20D74905F49"
+					id: "0AAA7EAE5153E9C7"
 					type: "xp"
 					xp: 300
 				}

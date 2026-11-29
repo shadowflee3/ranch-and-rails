@@ -19,10 +19,11 @@
 			id: "5E7D29E56CE9A61B"
 			rewards: [
 				{
+					count: 8
 					id: "3A4D74D85898E193"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "0B81EC1DB84D482C"
 			rewards: [
 				{
+					count: 4
 					id: "1FB136FDD878DA30"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "523FED9809F97177"
 			rewards: [
 				{
+					count: 6
 					id: "4CFBCA9C15295782"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -124,7 +127,7 @@
 					id: "0DF55BB048EFDEB1"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -155,10 +158,11 @@
 			id: "0B1B4E91FFB4F9A3"
 			rewards: [
 				{
+					count: 4
 					id: "29AAA22A75C2F3FF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -189,10 +193,11 @@
 			id: "0902716C5F87F385"
 			rewards: [
 				{
+					count: 4
 					id: "7E20DA6C151E3C8C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -223,10 +228,11 @@
 			id: "75B2C77AD7693456"
 			rewards: [
 				{
+					count: 8
 					id: "13B6D37F7BABF8ED"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -257,10 +263,11 @@
 			id: "57D62B5DE9EC1228"
 			rewards: [
 				{
+					count: 4
 					id: "6D0792342C9AC1BB"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -340,10 +347,11 @@
 			id: "42A29399D0A7236D"
 			rewards: [
 				{
+					count: 6
 					id: "370B14595E45F2BA"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -377,7 +385,7 @@
 					id: "616DC3DD75433B0C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -408,10 +416,11 @@
 			id: "7430018B080E92CD"
 			rewards: [
 				{
+					count: 4
 					id: "5AF4042656C71639"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -442,10 +451,11 @@
 			id: "4C1661883536AA30"
 			rewards: [
 				{
+					count: 4
 					id: "6BB04D15F573ABEB"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -476,10 +486,11 @@
 			id: "36473DF636556BE9"
 			rewards: [
 				{
+					count: 8
 					id: "6588CBE721A3E065"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -510,10 +521,11 @@
 			id: "0033437B70B4F338"
 			rewards: [
 				{
+					count: 4
 					id: "6F3A5E64A1CAA237"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -544,10 +556,11 @@
 			id: "282EB4032309C91A"
 			rewards: [
 				{
+					count: 6
 					id: "29998E1A244C672B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -581,7 +594,7 @@
 					id: "0E8CEE84851B7C27"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -662,10 +675,11 @@
 			id: "6F3169ABCDC4CFE0"
 			rewards: [
 				{
+					count: 4
 					id: "1676B20C9E35F9C6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -696,10 +710,11 @@
 			id: "2185230F92B9818D"
 			rewards: [
 				{
+					count: 4
 					id: "226A29BC3E9B163D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -730,10 +745,11 @@
 			id: "585126CEDFA0747E"
 			rewards: [
 				{
+					count: 8
 					id: "17ED7076E6FFD8CC"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -764,10 +780,11 @@
 			id: "58BB522BF15CA9FB"
 			rewards: [
 				{
+					count: 4
 					id: "3CF5FCDAC39FBE89"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -798,10 +815,11 @@
 			id: "44893DF2DC494865"
 			rewards: [
 				{
+					count: 6
 					id: "66CADD43AE2A739C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -835,7 +853,7 @@
 					id: "393511D3B44744F3"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -866,10 +884,11 @@
 			id: "15B33F97645EF359"
 			rewards: [
 				{
+					count: 4
 					id: "4A9C9BDBCC8CB5FE"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -900,10 +919,11 @@
 			id: "3F50DEFFB033F825"
 			rewards: [
 				{
+					count: 4
 					id: "7E36ACCF8FBC133A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -984,10 +1004,11 @@
 			id: "1391FEBF82AF8151"
 			rewards: [
 				{
+					count: 8
 					id: "356219FE580A6F1B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -1018,10 +1039,11 @@
 			id: "2726C8793D4F1440"
 			rewards: [
 				{
+					count: 4
 					id: "3A485E5513025B13"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -1052,10 +1074,11 @@
 			id: "6BFB38FDF55419E7"
 			rewards: [
 				{
+					count: 6
 					id: "15C1C87B2B6C89A7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -1089,7 +1112,7 @@
 					id: "4FB5D169F829990F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -1120,10 +1143,11 @@
 			id: "39449A99AB52C229"
 			rewards: [
 				{
+					count: 4
 					id: "1E3F18C4F08015C6"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -1154,10 +1178,11 @@
 			id: "6ACD08FBC78E3651"
 			rewards: [
 				{
+					count: 4
 					id: "153D5943D5715A0C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -1188,10 +1213,11 @@
 			id: "142296C299F88DEE"
 			rewards: [
 				{
+					count: 8
 					id: "4C5C8AECE6C1A89D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -1222,10 +1248,11 @@
 			id: "18CB75C6AFA9575D"
 			rewards: [
 				{
+					count: 4
 					id: "5012F04ABACA8B31"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -1315,10 +1342,11 @@
 			id: "6BA3C28F0CF2FC7A"
 			rewards: [
 				{
+					count: 6
 					id: "3F519AD1E8028550"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -1352,7 +1380,7 @@
 					id: "2F1BADBE98827736"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -1383,10 +1411,11 @@
 			id: "1D4092DC042D2439"
 			rewards: [
 				{
+					count: 4
 					id: "1A48EF6718DE0603"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:rail"
 					}
 					type: "item"
 				}
@@ -1417,10 +1446,11 @@
 			id: "0B43D3FA8661FF46"
 			rewards: [
 				{
+					count: 4
 					id: "264ECF5D963B3E06"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:scaffolding"
 					}
 					type: "item"
 				}
@@ -1451,10 +1481,11 @@
 			id: "55B05D5EE26126A5"
 			rewards: [
 				{
+					count: 8
 					id: "4A41327FA6DDB715"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -1485,10 +1516,11 @@
 			id: "46A3009C4D3E8830"
 			rewards: [
 				{
+					count: 4
 					id: "027A3A19B167FA0A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:ladder"
 					}
 					type: "item"
 				}
@@ -1514,15 +1546,16 @@
 		{
 			icon: {
 				count: 1
-				id: "aeronautics:levitite"
+				id: "aeronautics:levitite_blend_bucket"
 			}
 			id: "7E72A6A6DE256C32"
 			rewards: [
 				{
+					count: 6
 					id: "7F035DD07A82434A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
@@ -1537,7 +1570,7 @@
 					id: "107851FD628122A1"
 					item: {
 						count: 1
-						id: "aeronautics:levitite"
+						id: "aeronautics:levitite_blend_bucket"
 					}
 					type: "item"
 				}
@@ -1556,7 +1589,7 @@
 					id: "35A7399EAFA598C8"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:lantern"
 					}
 					type: "item"
 				}
@@ -1641,7 +1674,7 @@
 					id: "156FF51277985D45"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:diamond_backpack"
+						id: "sophisticatedbackpacks:advanced_compacting_upgrade"
 					}
 					type: "item"
 				}
@@ -1649,12 +1682,20 @@
 					id: "678C53AFA613FFF2"
 					item: {
 						count: 1
-						id: "minecraft:netherite_pickaxe"
+						id: "sophisticatedbackpacks:advanced_void_upgrade"
 					}
 					type: "item"
 				}
 				{
 					id: "0EFFCDCA99496718"
+					item: {
+						count: 1
+						id: "minecraft:netherite_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "0AE53A0835CD636E"
 					item: {
 						count: 1
 						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
@@ -1663,7 +1704,7 @@
 				}
 				{
 					count: 2
-					id: "0AE53A0835CD636E"
+					id: "13E58C4731C0B294"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -1671,7 +1712,7 @@
 					type: "item"
 				}
 				{
-					id: "13E58C4731C0B294"
+					id: "018D97F7DA656299"
 					type: "xp"
 					xp: 500
 				}

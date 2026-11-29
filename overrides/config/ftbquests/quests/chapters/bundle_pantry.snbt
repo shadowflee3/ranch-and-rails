@@ -371,10 +371,11 @@
 			id: "4F9E75734DF60598"
 			rewards: [
 				{
+					count: 2
 					id: "415DC6F4B2A19CA1"
 					item: {
 						count: 1
-						id: "farmersdelight:cooking_pot"
+						id: "farmersdelight:oak_cabinet"
 					}
 					type: "item"
 				}
@@ -539,15 +540,16 @@
 					id: "37C0D6439770B9E0"
 					item: {
 						count: 1
-						id: "farm_and_charm:cooking_pot"
+						id: "bakery:breadbox"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "155CF44352067D35"
 					item: {
 						count: 1
-						id: "farm_and_charm:crafting_bowl"
+						id: "bakery:tray"
 					}
 					type: "item"
 				}
@@ -594,18 +596,20 @@
 			id: "1020E02549F325E4"
 			rewards: [
 				{
+					count: 2
 					id: "71E17819C3698B9F"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
+						id: "sophisticatedstorage:iron_barrel"
 					}
 					type: "item"
 				}
 				{
+					count: 4
 					id: "5A22DC11F8091F76"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "farmersdelight:oak_cabinet"
 					}
 					type: "item"
 				}
@@ -613,29 +617,22 @@
 					id: "00EA23DE9ECFF61C"
 					item: {
 						count: 1
-						id: "farmersdelight:stove"
+						id: "farmersdelight:golden_knife"
 					}
 					type: "item"
 				}
 				{
+					count: 16
 					id: "3C88BEAC2507F255"
 					item: {
 						count: 1
-						id: "farmersdelight:skillet"
-					}
-					type: "item"
-				}
-				{
-					id: "4038787F2166C190"
-					item: {
-						count: 1
-						id: "farmersdelight:diamond_knife"
+						id: "minecraft:golden_carrot"
 					}
 					type: "item"
 				}
 				{
 					count: 6
-					id: "5B4A6EC0AFE12A84"
+					id: "4038787F2166C190"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -643,7 +640,7 @@
 					type: "item"
 				}
 				{
-					id: "671B4542D2A86426"
+					id: "5B4A6EC0AFE12A84"
 					type: "xp"
 					xp: 300
 				}

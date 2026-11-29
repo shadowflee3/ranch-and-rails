@@ -24,8 +24,9 @@
    "icon": "create:water_wheel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "create:millstone",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "create:mechanical_press",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "create:mechanical_mixer",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "create:encased_fan",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "create:mechanical_saw",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "create:mechanical_drill",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "create:deployer",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -309,8 +317,9 @@
    "icon": "create:mechanical_crafter",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -338,8 +347,9 @@
    "icon": "create:mechanical_arm",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -367,8 +377,9 @@
    "icon": "create:crushing_wheel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -396,8 +407,9 @@
    "icon": "create:steam_engine",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -425,8 +437,9 @@
    "icon": "create:spout",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -454,8 +467,9 @@
    "icon": "create:item_drain",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -483,8 +497,9 @@
    "icon": "create:mechanical_harvester",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -512,8 +527,9 @@
    "icon": "create:rotation_speed_controller",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:shaft",
+     2
     ],
     [
      "xp",
@@ -593,8 +609,9 @@
    "icon": "createaddition:alternator",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -622,8 +639,9 @@
    "icon": "createaddition:electric_motor",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -651,8 +669,9 @@
    "icon": "createaddition:rolling_mill",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -680,8 +699,9 @@
    "icon": "createaddition:tesla_coil",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -709,8 +729,9 @@
    "icon": "immersiveengineering:dynamo",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -738,8 +759,9 @@
    "icon": "immersiveengineering:capacitor_lv",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -767,8 +789,9 @@
    "icon": "immersiveengineering:furnace_heater",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -796,8 +819,9 @@
    "icon": "immersiveengineering:cloche",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -878,8 +902,9 @@
    "icon": "mekanism:metallurgic_infuser",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -907,8 +932,9 @@
    "icon": "mekanism:enrichment_chamber",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -936,8 +962,9 @@
    "icon": "mekanism:crusher",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -965,8 +992,9 @@
    "icon": "mekanism:energized_smelter",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -994,8 +1022,9 @@
    "icon": "mekanism:osmium_compressor",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -1023,8 +1052,9 @@
    "icon": "mekanism:precision_sawmill",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -1052,8 +1082,9 @@
    "icon": "mekanism:electrolytic_separator",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -1081,8 +1112,9 @@
    "icon": "mekanismgenerators:heat_generator",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",
@@ -1162,8 +1194,9 @@
    "icon": "ae2:charger",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1191,8 +1224,9 @@
    "icon": "ae2:inscriber",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1220,8 +1254,9 @@
    "icon": "ae2:energy_acceptor",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1249,8 +1284,9 @@
    "icon": "ae2:controller",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1278,8 +1314,9 @@
    "icon": "ae2:drive",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1307,8 +1344,9 @@
    "icon": "ae2:crafting_terminal",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "ae2:certus_quartz_crystal",
+     2
     ],
     [
      "xp",
@@ -1336,8 +1374,9 @@
    "icon": "simulated:physics_assembler",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "create:andesite_alloy",
+     2
     ],
     [
      "xp",
@@ -1365,8 +1404,9 @@
    "icon": "mekanism:digital_miner",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:redstone",
+     4
     ],
     [
      "xp",

@@ -104,7 +104,8 @@
     "Build a small hut with a door before dark.",
     "",
     "A bed is 3 wool and 3 planks. Shear or hunt sheep for wool.",
-    "Sleeping in a bed sets your spawn point."
+    "Sleeping in a bed sets your spawn point.",
+    "The reward is a red sleeping bag. 3 wool of any one color make another."
    ],
    "rewards": [
     [
@@ -131,7 +132,7 @@
    ],
    "pos": [
     5,
-    -3.5
+    -3
    ],
    "tasks": [
     [
@@ -170,11 +171,11 @@
    "title": "Cook something",
    "icon": "minecraft:cooked_beef",
    "deps": [
-    "farm"
+    "tools"
    ],
    "pos": [
-    7.5,
-    -5
+    5,
+    6
    ],
    "tasks": [
     [
@@ -216,11 +217,12 @@
    "key": "pot",
    "title": "Cooking Pot",
    "deps": [
-    "food"
+    "food",
+    "bucket"
    ],
    "pos": [
-    10,
-    -5
+    7.5,
+    6
    ],
    "tasks": [
     [
@@ -235,7 +237,7 @@
     "Put it on a campfire or a stove. It needs heat below.",
     "Many meals also need a bowl.",
     "",
-    "Cooked meals fill you up and sell for much more."
+    "The &aKitchen&r chapter teaches the meals."
    ],
    "rewards": [
     [
@@ -255,20 +257,21 @@
     ],
     [
      "coins",
-     32
+     16
     ]
-   ]
+   ],
+   "sub": "Farmer's Delight"
   },
   {
    "key": "bin",
-   "title": "First shipment",
+   "title": "Sell a cooked meal",
    "icon": "kubejs:shipping_bin",
    "deps": [
     "pot"
    ],
    "pos": [
-    12.5,
-    -5
+    10,
+    6
    ],
    "tasks": [
     [
@@ -277,12 +280,10 @@
     ]
    ],
    "desc": [
-    "Time to earn some coins.",
-    "Build a &6Shipping Bin&r if you have none. See the Welcome chapter.",
-    "Hold a stack of cooked food and right-click the bin.",
-    "You get paid at sunrise.",
-    "",
-    "Raw crops pay almost nothing. Cook first."
+    "You learned the &6Shipping Bin&r in the Welcome chapter.",
+    "Now sell cooked food. It pays far more than raw crops.",
+    "Hold the stack and right-click the bin.",
+    "You get paid at sunrise."
    ],
    "rewards": [
     [
@@ -292,7 +293,7 @@
     ],
     [
      "coins",
-     64
+     16
     ]
    ]
   },
@@ -381,13 +382,13 @@
   },
   {
    "key": "iron",
-   "title": "Iron age",
+   "title": "Mine and smelt iron",
    "deps": [
     "tools"
    ],
    "pos": [
     5,
-    3
+    2.5
    ],
    "tasks": [
     [
@@ -424,7 +425,7 @@
    ],
    "pos": [
     7.5,
-    4.5
+    2.5
    ],
    "tasks": [
     [
@@ -463,38 +464,34 @@
   },
   {
    "key": "bucket",
-   "title": "Bucket and kelp",
+   "title": "Make a bucket",
    "deps": [
     "iron"
    ],
    "pos": [
     7.5,
-    3
+    4.25
    ],
    "tasks": [
     [
      "item",
      "minecraft:bucket",
      1
-    ],
-    [
-     "item",
-     "minecraft:dried_kelp",
-     8
     ]
    ],
    "desc": [
     "A bucket is 3 iron ingots.",
+    "It carries water and milk.",
     "",
-    "Now find an ocean and gather &ekelp&r.",
-    "Smelt kelp in a furnace to get &edried kelp&r.",
-    "Horse gear uses a lot of it: troughs, brushes and leather."
+    "Horse gear also uses &edried kelp&r. You got some with your horse.",
+    "Kelp grows in the sea. Plant it in deep water to grow your own.",
+    "Smelt kelp in a furnace to dry it."
    ],
    "rewards": [
     [
      "item",
-     "minecraft:dried_kelp",
-     16
+     "minecraft:kelp",
+     8
     ],
     [
      "coins",
@@ -510,7 +507,7 @@
    ],
    "pos": [
     10,
-    3
+    4.25
    ],
    "tasks": [
     [
@@ -522,7 +519,7 @@
    "desc": [
     "Saddles and bridles need &eRefined Leather&r.",
     "Recipe: 1 leather, 1 water bucket and 1 dried kelp.",
-    "That makes 4.",
+    "That makes 4. You keep the bucket.",
     "",
     "A full set of riding tack takes about 12.",
     "Cows give leather."
@@ -542,7 +539,9 @@
      "coins",
      32
     ]
-   ]
+   ],
+   "optional": true,
+   "sub": "Optional: craft your own tack"
   },
   {
    "key": "horse",
@@ -572,6 +571,21 @@
     "Tip: fence the horse in first, so it can't run away."
    ],
    "rewards": [
+    [
+     "item",
+     "swem:halter_brown",
+     1
+    ],
+    [
+     "item",
+     "minecraft:lead",
+     2
+    ],
+    [
+     "item",
+     "minecraft:dried_kelp",
+     16
+    ],
     [
      "item",
      "swem:timothy_bushel",
@@ -607,10 +621,10 @@
    ],
    "desc": [
     "A brush is a wooden slab on top of dried kelp.",
-    "Use it on your horse once a day.",
+    "You got dried kelp when you tamed your horse.",
+    "Use the brush on your horse once a day.",
     "",
-    "Brushing is not needed to keep a horse healthy.",
-    "But it builds &eaffinity&r, the bond between you.",
+    "It builds &eaffinity&r, the bond between you.",
     "A horse with more affinity bucks and refuses less."
    ],
    "rewards": [
@@ -618,11 +632,6 @@
      "item",
      "swem:sugar_cube",
      8
-    ],
-    [
-     "item",
-     "minecraft:name_tag",
-     1
     ],
     [
      "coins",
@@ -634,7 +643,7 @@
   {
    "key": "halter",
    "title": "Bring it home",
-   "sub": "Lead and halter",
+   "sub": "Halter and lead",
    "icon": "minecraft:lead",
    "deps": [
     "horse"
@@ -645,28 +654,27 @@
    ],
    "tasks": [
     [
-     "item",
-     "minecraft:lead",
-     1
+     "check",
+     "Put a halter on your horse"
     ],
     [
      "check",
-     "Put a halter on your horse"
+     "Lead your horse home"
     ]
    ],
    "desc": [
-    "Hold a lead and right-click your horse to lead it.",
-    "A lead is string and a slimeball. Check EMI.",
+    "You got a halter and 2 leads when you tamed your horse.",
+    "A halter goes on the head. Use it to lead and tie up.",
+    "&eShift + right-click&r the horse with an empty hand. Put the halter in its slot.",
+    "Then hold a lead and right-click the horse. Walk it home.",
     "",
-    "&eShift + right-click&r with an empty hand opens the horse's inventory.",
-    "A halter is 4 carpet and 1 iron nugget. It is only for looks.",
-    "Any color works."
+    "More halters: 4 carpet and 1 iron nugget. Any color works."
    ],
    "rewards": [
     [
      "item",
-     "minecraft:lead",
-     2
+     "minecraft:name_tag",
+     1
     ],
     [
      "item",
@@ -708,6 +716,11 @@
    "rewards": [
     [
      "item",
+     "swem:water_trough",
+     1
+    ],
+    [
+     "item",
      "swem:timothy_bale",
      2
     ],
@@ -744,8 +757,8 @@
     "A horse gets hungry once a day.",
     "Place a bale on the ground in the paddock.",
     "The horse finds food within 15 blocks.",
-    "You can also feed bushels by hand.",
-    "",
+    "A plain bale is a quarter of a day. A &6Quality Bale&r is a full day.",
+    "Grain comes later, in the &aHorse Care&r chapter.",
     "A hungry horse gets slow and stubborn. It will not die of hunger."
    ],
    "rewards": [
@@ -767,7 +780,7 @@
   },
   {
    "key": "water",
-   "title": "Water trough",
+   "title": "Water Trough",
    "deps": [
     "paddock"
    ],
@@ -777,18 +790,17 @@
    ],
    "tasks": [
     [
-     "item",
-     "swem:water_trough",
-     1
+     "check",
+     "Give your horse water: a filled trough or a pond"
     ]
    ],
    "desc": [
     "A horse drinks about 2 buckets a day.",
-    "Recipe: 5 dried kelp and 1 cauldron. That makes 4 troughs.",
-    "Right-click a trough with a water bucket to fill it.",
+    "You got a trough from the paddock quest. Place it in the paddock.",
+    "Fill it with a water bucket. A bucket is 3 iron ingots.",
     "One trough holds 4 buckets. Rain tops it up.",
-    "",
-    "A pond within 15 blocks works too."
+    "A pond within 15 blocks works too.",
+    "To make more: 5 dried kelp and 1 cauldron make 4 troughs."
    ],
    "rewards": [
     [
@@ -798,14 +810,16 @@
     ],
     [
      "item",
-     "minecraft:water_bucket",
-     1
+     "minecraft:iron_bars",
+     16
     ],
     [
      "coins",
      32
     ]
-   ]
+   ],
+   "sub": "SWEM, for horses",
+   "icon": "swem:water_trough"
   },
   {
    "key": "saddle",
@@ -814,8 +828,7 @@
    "size": 1.25,
    "icon": "swem:western_saddle_brown",
    "deps": [
-    "halter",
-    "leather"
+    "halter"
    ],
    "pos": [
     12.5,
@@ -840,12 +853,12 @@
     ]
    ],
    "desc": [
-    "Tack is riding gear. The order matters.",
+    "Tack is riding gear. Put it on in this order:",
     "&e1&r Bridle. &e2&r Blanket. &e3&r Saddle. &e4&r Girth strap.",
     "Open the horse's inventory and fill the slots.",
-    "",
     "No girth strap? You and the saddle slide off.",
-    "Stick to one style for the whole set, such as Western."
+    "Use one style for the whole set, such as Western.",
+    "No leather yet? The Feed and Tack Shop sells a full set."
    ],
    "rewards": [
     [
@@ -888,9 +901,9 @@
    ],
    "desc": [
     "&eH&r speeds up. &eG&r slows down. &eS&r drops back to a walk.",
+    "G and H are voice chat keys too. Change one set in Options, Controls.",
     "The gaits: walk, trot, canter, extended canter, gallop.",
     "Hold &eSpace&r to charge a jump. Let go to jump.",
-    "",
     "Take the bridle off after the ride.",
     "A bridled horse will not eat or lie down to sleep."
    ],
@@ -936,8 +949,8 @@
    ],
    "desc": [
     "Build a barn with a stall for each horse.",
-    "Stall pieces are 2 iron bars on top of 4 planks.",
-    "Any wood works.",
+    "Stall pieces are 2 iron bars on top of 4 planks. Any wood works.",
+    "You got 16 iron bars from the Water Trough quest.",
     "",
     "Each horse needs hay and water it can reach.",
     "A roof keeps the rain off the hay."
@@ -961,15 +974,14 @@
   },
   {
    "key": "gate",
-   "title": "Homestead complete",
-   "sub": "Chapter milestone",
+   "title": "A Working Homestead",
+   "sub": "Chapter 1 complete",
    "size": 2.25,
    "shape": "hexagon",
    "icon": "swem:western_saddle_brown",
    "deps": [
     "stall",
-    "ride",
-    "bin"
+    "ride"
    ],
    "pos": [
     20.5,
@@ -982,12 +994,12 @@
     ]
    ],
    "desc": [
-    "Food on the table. A horse in the barn. Coins in the bin.",
+    "A horse in the barn and a saddle on its back.",
     "Your homestead is up and running.",
     "",
     "Next on the Main Path: &62 · Mechanical Age&r.",
     "It teaches Create: water wheels, mills and presses.",
-    "You can start it any time."
+    "Every chapter is open. Start any of them any time."
    ],
    "rewards": [
     [
@@ -996,18 +1008,18 @@
     ],
     [
      "item",
-     "waystones:waystone",
-     1
-    ],
-    [
-     "item",
      "swem:all_xp_potion",
+     2
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:refill_upgrade",
      1
     ],
     [
      "item",
-     "create:wrench",
-     1
+     "minecraft:andesite",
+     32
     ],
     [
      "coins",

@@ -9,7 +9,7 @@
  "quests": [
   {
    "key": "start",
-   "title": "Dress for it",
+   "title": "Put on armor",
    "sub": "Start here",
    "desc": [
     "Armor makes every hit hurt less.",
@@ -100,6 +100,54 @@
      64
     ]
    ]
+  },
+  {
+   "key": "nether_kit",
+   "title": "Ready for the Nether",
+   "sub": "A normal mid-game trip",
+   "pos": [
+    4,
+    1.75
+   ],
+   "deps": [
+    "iron"
+   ],
+   "desc": [
+    "The Nether is not a late goal in this pack.",
+    "Create brass needs a Blaze. Immersive Engineering steel needs nether brick.",
+    "Iron armor, a shield and a bow are enough.",
+    "Wear one gold armor piece. Then Piglins leave you alone.",
+    "Bring blocks to build cover, and food. Never sleep in a bed there.",
+    "The trip itself is in &aExploring the Valley&r (quest: The Nether)."
+   ],
+   "tasks": [
+    [
+     "check",
+     "Packed iron armor, a shield and one gold armor piece"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:golden_helmet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:flint_and_steel",
+     1
+    ],
+    [
+     "item",
+     "minecraft:obsidian",
+     10
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "icon": "minecraft:golden_helmet"
   },
   {
    "key": "shield",
@@ -351,7 +399,7 @@
    ],
    "pos": [
     0,
-    2
+    3.5
    ],
    "deps": [
     "start"
@@ -375,7 +423,7 @@
     ],
     [
      "coins",
-     24
+     8
     ]
    ],
    "icon": "gravestone:gravestone"
@@ -391,7 +439,7 @@
    ],
    "pos": [
     2,
-    2
+    3.5
    ],
    "deps": [
     "grave"
@@ -410,7 +458,7 @@
     ],
     [
      "coins",
-     48
+     16
     ]
    ],
    "icon": "gravestone:obituary"
@@ -421,11 +469,12 @@
    "desc": [
     "Hold it in your hand when you take a deadly hit.",
     "You live. The totem is used up.",
-    "Evokers drop it. They live in woodland mansions and join raids."
+    "Evokers drop it. They live in woodland mansions and join raids.",
+    "&aRare Goods&r sells one too, for a high price."
    ],
    "pos": [
     4,
-    2
+    3.5
    ],
    "deps": [
     "obituary"
@@ -445,7 +494,7 @@
     ],
     [
      "coins",
-     256
+     128
     ]
    ],
    "optional": true
@@ -517,17 +566,12 @@
    "rewards": [
     [
      "item",
-     "aquaculture:neptunium_sword",
-     1
-    ],
-    [
-     "item",
      "aquaculture:neptunium_ingot",
-     3
+     2
     ],
     [
      "coins",
-     128
+     32
     ]
    ],
    "optional": true,
@@ -576,12 +620,12 @@
   },
   {
    "key": "toys",
-   "title": "Extendo Grip and Potato Cannon",
+   "title": "Extendo Grip",
    "desc": [
     "&eExtendo Grip&r: hold it in your off hand to reach much further.",
-    "&ePotato Cannon&r: shoots potatoes and other food at enemies.",
+    "Its cousin, the &ePotato Cannon&r, shoots potatoes and other food at enemies.",
     "Both can run on air from a backtank instead of wearing out.",
-    "Make either one to finish this quest."
+    "Make an Extendo Grip to finish this quest."
    ],
    "pos": [
     10,
@@ -592,8 +636,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Made an Extendo Grip or Potato Cannon"
+     "item",
+     "create:extendo_grip",
+     1
     ]
    ],
    "rewards": [
@@ -609,32 +654,32 @@
     ],
     [
      "coins",
-     96
+     48
     ]
    ],
-   "optional": true,
-   "icon": "create:potato_cannon"
+   "optional": true
   },
   {
    "key": "ie_gear",
    "title": "Steel gear",
    "desc": [
-    "A pointer for later. Immersive Engineering has its own gear.",
-    "Steel armor is made from steel ingots.",
+    "Immersive Engineering has its own gear.",
+    "Steel armor is made from steel ingots, like iron armor.",
     "The Heavy Plated Shield can take upgrades.",
-    "Look them up in EMI when you have steel."
+    "Make a steel chestplate to finish this quest."
    ],
    "pos": [
     8,
     2
    ],
    "deps": [
-    "totem"
+    "diamond"
    ],
    "tasks": [
     [
-     "check",
-     "Looked up steel gear in EMI"
+     "item",
+     "immersiveengineering:armor_steel_chestplate",
+     1
     ]
    ],
    "rewards": [
@@ -648,29 +693,30 @@
      64
     ]
    ],
-   "optional": true,
-   "icon": "immersiveengineering:armor_steel_chestplate"
+   "optional": true
   },
   {
    "key": "mek_gear",
    "title": "Electric gear",
    "desc": [
-    "A pointer for much later. Mekanism has powered gear.",
+    "A goal for much later. Mekanism has powered gear.",
+    "&eFree Runners&r are boots. They let you step up a full block.",
+    "They also stop fall damage while they have charge.",
     "The Jetpack flies on hydrogen.",
-    "There are also Free Runners and a Scuba Mask and Tank.",
-    "Look them up in EMI when you have Mekanism machines."
+    "Make Free Runners to finish this quest."
    ],
    "pos": [
     10,
-    2
+    2.25
    ],
    "deps": [
     "ie_gear"
    ],
    "tasks": [
     [
-     "check",
-     "Looked up Mekanism gear in EMI"
+     "item",
+     "mekanism:free_runners",
+     1
     ]
    ],
    "rewards": [
@@ -684,8 +730,7 @@
      64
     ]
    ],
-   "optional": true,
-   "icon": "mekanism:jetpack"
+   "optional": true
   },
   {
    "key": "capstone",
@@ -694,7 +739,7 @@
    "desc": [
     "Diamond on your chest. A shield in your hand.",
     "An enchantment or two for luck.",
-    "&6Reward:&r a Totem of Undying, a netherite upgrade template and a Crown.",
+    "&6Reward:&r a Totem of Undying, a netherite upgrade template and 4 Cogs.",
     "Nothing in the valley can stop you now."
    ],
    "pos": [
@@ -703,8 +748,7 @@
    ],
    "deps": [
     "diamond",
-    "anvil",
-    "grave"
+    "anvil"
    ],
    "tasks": [
     [
@@ -745,7 +789,7 @@
     ],
     [
      "coins",
-     512
+     256
     ],
     [
      "xp",
@@ -792,7 +836,7 @@
     ],
     [
      "coins",
-     512
+     256
     ]
    ],
    "optional": true,

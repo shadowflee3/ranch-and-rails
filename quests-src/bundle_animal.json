@@ -4,7 +4,7 @@
  "icon": "minecraft:egg",
  "group": "bundles",
  "order": 3,
- "subtitle": "Eggs, milk, honey and more from your animals",
+ "subtitle": "Eggs, milk, honey and more. The Farm Animals chapter shows how",
  "repeatable": false,
  "quests": [
   {
@@ -117,7 +117,7 @@
    ],
    "desc": [
     "Hand in 4.",
-    "You get paid right away. It pays more than the Shipping Bin.",
+    "You get coins right away. The big prize comes when the bundle is full.",
     "",
     "Make butter from milk in a Crafting Bowl."
    ],
@@ -157,14 +157,15 @@
    ],
    "desc": [
     "Chickens and cows are the heart of a small farm.",
+    "The &6Farm Animals&r chapter shows troughs, nests and coops.",
     "",
     "Fill every slot in this row. Then tick the box for a bonus."
    ],
    "rewards": [
     [
      "item",
-     "farmingforblockheads:chicken_nest",
-     2
+     "minecraft:wheat",
+     16
     ],
     [
      "item",
@@ -506,10 +507,9 @@
    ],
    "desc": [
     "Your animals are well looked after.",
-    "",
     "Prize: a &6Mob Catcher Upgrade&r for your backpack. It can carry an animal home.",
-    "Also 2 Feeding Troughs that feed your animals for you.",
-    "And 4 leads, 4 name tags and 2 Chicken Nests."
+    "Also hay bales and golden carrots for breeding.",
+    "And 4 leads, 4 name tags and a Goat plushie."
    ],
    "rewards": [
     [
@@ -519,13 +519,13 @@
     ],
     [
      "item",
-     "farmingforblockheads:feeding_trough",
-     2
+     "minecraft:hay_block",
+     16
     ],
     [
      "item",
-     "farmingforblockheads:chicken_nest",
-     2
+     "minecraft:golden_carrot",
+     16
     ],
     [
      "item",
@@ -536,6 +536,11 @@
      "item",
      "minecraft:name_tag",
      4
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_goat",
+     1
     ],
     [
      "coins",

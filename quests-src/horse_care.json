@@ -38,15 +38,17 @@
      "coins",
      16
     ]
-   ]
+   ],
+   "sub": "Start here"
   },
   {
    "key": "seeds",
    "title": "Grow horse feed",
    "desc": [
+    "You met these seeds in Homestead. Now grow a real hay field.",
     "Break grass to find Timothy, Alfalfa and Oat seeds.",
     "Plant them on farmland like wheat.",
-    "A grown plant gives a &6bushel&r and seeds.",
+    "A grown plant gives a &ebushel&r and seeds.",
     "Timothy and alfalfa make hay. Oats make Sweet Feed."
    ],
    "pos": [
@@ -90,10 +92,10 @@
    "title": "Good hay",
    "desc": [
     "Recipe: 4 bushels and 1 string make 1 bale.",
-    "Timothy and alfalfa bales feed a horse the same amount.",
-    "A horse needs about 4 of these bales a day.",
+    "A plain bale is a quarter of a day's food.",
+    "A horse eats at most 3 bales of one kind a day. So mix them, or use Quality Bales.",
     "Place a bale on the ground, put it in a hay feeder or feed it by hand.",
-    "Feeders only take SWEM bales, not vanilla hay bales. Horses also graze on grass."
+    "Feeders only take SWEM bales, not vanilla hay bales."
    ],
    "pos": [
     4,
@@ -198,8 +200,8 @@
    "title": "Grain feeder",
    "desc": [
     "A small tub for grain. It hangs on a wall.",
-    "Recipe: 5 dried kelp and 1 dye. Any colour works.",
-    "Fill it by right-clicking with an &6opened&r bag of Sweet Feed.",
+    "Recipe: 5 dried kelp and 1 dye. Any color works.",
+    "Fill it by right-clicking with an &eopened&r bag of Sweet Feed.",
     "It holds one serving.",
     "Tip: deep shavings around a feeder can block the horse. Keep the floor near it clear."
    ],
@@ -232,11 +234,11 @@
    "key": "sweet",
    "title": "Sweet Feed",
    "desc": [
-    "Sweet Feed is grain. Hay alone is not enough.",
-    "A horse needs hay and grain each day to be &6Fully Fed&r.",
+    "Sweet Feed is grain.",
+    "Hay alone keeps a horse &eFed&r. Hay and grain make it &eFully Fed&r. That is the best.",
     "Recipe: 1 oat bushel, 1 sugar, 1 egg, 1 iron nugget.",
     "Right-click with the bag in your hand to open it.",
-    "One bag has 4 servings."
+    "One bag has 4 servings. One serving a day is enough."
    ],
    "pos": [
     4,
@@ -304,16 +306,16 @@
    "key": "water",
    "title": "Running water",
    "desc": [
-    "Stop carrying buckets.",
+    "Stop carrying buckets. This is a luxury, so it is optional.",
     "Block O'Water: 4 gold rivets, 4 glass panes, 1 ender pearl.",
     "Gold rivets: 2 gold ingots make 16.",
     "Spigot: 4 iron nuggets and 1 iron ingot make 2.",
-    "A spigot or hose works within 15 blocks of the Block O'Water.",
-    "Put a spigot just above a trough and right-click it to fill the trough."
+    "Put a spigot just above a trough. Right-click it to fill the trough.",
+    "No ender pearl? The &eFeed and Tack Shop&r sells a Running Water kit."
    ],
    "pos": [
-    2,
-    3
+    0,
+    -2
    ],
    "deps": [
     "needs"
@@ -345,7 +347,9 @@
      "coins",
      48
     ]
-   ]
+   ],
+   "sub": "Optional luxury",
+   "optional": true
   },
   {
    "key": "vet",
@@ -389,8 +393,9 @@
    "desc": [
     "A Health Booster heals a horse to full.",
     "It also adds 10 extra hearts for a long time.",
-    "Brew it: put Potions of Healing in a brewing stand and add a golden carrot.",
-    "You can also buy one in the &6Feed and Tack Shop&r chapter.",
+    "Brew it: Potions of Healing in a brewing stand, plus a golden carrot.",
+    "A brewing stand needs the Nether. Not there yet?",
+    "Buy a Health Booster in the &eFeed and Tack Shop&r.",
     "Right-click a horse with it to use it."
    ],
    "pos": [
@@ -404,7 +409,7 @@
     [
      "item",
      "swem:booster_health",
-     2
+     1
     ]
    ],
    "rewards": [
@@ -415,7 +420,7 @@
     ],
     [
      "coins",
-     96
+     48
     ]
    ]
   },
@@ -461,14 +466,14 @@
    "title": "Bedding",
    "desc": [
     "Shavings are bedding for the stall floor.",
-    "Smelt leaves in a furnace to get a bag of shavings.",
-    "Birch and jungle give light. Oak and acacia give medium. Spruce and dark oak give dark.",
-    "Right-click with the bag in your hand to open it.",
-    "Then right-click the floor to lay it. One bag has 8 uses.",
+    "Smelt leaves in a furnace to get a bag.",
+    "The kind of leaf sets the shade: light, medium or dark.",
+    "Right-click with the bag to open it. Then right-click the floor.",
+    "One bag has 8 uses.",
     "8 bags and 1 dried kelp make a Deluxe bag with 64 uses."
    ],
    "pos": [
-    4,
+    2,
     3
    ],
    "deps": [
@@ -497,8 +502,9 @@
    "title": "Mucking out",
    "desc": [
     "Horses poop and pee about twice an hour.",
-    "Recipe: 3 iron nuggets and 2 sticks make a pitchfork.",
-    "Wet shavings turn dark. Hit them with the pitchfork to clear them in one go.",
+    "SWEM Pitchfork: 3 iron nuggets and 2 sticks.",
+    "Farm & Charm has its own pitchfork. That one does not work here.",
+    "Wet shavings turn dark. Hit them with the pitchfork to clear them.",
     "Punch a poop pile to pick it up.",
     "Wash a pee puddle away with a hose, or cover it with fresh shavings."
    ],
@@ -526,14 +532,15 @@
      "coins",
      32
     ]
-   ]
+   ],
+   "sub": "SWEM Pitchfork"
   },
   {
    "key": "barrow",
    "title": "Wheelbarrow",
    "desc": [
     "A wheelbarrow turns stable mess into compost.",
-    "Recipe: 4 sticks, 1 bucket, 1 dried kelp, 1 dye. Any colour works.",
+    "Recipe: 4 sticks, 1 bucket, 1 dried kelp, 1 dye. Any color works.",
     "Right-click it with poop or soiled shavings to load it.",
     "After 8 loads it drops 1 Wet Compost block.",
     "Sneak + right-click to pick the wheelbarrow up."
@@ -605,14 +612,12 @@
   },
   {
    "key": "tack_box",
-   "title": "Tack room",
+   "title": "Tack box",
    "desc": [
     "A tack box stores one horse's gear.",
-    "Recipe: 1 chest, 2 Star Worms, 1 iron ingot, 4 iron nuggets, 1 dye. Any colour works.",
-    "Right-click your tamed horse with the box to link them. Then place it.",
-    "It holds three full sets of tack and a few spare items.",
-    "Saddle Rack: 1 stick, 1 stone, 1 stone slab.",
-    "The &6Stable and Arena&r chapter has more on barns."
+    "Recipe: 1 chest, 2 Star Worms, 1 iron ingot, 4 iron nuggets, 1 dye. Any color works.",
+    "Star Worms come from Star Worm Cobble, underground.",
+    "The &eStable and Arena&r chapter shows how to link it and build a tack room."
    ],
    "pos": [
     2,
@@ -625,24 +630,20 @@
     [
      "check",
      "Make any tack box"
-    ],
-    [
-     "item",
-     "swem:saddle_rack",
-     2
     ]
    ],
    "rewards": [
     [
      "item",
-     "swem:bridle_rack",
-     2
+     "swem:leather_refined",
+     4
     ],
     [
      "coins",
-     48
+     32
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "routine",
@@ -653,7 +654,8 @@
     "1. Hay in the feeder. 2. Grain in the tub. 3. Water in the trough.",
     "4. Muck out the stall. 5. Brush your horse.",
     "A horse that misses meals loses max health. Good care brings it back.",
-    "Health XP comes from eating, so a well-fed horse also grows more hearts."
+    "Health XP comes from eating, so a well-fed horse also grows more hearts.",
+    "Next: &eHorse Training&r. Bond with your horse and level it up."
    ],
    "pos": [
     8,
@@ -662,7 +664,6 @@
    "deps": [
     "quality",
     "sweet",
-    "water",
     "vet",
     "pitchfork"
    ],
@@ -694,7 +695,7 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:backpack",
+     "sophisticatedbackpacks:pickup_upgrade",
      1
     ],
     [
@@ -707,13 +708,13 @@
   },
   {
    "key": "breed",
-   "title": "A new foal",
-   "sub": "Breed two horses",
+   "title": "Where next?",
+   "sub": "Training now, a foal later",
    "desc": [
-    "A healthy mare and stallion can have a foal.",
-    "You need an opened bag of &6Rose Feed&r for each parent.",
-    "Rose Feed: 1 Sweet Feed and 1 rose bush.",
-    "The &6Horse Breeding&r chapter walks you through every step."
+    "Your horse is healthy. Now teach it something.",
+    "&eHorse Training&r is the next chapter: gaits, jumps and shows.",
+    "Want a foal? &eHorse Breeding&r walks you through every step.",
+    "That chapter pays for your first foal."
    ],
    "pos": [
     10,
@@ -725,21 +726,21 @@
    "tasks": [
     [
      "check",
-     "Breed two horses"
+     "I know where to go next"
     ]
    ],
    "rewards": [
     [
      "item",
-     "plushie_buddies:plushie_donkey",
-     1
+     "minecraft:carrot",
+     8
     ],
     [
      "coins",
-     256
+     16
     ]
    ],
-   "size": 1.5
+   "optional": true
   }
  ]
 }

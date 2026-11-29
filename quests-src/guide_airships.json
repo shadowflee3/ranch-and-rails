@@ -18,9 +18,9 @@
    "icon": "aeronautics:adjustable_burner",
    "desc": [
     "Three things can hold a ship up.",
-    "&6Hot air or steam&r in a balloon. You can turn it up and down.",
-    "&6Levitite&r crystal. It floats but cannot climb by itself.",
-    "&6Propellers&r pointing down, like a helicopter.",
+    "&eHot air or steam&r in a balloon. You can turn it up and down.",
+    "&eLevitite&r crystal. It floats but cannot climb by itself.",
+    "&ePropellers&r pointing down, like a helicopter.",
     "All lift gets weaker the higher you go.",
     "A ship rises until its lift and its weight are equal."
    ],
@@ -38,9 +38,7 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "icon": "simulated:physics_assembler",
    "desc": [
     "Glue your build with Super Glue or Honey Glue.",
@@ -64,9 +62,7 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "icon": "simulated:iron_handle",
    "desc": [
     "Good habit: land and park before you log off.",
@@ -89,9 +85,7 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "icon": "aeronautics:white_envelope",
    "desc": [
     "A balloon is a closed shell of Envelope blocks or Wool.",
@@ -115,9 +109,7 @@
     8,
     0
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "icon": "aeronautics:levitite",
    "desc": [
     "Crush End Stone into End Stone Powder.",
@@ -141,9 +133,7 @@
     0,
     2
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "icon": "aeronautics:propeller_bearing",
    "desc": [
     "Propellers push the ship. A Portable Engine spins them.",
@@ -167,9 +157,7 @@
     2,
     2
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "icon": "offroad:tire",
    "desc": [
     "Wheel Mounts hold tires. Right-click the front of a mount with a tire.",
@@ -193,9 +181,7 @@
     4,
     2
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "icon": "simulated:rope_winch",
    "desc": [
     "A Rope Coupling links a Rope Winch to a Rope Connector.",
@@ -219,9 +205,7 @@
     6,
     2
    ],
-   "deps": [
-    "p7"
-   ],
+   "deps": [],
    "icon": "simulated:altitude_sensor",
    "desc": [
     "Sensors turn flight facts into redstone signals.",
@@ -245,9 +229,7 @@
     8,
     2
    ],
-   "deps": [
-    "p8"
-   ],
+   "deps": [],
    "icon": "swem:western_saddle_brown",
    "desc": [
     "Park the ship before you load a horse.",

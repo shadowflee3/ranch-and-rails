@@ -19,10 +19,11 @@
 			id: "45EFECBE058D87C2"
 			rewards: [
 				{
+					count: 3
 					id: "73F5E12A74B0A897"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -53,10 +54,11 @@
 			id: "2AEDBCEDADCE5F01"
 			rewards: [
 				{
+					count: 2
 					id: "374689AF038CA7D0"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -87,10 +89,11 @@
 			id: "7A6E894907E2AF33"
 			rewards: [
 				{
+					count: 2
 					id: "573A3860DA20C46E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -121,10 +124,11 @@
 			id: "61E1374AAB841B73"
 			rewards: [
 				{
+					count: 3
 					id: "16D577FF9AF30FFC"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -155,10 +159,11 @@
 			id: "6578D9879800C2BE"
 			rewards: [
 				{
+					count: 2
 					id: "4F936D761772F7D5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -192,7 +197,7 @@
 					id: "51901603BBCDB837"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:light_hook"
 					}
 					type: "item"
 				}
@@ -223,10 +228,11 @@
 			id: "14C436F314541937"
 			rewards: [
 				{
+					count: 2
 					id: "49929C1ABC04CC63"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -257,10 +263,11 @@
 			id: "76C0E548C9B75031"
 			rewards: [
 				{
+					count: 2
 					id: "4F3170F9C7BC6E5C"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -339,10 +346,11 @@
 			id: "3F368C7D378597AA"
 			rewards: [
 				{
+					count: 3
 					id: "5901C477A28904AD"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -373,10 +381,11 @@
 			id: "7C90298A46A2BD8E"
 			rewards: [
 				{
+					count: 2
 					id: "4A0EC58B73D0D0E7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -407,10 +416,11 @@
 			id: "506DB20644C68CF9"
 			rewards: [
 				{
+					count: 3
 					id: "475450AC20F2B5C7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -444,7 +454,7 @@
 					id: "75AA132CE5E448DC"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:redstone_hook"
 					}
 					type: "item"
 				}
@@ -475,10 +485,11 @@
 			id: "0757B519B6F78EC2"
 			rewards: [
 				{
+					count: 2
 					id: "526D686D47A746F4"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -509,10 +520,11 @@
 			id: "18C985B85C5BC0BA"
 			rewards: [
 				{
+					count: 3
 					id: "6C85407D849CDFD7"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -543,10 +555,11 @@
 			id: "1263D17F44E220D8"
 			rewards: [
 				{
+					count: 2
 					id: "15F9615E195F0A1A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -577,10 +590,11 @@
 			id: "43AF553188392E9C"
 			rewards: [
 				{
+					count: 3
 					id: "1E28421BB2DC13E9"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -611,10 +625,11 @@
 			id: "40751ECA802998F8"
 			rewards: [
 				{
+					count: 2
 					id: "2B17E4054169CE03"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -697,7 +712,7 @@
 					id: "45824B2A329DED9A"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:heavy_hook"
 					}
 					type: "item"
 				}
@@ -728,10 +743,11 @@
 			id: "239FB44CA674F9F3"
 			rewards: [
 				{
+					count: 3
 					id: "5B8E599EB9ADAD97"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -762,10 +778,11 @@
 			id: "78FE5E41AB595B3C"
 			rewards: [
 				{
+					count: 2
 					id: "4AA23367568EFA03"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -796,10 +813,11 @@
 			id: "4CC77EB58B0C5115"
 			rewards: [
 				{
+					count: 3
 					id: "5DD20F4478129BDF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -830,10 +848,11 @@
 			id: "1E11744D4951C187"
 			rewards: [
 				{
+					count: 2
 					id: "6B90B950236CC8B5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -864,10 +883,11 @@
 			id: "758C54837E13A39B"
 			rewards: [
 				{
+					count: 2
 					id: "180690BDD2BC7ACF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -901,7 +921,7 @@
 					id: "3818841C8E1A3184"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:note_hook"
 					}
 					type: "item"
 				}
@@ -989,10 +1009,11 @@
 			id: "30504ECD2596F3AE"
 			rewards: [
 				{
+					count: 2
 					id: "3FA18048DF125197"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -1023,10 +1044,11 @@
 			id: "551B289F86EAD72A"
 			rewards: [
 				{
+					count: 3
 					id: "078F4DCAD03707B5"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1057,10 +1079,11 @@
 			id: "5D8A446478E1EF4A"
 			rewards: [
 				{
+					count: 2
 					id: "57F8EC4DC5E0ED32"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -1091,10 +1114,11 @@
 			id: "7E1D2FAB642CADA6"
 			rewards: [
 				{
+					count: 2
 					id: "3ABD6A6B646A6462"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -1125,10 +1149,11 @@
 			id: "5A6E5FA2AF181765"
 			rewards: [
 				{
+					count: 3
 					id: "5A419711DCDD3905"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1162,7 +1187,7 @@
 					id: "24792BBE7455BC7F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:iron_hook"
 					}
 					type: "item"
 				}
@@ -1193,10 +1218,11 @@
 			id: "513E08FF2819330B"
 			rewards: [
 				{
+					count: 3
 					id: "2C282E87E09BCFBF"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1227,10 +1253,11 @@
 			id: "6131047A7D7E025E"
 			rewards: [
 				{
+					count: 2
 					id: "3648F26BB87C2482"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -1318,10 +1345,11 @@
 			id: "175E873D871B8EC4"
 			rewards: [
 				{
+					count: 2
 					id: "586956700A9A4D8D"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -1352,10 +1380,11 @@
 			id: "73E7A2E3253EEC89"
 			rewards: [
 				{
+					count: 3
 					id: "3D0DD143E0029EB3"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1386,10 +1415,11 @@
 			id: "4B9DD2098DDDFBD8"
 			rewards: [
 				{
+					count: 2
 					id: "6250CFE25A1F136B"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -1423,7 +1453,7 @@
 					id: "62A2AF23586F8D43"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:bobber"
 					}
 					type: "item"
 				}
@@ -1454,10 +1484,11 @@
 			id: "2AA635FD42EE6BD4"
 			rewards: [
 				{
+					count: 2
 					id: "242056EA42F1E62F"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:string"
 					}
 					type: "item"
 				}
@@ -1488,10 +1519,11 @@
 			id: "354CFF3DF74F1102"
 			rewards: [
 				{
+					count: 2
 					id: "77F1EE642A044001"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:seagrass"
 					}
 					type: "item"
 				}
@@ -1522,10 +1554,11 @@
 			id: "25AF09D8DD7C2081"
 			rewards: [
 				{
+					count: 3
 					id: "3FA97AF665350C57"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1556,10 +1589,11 @@
 			id: "3BBD759A6B60445C"
 			rewards: [
 				{
+					count: 2
 					id: "073B3A410127D67E"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "minecraft:charcoal"
 					}
 					type: "item"
 				}
@@ -1648,10 +1682,11 @@
 			optional: true
 			rewards: [
 				{
+					count: 3
 					id: "25D7000EF3F90020"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:worm"
 					}
 					type: "item"
 				}
@@ -1686,7 +1721,7 @@
 					id: "0A6845EAE3A768BD"
 					item: {
 						count: 1
-						id: "numismatics:sprocket"
+						id: "aquaculture:fishing_line"
 					}
 					type: "item"
 				}

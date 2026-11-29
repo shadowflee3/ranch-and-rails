@@ -663,10 +663,11 @@
 					type: "item"
 				}
 				{
+					count: 32
 					id: "39924F4E40F0A7DE"
 					item: {
 						count: 1
-						id: "sereneseasons:calendar"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}

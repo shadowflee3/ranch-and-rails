@@ -3,7 +3,7 @@
  "title": "Farm and Garden",
  "icon": "farmersdelight:rich_soil",
  "group": "side",
- "order": 7,
+ "order": 6,
  "subtitle": "Crops, soil, fertilizer and seasons. Then cook it before you sell it",
  "repeatable": false,
  "quests": [
@@ -141,6 +141,7 @@
    ],
    "desc": [
     "Grow cabbage, tomatoes and onions.",
+    "Two mods add tomatoes and onions. Most recipes take either kind.",
     "Tomato vines climb. Hang &eRope&r above them and they grow taller.",
     "Cabbage is one of the few crops that grows in winter.",
     "These three go into most soups and stews."
@@ -153,7 +154,7 @@
     ],
     [
      "check",
-     "Also grow tomatoes and onions"
+     "Also grow tomatoes and onions (any kind)"
     ]
    ],
    "rewards": [
@@ -181,7 +182,7 @@
    "title": "Rice paddy",
    "pos": [
     4,
-    -1.5
+    -0.25
    ],
    "desc": [
     "Plant rice in shallow water, one block deep.",
@@ -274,7 +275,7 @@
    "tasks": [
     [
      "check",
-     "Turn a harvest into food or drink, then sell it"
+     "Cook or brew something from your own harvest"
     ]
    ],
    "rewards": [
@@ -405,7 +406,7 @@
   },
   {
    "key": "grains",
-   "title": "Grain field",
+   "title": "Barley and oat",
    "pos": [
     2,
     2.5
@@ -414,6 +415,8 @@
     "Barley and oat feed the bakery and the brewery.",
     "Look for Wild Barley and Wild Oat.",
     "Or craft Oat Seeds: 2 wheat seeds and 2 bone meal make 2.",
+    "That is the Farm & Charm oat. Kitchen and brewery recipes need this one.",
+    "Horse oat from SWEM is a different plant. It counts for this quest too.",
     "Nine barley or oat craft into a bale for storage."
    ],
    "tasks": [
@@ -423,9 +426,8 @@
      32
     ],
     [
-     "item",
-     "farm_and_charm:oat",
-     32
+     "check",
+     "Grow 32 oat (Farm & Charm oat or SWEM Oat Bushels)"
     ]
    ],
    "rewards": [
@@ -436,8 +438,8 @@
     ],
     [
      "item",
-     "farm_and_charm:silo_wood",
-     1
+     "minecraft:bone_meal",
+     16
     ],
     [
      "coins",
@@ -457,10 +459,11 @@
    ],
    "desc": [
     "The Silo dries things.",
+    "Nine planks craft into 2 Silos.",
     "Right-click it with items to fill it.",
     "When they are dried, right-click with an empty hand to open the hatch.",
     "Bone meal dries into &eFertilizer&r.",
-    "Wheat, barley, oat and corn dry into brewing grain."
+    "Wheat, barley, Farm & Charm oat and corn dry into brewing grain."
    ],
    "tasks": [
     [
@@ -486,14 +489,15 @@
   },
   {
    "key": "fertsoil",
-   "title": "Fertilized Soil",
+   "title": "Fertilized Soil and Pitchfork",
    "pos": [
     6,
     2.5
    ],
    "desc": [
     "9 Fertilizer craft into Fertilized Soil.",
-    "Use a &ePitchfork&r on it. It uses up compost and boosts plants nearby.",
+    "Use the Farm & Charm &ePitchfork&r on it. It uses up compost and boosts plants nearby.",
+    "The SWEM Pitchfork is a different tool. It is for horse stalls.",
     "Or use a hoe on a full block to make Fertilized Farmland.",
     "That farmland sometimes boosts the crop on it.",
     "Loose Fertilizer also works by hand on a few crops at once."
@@ -518,8 +522,8 @@
     ],
     [
      "item",
-     "farm_and_charm:water_sprinkler",
-     1
+     "farm_and_charm:fertilizer",
+     18
     ],
     [
      "coins",
@@ -603,8 +607,7 @@
     ]
    ],
    "deps": [
-    "veg",
-    "compost"
+    "berries"
    ]
   },
   {
@@ -612,7 +615,7 @@
    "title": "Three fertilizers",
    "pos": [
     10,
-    1
+    0.5
    ],
    "desc": [
     "Farming for Blockheads has three fertilizers. Use them on farmland.",
@@ -717,8 +720,13 @@
    "rewards": [
     [
      "item",
-     "vinery:grapevine_stem",
+     "vinery:wine_bottle",
      8
+    ],
+    [
+     "item",
+     "minecraft:bone_meal",
+     16
     ],
     [
      "coins",
@@ -804,9 +812,7 @@
    "deps": [
     "grapes",
     "fertilizers",
-    "fertsoil",
-    "greenhouse",
-    "rice"
+    "fertsoil"
    ],
    "size": 2.25,
    "shape": "hexagon",

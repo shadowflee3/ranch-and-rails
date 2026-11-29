@@ -36,11 +36,9 @@
     2,
     0
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
-    "Stress is how hard a network is working. It is measured in su.",
+    "Stress is how hard a network is working. It is measured in su (stress units).",
     "Power sources add stress capacity. Machines use it up.",
     "If the machines need more than you have, everything stops.",
     "Add more power, remove a machine, or slow it down.",
@@ -61,9 +59,7 @@
     4,
     0
    ],
-   "deps": [
-    "p1"
-   ],
+   "deps": [],
    "desc": [
     "Create has a built-in video guide called Ponder.",
     "Hover over a Create item in your inventory or in EMI.",
@@ -86,11 +82,9 @@
     6,
     0
    ],
-   "deps": [
-    "p2"
-   ],
+   "deps": [],
    "desc": [
-    "Speed is measured in RPM. The top speed is 256 RPM.",
+    "Speed is measured in RPM: turns per minute. The top speed is 256 RPM.",
     "A large cog driving a small cog doubles the speed.",
     "A small cog driving a large cog halves it.",
     "A machine at double speed uses double the stress.",
@@ -111,11 +105,10 @@
     8,
     0
    ],
-   "deps": [
-    "p3"
-   ],
+   "deps": [],
    "desc": [
     "Some Basin recipes need a Blaze Burner under the Basin.",
+    "You catch the Blaze in the Nether. See 3 · Brass and Rail.",
     "&eNot fed:&r the blaze just sits there. No heat for recipes.",
     "&6Heated:&r feed it coal, wood or any furnace fuel. Needed for brass.",
     "&aSuperheated:&r feed it a Blaze Cake. Needed for a few late recipes.",
@@ -136,9 +129,7 @@
     0,
     1.5
    ],
-   "deps": [
-    "p0"
-   ],
+   "deps": [],
    "desc": [
     "An Encased Fan processes items when its air passes through a block.",
     "&aWater:&r washing. Cleans crushed ore, gravel and sand.",
@@ -161,9 +152,7 @@
     2,
     1.5
    ],
-   "deps": [
-    "p5"
-   ],
+   "deps": [],
    "desc": [
     "Some items are built in steps, one machine after another.",
     "Put the starting item on a belt.",
@@ -186,9 +175,7 @@
     4,
     1.5
    ],
-   "deps": [
-    "p6"
-   ],
+   "deps": [],
    "desc": [
     "A contraption is a group of blocks that moves as one.",
     "Bearings spin it. Pistons, gantries and pulleys slide it.",
@@ -211,9 +198,7 @@
     6,
     1.5
    ],
-   "deps": [
-    "p7"
-   ],
+   "deps": [],
    "desc": [
     "Lay track by clicking two points. Curves need room.",
     "A Station is where trains are built, parked and found by schedules.",
@@ -236,9 +221,7 @@
     8,
     1.5
    ],
-   "deps": [
-    "p8"
-   ],
+   "deps": [],
    "desc": [
     "Create 6 can run your storage like a mail service.",
     "Packagers on chests pack items into cardboard packages.",

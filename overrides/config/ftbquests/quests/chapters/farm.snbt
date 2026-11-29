@@ -8,7 +8,7 @@
 		id: "farmersdelight:rich_soil"
 	}
 	id: "3A88DE9F6B147ECA"
-	order_index: 3
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -270,7 +270,7 @@
 				}
 			]
 			x: 4.0d
-			y: -1.5d
+			y: -0.25d
 		}
 		{
 			dependencies: ["79B7421D322427B2"]
@@ -519,10 +519,11 @@
 					type: "item"
 				}
 				{
+					count: 16
 					id: "322672023313BA5C"
 					item: {
 						count: 1
-						id: "farm_and_charm:silo_wood"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -552,13 +553,8 @@
 					type: "item"
 				}
 				{
-					count: 32L
 					id: "7E39918927AA51FA"
-					item: {
-						count: 1
-						id: "farm_and_charm:oat"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 			]
 			x: 2.0d
@@ -619,10 +615,11 @@
 					type: "item"
 				}
 				{
+					count: 18
 					id: "3671464B6D75649C"
 					item: {
 						count: 1
-						id: "farm_and_charm:water_sprinkler"
+						id: "farm_and_charm:fertilizer"
 					}
 					type: "item"
 				}
@@ -711,7 +708,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: ["79B7421D322427B2", "25E65CC1A1D1D342"]
+			dependencies: ["1FD20D94C7837009"]
 			id: "72167FB55B1B16E1"
 			rewards: [
 				{
@@ -799,7 +796,7 @@
 				}
 			]
 			x: 10.0d
-			y: 1.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["72167FB55B1B16E1"]
@@ -874,13 +871,22 @@
 					id: "56B99054BAC414B0"
 					item: {
 						count: 1
-						id: "vinery:grapevine_stem"
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "01AA9E144354F67B"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
 				{
 					count: 3
-					id: "01AA9E144354F67B"
+					id: "4F0F187ADDEABC8D"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -888,7 +894,7 @@
 					type: "item"
 				}
 				{
-					id: "4F0F187ADDEABC8D"
+					id: "557D8B6620A4C005"
 					type: "xp"
 					xp: 25
 				}
@@ -903,7 +909,7 @@
 			y: -1.5d
 		}
 		{
-			dependencies: ["5202DA3986A60700", "708DD7E36843F97E", "249512B140F7363D", "075FDE9534DE53B3", "4BFC0C0EE348A40D"]
+			dependencies: ["5202DA3986A60700", "708DD7E36843F97E", "249512B140F7363D"]
 			icon: {
 				count: 1
 				id: "minecraft:hay_block"

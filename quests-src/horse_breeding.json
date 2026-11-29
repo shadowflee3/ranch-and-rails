@@ -4,7 +4,7 @@
  "icon": "swem:feed_rose",
  "group": "side",
  "order": 3,
- "subtitle": "Mares, stallions, foals and coat colours",
+ "subtitle": "Mares, stallions, foals and coat colors",
  "repeatable": false,
  "quests": [
   {
@@ -12,8 +12,8 @@
    "title": "Mares and stallions",
    "desc": [
     "Every horse is male or female.",
-    "A &6mare&r is an adult female. A &6stallion&r is an adult male.",
-    "A &6gelding&r is a male that cannot breed.",
+    "A &emare&r is an adult female. A &estallion&r is an adult male.",
+    "A &egelding&r is a male that cannot breed.",
     "Open the horse inventory and hover over the gender icon to check.",
     "A Vet Check Bag shows it too.",
     "You need one mare and one stallion. Both must belong to you."
@@ -38,7 +38,8 @@
      "coins",
      16
     ]
-   ]
+   ],
+   "sub": "Start here"
   },
   {
    "key": "wild",
@@ -51,8 +52,8 @@
     "Stand clear of other animals. A bucking horse can hurt them."
    ],
    "pos": [
-    2,
-    -1.5
+    0,
+    -2
    ],
    "deps": [
     "genders"
@@ -91,8 +92,8 @@
     "Names make family trees much easier to follow."
    ],
    "pos": [
-    4,
-    -1.5
+    2,
+    -2
    ],
    "deps": [
     "wild"
@@ -121,14 +122,14 @@
    "title": "Cantazarite Potion",
    "desc": [
     "This potion turns a vanilla horse into a SWEM horse.",
-    "Mine &6Cantazarite Ore&r deep underground with a stone pickaxe or better.",
+    "Mine &eCantazarite Ore&r deep underground with a stone pickaxe or better.",
     "Smelt Cantazarite into Cantazarite Dye.",
     "Brew the dye into water bottles to make the potion.",
     "Right-click a vanilla horse with it. The new horse is wild, so tame it again."
    ],
    "pos": [
-    2,
-    1.5
+    0,
+    2
    ],
    "deps": [
     "genders"
@@ -163,7 +164,7 @@
     "One bag has 4 servings, so one bag is enough for both parents."
    ],
    "pos": [
-    4,
+    2,
     0
    ],
    "deps": [
@@ -195,17 +196,17 @@
   },
   {
    "key": "love",
-   "title": "Matchmaking",
+   "title": "Feed both parents Rose Feed",
    "desc": [
     "Put the mare and the stallion in the same pen.",
-    "Right-click each one with the &6opened&r Rose Feed.",
+    "Right-click each one with the &eopened&r Rose Feed.",
     "Only the owner of a horse can do this.",
     "Both horses must be adults.",
     "They stay in the mood for 30 minutes, so do not rush.",
     "Tip: keep them close with no fence between them."
    ],
    "pos": [
-    6,
+    4,
     0
    ],
    "deps": [
@@ -231,7 +232,7 @@
   },
   {
    "key": "pregnant",
-   "title": "Expecting",
+   "title": "Wait for the foal",
    "desc": [
     "A chat message tells you when the mare is pregnant.",
     "The foal arrives in about 30 minutes.",
@@ -240,7 +241,7 @@
     "After this the stallion rests for 15 minutes. The mare rests for 30 after the birth."
    ],
    "pos": [
-    8,
+    6,
     0
    ],
    "deps": [
@@ -275,13 +276,13 @@
    "sub": "Your first homebred",
    "desc": [
     "Welcome, little one.",
-    "A female foal is a &6filly&r. A male foal is a &6colt&r.",
+    "A female foal is a &efilly&r. A male foal is a &ecolt&r.",
     "The foal appears next to its mother.",
     "Twins can happen, but only about 1 time in 1,000.",
     "Give it a name tag before you lose track of who is who."
    ],
    "pos": [
-    10,
+    8.5,
     0
    ],
    "deps": [
@@ -324,11 +325,13 @@
     "A foal grows up in about 30 minutes.",
     "It follows adult horses around. You can lead it and tie it up.",
     "You cannot ride a foal or put tack on it.",
-    "It eats and drinks like the others, so keep hay and water close."
+    "It eats and drinks like the others, so keep hay and water close.",
+    "The halter is white. Craft it with any dye to change the color.",
+    "A halter is only for looks. A lead does the leading."
    ],
    "pos": [
-    12,
-    -1.5
+    10.5,
+    -1.25
    ],
    "deps": [
     "born"
@@ -358,17 +361,17 @@
   },
   {
    "key": "coats",
-   "title": "Coat colours",
+   "title": "Coat colors",
    "desc": [
     "SWEM has more than 100 coats.",
-    "A foal gets a foal coat from the colour groups of its parents.",
-    "When it grows up it picks an adult coat from that same colour group.",
+    "A foal gets a foal coat from the color groups of its parents.",
+    "When it grows up it picks an adult coat from that same color group.",
     "You can also change a coat. Right-click your own tamed horse with lapis lazuli.",
     "Lapis steps forward through the coats. Redstone steps back."
    ],
    "pos": [
-    12,
-    1.5
+    10.5,
+    1.25
    ],
    "deps": [
     "born"
@@ -408,7 +411,7 @@
     "Right-click a horse with the potion. Chat tells you what changed."
    ],
    "pos": [
-    6,
+    2,
     2
    ],
    "deps": [
@@ -443,8 +446,8 @@
     "Handy for riding horses you never want to breed."
    ],
    "pos": [
-    8,
-    2
+    2,
+    3.5
    ],
    "deps": [
     "genderpot"
@@ -479,8 +482,8 @@
     "Keep a book with your family tree. The game only remembers the parents."
    ],
    "pos": [
-    14,
-    0
+    8.5,
+    2.75
    ],
    "deps": [
     "foalcare",
@@ -517,11 +520,12 @@
     "A real ranch has a paddock full of horses.",
     "Each one needs food and water every day.",
     "Use paddock feeders and joined-up troughs for a big herd.",
-    "Up to 4 troughs in a row join into one long trough."
+    "Up to 4 troughs in a row join into one long trough.",
+    "Next: &eStable and Arena&r. Give the herd a proper home."
    ],
    "pos": [
-    16,
-    0
+    5.5,
+    2.75
    ],
    "deps": [
     "lineage"
@@ -535,13 +539,13 @@
    "rewards": [
     [
      "item",
-     "plushie_buddies:plushie_horse",
+     "sophisticatedbackpacks:stack_upgrade_tier_1",
      1
     ],
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
-     1
+     "swem:all_xp_potion",
+     3
     ],
     [
      "item",
@@ -549,8 +553,13 @@
      16
     ],
     [
+     "item",
+     "swem:paddock_feeder",
+     2
+    ],
+    [
      "coins",
-     512
+     256
     ]
    ],
    "size": 2,

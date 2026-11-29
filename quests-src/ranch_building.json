@@ -16,15 +16,14 @@
    ],
    "desc": [
     "Find a flat place you like for your ranch house.",
-    "Press &eM&r to open the map. Press &eC&r there to open the claim screen.",
-    "Drag with the left mouse button to claim land.",
-    "Drag with the right button to unclaim.",
-    "Claimed land is safe. Other teams cannot break your blocks."
+    "Mark the corners with torches before you build.",
+    "You claimed land in the &aWelcome&r chapter.",
+    "Need more room? Press &eM&r, then &eC&r, and drag to claim more."
    ],
    "tasks": [
     [
      "check",
-     "Claim the land around your home"
+     "Mark out where the house will go"
     ]
    ],
    "rewards": [
@@ -40,7 +39,7 @@
     ],
     [
      "coins",
-     24
+     8
     ]
    ],
    "sub": "Start here",
@@ -246,7 +245,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "supplementaries:timber_frame"
@@ -287,7 +286,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "mcwroofs:roofing_hammer"
@@ -327,7 +326,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "mcwwindows:hammer"
@@ -367,24 +366,23 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "supplementaries:doormat"
   },
   {
-   "key": "kitchen",
-   "title": "First room: kitchen",
+   "key": "lights",
+   "title": "Yard lights",
    "pos": [
     6,
     0.5
    ],
    "desc": [
-    "Every home needs a place to cook.",
-    "Use any wood you like.",
-    "Macaw's Furniture has kitchen cabinets and a sink.",
-    "Handcrafted has counters, an oven and a hood.",
-    "The &aHome Decor&r chapter has much more on kitchens."
+    "Monsters spawn in the dark. Light the yard and the paths.",
+    "Macaw's Lights has street lamps, garden lights and wall lanterns.",
+    "Vanilla lanterns can hang on walls too.",
+    "Lamps for inside the house are in the &aHome Decor&r chapter."
    ],
    "deps": [
     "roof"
@@ -392,120 +390,7 @@
    "tasks": [
     [
      "check",
-     "Build a kitchen with a sink, counters and a table"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "farmersdelight:cutting_board",
-     1
-    ],
-    [
-     "item",
-     "farmersdelight:skillet",
-     1
-    ],
-    [
-     "coins",
-     32
-    ]
-   ],
-   "icon": "farmersdelight:skillet"
-  },
-  {
-   "key": "living",
-   "title": "A place to sit",
-   "pos": [
-    6,
-    2
-   ],
-   "desc": [
-    "Chairs, benches, stools and sofas all work as seats.",
-    "Right-click one to sit down.",
-    "Any wood and any color is fine."
-   ],
-   "deps": [
-    "windows"
-   ],
-   "tasks": [
-    [
-     "check",
-     "Place a table and 4 seats of any kind"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "handcrafted:white_cushion",
-     8
-    ],
-    [
-     "coins",
-     32
-    ]
-   ],
-   "icon": "handcrafted:white_cushion"
-  },
-  {
-   "key": "bed",
-   "title": "Cozy bedroom",
-   "pos": [
-    8,
-    2
-   ],
-   "desc": [
-    "Make a bedroom with a bed and somewhere to keep your things.",
-    "Sleeping sets your spawn point and skips the night.",
-    "Here is a hammock for the porch.",
-    "It needs a Rope and Nail on each end. You sleep in it by day."
-   ],
-   "deps": [
-    "living"
-   ],
-   "tasks": [
-    [
-     "check",
-     "Make a bedroom with a bed and storage"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "comforts:hammock_white",
-     1
-    ],
-    [
-     "item",
-     "comforts:rope_and_nail",
-     2
-    ],
-    [
-     "coins",
-     32
-    ]
-   ],
-   "icon": "comforts:hammock_white"
-  },
-  {
-   "key": "lights",
-   "title": "Lights and lamps",
-   "pos": [
-    8,
-    0.5
-   ],
-   "desc": [
-    "Monsters spawn in the dark. Light every room and the yard.",
-    "Macaw's Lights has lanterns, wall lamps, chandeliers and street lamps.",
-    "Vanilla lanterns can hang on walls too."
-   ],
-   "deps": [
-    "kitchen"
-   ],
-   "tasks": [
-    [
-     "check",
-     "Light your house and yard with 8 lamps of any kind"
+     "Light the yard with 8 lamps of any kind"
     ]
    ],
    "rewards": [
@@ -521,23 +406,23 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "mcwlights:covered_lantern"
   },
   {
    "key": "decor",
-   "title": "Little touches",
+   "title": "Little touches outside",
    "pos": [
     6,
     3.5
    ],
    "desc": [
-    "Small things make a house feel lived in.",
-    "Try flower boxes, jars, item shelves, pots and paintings.",
-    "Your reward is a Globe. You cannot craft one.",
-    "Normally only the Wandering Trader sells it."
+    "Small things make a house look lived in.",
+    "Try flower boxes under the windows and a doormat.",
+    "A Wind Vane on the roof turns with the weather.",
+    "The inside of the house is for the &aHome Decor&r chapter."
    ],
    "deps": [
     "doors"
@@ -545,13 +430,13 @@
    "tasks": [
     [
      "check",
-     "Add 5 small decorations to your home"
+     "Add 5 small decorations to the outside of your home"
     ]
    ],
    "rewards": [
     [
      "item",
-     "supplementaries:globe",
+     "supplementaries:wind_vane",
      1
     ],
     [
@@ -561,7 +446,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "supplementaries:flower_box"
@@ -601,7 +486,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "swem:western_fence_oak"
@@ -640,7 +525,7 @@
     ],
     [
      "coins",
-     32
+     16
     ]
    ],
    "icon": "supplementaries:way_sign_oak"
@@ -649,16 +534,16 @@
    "key": "porch",
    "title": "Front porch",
    "pos": [
-    10,
+    6,
     2
    ],
    "desc": [
     "A porch is the best seat on the ranch.",
     "Add a roof on posts, a bench or two and some plants.",
-    "Hang the hammock from the bedroom quest out here."
+    "A hammock fits well here. &aHome Decor&r shows how to hang one."
    ],
    "deps": [
-    "bed"
+    "windows"
    ],
    "tasks": [
     [
@@ -679,58 +564,59 @@
     ],
     [
      "coins",
-     48
+     24
     ]
    ],
    "icon": "another_furniture:oak_bench"
   },
   {
    "key": "waystone",
-   "title": "Home waystone",
+   "title": "Waystone by the door",
    "pos": [
-    10,
+    8,
     0.5
    ],
    "desc": [
     "A Waystone lets you teleport home from far away.",
-    "Place one near your door and right-click it to turn it on.",
-    "You can rename it.",
-    "The &aTravel&r guide explains scrolls and warp stones."
+    "You learn to make one in &aExploring the Valley&r (quest: Build a waystone).",
+    "Place it near your front door.",
+    "You can rename it, so you know which one is home."
    ],
    "deps": [
     "lights"
    ],
    "tasks": [
     [
-     "item",
-     "waystones:waystone",
-     1
+     "check",
+     "Put a waystone near your front door"
     ]
    ],
    "rewards": [
     [
      "item",
      "waystones:return_scroll",
-     3
+     2
     ],
     [
      "coins",
-     48
+     8
     ]
-   ]
+   ],
+   "icon": "waystones:waystone"
   },
   {
    "key": "home",
    "title": "Dream home",
    "pos": [
-    12.5,
-    2
+    11,
+    1.75
    ],
    "desc": [
-    "Walls, roof, rooms, lights and a yard. That is a home.",
+    "Walls, roof, lights and a yard. That is a home.",
     "Walk your partner through it, then tick the box.",
+    "The Carpenter's Table Upgrade puts that bench inside your backpack.",
     "",
-    "Next: the &aHome Decor&r chapter for the inside,",
+    "Next: the &aHome Decor&r chapter for the rooms inside,",
     "and &aTown Building&r for everything around it."
    ],
    "deps": [
@@ -747,12 +633,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:copper_backpack",
-     1
-    ],
-    [
-     "item",
-     "waystones:waystone",
+     "sophisticatedbackpacks:chipped/carpenters_table_upgrade",
      1
     ],
     [
@@ -766,8 +647,13 @@
      1
     ],
     [
+     "item",
+     "minecraft:lantern",
+     16
+    ],
+    [
      "coins",
-     256
+     96
     ],
     [
      "xp",

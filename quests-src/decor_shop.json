@@ -4,7 +4,7 @@
  "icon": "handcrafted:oak_couch",
  "group": "shop",
  "order": 2,
- "subtitle": "Furniture sets, lamps, curtains, art and plants",
+ "subtitle": "Furniture sets, lamps, curtains, art and plants. Whole-house packs for big coins",
  "repeatable": true,
  "quests": [
   {
@@ -38,7 +38,8 @@
     "Price: 1 Cog (64 Spurs).",
     "2 tables and 4 chairs.",
     "You can buy this as often as you like.",
-    "Wrong coins? See &aMarket and Trade&r: coin change."
+    "Shops want exact coins. Quest rewards pay in big coins.",
+    "Swap them for free in &aMarket and Trade&r: the square coin change quests."
    ],
    "icon": "handcrafted:oak_table"
   },
@@ -646,6 +647,367 @@
     "Wrong coins? See &aMarket and Trade&r: coin change."
    ],
    "icon": "handcrafted:hammer"
+  },
+  {
+   "key": "plushkit",
+   "title": "Plushie sewing kit",
+   "pos": [
+    0.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "plushie_buddies:fabric",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     8
+    ],
+    [
+     "item",
+     "plushie_buddies:sewing_needle",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 1 Cog (64 Spurs).",
+    "Fabric, Stuffing, Thread and Needles.",
+    "Use them in the Sewing Machine to make plushies.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "plushie_buddies:fabric"
+  },
+  {
+   "key": "chandeliers",
+   "title": "4 Golden Chandeliers",
+   "pos": [
+    1.5,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "mcwlights:golden_chandelier",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "Big lights for a hall or a dining room.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "mcwlights:golden_chandelier"
+  },
+  {
+   "key": "statues",
+   "title": "2 Statues",
+   "pos": [
+    3.0,
+    6.0
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:cog",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:statue",
+     2
+    ]
+   ],
+   "desc": [
+    "Price: 2 Cogs (128 Spurs).",
+    "A stone statue for the square or the town hall.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:statue"
+  },
+  {
+   "key": "whole_house",
+   "title": "Whole house pack",
+   "pos": [
+    0.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_counter",
+     4
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_cabinet",
+     2
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_kitchen_sink",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oven",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:kitchen_hood",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oak_fancy_bed",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oak_nightstand",
+     2
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_wardrobe",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:oak_couch",
+     3
+    ],
+    [
+     "item",
+     "handcrafted:white_cushion",
+     8
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_coffee_table",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:oak_table",
+     2
+    ],
+    [
+     "item",
+     "handcrafted:oak_chair",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:iron_chandelier",
+     1
+    ],
+    [
+     "item",
+     "mcwlights:wall_lantern",
+     4
+    ],
+    [
+     "item",
+     "mcwlights:covered_lantern",
+     4
+    ],
+    [
+     "item",
+     "another_furniture:white_curtain",
+     8
+    ],
+    [
+     "item",
+     "mcwwindows:metal_curtain_rod",
+     4
+    ],
+    [
+     "item",
+     "minecraft:painting",
+     8
+    ],
+    [
+     "item",
+     "minecraft:item_frame",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:flower_box",
+     4
+    ],
+    [
+     "item",
+     "minecraft:flower_pot",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "Kitchen, bedroom, couch and dining sets in oak.",
+    "Plus the lamp, curtain and art packs and some plant pots.",
+    "One Crown furnishes a whole house.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_fancy_bed"
+  },
+  {
+   "key": "hotel",
+   "title": "Inn pack: 4 bedrooms",
+   "pos": [
+    1.5,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "handcrafted:oak_fancy_bed",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:oak_nightstand",
+     8
+    ],
+    [
+     "item",
+     "mcwfurnitures:oak_wardrobe",
+     4
+    ],
+    [
+     "item",
+     "handcrafted:white_sheet",
+     16
+    ],
+    [
+     "item",
+     "mcwlights:wall_lantern",
+     8
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "4 fancy beds, 8 nightstands, 4 wardrobes, sheets and lanterns.",
+    "For the guest rooms of an inn.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "handcrafted:oak_fancy_bed"
+  },
+  {
+   "key": "collector",
+   "title": "Collector's cabinet",
+   "pos": [
+    3.0,
+    7.5
+   ],
+   "repeat": true,
+   "tasks": [
+    [
+     "give",
+     "numismatics:crown",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "supplementaries:statue",
+     2
+    ],
+    [
+     "item",
+     "supplementaries:hourglass",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:globe_sepia",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:jar_boat",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:goblet",
+     4
+    ],
+    [
+     "item",
+     "supplementaries:wind_vane",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:pedestal",
+     4
+    ]
+   ],
+   "desc": [
+    "Price: 1 Crown (512 Spurs).",
+    "Rare show pieces for a study or a town hall.",
+    "2 Statues, an Hourglass, a Sepia Globe, a Ship in a Jar,",
+    "4 Goblets, a Wind Vane and 4 Pedestals.",
+    "You can buy this as often as you like.",
+    "Wrong coins? See &aMarket and Trade&r: coin change."
+   ],
+   "icon": "supplementaries:globe_sepia"
   }
  ]
 }

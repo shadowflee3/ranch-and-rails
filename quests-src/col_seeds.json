@@ -24,8 +24,9 @@
    "icon": "minecraft:wheat_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "minecraft:beetroot_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "minecraft:pumpkin_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "minecraft:melon_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "farmersdelight:cabbage_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -161,16 +166,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "farmersdelight:tomato_seeds",
-     1
+     "check",
+     "Hold tomato seeds (either kind)"
     ]
    ],
    "icon": "farmersdelight:tomato_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -178,8 +183,8 @@
     ]
    ],
    "desc": [
-    "This is the Farmer's Delight seed.",
-    "Hold one to tick this off. You keep it."
+    "Farmer's Delight and Farm & Charm both add tomato seeds.",
+    "Either kind counts. Tick the box when you have some."
    ]
   },
   {
@@ -199,8 +204,9 @@
    "icon": "farm_and_charm:lettuce_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -228,8 +234,9 @@
    "icon": "farm_and_charm:strawberry_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -268,6 +275,7 @@
    ],
    "desc": [
     "Break grass and wild plants to find seeds.",
+    "The &6Farm and Garden&r chapter shows where wild crops grow.",
     "",
     "Collect every item in this row. Then tick the box."
    ],
@@ -309,8 +317,9 @@
    "icon": "farm_and_charm:barley_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -330,16 +339,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "farm_and_charm:oat_seeds",
-     1
+     "check",
+     "Hold oat seeds (Farm & Charm or SWEM)"
     ]
    ],
    "icon": "farm_and_charm:oat_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -347,8 +356,8 @@
     ]
    ],
    "desc": [
-    "This is the Farm & Charm oat.",
-    "Hold one to tick this off. You keep it."
+    "Farm & Charm oat is for the kitchen. SWEM oat is for horses.",
+    "Either kind counts. Tick the box when you have some."
    ]
   },
   {
@@ -368,8 +377,9 @@
    "icon": "farm_and_charm:kernels",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -397,8 +407,9 @@
    "icon": "vinery:red_grape_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -426,8 +437,9 @@
    "icon": "vinery:white_grape_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -455,8 +467,9 @@
    "icon": "immersiveengineering:seed",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -484,8 +497,9 @@
    "icon": "swem:timothy_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -513,8 +527,9 @@
    "icon": "swem:alfalfa_seeds",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -595,8 +610,9 @@
    "icon": "minecraft:oak_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -624,8 +640,9 @@
    "icon": "minecraft:spruce_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -653,8 +670,9 @@
    "icon": "minecraft:birch_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -682,8 +700,9 @@
    "icon": "minecraft:jungle_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -711,8 +730,9 @@
    "icon": "minecraft:acacia_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -740,8 +760,9 @@
    "icon": "minecraft:dark_oak_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -769,8 +790,9 @@
    "icon": "minecraft:cherry_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -798,8 +820,9 @@
    "icon": "minecraft:mangrove_propagule",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -879,8 +902,9 @@
    "icon": "vinery:apple_tree_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",
@@ -908,8 +932,9 @@
    "icon": "vinery:dark_cherry_sapling",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:bone_meal",
+     4
     ],
     [
      "xp",
@@ -937,8 +962,9 @@
    "icon": "minecraft:azalea",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farm_and_charm:fertilizer",
+     2
     ],
     [
      "xp",
@@ -966,8 +992,9 @@
    "icon": "minecraft:cactus",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:flower_pot",
+     1
     ],
     [
      "xp",
@@ -995,8 +1022,9 @@
    "icon": "minecraft:kelp",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:rich_soil",
+     1
     ],
     [
      "xp",
@@ -1024,8 +1052,9 @@
    "icon": "minecraft:nether_wart",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "farmersdelight:organic_compost",
+     1
     ],
     [
      "xp",

@@ -24,8 +24,9 @@
    "icon": "minecraft:coal",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -53,8 +54,9 @@
    "icon": "minecraft:raw_iron",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -82,8 +84,9 @@
    "icon": "minecraft:raw_copper",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -111,8 +114,9 @@
    "icon": "minecraft:raw_gold",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -140,8 +144,9 @@
    "icon": "minecraft:redstone",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -169,8 +174,9 @@
    "icon": "minecraft:lapis_lazuli",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -198,8 +204,9 @@
    "icon": "minecraft:diamond",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -227,8 +234,9 @@
    "icon": "minecraft:emerald",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -308,8 +316,9 @@
    "icon": "minecraft:amethyst_shard",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -337,8 +346,9 @@
    "icon": "minecraft:quartz",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -366,8 +376,9 @@
    "icon": "minecraft:flint",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -395,8 +406,9 @@
    "icon": "minecraft:obsidian",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -424,8 +436,9 @@
    "icon": "minecraft:glowstone_dust",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -453,8 +466,9 @@
    "icon": "ae2:certus_quartz_crystal",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -482,8 +496,9 @@
    "icon": "ae2:charged_certus_quartz_crystal",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -511,8 +526,9 @@
    "icon": "ae2:fluix_crystal",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -592,8 +608,9 @@
    "icon": "create:raw_zinc",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -621,8 +638,9 @@
    "icon": "create:zinc_ingot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -650,8 +668,9 @@
    "icon": "mekanism:raw_osmium",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -679,8 +698,9 @@
    "icon": "mekanism:raw_tin",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -708,8 +728,9 @@
    "icon": "mekanism:fluorite_gem",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -737,8 +758,9 @@
    "icon": "immersiveengineering:raw_silver",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -766,8 +788,9 @@
    "icon": "immersiveengineering:raw_nickel",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -795,8 +818,9 @@
    "icon": "immersiveengineering:raw_aluminum",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -872,8 +896,9 @@
    "icon": "create:andesite_alloy",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -901,8 +926,9 @@
    "icon": "create:brass_ingot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -930,8 +956,9 @@
    "icon": "create:rose_quartz",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -959,8 +986,9 @@
    "icon": "immersiveengineering:ingot_constantan",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -988,8 +1016,9 @@
    "icon": "mekanism:ingot_bronze",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -1017,8 +1046,9 @@
    "icon": "mekanism:ingot_refined_obsidian",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -1046,8 +1076,9 @@
    "icon": "mekanism:ingot_refined_glowstone",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -1075,8 +1106,9 @@
    "icon": "minecraft:netherite_ingot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -1156,8 +1188,9 @@
    "icon": "swem:cantazarite",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -1186,8 +1219,9 @@
    "icon": "aquaculture:neptunium_ingot",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -1195,7 +1229,7 @@
     ]
    ],
    "desc": [
-    "From Neptune's Bounty chests. You fish those up.",
+    "From Neptune's Bounty chests. You fish those up. See the &6Fishing&r chapter.",
     "Hold one to tick this off. You keep it."
    ]
   },
@@ -1216,8 +1250,9 @@
    "icon": "ae2:sky_stone_block",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:rail",
+     4
     ],
     [
      "xp",
@@ -1245,8 +1280,9 @@
    "icon": "ae2:silicon",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:scaffolding",
+     4
     ],
     [
      "xp",
@@ -1274,8 +1310,9 @@
    "icon": "mekanism:salt",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:torch",
+     8
     ],
     [
      "xp",
@@ -1303,8 +1340,9 @@
    "icon": "immersiveengineering:coal_coke",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:ladder",
+     4
     ],
     [
      "xp",
@@ -1332,8 +1370,9 @@
    "icon": "aeronautics:levitite_blend_bucket",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:iron_nugget",
+     6
     ],
     [
      "xp",
@@ -1341,7 +1380,7 @@
     ]
    ],
    "desc": [
-    "The floating rock from Create Aeronautics.",
+    "A bucket of Levitite Blend from Create Aeronautics.",
     "Hold one to tick this off. You keep it."
    ]
   },
@@ -1362,8 +1401,9 @@
    "icon": "minecraft:prismarine_crystals",
    "rewards": [
     [
-     "coins",
-     16
+     "item",
+     "minecraft:lantern",
+     1
     ],
     [
      "xp",
@@ -1452,14 +1492,20 @@
    ],
    "desc": [
     "You found everything under the valley.",
-    "",
-    "Prize: a &6Diamond Backpack&r and a &6Netherite Pickaxe&r.",
-    "Also an Advanced Magnet Upgrade. It pulls drops into your backpack."
+    "Prize: a &6Netherite Pickaxe&r and three backpack upgrades for miners.",
+    "Advanced Magnet pulls drops into your backpack.",
+    "Advanced Compacting packs ore and ingots into blocks.",
+    "Advanced Void deletes what you choose, like cobblestone."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:diamond_backpack",
+     "sophisticatedbackpacks:advanced_compacting_upgrade",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:advanced_void_upgrade",
      1
     ],
     [

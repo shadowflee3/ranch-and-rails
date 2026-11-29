@@ -30,7 +30,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["34B9AB90D51A034E"]
 			icon: {
 				count: 1
 				id: "create:track"
@@ -53,7 +52,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3889065702191823"]
 			icon: {
 				count: 1
 				id: "swem:western_saddle_brown"
@@ -76,7 +74,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["34B9AB90D51A034E"]
 			icon: {
 				count: 1
 				id: "waystones:warp_stone"
@@ -99,7 +96,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["1E5960AE7DF0D516"]
 			icon: {
 				count: 1
 				id: "waystones:warp_plate"
@@ -122,7 +118,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["5DB13E8FFF4574B0"]
 			icon: {
 				count: 1
 				id: "minecraft:map"
@@ -145,7 +140,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7DA0998B7A38908C"]
 			icon: {
 				count: 1
 				id: "comforts:sleeping_bag_white"

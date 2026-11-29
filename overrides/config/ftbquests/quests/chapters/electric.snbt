@@ -12,7 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6FB305A3F246C92F"]
 			id: "4564E571A4FD519E"
 			rewards: [
 				{
@@ -101,13 +100,8 @@
 					type: "item"
 				}
 				{
-					count: 8L
 					id: "5298F6225EC275DF"
-					item: {
-						count: 1
-						id: "mekanism:ingot_lead"
-					}
-					type: "item"
+					type: "checkmark"
 				}
 				{
 					count: 4L
@@ -381,7 +375,7 @@
 				}
 			]
 			x: 10.0d
-			y: -1.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["286969CB1A559072"]
@@ -963,6 +957,62 @@
 			y: -5.0d
 		}
 		{
+			dependencies: ["7166BB2E2E2668F0"]
+			id: "360A464D548D7ADB"
+			rewards: [
+				{
+					id: "6B4332AC055C6DD0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "574744DF36B8F53F"
+					item: {
+						count: 1
+						id: "mekanism:salt"
+					}
+					type: "item"
+				}
+				{
+					id: "3336B8B77E315D9A"
+					item: {
+						count: 1
+						id: "mekanism:basic_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "16451FB12CBEA6A8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "552CC5342AD90990"
+					item: {
+						count: 1
+						id: "mekanism:chemical_oxidizer"
+					}
+					type: "item"
+				}
+				{
+					id: "4C09ACCBE1B28BEE"
+					item: {
+						count: 1
+						id: "mekanism:rotary_condensentrator"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -5.0d
+		}
+		{
 			dependencies: ["5A7B4F8B96C0EA5E"]
 			id: "51E9A58B4FBFCA34"
 			rewards: [
@@ -1021,7 +1071,7 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["7166BB2E2E2668F0"]
+			dependencies: ["360A464D548D7ADB"]
 			id: "6E6CCAE7CAF2A95C"
 			rewards: [
 				{
@@ -1042,11 +1092,11 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 16
 					id: "1439FDAC1E273E01"
 					item: {
 						count: 1
-						id: "mekanism:salt"
+						id: "mekanism:basic_pressurized_tube"
 					}
 					type: "item"
 				}
@@ -1132,7 +1182,7 @@
 			id: "6C10FD2DF141FAED"
 			rewards: [
 				{
-					count: 4
+					count: 3
 					id: "622C73FC7D79D969"
 					item: {
 						count: 1
@@ -1150,16 +1200,7 @@
 					type: "item"
 				}
 				{
-					count: 4
 					id: "2E67DA4747AF1E19"
-					item: {
-						count: 1
-						id: "mekanism:upgrade_energy"
-					}
-					type: "item"
-				}
-				{
-					id: "6106AB634D4D0C1E"
 					type: "xp"
 					xp: 25
 				}
@@ -1175,6 +1216,64 @@
 				}
 			]
 			x: 16.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6C10FD2DF141FAED"]
+			icon: {
+				count: 1
+				id: "minecraft:diamond_ore"
+			}
+			id: "452C70B19362A1F3"
+			rewards: [
+				{
+					id: "1EDE7F5C6C0872E0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5C75233B4C0A558E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "33901CEF666E73A2"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_energy"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5AFC5BE876140B5E"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+				{
+					id: "4DA4A3FF78D06F88"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "77556AB7A1BA55E4"
+					type: "checkmark"
+				}
+			]
+			x: 18.0d
 			y: -1.0d
 		}
 		{
@@ -1227,7 +1326,6 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["6FB305A3F246C92F"]
 			id: "3644F0BE21952F1B"
 			rewards: [
 				{
@@ -2091,7 +2189,7 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["6C10FD2DF141FAED", "75396176B40E6126", "390E4CB2E6B07931"]
+			dependencies: ["0DAC234298D63D85", "43230B52F450A9D0"]
 			icon: {
 				count: 1
 				id: "mekanismgenerators:fusion_reactor_controller"
@@ -2151,7 +2249,7 @@
 					id: "4A154AE0E289B3CC"
 					item: {
 						count: 1
-						id: "mekanism:digital_miner"
+						id: "mekanism:enrichment_chamber"
 					}
 					type: "item"
 				}
@@ -2159,12 +2257,12 @@
 					id: "0EE3424EC3732271"
 					item: {
 						count: 1
-						id: "ae2:controller"
+						id: "ae2:drive"
 					}
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 14.0d
 			y: 0.0d
 		}
 	]
