@@ -555,6 +555,97 @@
    "source": "modrinth",
    "id": "alexs-mobs-continued-delight",
    "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "Biomes O' Plenty",
+   "source": "modrinth",
+   "id": "biomes-o-plenty",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "The Twilight Forest",
+   "source": "curseforge",
+   "id": 227639,
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Dungeons",
+   "source": "modrinth",
+   "id": "yungs-better-dungeons",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Mineshafts",
+   "source": "modrinth",
+   "id": "yungs-better-mineshafts",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Strongholds",
+   "source": "modrinth",
+   "id": "yungs-better-strongholds",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Desert Temples",
+   "source": "modrinth",
+   "id": "yungs-better-desert-temples",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Jungle Temples",
+   "source": "modrinth",
+   "id": "yungs-better-jungle-temples",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Ocean Monuments",
+   "source": "modrinth",
+   "id": "yungs-better-ocean-monuments",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Witch Huts",
+   "source": "modrinth",
+   "id": "yungs-better-witch-huts",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better Nether Fortresses",
+   "source": "modrinth",
+   "id": "yungs-better-nether-fortresses",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "YUNG's Better End Island",
+   "source": "modrinth",
+   "id": "yungs-better-end-island",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "When Dungeons Arise",
+   "source": "modrinth",
+   "id": "when-dungeons-arise",
+   "side": "both"
+  },
+  {
+   "group": "Worlds and dungeons",
+   "name": "Dungeons and Taverns",
+   "source": "modrinth",
+   "id": "dungeons-and-taverns",
+   "side": "both"
   }
  ]
 }

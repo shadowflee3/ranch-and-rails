@@ -258,6 +258,10 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 
 ## Known issues
 
+* With the world mods, 4 achievements don't load (two from When Dungeons Arise, plus `wander_add_map` and
+  `give_quest_trader_trade`) because an achievement they hang off isn't there. Nothing else is affected.
+* IDAS (Integrated Dungeons and Structures) was left out on purpose: it requires Quark, which changes a lot
+  of normal gameplay and overlaps Supplementaries.
 * Tre's Tack Shop 5.2.1 logs about 90 errors at boot: some of its own recipes and loot tables point at items
   it doesn't register. Those few recipes just don't load. It's a bug in that mod, not the pack.
 * Tre's Tack Shop's Modrinth page lists SWEM's old Modrinth project as a requirement. We get SWEM 1.6.14 from
@@ -378,6 +382,29 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
 | Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
 | Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |
+
+### Worlds and dungeons
+
+New biomes, better versions of normal dungeons, big new dungeons, and the Twilight Forest dimension.
+These only change land nobody has visited yet. Land you've already explored stays the same.
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Biomes O' Plenty | 21.1.0.14 | 2026-06-20 | both | modrinth |
+| The Twilight Forest | twilightforest-1.21.1-4.8.3345-universal.jar | 2026-03-22 | both | curseforge |
+| YUNG's Better Dungeons | 1.21.1-NeoForge-5.1.4 | 2024-12-01 | both | modrinth |
+| YUNG's Better Mineshafts | 1.21.1-NeoForge-5.1.1 | 2024-10-14 | both | modrinth |
+| YUNG's Better Strongholds | 1.21.1-NeoForge-5.1.3 | 2025-03-06 | both | modrinth |
+| YUNG's Better Desert Temples | 1.21.1-NeoForge-4.1.5 | 2025-03-07 | both | modrinth |
+| YUNG's Better Jungle Temples | 1.21.1-NeoForge-3.1.2 | 2024-11-21 | both | modrinth |
+| YUNG's Better Ocean Monuments | 1.21.1-NeoForge-4.1.2 | 2024-11-21 | both | modrinth |
+| YUNG's Better Witch Huts | 1.21.1-NeoForge-4.1.1 | 2024-10-14 | both | modrinth |
+| YUNG's Better Nether Fortresses | 1.21.1-NeoForge-3.1.5 | 2025-06-01 | both | modrinth |
+| YUNG's Better End Island | 1.21.1-NeoForge-3.1.2 | 2025-03-13 | both | modrinth |
+| When Dungeons Arise | 2.1.68 | 2025-10-26 | both | modrinth |
+| Dungeons and Taverns | v4.4.4+mod | 2024-09-29 | both | modrinth |
+| TerraBlender | 4.1.0.8 | 2025-01-05 | both | modrinth |
+| YUNG's API | 1.21.1-NeoForge-5.1.9 | 2026-09-16 | both | modrinth |
 
 ### Performance and visuals
 
