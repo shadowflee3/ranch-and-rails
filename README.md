@@ -32,6 +32,34 @@ on purpose so airship passengers don't get kicked for flying.
 
 These zips bundle third-party mod jars. They're for our private server group only. Don't post them publicly.
 
+## Auto-update (Prism Launcher)
+
+Players import `RanchAndRails-Prism-autoupdate.zip` into Prism once (Add Instance → Import → pick the zip).
+Every time they press Play, Prism runs `packwiz-installer-bootstrap.jar` first. It reads
+`packwiz/pack.toml` from GitHub and downloads only what changed. No jars are stored in this repo: each
+`packwiz/mods/*.pw.toml` holds the mod's official download link and its sha1, which the installer checks.
+
+Pack URL: `https://raw.githubusercontent.com/shadowflee3/ranch-and-rails/main/packwiz/pack.toml`
+
+Moving from an old instance: copy `options.txt` (keybinds and settings) from the old instance's
+`.minecraft` folder into the new one.
+
+### Shipping an update
+
+```sh
+# 1. make the change (mods.json, quests-src/, overrides/ ...) and run the rebuild steps above
+python3 tools/packwiz.py 1.1.1     # rewrite packwiz/ and the Prism zip with the new version
+git add -A && git commit -m "1.1.1: what changed"
+git push                           # players get it next time they press Play
+```
+
+Then copy the same changes to the server (mods/, config/, kubejs/) and restart it, or players and the
+server will not match. Quest-only and KubeJS-only changes can go live without a restart
+(`ftbquests reload`, `kubejs reload server-scripts`).
+
+Test before pushing: serve `packwiz/` with `python3 -m http.server 8765` and run
+`java -jar packwiz-installer-bootstrap.jar -g -s client http://127.0.0.1:8765/pack.toml` in an empty folder.
+
 ## Rebuild after changing the mod list
 
 ```sh

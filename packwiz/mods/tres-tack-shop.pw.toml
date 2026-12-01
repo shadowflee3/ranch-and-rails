@@ -1,0 +1,8 @@
+name = "Tre's Tack Shop"
+filename = "tretackshop-5.2.1--1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q9RjVt1K/versions/l1rrNKZ0/tretackshop-5.2.1--1.21.1.jar"
+hash-format = "sha1"
+hash = "e7154fc6010cdf9138f268cff1a3199aef4b8503"

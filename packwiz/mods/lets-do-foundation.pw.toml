@@ -1,0 +1,8 @@
+name = "[Let's Do] Foundation"
+filename = "letsdo-foundation-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+hash-format = "sha1"
+hash = "48ee531fe6830bfb715d3de3ae64686e570cf034"

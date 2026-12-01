@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:flight"
+display_name = "Flight"
+description = "Balloons, propellers and airships that can carry your horses."
+icon = "aeronautics:propeller_bearing"
+dependencies = ["rr:steel"]
+dependency_mode = "all"
+category = "Main Path"
+color = "#7fb3d5"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 40
+

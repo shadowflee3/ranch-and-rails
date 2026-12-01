@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_perfection"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "minecraft:nether_star"
+	}
+	id: "7B4C71A7663A1BF4"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46F7E5EF760CB500", "10413388FB43002B", "77C31C6AC096694C", "7B01A1B1C64DD4FE", "13682EE01E2B6C19", "23859477CA7BACAC", "1209CDCFFD877793", "7A84C49E60892A54", "0DE8C5AAB2805550", "0D75ADDC18C3F927"]
+			icon: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			id: "27D88B9E75BEC097"
+			rewards: [
+				{
+					id: "6D957A86B89D4517"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+				{
+					id: "3E7FD46596F03F88"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE32ED5A2A19D11"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+				{
+					id: "27F4FC7DAC8BD2AC"
+					item: {
+						count: 1
+						id: "minecraft:beacon"
+					}
+					type: "item"
+				}
+				{
+					id: "6DF36B0161EA0291"
+					item: {
+						count: 1
+						id: "swem:horse_armor_netherite"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F00F754A3635C67"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "1467A9D778C28C1F"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_wither"
+					}
+					type: "item"
+				}
+				{
+					id: "2CC1E6479D7D072F"
+					item: {
+						count: 1
+						id: "swem:trophy_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "070F0D960711D36E"
+					item: {
+						count: 1
+						id: "swem:trophy_silver"
+					}
+					type: "item"
+				}
+				{
+					id: "1BD0B97C21CC747F"
+					item: {
+						count: 1
+						id: "swem:trophy_bronze"
+					}
+					type: "item"
+				}
+				{
+					id: "7CC4375DF4F6F8A8"
+					item: {
+						count: 1
+						id: "swem:ribbon_champion"
+					}
+					type: "item"
+				}
+				{
+					id: "3A9694154522504B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_ghast"
+					}
+					type: "item"
+				}
+				{
+					id: "420CCB3A5F08E159"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_shulker"
+					}
+					type: "item"
+				}
+				{
+					id: "55DD4A1697581E05"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "gear"
+			size: 3.0d
+			tasks: [
+				{
+					id: "36CA43DA8B4F83BF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

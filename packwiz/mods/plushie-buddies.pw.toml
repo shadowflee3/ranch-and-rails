@@ -1,0 +1,8 @@
+name = "Plushie Buddies"
+filename = "plushie_buddies-1.0.1-neofroge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5hoSWfrw/versions/79cJi8lU/plushie_buddies-1.0.1-neofroge-1.21.1.jar"
+hash-format = "sha1"
+hash = "03aa8759bf907ab073c56116ba37849fef9f03bd"

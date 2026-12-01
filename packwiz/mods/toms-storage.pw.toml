@@ -1,0 +1,8 @@
+name = "Tom's Simple Storage"
+filename = "toms_storage-1.21-2.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar"
+hash-format = "sha1"
+hash = "592af3bc4768c804c4929af16961ca2a1a916942"

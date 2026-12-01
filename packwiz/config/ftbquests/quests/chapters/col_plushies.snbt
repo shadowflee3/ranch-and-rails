@@ -1,0 +1,1763 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_plushies"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "plushie_buddies:plushie_cat"
+	}
+	id: "4CAE2AAF11CB75BE"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cat"
+			}
+			id: "79AB85D7D9D5FC8B"
+			rewards: [
+				{
+					id: "73ADB2DD0B5DF50E"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "618C36BF13096654"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "150864668306A61B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_cat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cow"
+			}
+			id: "633F503FB21AC050"
+			rewards: [
+				{
+					id: "12E0C1C70691F4F7"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "68E1DEC5E40A98AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1D8DA582E8E52147"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_cow"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_chicken"
+			}
+			id: "01C8BE422E823DCF"
+			rewards: [
+				{
+					id: "7DD96F39FB9924EA"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "0100ACA18F1B12A8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "36D0C82F19A550C7"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_donkey"
+			}
+			id: "6BF09CB7632AAAD0"
+			rewards: [
+				{
+					count: 2
+					id: "164C5EC639CED6AB"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "2F6AC594806B95D7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "02970A4F5FED1D87"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_donkey"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_pig"
+			}
+			id: "0EF6E9FB3322F085"
+			rewards: [
+				{
+					id: "728C3F7E563DD1F3"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "338E1173140B55CD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "62211669A9E38B61"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_pig"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_sheep"
+			}
+			id: "1F1C1E1CF58B689A"
+			rewards: [
+				{
+					id: "339B227B189FB48C"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "76E5A9D09A7D75CE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "73A31BD7F59C837D"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_sheep"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_rabbit"
+			}
+			id: "38AC866EBE941E07"
+			rewards: [
+				{
+					id: "209897C8BFFF71D9"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "085C36219D81C7B9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "54D20A32C79E5902"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_rabbit"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_goat"
+			}
+			id: "0F70BD7F67B44588"
+			rewards: [
+				{
+					id: "37E3354BB83ED6F4"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "5C549BFE1601B26C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0FEF23921351CF8B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_goat"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79AB85D7D9D5FC8B", "633F503FB21AC050", "01C8BE422E823DCF", "6BF09CB7632AAAD0", "0EF6E9FB3322F085", "1F1C1E1CF58B689A", "38AC866EBE941E07", "0F70BD7F67B44588"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:fabric"
+			}
+			id: "6FEABD5954B71C09"
+			rewards: [
+				{
+					count: 8
+					id: "13301DACD9CE0AEF"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "284529298BFB03FA"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0733A82915D58248"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "65C7EC6A787BB876"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "16BA832C79379CBF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2C8C559ACB56646C"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_horse"
+			}
+			id: "2CFA35AD32E37987"
+			rewards: [
+				{
+					count: 2
+					id: "09BEEAB3D97B953E"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "7C61082BCEA37AE8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2D922909DAF35AFE"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_horse"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_mule"
+			}
+			id: "4AE8B253AE6305EA"
+			rewards: [
+				{
+					id: "6761CC1243588E0B"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "47BEC3C94EBC7B65"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6446627098AAAB08"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_mule"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_llama"
+			}
+			id: "1DD5B379E2CB8493"
+			rewards: [
+				{
+					id: "069703C08F1D1418"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "5837D6C8D9BA2621"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7882893B43D8E47F"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_llama"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_camel"
+			}
+			id: "3359C46BC70316DF"
+			rewards: [
+				{
+					id: "48373F8D87E5984A"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "7FF1454E2CF26425"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1239936DDE267662"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_camel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_wolf"
+			}
+			id: "0A279C9468AFD2CA"
+			rewards: [
+				{
+					id: "0B7D43D32B392257"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "1926B92545E4042B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4D283716B5090DA4"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_wolf"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_fox"
+			}
+			id: "688B703C6E9D2B9D"
+			rewards: [
+				{
+					count: 2
+					id: "7CFBBB9810791D12"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "2BC52BCF3536556B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4509D0818A30072A"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_fox"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_bee"
+			}
+			id: "147C303872978848"
+			rewards: [
+				{
+					id: "00F05AB59A67E996"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "52BFF4934C0969D8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1C81CA3EFCC37887"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_bee"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_parrot"
+			}
+			id: "4D46E1743A494DE1"
+			rewards: [
+				{
+					id: "181133DAFF00AB78"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "5E01CA87937744D5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "00F1DBE33AB491D5"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_parrot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["2CFA35AD32E37987", "4AE8B253AE6305EA", "1DD5B379E2CB8493", "3359C46BC70316DF", "0A279C9468AFD2CA", "688B703C6E9D2B9D", "147C303872978848", "4D46E1743A494DE1"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:fabric"
+			}
+			id: "7F03DE61A62F19AD"
+			rewards: [
+				{
+					count: 8
+					id: "492E2B84F87411F9"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "057576D3222E163F"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1B7131100288644D"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "5AAB73B8FEB9B28D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7B66F470BD1EF83A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2B9FA5242E4271D7"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_allay"
+			}
+			id: "6C968798FA9B1BF9"
+			rewards: [
+				{
+					id: "3CDC227A873EE399"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "29DB9581DFD866B6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "17DC8D0DEA06D40A"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_allay"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_axolotl"
+			}
+			id: "570CC23FB3C8D68C"
+			rewards: [
+				{
+					id: "717A32F5259B8E09"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "79A43DE5DF13328B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6E7D658BAED12FDA"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_axolotl"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_dolphin"
+			}
+			id: "3747ACA7D5AEED44"
+			rewards: [
+				{
+					count: 2
+					id: "4D01657C488A37B7"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "27E715A872032F84"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2D300F8D3C74C107"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_dolphin"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_armadillo"
+			}
+			id: "562517D4D850860B"
+			rewards: [
+				{
+					id: "7118BC133C21D9E2"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "218B6A4DAA300E43"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "07451AC9D85E24B7"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_armadillo"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_bat"
+			}
+			id: "59770A18F7BC53FE"
+			rewards: [
+				{
+					id: "3FE87937C765DCA8"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "758102F44A3B1F3F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "78C32522F8D69205"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_bat"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_panda"
+			}
+			id: "6AD00EDDAEA06452"
+			rewards: [
+				{
+					id: "6F9739F0C8AE2B35"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "5CBDACA6DAB8A3DD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7581E98B64D8AE7E"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_panda"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_polar_bear"
+			}
+			id: "3680797547BB263A"
+			rewards: [
+				{
+					id: "2198C4B6C51BCB35"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "26981FD80840E1A4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1235742F6B7DE48D"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_polar_bear"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_frog"
+			}
+			id: "42B018D8CAD526C7"
+			rewards: [
+				{
+					count: 2
+					id: "79EE58AC66E5DDEB"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "5DCE3D8C5EF2F3D7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3955B5F6167F6F3D"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_frog"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6C968798FA9B1BF9", "570CC23FB3C8D68C", "3747ACA7D5AEED44", "562517D4D850860B", "59770A18F7BC53FE", "6AD00EDDAEA06452", "3680797547BB263A", "42B018D8CAD526C7"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:fabric"
+			}
+			id: "232FAD7059B4E4E9"
+			rewards: [
+				{
+					count: 8
+					id: "13E61C3AD8F320FA"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AA1BE4F20936429"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "26A392BEB480269E"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "72469F7AFA66756F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0E7B334A67D7892D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "55AED126D050AA75"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_turtle"
+			}
+			id: "4269A0A7084CD634"
+			rewards: [
+				{
+					id: "6611026195E336B4"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "2CC346060BFCD76B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "70C410F74B8E74B6"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_turtle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_squid"
+			}
+			id: "5F91B88FDF58EF8F"
+			rewards: [
+				{
+					id: "33EC6CA7113A285D"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "0992BE32633A03C9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "110D9E0AFDC30D00"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_squid"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_glow_squid"
+			}
+			id: "1EBD564EDE201F23"
+			rewards: [
+				{
+					id: "43D5FB1FCAB15EC7"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "0D297AD954C16355"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "710652641494B57E"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_glow_squid"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_pufferfish"
+			}
+			id: "00556468F11B75C4"
+			rewards: [
+				{
+					id: "2CFC66FFCF9CC138"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "7956702568BC0098"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5A8E4D0830376991"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_pufferfish"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_sniffer"
+			}
+			id: "7DA8DE4F526DDE56"
+			rewards: [
+				{
+					count: 2
+					id: "64257F0BB9BCA997"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "6A183D611A1916A8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "71BC5F171EC2B320"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_sniffer"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_mooshroom"
+			}
+			id: "177CD08098A1A4F7"
+			rewards: [
+				{
+					id: "4BD3FDA1F6F10BF5"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "7623B8E89495814A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7A0ED50E93A13E84"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_mooshroom"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_villager"
+			}
+			id: "620CD46FD4664198"
+			rewards: [
+				{
+					id: "71BB2F94BA05E62A"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "22B0ED439B191838"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "72642116C8A737B8"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_villager"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_iron_golem"
+			}
+			id: "6D0830D87010F4B2"
+			rewards: [
+				{
+					id: "6108CF2DCFAF80DE"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "4F7A08A060834D86"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0A5662B38E2665F1"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_iron_golem"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["4269A0A7084CD634", "5F91B88FDF58EF8F", "1EBD564EDE201F23", "00556468F11B75C4", "7DA8DE4F526DDE56", "177CD08098A1A4F7", "620CD46FD4664198", "6D0830D87010F4B2"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:fabric"
+			}
+			id: "72486AAEA776DAAF"
+			rewards: [
+				{
+					count: 8
+					id: "72AFFBA2546C726E"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2E77D2D2960F37E1"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1469A53738CB9D3F"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "6231F2B18E428053"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "42FB2E8C931C7BF7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4A280BF7F99E4C88"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_creeper"
+			}
+			id: "606B6022C2F5D277"
+			rewards: [
+				{
+					id: "2A00F03D5680AF7A"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "7904B2285012F352"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0B03FBE6B1CD1D70"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_creeper"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_zombie"
+			}
+			id: "15ADF8818A40F5D8"
+			rewards: [
+				{
+					count: 2
+					id: "5389CC78AD646B0C"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "19B4E8AF61042F05"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "06423D76EC6B2D11"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_zombie"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_skeleton"
+			}
+			id: "42B5929066D873B2"
+			rewards: [
+				{
+					id: "67C14BF18FFCEC31"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "568D3206A3AB9431"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6F46DD2AF7F8FE8B"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_skeleton"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_spider"
+			}
+			id: "47886EB8A654BCE5"
+			rewards: [
+				{
+					id: "3FF3C99FC9C7BF42"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "7031FA2E153E4B65"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5DEF3AD5EA8F8B34"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_spider"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_enderman"
+			}
+			id: "0E7C222AA695A760"
+			rewards: [
+				{
+					id: "432601714485956F"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					id: "0FB1EF648E0D8572"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5AA2C701853F70CD"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_enderman"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_witch"
+			}
+			id: "645EDA90A305AE53"
+			rewards: [
+				{
+					id: "0D0D46FDE95F4A1D"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					id: "7EE7BAC3C2484D4A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "41AF7C3EE39FC780"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_witch"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_slime"
+			}
+			id: "5B388CD88A179785"
+			rewards: [
+				{
+					count: 2
+					id: "3AC70F3135A38EFD"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "600F74DE31C3CB4B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7A82163366DE0972"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_slime"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_phantom"
+			}
+			id: "7DD872DDEE5123C9"
+			rewards: [
+				{
+					id: "0A217ACD0CFF826B"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
+					id: "64350EEB87BAD7AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0608B84932F21207"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_phantom"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["606B6022C2F5D277", "15ADF8818A40F5D8", "42B5929066D873B2", "47886EB8A654BCE5", "0E7C222AA695A760", "645EDA90A305AE53", "5B388CD88A179785", "7DD872DDEE5123C9"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:fabric"
+			}
+			id: "18D81E579FFD20E1"
+			rewards: [
+				{
+					count: 8
+					id: "71E676A00F4168B3"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "71C013CD0F468A61"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "762297E52CEEE72B"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					id: "06C7B0A3F3123FBD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "56EDA01933C6AE7E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1609C9A48A9213E8"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6FEABD5954B71C09", "7F03DE61A62F19AD", "232FAD7059B4E4E9", "72486AAEA776DAAF", "18D81E579FFD20E1"]
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_cat"
+			}
+			id: "13682EE01E2B6C19"
+			rewards: [
+				{
+					id: "56C9FED707E411E4"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_enderdragon"
+					}
+					type: "item"
+				}
+				{
+					id: "18F6690100A532D6"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_warden"
+					}
+					type: "item"
+				}
+				{
+					id: "4606BAF3CA95CF52"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_elder_guardian"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "5A64252BE0492F1D"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "087797DA2300A998"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "706DE22B0589CED2"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "073D716EE6E991E1"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "166E7F121275DA7A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "33191C96F713BAA5"
+					type: "checkmark"
+				}
+			]
+			x: 13.75d
+			y: 2.5d
+		}
+	]
+}

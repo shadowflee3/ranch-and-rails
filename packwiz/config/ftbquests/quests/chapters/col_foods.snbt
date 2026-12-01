@@ -1,0 +1,1743 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_foods"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "farmersdelight:beef_stew"
+	}
+	id: "1C5D57442849DB3E"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			id: "1039D9B3BF75BC3F"
+			rewards: [
+				{
+					count: 2
+					id: "1316A0E8D97149F2"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "7713C2D4277B03EC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "671B1C04DAA5A378"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			id: "20637B112FE11ED2"
+			rewards: [
+				{
+					count: 3
+					id: "6B6D95D7387DC82A"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "0C9C212A9EAD9849"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4878BC946D671347"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			id: "0039A77CCB43A842"
+			rewards: [
+				{
+					count: 2
+					id: "0943E90B9529953A"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "256562471D12B264"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "38485EEE10A8AB7D"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cookie"
+			}
+			id: "37FFD906E6A53934"
+			rewards: [
+				{
+					id: "2F75904988370514"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "3AFC760FAA16A5BE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5F8A96EAEC41FCC8"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			id: "373389F37E365153"
+			rewards: [
+				{
+					count: 3
+					id: "722D84AD024B007D"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "7B8A75FC227B3F3F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2B0FBF7A782BDAC9"
+					item: {
+						count: 1
+						id: "minecraft:baked_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			id: "4A11E9D22809901B"
+			rewards: [
+				{
+					count: 2
+					id: "763CCC58A7E456E1"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "0B2DE4649AE10E51"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "334DCAFC9AB98EED"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:mushroom_stew"
+			}
+			id: "2516FBA59930BB58"
+			rewards: [
+				{
+					count: 2
+					id: "55C9AE13DA45CB89"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "7201850AC052582D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3386A04B06E5FBCA"
+					item: {
+						count: 1
+						id: "minecraft:mushroom_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			id: "1E0665A9D04BAF93"
+			rewards: [
+				{
+					count: 3
+					id: "3E5ED201D8D29730"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "1957E3A381355DA8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "359C19C4431ADA1C"
+					item: {
+						count: 1
+						id: "minecraft:cooked_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1039D9B3BF75BC3F", "20637B112FE11ED2", "0039A77CCB43A842", "37FFD906E6A53934", "373389F37E365153", "4A11E9D22809901B", "2516FBA59930BB58", "1E0665A9D04BAF93"]
+			icon: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "060EC46666021ACD"
+			rewards: [
+				{
+					id: "57989CE504EBB4E1"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "25D217A76E5E9442"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "637E7120647A3160"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "757016DDDBE67E2C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5C2ACD6FCF88C935"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			id: "20432CA2614093DE"
+			rewards: [
+				{
+					count: 2
+					id: "0AF1FA7B5CF581B0"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "3C59B59BF161792A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1259C6FDBEBC280E"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:fish_stew"
+			}
+			id: "6BF33842B94DFE1B"
+			rewards: [
+				{
+					id: "7FAB3943E7D19C98"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "42DCF439FB5184EA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "16D09345EAA3C8E9"
+					item: {
+						count: 1
+						id: "farmersdelight:fish_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:fried_rice"
+			}
+			id: "7B3A2018B0087C28"
+			rewards: [
+				{
+					count: 3
+					id: "7915BC9E362E860D"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "088FCAC398319A42"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "59BDEED80FB9BADE"
+					item: {
+						count: 1
+						id: "farmersdelight:fried_rice"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:vegetable_soup"
+			}
+			id: "189EA92D9EAAF9EA"
+			rewards: [
+				{
+					count: 2
+					id: "601B386DE400EE6A"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "23040F388C2EBADD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "44742898134F705E"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:chicken_soup"
+			}
+			id: "6FFB1097E1F5C3C5"
+			rewards: [
+				{
+					count: 2
+					id: "3626697CCDBFF0F9"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "17D5B9D5DA2D4AD7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5E348B7C01201F4A"
+					item: {
+						count: 1
+						id: "farmersdelight:chicken_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:pumpkin_soup"
+			}
+			id: "6CFAD45B8CAC2ECF"
+			rewards: [
+				{
+					count: 3
+					id: "4B06FEE757F67CDD"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "72165CF209DC7A58"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0F2CC10CFA3700F5"
+					item: {
+						count: 1
+						id: "farmersdelight:pumpkin_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:noodle_soup"
+			}
+			id: "48B33964244B6707"
+			rewards: [
+				{
+					count: 2
+					id: "0DB7701D827E7900"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "6E38DAFC7A00A3B3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "54AD499E76D90EEA"
+					item: {
+						count: 1
+						id: "farmersdelight:noodle_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:ratatouille"
+			}
+			id: "27012716B1B02666"
+			rewards: [
+				{
+					id: "4A7D80EE9D2D6D61"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "06AE088B9CEF54CE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "167E3082EB70A2E7"
+					item: {
+						count: 1
+						id: "farmersdelight:ratatouille"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["20432CA2614093DE", "6BF33842B94DFE1B", "7B3A2018B0087C28", "189EA92D9EAAF9EA", "6FFB1097E1F5C3C5", "6CFAD45B8CAC2ECF", "48B33964244B6707", "27012716B1B02666"]
+			icon: {
+				count: 1
+				id: "farmersdelight:stove"
+			}
+			id: "2A8F070F272FE9C8"
+			rewards: [
+				{
+					id: "320918A830292A3C"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5B57739B7C24431F"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB2F5375ABC399D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "234A13742EE977FA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "504B5D4C746FC49D"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:pasta_with_meatballs"
+			}
+			id: "048E44D9465EB872"
+			rewards: [
+				{
+					count: 3
+					id: "559D3E581A2A7873"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "35EF94079CE7C7B4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0094B6FBD6092407"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:steak_and_potatoes"
+			}
+			id: "47161EFACA972B5C"
+			rewards: [
+				{
+					count: 2
+					id: "6688A1A2306ABCC6"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "4100D7E0B16B0833"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "49B49072AA06E110"
+					item: {
+						count: 1
+						id: "farmersdelight:steak_and_potatoes"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:hamburger"
+			}
+			id: "27999BAC48F4670B"
+			rewards: [
+				{
+					count: 2
+					id: "4DA235E0B7C21019"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "11908CBB1BE8DA09"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "388AC50620EDB556"
+					item: {
+						count: 1
+						id: "farmersdelight:hamburger"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:bacon_and_eggs"
+			}
+			id: "2156F10C6677F6F6"
+			rewards: [
+				{
+					count: 3
+					id: "2F10EA1F38AA365C"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "26B193129C2D65BA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "564C270672FD27F7"
+					item: {
+						count: 1
+						id: "farmersdelight:bacon_and_eggs"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:dumplings"
+			}
+			id: "6AC2E7FD4C3F7440"
+			rewards: [
+				{
+					count: 2
+					id: "53CB440FF29F9E1F"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "04B5A8839616A547"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "613C75246BB9FA22"
+					item: {
+						count: 1
+						id: "farmersdelight:dumplings"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:stuffed_potato"
+			}
+			id: "1F5978850ABEA0D1"
+			rewards: [
+				{
+					id: "5B59BD1496037543"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "148049CF500E5533"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "587779D29C725739"
+					item: {
+						count: 1
+						id: "farmersdelight:stuffed_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:cabbage_rolls"
+			}
+			id: "07ABD1EE65D89BF1"
+			rewards: [
+				{
+					count: 3
+					id: "4D1CE773959E39D4"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "31994AF67E97AAF3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "20957543A70E02E7"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_rolls"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:mixed_salad"
+			}
+			id: "4430A6617CEB76F8"
+			rewards: [
+				{
+					count: 2
+					id: "5F15F5FAA0146BC9"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "37E4FA63F7DEF7DD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "50BCE7979D4F3C49"
+					item: {
+						count: 1
+						id: "farmersdelight:mixed_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["048E44D9465EB872", "47161EFACA972B5C", "27999BAC48F4670B", "2156F10C6677F6F6", "6AC2E7FD4C3F7440", "1F5978850ABEA0D1", "07ABD1EE65D89BF1", "4430A6617CEB76F8"]
+			icon: {
+				count: 1
+				id: "farmersdelight:skillet"
+			}
+			id: "70EBE35AA20FF892"
+			rewards: [
+				{
+					id: "79B2149BA33CC383"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+				{
+					id: "5F4E4097D0370B1A"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "27456CC0A0AFC5EC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D36AE84536DD129"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6EDDA72693BFB1CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4D4128E9413A6F71"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:barley_soup"
+			}
+			id: "7488B812FD579244"
+			rewards: [
+				{
+					count: 2
+					id: "558032BCE977BF96"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "0B942798619E03FC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3F0F751F95521ED9"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:oatmeal_with_strawberries"
+			}
+			id: "450D63B3131E9463"
+			rewards: [
+				{
+					count: 3
+					id: "788B9E2B1FE87C24"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "2DDA2F152D25C7ED"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6FE7C6A9C9684026"
+					item: {
+						count: 1
+						id: "farm_and_charm:oatmeal_with_strawberries"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:farmer_salad"
+			}
+			id: "4A820BE0D9A60C7C"
+			rewards: [
+				{
+					count: 2
+					id: "15E30273C648025D"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "3A458DBA2BB6DD95"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3EAC26AAB1CFFA47"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmer_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:goulash"
+			}
+			id: "47649EB80490433F"
+			rewards: [
+				{
+					id: "377509DCEEEA8C31"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "0B6BE01D2DDA94DE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "777B686783479788"
+					item: {
+						count: 1
+						id: "farm_and_charm:goulash"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:simple_tomato_soup"
+			}
+			id: "38901804DEA28840"
+			rewards: [
+				{
+					count: 3
+					id: "16E35DCD365DBB5C"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "06FF464A24A6327B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2CEF13429EE73BA3"
+					item: {
+						count: 1
+						id: "farm_and_charm:simple_tomato_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:oat_pancake"
+			}
+			id: "7690B1C9F9BF4400"
+			rewards: [
+				{
+					count: 2
+					id: "418617724733BBDA"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "283CEB17B4D4187B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5D90CFA617ACF145"
+					item: {
+						count: 1
+						id: "farm_and_charm:oat_pancake"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:roasted_corn"
+			}
+			id: "5CE898DEA2662A8C"
+			rewards: [
+				{
+					count: 2
+					id: "48963A102619ACCF"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "00A955D751AD7A5C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "35F7F5B42D44A8C4"
+					item: {
+						count: 1
+						id: "farm_and_charm:roasted_corn"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:farmers_breakfast"
+			}
+			id: "5ACEA005EA803219"
+			rewards: [
+				{
+					count: 3
+					id: "01ED2A4234DD1E5C"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "12FF231CC8F3927D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0009DA55DD2832C6"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmers_breakfast"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7488B812FD579244", "450D63B3131E9463", "4A820BE0D9A60C7C", "47649EB80490433F", "38901804DEA28840", "7690B1C9F9BF4400", "5CE898DEA2662A8C", "5ACEA005EA803219"]
+			icon: {
+				count: 1
+				id: "farm_and_charm:roaster"
+			}
+			id: "12481559CE81EFCE"
+			rewards: [
+				{
+					id: "5170B2C12DBE2166"
+					item: {
+						count: 1
+						id: "farm_and_charm:roaster"
+					}
+					type: "item"
+				}
+				{
+					id: "0827E89011689128"
+					item: {
+						count: 1
+						id: "farm_and_charm:crafting_bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "31C3B07CA3FC8AD2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0455F5FA6B4070AA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2B15DE7DE67FFD8C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1C85FAFA7D283F42"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:croissant"
+			}
+			id: "48CF97282437FB80"
+			rewards: [
+				{
+					count: 2
+					id: "785C3BEB371D484E"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "5D95C2DE63428F77"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "05EF462D1D0F0F9B"
+					item: {
+						count: 1
+						id: "bakery:croissant"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:strawberry_cake"
+			}
+			id: "42F652931E57CF10"
+			rewards: [
+				{
+					id: "4919E04ABDC00A7A"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "700D8F531D7FB484"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "653A13513EF9318C"
+					item: {
+						count: 1
+						id: "bakery:strawberry_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:bread_with_jam"
+			}
+			id: "46CF4F8905867150"
+			rewards: [
+				{
+					count: 3
+					id: "0B0923A54A9EE728"
+					item: {
+						count: 1
+						id: "minecraft:egg"
+					}
+					type: "item"
+				}
+				{
+					id: "4D45460D4C03D8E4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "414DB565384C0A1C"
+					item: {
+						count: 1
+						id: "bakery:bread_with_jam"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:baguette"
+			}
+			id: "564A27644C189658"
+			rewards: [
+				{
+					count: 2
+					id: "5EF7DEBE00608E69"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+				{
+					id: "276A9EF3E91A8D50"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "784D31AE7BDF0BC8"
+					item: {
+						count: 1
+						id: "bakery:baguette"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:waffle"
+			}
+			id: "60BCB488BC01B6AE"
+			rewards: [
+				{
+					count: 2
+					id: "3FC6FE7DBF829C1B"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "26E013A527261B1D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "496C95F43C11E820"
+					item: {
+						count: 1
+						id: "bakery:waffle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:linzer_tart"
+			}
+			id: "7BE0ABDE6DA9F936"
+			rewards: [
+				{
+					count: 3
+					id: "6C8262A1AD8A75EA"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "4C234D064DA0F155"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2262AD4CCAC6AEB8"
+					item: {
+						count: 1
+						id: "bakery:linzer_tart"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:chocolate_truffle"
+			}
+			id: "23A887F1A49CCD9F"
+			rewards: [
+				{
+					count: 2
+					id: "1901ED23433849C3"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "05BB7C476E1FD30E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0D4E543536B98662"
+					item: {
+						count: 1
+						id: "bakery:chocolate_truffle"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "bakery:sandwich"
+			}
+			id: "078E0D15823A1665"
+			rewards: [
+				{
+					id: "534E2C7653FACF0A"
+					item: {
+						count: 1
+						id: "farm_and_charm:butter"
+					}
+					type: "item"
+				}
+				{
+					id: "584D96ACFCC17B5C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7CC3F384FB4B6529"
+					item: {
+						count: 1
+						id: "bakery:sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["48CF97282437FB80", "42F652931E57CF10", "46CF4F8905867150", "564A27644C189658", "60BCB488BC01B6AE", "7BE0ABDE6DA9F936", "23A887F1A49CCD9F", "078E0D15823A1665"]
+			icon: {
+				count: 1
+				id: "bakery:baker_station"
+			}
+			id: "7A36EED6A2914A98"
+			rewards: [
+				{
+					id: "0BE3495B8E81B77B"
+					item: {
+						count: 1
+						id: "bakery:baker_station"
+					}
+					type: "item"
+				}
+				{
+					id: "765D01A39CCACB0F"
+					item: {
+						count: 1
+						id: "bakery:rolling_pin"
+					}
+					type: "item"
+				}
+				{
+					id: "59663CF758562A5A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "20C22C204CFC4531"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "04323EDBD64864B4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "31576365141F9377"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["060EC46666021ACD", "2A8F070F272FE9C8", "70EBE35AA20FF892", "12481559CE81EFCE", "7A36EED6A2914A98"]
+			icon: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			id: "77C31C6AC096694C"
+			rewards: [
+				{
+					id: "3891F677D06214C2"
+					item: {
+						count: 1
+						id: "farmersdelight:netherite_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "680F95337D9A5E48"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5745B628B5613638"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "4BEB4D4124AE105D"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "659CC2C69BC288E9"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "1D68A401B934F630"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "28C1C78AADFED6D9"
+					type: "checkmark"
+				}
+			]
+			x: 13.75d
+			y: 2.5d
+		}
+	]
+}

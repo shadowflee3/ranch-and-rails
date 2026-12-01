@@ -1,0 +1,598 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_airship"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "aeronautics:propeller_bearing"
+	}
+	id: "57913337478DA9AA"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7C756C6B6F692932"
+			rewards: [
+				{
+					id: "39C0611A6F702D93"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7BE963186B1A477E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "67B4CA3098DCD0FD"
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -4.75d
+		}
+		{
+			id: "41DCF1B11D76C733"
+			rewards: [
+				{
+					id: "71663CF9B1768B2B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "59BFA7BC676EBFBF"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "059F88B213DEBA50"
+					item: {
+						count: 1
+						id: "aeronautics:steam_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.75d
+		}
+		{
+			id: "004B2838D28A4BDC"
+			rewards: [
+				{
+					count: 2
+					id: "3336F89DDC245A51"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "490B4C6D0C359DFB"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "6C8726FF94817B92"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "30B117F36939377B"
+					item: {
+						count: 1
+						id: "aeronautics:levitite_blend_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -4.75d
+		}
+		{
+			dependencies: ["7C756C6B6F692932", "41DCF1B11D76C733", "004B2838D28A4BDC"]
+			icon: {
+				count: 1
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "23CF0E8139686E41"
+			rewards: [
+				{
+					count: 32
+					id: "0DF30D29E51AA83C"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE0A9C9B2A7BBF1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "62DC115BA1C8B23F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "37C1C6A791D748FD"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B728438D19D8CAD"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			id: "552D32B46677B87E"
+			rewards: [
+				{
+					id: "6108FE8176C20DE2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CD136F7444504B4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0C1431B552E91551"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "2329F049C1CB0522"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 4.75d
+		}
+		{
+			id: "026DD2A64AAEAB64"
+			rewards: [
+				{
+					count: 3
+					id: "6940CB651B4EE278"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3FB72A151326BD86"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "355718C6D013B9EE"
+					item: {
+						count: 1
+						id: "aeronautics:wooden_propeller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			id: "361C0CCACCB71B1E"
+			rewards: [
+				{
+					id: "336933E0EA13809D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7A8EF74847EF622B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "6EDE859FF1B0EF66"
+					item: {
+						count: 1
+						id: "aeronautics:andesite_propeller"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["552D32B46677B87E", "026DD2A64AAEAB64", "361C0CCACCB71B1E"]
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "38449D2527807E26"
+			rewards: [
+				{
+					count: 2
+					id: "5038FD6E7F8FD863"
+					item: {
+						count: 1
+						id: "aeronautics:smart_propeller"
+					}
+					type: "item"
+				}
+				{
+					id: "066DC2220126FC3F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "450B2FA41B6B4526"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3E425BF3D4141C55"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "64686F767FBED58F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			id: "414BD7A4CBBC40DD"
+			rewards: [
+				{
+					id: "10371FF5B8BA9800"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "47A3EA7B31A587CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "750D993AA5827674"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -2.25d
+		}
+		{
+			id: "04468225DCCA7A22"
+			rewards: [
+				{
+					count: 3
+					id: "071501D71C52FBD3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "12D3041D4AA687F6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "2A181BA9C8F9A0EE"
+					item: {
+						count: 1
+						id: "simulated:throttle_lever"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -0.75d
+		}
+		{
+			id: "3913FC614043FDEC"
+			rewards: [
+				{
+					id: "7A5A37B6C0701B2C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4A2CE87AFEB3E4F9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "6AB75726ED3DA28D"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.75d
+		}
+		{
+			id: "05F63DF81CD1CA3D"
+			rewards: [
+				{
+					count: 3
+					id: "2242CCA117A3E09C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "430D1C6C1912FB87"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "468F801E9D75BA95"
+					item: {
+						count: 1
+						id: "simulated:gyroscopic_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["414BD7A4CBBC40DD", "04468225DCCA7A22", "3913FC614043FDEC", "05F63DF81CD1CA3D"]
+			icon: {
+				count: 1
+				id: "simulated:steering_wheel"
+			}
+			id: "57EDDAB9AE63EB88"
+			rewards: [
+				{
+					id: "7F35B1BF47097097"
+					item: {
+						count: 1
+						id: "simulated:navigation_table"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "70F0DFAD51610F7D"
+					item: {
+						count: 1
+						id: "simulated:rope_winch"
+					}
+					type: "item"
+				}
+				{
+					id: "5A35AF617B67657B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1EAB881B51873A92"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7D5D1ECAE352511B"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4B64370BFF9055C5"
+					type: "checkmark"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["23CF0E8139686E41", "38449D2527807E26", "57EDDAB9AE63EB88"]
+			icon: {
+				count: 1
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "77670A057CF9E3F1"
+			rewards: [
+				{
+					id: "17456C2CDB325236"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "2342BCBE641E562B"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6DBA00DDB43E456B"
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0E9880C25EAD6D4F"
+					item: {
+						count: 1
+						id: "aeronautics:gyroscopic_propeller_bearing"
+					}
+					type: "item"
+				}
+				{
+					id: "65A4FB895B772EFF"
+					item: {
+						count: 1
+						id: "aeronautics:aviators_goggles"
+					}
+					type: "item"
+				}
+				{
+					id: "39E40A484BD2EC19"
+					item: {
+						count: 1
+						id: "aeronautics:music_disc_cloud_skipper"
+					}
+					type: "item"
+				}
+				{
+					id: "340B39A53764EAF5"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "77F497BEFA5C2EB2"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "57D2B78F4BC0D5B8"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

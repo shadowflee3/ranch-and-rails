@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:mechanical"
+display_name = "Mechanical Age"
+description = "Water wheels, millstones and your first Create machines."
+icon = "create:cogwheel"
+dependencies = []
+dependency_mode = "all"
+category = "Main Path"
+color = "#c9a26b"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 10
+

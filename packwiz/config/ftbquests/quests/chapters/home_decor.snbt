@@ -1,0 +1,1096 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "home_decor"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "handcrafted:oak_couch"
+	}
+	id: "5F0013BF3C50C162"
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7DC7E661FF05BCCE"
+			rewards: [
+				{
+					count: 4
+					id: "7AF5AD76D651FE5D"
+					item: {
+						count: 1
+						id: "handcrafted:white_cushion"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "74077306BA173E93"
+					item: {
+						count: 1
+						id: "handcrafted:white_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "6693C642F3DD92F5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2B910DB9582ED11C"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "40E900F0F2189E52"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "17EBE9B10FBF64F8"
+					item: {
+						count: 1
+						id: "handcrafted:hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "33F5C690A9817AD8"
+					item: {
+						count: 1
+						id: "another_furniture:furniture_hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "handcrafted:oven"
+			}
+			id: "675B3A309A02783C"
+			rewards: [
+				{
+					id: "05E5E38AFF681942"
+					item: {
+						count: 1
+						id: "handcrafted:oven"
+					}
+					type: "item"
+				}
+				{
+					id: "615ADFDFDDED0611"
+					item: {
+						count: 1
+						id: "handcrafted:kitchen_hood"
+					}
+					type: "item"
+				}
+				{
+					id: "7A00541F85DAB854"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "19C3828D07E8E434"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "65BF779F41866F4A"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["675B3A309A02783C"]
+			icon: {
+				count: 1
+				id: "handcrafted:wood_crockery_combo"
+			}
+			id: "79B3A2914DB07E71"
+			rewards: [
+				{
+					count: 4
+					id: "449989D79B824083"
+					item: {
+						count: 1
+						id: "handcrafted:wood_crockery_combo"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "29519D65422DF726"
+					item: {
+						count: 1
+						id: "handcrafted:berry_jam_jar"
+					}
+					type: "item"
+				}
+				{
+					id: "487900871A6AE09C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "14F2E2E0DD81ED2A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "043A01A99EBDB924"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["79B3A2914DB07E71"]
+			icon: {
+				count: 1
+				id: "supplementaries:jar"
+			}
+			id: "7C71B8EC80893159"
+			rewards: [
+				{
+					count: 4
+					id: "71CDED5A8BC20089"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "563881B92C44F48B"
+					item: {
+						count: 1
+						id: "supplementaries:sack"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "31094379AAE56252"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+				{
+					id: "662E276F13225587"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0B420D84950F4507"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "209E9044A93194F0"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "handcrafted:oak_couch"
+			}
+			id: "68D7EF1D28199A9A"
+			rewards: [
+				{
+					count: 8
+					id: "5C1E6AF560627916"
+					item: {
+						count: 1
+						id: "handcrafted:white_cushion"
+					}
+					type: "item"
+				}
+				{
+					id: "7D9221AE4801B877"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_coffee_table"
+					}
+					type: "item"
+				}
+				{
+					id: "3EFD8B845A52BBB8"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "68BCA24151882293"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1FB03DBA83BC5EFC"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68D7EF1D28199A9A"]
+			icon: {
+				count: 1
+				id: "handcrafted:stackable_book"
+			}
+			id: "04DC185AA392352E"
+			rewards: [
+				{
+					count: 4
+					id: "050DE54A8837DB4E"
+					item: {
+						count: 1
+						id: "handcrafted:stackable_book"
+					}
+					type: "item"
+				}
+				{
+					id: "001F968E3994A058"
+					item: {
+						count: 1
+						id: "supplementaries:clock_block"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "71047B3177F07B5C"
+					item: {
+						count: 1
+						id: "minecraft:bookshelf"
+					}
+					type: "item"
+				}
+				{
+					id: "720EED2665678F83"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7BE14D2127019682"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "21BED07218A312F3"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["04DC185AA392352E"]
+			icon: {
+				count: 1
+				id: "supplementaries:pedestal"
+			}
+			id: "3A3155BF3A83A1EB"
+			rewards: [
+				{
+					count: 2
+					id: "3B9369DBBF720A79"
+					item: {
+						count: 1
+						id: "supplementaries:pedestal"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1F02247A0C9BCF7A"
+					item: {
+						count: 1
+						id: "supplementaries:item_shelf"
+					}
+					type: "item"
+				}
+				{
+					id: "209EAD3997054DA1"
+					item: {
+						count: 1
+						id: "supplementaries:hat_stand"
+					}
+					type: "item"
+				}
+				{
+					id: "484086B7116A3CC7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2D6CEB6E9F03AB43"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B25636403AC3C86"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7A0551CD563AA6E8"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "handcrafted:oak_fancy_bed"
+			}
+			id: "36B6C3165FD24A58"
+			rewards: [
+				{
+					count: 4
+					id: "2F85357336A4028B"
+					item: {
+						count: 1
+						id: "handcrafted:white_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "73F4AB309585EA89"
+					item: {
+						count: 1
+						id: "handcrafted:white_cushion"
+					}
+					type: "item"
+				}
+				{
+					id: "253E2D749007A19C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3B324DBF10E50E07"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "420D3935ECCCF411"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36B6C3165FD24A58"]
+			icon: {
+				count: 1
+				id: "comforts:hammock_white"
+			}
+			id: "1EA72928382AC151"
+			rewards: [
+				{
+					count: 2
+					id: "212F99A60E494A5F"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_white"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5665429AB89263A9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6BEF3817F7A09497"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1C28AD3E6A834695"
+					item: {
+						count: 1
+						id: "comforts:rope_and_nail"
+					}
+					type: "item"
+				}
+				{
+					id: "17501E3B4135C587"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EA72928382AC151"]
+			id: "42099AEE7FC25701"
+			rewards: [
+				{
+					count: 4
+					id: "37BE120F7CEEA437"
+					item: {
+						count: 1
+						id: "plushie_buddies:fabric"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "252563F446CF4D96"
+					item: {
+						count: 1
+						id: "plushie_buddies:stuffing"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "181E4899E909878C"
+					item: {
+						count: 1
+						id: "plushie_buddies:thread"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B1B05B5C05DA398"
+					item: {
+						count: 1
+						id: "plushie_buddies:sewing_needle"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4013B3DF11FEA9B2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1D9DFD907C86FE6D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1E15437A702F9673"
+					item: {
+						count: 1
+						id: "plushie_buddies:workbench"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "supplementaries:faucet"
+			}
+			id: "345F1088F1C19131"
+			rewards: [
+				{
+					count: 2
+					id: "2ACDACCDB7F9FA16"
+					item: {
+						count: 1
+						id: "supplementaries:faucet"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "772D8904D4345F3D"
+					item: {
+						count: 1
+						id: "supplementaries:soap"
+					}
+					type: "item"
+				}
+				{
+					id: "4F6466222A3382FA"
+					item: {
+						count: 1
+						id: "minecraft:cauldron"
+					}
+					type: "item"
+				}
+				{
+					id: "1E0899AB2C092956"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "388826AD238A9FE9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "650547413CC358B2"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["345F1088F1C19131"]
+			icon: {
+				count: 1
+				id: "minecraft:white_carpet"
+			}
+			id: "003AA008C06C2A89"
+			rewards: [
+				{
+					id: "0B34795C97F737E4"
+					item: {
+						count: 1
+						id: "chipped:loom_table"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "41D53F4C1D4802AD"
+					item: {
+						count: 1
+						id: "minecraft:white_carpet"
+					}
+					type: "item"
+				}
+				{
+					id: "137FDC56CA47846C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1CB81CE1A83997D4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7DBAD184428C50BE"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "mcwlights:iron_chandelier"
+			}
+			id: "3896DE816DB9D18B"
+			rewards: [
+				{
+					id: "53CF9C8BC73E5173"
+					item: {
+						count: 1
+						id: "mcwlights:iron_chandelier"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1342E5852B7A7A29"
+					item: {
+						count: 1
+						id: "mcwlights:wall_lantern"
+					}
+					type: "item"
+				}
+				{
+					id: "656618F97363D79B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "641426EBD7D14D7F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "73DD6F54127E9A56"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3896DE816DB9D18B"]
+			icon: {
+				count: 1
+				id: "supplementaries:sconce"
+			}
+			id: "62D93C9ED5457B99"
+			rewards: [
+				{
+					count: 4
+					id: "598727D795BB6576"
+					item: {
+						count: 1
+						id: "supplementaries:sconce"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3CC2A82BCD2B0A2B"
+					item: {
+						count: 1
+						id: "mcwlights:golden_candle_holder"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "21BC2DC833413534"
+					item: {
+						count: 1
+						id: "minecraft:candle"
+					}
+					type: "item"
+				}
+				{
+					id: "130E582AF8F2A7CA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4DA1086BCFB0F671"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0B44C8915B5AD202"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["62D93C9ED5457B99"]
+			icon: {
+				count: 1
+				id: "minecraft:painting"
+			}
+			id: "6F00845BD640017F"
+			rewards: [
+				{
+					count: 8
+					id: "0A30073C331DE7B8"
+					item: {
+						count: 1
+						id: "minecraft:painting"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "02A2F9A8ABFD330F"
+					item: {
+						count: 1
+						id: "minecraft:item_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "0FDD29F7ACF06289"
+					item: {
+						count: 1
+						id: "handcrafted:fancy_painting"
+					}
+					type: "item"
+				}
+				{
+					id: "4E81212C3D3B6D7F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "40C3304E474FDE81"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0F4536A1D6E76CCB"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7DC7E661FF05BCCE"]
+			icon: {
+				count: 1
+				id: "another_furniture:white_curtain"
+			}
+			id: "07FFFC8EEFB3399F"
+			rewards: [
+				{
+					count: 8
+					id: "7AC1642C010A86C9"
+					item: {
+						count: 1
+						id: "another_furniture:white_curtain"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "681864D49DFED347"
+					item: {
+						count: 1
+						id: "mcwwindows:metal_curtain_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "579A170466E7B047"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0CDEE9E3049851DE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "38A359B3C5440A8D"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["07FFFC8EEFB3399F"]
+			icon: {
+				count: 1
+				id: "another_furniture:oak_shutter"
+			}
+			id: "3A2A18426EC83A3F"
+			rewards: [
+				{
+					count: 4
+					id: "40389FE62FDC0E1B"
+					item: {
+						count: 1
+						id: "supplementaries:flower_box"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "026A79596901D501"
+					item: {
+						count: 1
+						id: "minecraft:poppy"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0872AB21CC7B9302"
+					item: {
+						count: 1
+						id: "minecraft:cornflower"
+					}
+					type: "item"
+				}
+				{
+					id: "2342D38C4FD0F87E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1F6098B0E7DBC51F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "716AB4EB8B6729E2"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A2A18426EC83A3F"]
+			icon: {
+				count: 1
+				id: "handcrafted:terracotta_medium_pot"
+			}
+			id: "3A794A87A221ADE5"
+			rewards: [
+				{
+					count: 2
+					id: "69F7EFCAB9B2C3BD"
+					item: {
+						count: 1
+						id: "handcrafted:terracotta_medium_pot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "547AAC47C96189CC"
+					item: {
+						count: 1
+						id: "handcrafted:terracotta_wide_pot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "523E61499507BA8C"
+					item: {
+						count: 1
+						id: "minecraft:flowering_azalea"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "668566DBCE71178B"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "229867472B3B5969"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "28C2F4C76807675D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5526B4D53A1734DA"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7C71B8EC80893159", "3A3155BF3A83A1EB", "42099AEE7FC25701", "003AA008C06C2A89", "6F00845BD640017F", "3A794A87A221ADE5"]
+			icon: {
+				count: 1
+				id: "handcrafted:oak_couch"
+			}
+			id: "6A551B2A3113D8BE"
+			rewards: [
+				{
+					id: "58042CA65558DC87"
+					item: {
+						count: 1
+						id: "minecraft:jukebox"
+					}
+					type: "item"
+				}
+				{
+					id: "17711A393412090F"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_chirp"
+					}
+					type: "item"
+				}
+				{
+					id: "6FB75A309077A1C2"
+					item: {
+						count: 1
+						id: "supplementaries:safe"
+					}
+					type: "item"
+				}
+				{
+					id: "5F88BD023C955E4C"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_horse"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0E6C1A3B572089FC"
+					item: {
+						count: 1
+						id: "mcwlights:golden_chandelier"
+					}
+					type: "item"
+				}
+				{
+					id: "19A3107BAA96B020"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1248097CDD6167D3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2DD8FA7D4AAF2695"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 2.25d
+			tasks: [
+				{
+					id: "295D85CBEB33AAAC"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 0.75d
+		}
+	]
+}

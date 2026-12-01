@@ -1,0 +1,8 @@
+name = "GeckoLib"
+filename = "geckolib-neoforge-1.21.1-4.9.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/fTQxFFMT/geckolib-neoforge-1.21.1-4.9.5.jar"
+hash-format = "sha1"
+hash = "2fb214ad87ef129d260232f6786716b85e438d58"

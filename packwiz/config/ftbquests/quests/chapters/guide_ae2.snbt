@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_ae2"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "ae2:controller"
+	}
+	id: "55FFA17280BC31D7"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "ae2:drive"
+			}
+			id: "24E48B66953F4A89"
+			rewards: [
+				{
+					id: "06524B030365BDD6"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0CE462A5455DE53D"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:fluix_smart_cable"
+			}
+			id: "220BC90CAB87EA62"
+			rewards: [
+				{
+					id: "4B28D5C6FBD29B55"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4C85A6424C22C0ED"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:fluix_covered_dense_cable"
+			}
+			id: "2D02E4CB6EE25A4B"
+			rewards: [
+				{
+					id: "0F1A79B4577F8FF5"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5152CA6126E69A31"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:me_p2p_tunnel"
+			}
+			id: "576938D65BDEE396"
+			rewards: [
+				{
+					id: "0F41EA8A7AAE32D4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "61E98F83FDB0A9C1"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:item_storage_cell_4k"
+			}
+			id: "49EBCF9158763786"
+			rewards: [
+				{
+					id: "1733B0971C55E662"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3F12CBD09F27B176"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:cell_workbench"
+			}
+			id: "70F5E89AC54E96F9"
+			rewards: [
+				{
+					id: "6B0A6ADFDF7CDF80"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "4370678050E85DC6"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:pattern_provider"
+			}
+			id: "3081C5CFD79CC6F4"
+			rewards: [
+				{
+					id: "025F14FDF419998E"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "28B6E2F230E4574B"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:processing_pattern"
+			}
+			id: "641A49BD526F57FF"
+			rewards: [
+				{
+					id: "78A8C08917FC2595"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3621E6FD868D6522"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

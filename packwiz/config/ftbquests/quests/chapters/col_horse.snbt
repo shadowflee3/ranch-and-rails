@@ -1,0 +1,1070 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_horse"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "swem:brush"
+	}
+	id: "476868CCD2F77D2A"
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "swem:timothy_bale"
+			}
+			id: "4B37B42B6B294537"
+			rewards: [
+				{
+					count: 2
+					id: "5F11F4445E3AF071"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "2FCDFDC2D5928D2D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "775A0B9834808C9A"
+					item: {
+						count: 1
+						id: "swem:timothy_bale"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:alfalfa_bale"
+			}
+			id: "42461B4140188E76"
+			rewards: [
+				{
+					count: 2
+					id: "18BCF16B00661DE6"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "10283F70967CF51B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4AF6E5D132E7CFD5"
+					item: {
+						count: 1
+						id: "swem:alfalfa_bale"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:oat_bale"
+			}
+			id: "28675D86C740263B"
+			rewards: [
+				{
+					count: 2
+					id: "3122A81DC9DF6292"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "5624FA2AD3925C88"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0779935DF770276B"
+					item: {
+						count: 1
+						id: "swem:oat_bale"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:quality_bale"
+			}
+			id: "7174EA4FE113CED4"
+			rewards: [
+				{
+					count: 2
+					id: "2B561B95453F318E"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "1E5C92D2DF5FDCB8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3600E9388A206D29"
+					item: {
+						count: 1
+						id: "swem:quality_bale"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:sweet_feed"
+			}
+			id: "43AA331EF73275CC"
+			rewards: [
+				{
+					count: 2
+					id: "19E2650BD28029A9"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "12857A48132F2089"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "04BA7131E2B7D647"
+					item: {
+						count: 1
+						id: "swem:sweet_feed"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:sugar_cube"
+			}
+			id: "77B7ECE63394CC8B"
+			rewards: [
+				{
+					count: 2
+					id: "062FC15C9266BF81"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "71B650F493137FE8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "56505BA46ED9EB64"
+					item: {
+						count: 1
+						id: "swem:sugar_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:paddock_feeder"
+			}
+			id: "39F34A353EBBBB1A"
+			rewards: [
+				{
+					count: 2
+					id: "0D1BBA94B0E99E8D"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "024511588E243A29"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6B9C51AF04AC93B2"
+					item: {
+						count: 1
+						id: "swem:paddock_feeder"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:water_trough"
+			}
+			id: "532D96F98F97CF85"
+			rewards: [
+				{
+					count: 2
+					id: "5805C9D7E91312F6"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "0AF18F89DF5EC8B4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "597600A22FAB2068"
+					item: {
+						count: 1
+						id: "swem:water_trough"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B37B42B6B294537", "42461B4140188E76", "28675D86C740263B", "7174EA4FE113CED4", "43AA331EF73275CC", "77B7ECE63394CC8B", "39F34A353EBBBB1A", "532D96F98F97CF85"]
+			icon: {
+				count: 1
+				id: "swem:quality_bale"
+			}
+			id: "05A33167E6D7468A"
+			rewards: [
+				{
+					count: 16
+					id: "00AA2DC6167D357B"
+					item: {
+						count: 1
+						id: "swem:quality_bale"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23F38C14CD4A4435"
+					item: {
+						count: 1
+						id: "swem:sweet_feed"
+					}
+					type: "item"
+				}
+				{
+					id: "6A57CAEB18F48480"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "64C7D1590210768F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "78C63CD61599DE1B"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:brush"
+			}
+			id: "65D43AF818767FA0"
+			rewards: [
+				{
+					count: 2
+					id: "5E444B8C86A3BBC3"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A5869CF25082BF8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4A193722143CDF23"
+					item: {
+						count: 1
+						id: "swem:brush"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:hose"
+			}
+			id: "1F83ABFA22FDF7A1"
+			rewards: [
+				{
+					count: 2
+					id: "5CE9767F86456687"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "18384F11B6791BD3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1496C293425D54CE"
+					item: {
+						count: 1
+						id: "swem:hose"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:whistle"
+			}
+			id: "2C6AD434ABE3B742"
+			rewards: [
+				{
+					count: 2
+					id: "29C6C170E463DE48"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "4A2E4F38B9153228"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6B0B1DAA15B8FD5D"
+					item: {
+						count: 1
+						id: "swem:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:tracker"
+			}
+			id: "4A1C25359CE96D5A"
+			rewards: [
+				{
+					count: 2
+					id: "5FA42DB7A61D7D65"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "3AA47B603C38E21F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "609F30CDAD1A1BFF"
+					item: {
+						count: 1
+						id: "swem:tracker"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:vet_check_bag"
+			}
+			id: "242FA8B09071AF79"
+			rewards: [
+				{
+					count: 2
+					id: "7360ED8661A84623"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "1C4726C6D360E625"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "08C1B0ECCDD59346"
+					item: {
+						count: 1
+						id: "swem:vet_check_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:measurement_tool"
+			}
+			id: "6047D3DB27ABC771"
+			rewards: [
+				{
+					count: 2
+					id: "6375B08495B8A8C6"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "1BED6CF0B82F2C02"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0458400550DF5CA3"
+					item: {
+						count: 1
+						id: "swem:measurement_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:fence_tool"
+			}
+			id: "1D9F687E3F4CE1DD"
+			rewards: [
+				{
+					count: 2
+					id: "48B6203E7CB50341"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "5F16EFC1ACEA152A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "487C07F5FEEE126A"
+					item: {
+						count: 1
+						id: "swem:fence_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:helmet_riding"
+			}
+			id: "7F716E5DFFD12124"
+			rewards: [
+				{
+					count: 2
+					id: "4B15FDB6D9D36DB8"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "71ECE15921376B86"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5B243C2884C7D35C"
+					item: {
+						count: 1
+						id: "swem:helmet_riding"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["65D43AF818767FA0", "1F83ABFA22FDF7A1", "2C6AD434ABE3B742", "4A1C25359CE96D5A", "242FA8B09071AF79", "6047D3DB27ABC771", "1D9F687E3F4CE1DD", "7F716E5DFFD12124"]
+			icon: {
+				count: 1
+				id: "swem:all_xp_potion"
+			}
+			id: "51CF29AB1A9DF809"
+			rewards: [
+				{
+					id: "56B3415F79BF8916"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6A19C7917A1B78B7"
+					item: {
+						count: 1
+						id: "swem:light_shavings"
+					}
+					type: "item"
+				}
+				{
+					id: "3D4096F9199F089B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "64E616AF16F58911"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6A207C3D5FC85E41"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:toy_jolly_ball"
+			}
+			id: "0E9501EBF3829F98"
+			rewards: [
+				{
+					count: 2
+					id: "562A14543AAD74BD"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "38690B79643275F5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "620256CC85275386"
+					item: {
+						count: 1
+						id: "swem:toy_jolly_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:toy_lick_salt"
+			}
+			id: "3E62B59F3827ADF7"
+			rewards: [
+				{
+					count: 2
+					id: "4D97393FD4F460F1"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "750943C9D53C0A46"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "01F1B288DF4A0E3B"
+					item: {
+						count: 1
+						id: "swem:toy_lick_salt"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:toy_scratchy_pole"
+			}
+			id: "31E63C0F38B44BF3"
+			rewards: [
+				{
+					count: 2
+					id: "67B6A7422F0E37EF"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "59BB196EBBE20F05"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6E66384897D2BE93"
+					item: {
+						count: 1
+						id: "swem:toy_scratchy_pole"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:toy_string_treats"
+			}
+			id: "73E5FED6197C7321"
+			rewards: [
+				{
+					count: 2
+					id: "0C1515219B7DAB57"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "4FC682D22CB79827"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7593EE8718485EE0"
+					item: {
+						count: 1
+						id: "swem:toy_string_treats"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:saddle_rack"
+			}
+			id: "6CA4868AD211D595"
+			rewards: [
+				{
+					count: 2
+					id: "6CC81602D8723550"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "4E49465E7595D32A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "59B5326E38F94C28"
+					item: {
+						count: 1
+						id: "swem:saddle_rack"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:bridle_rack"
+			}
+			id: "749A6BABEF7DDF56"
+			rewards: [
+				{
+					count: 2
+					id: "339CFD27519C1C36"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "3E5E0604AE571269"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "495E677FAB6E8205"
+					item: {
+						count: 1
+						id: "swem:bridle_rack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:horse_armor_rack"
+			}
+			id: "126BC5A4E64B634C"
+			rewards: [
+				{
+					count: 2
+					id: "279B32CAF20F3AEB"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "737FCE0D217E772E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "76B82D683D2D6A0A"
+					item: {
+						count: 1
+						id: "swem:horse_armor_rack"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:hitching_ring"
+			}
+			id: "426011532E1EB798"
+			rewards: [
+				{
+					count: 2
+					id: "162FE955BCAC7C64"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "74DA21C74AB90F70"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7805885C7F2A8665"
+					item: {
+						count: 1
+						id: "swem:hitching_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0E9501EBF3829F98", "3E62B59F3827ADF7", "31E63C0F38B44BF3", "73E5FED6197C7321", "6CA4868AD211D595", "749A6BABEF7DDF56", "126BC5A4E64B634C", "426011532E1EB798"]
+			icon: {
+				count: 1
+				id: "swem:all_xp_potion"
+			}
+			id: "2E8764123426CF99"
+			rewards: [
+				{
+					id: "6ECF2BD2719DBB34"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "77C1F00E64EF0313"
+					item: {
+						count: 1
+						id: "swem:hat_cowboy"
+					}
+					type: "item"
+				}
+				{
+					id: "1F939AFFB52F0D42"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58CD4C94991798A6"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "57174A20B08AEB35"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4879A6D24E11CB5E"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["05A33167E6D7468A", "51CF29AB1A9DF809", "2E8764123426CF99"]
+			icon: {
+				count: 1
+				id: "swem:brush"
+			}
+			id: "0DE8C5AAB2805550"
+			rewards: [
+				{
+					id: "66361104C57072AE"
+					item: {
+						count: 1
+						id: "swem:horse_armor_gold"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2BD1963CE7E59E0C"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "1C2308694C5979DD"
+					item: {
+						count: 1
+						id: "swem:quality_bale"
+					}
+					type: "item"
+				}
+				{
+					id: "252E7B755753AA4F"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "2FAFB0C65CE7F655"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "55F9DD9C929FDD3A"
+					type: "checkmark"
+				}
+			]
+			x: 13.75d
+			y: 1.25d
+		}
+	]
+}

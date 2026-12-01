@@ -1,0 +1,722 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "39e918c4432a1e667133daf5192450d59f3a3a3c924da0f9f045cd0eadd1b9dd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/animals.snbt"
+hash = "e02e9299baeb16260351ceb7b06c1b3240ef74f1ea88081cf1c19c126a8d6ed0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/brass.snbt"
+hash = "e3a3fbd2da1ba6d44aa7c637dcd6d96851f8e58bc4a974b9783b39bb7c61a8ff"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/building_shop.snbt"
+hash = "75dcb61f7f37cdc15b5c1b70758b10770e5fb3c5fadfd3c1d09013c5db6ed0b2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_airship.snbt"
+hash = "d22843df1b7ccff041b38ea9f3ee7955b8800b0ef7ccbb484c0d1baad0d3865a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_animal.snbt"
+hash = "ed747836adc3b22c841e4adffa4155a471fa9155bde83c55c6bd86139027d027"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_bakery.snbt"
+hash = "a2afa87626ebc4272a01bb684ebbd9d55c7b7c8978ac884da36f5f275f23ae12"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_brewery.snbt"
+hash = "fa36aa925e443183e0a4cff15499fd1bde6d1e4fc046a6c68a5da6082a8cadbf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_decor.snbt"
+hash = "1d3ebafb8f47f9e7eb1a07f6d343c6c96e6de264e9f69d44543537e1c3ef2a3f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_engineer.snbt"
+hash = "771de6165366e01589399bcad552a05b7f53478e822437bbc3b8e8d382744806"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_fish.snbt"
+hash = "45f13450b862113b8dfa83ecd296bbb97d17cc63fb58e33d99fe167c6873d32a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_greenhouse.snbt"
+hash = "8d65e042b435e72fc3d58479fe10cec813916291ba73b9a4d664e883193a48ad"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_pantry.snbt"
+hash = "5caa97305f07cd3e875bfffceef424ed597267667109eadb00c9813f3ec986cc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_stable.snbt"
+hash = "cdce333c72ef95522fb045dc4a524de6360c7f924dcbeed42b09efc40b8961ea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_vault.snbt"
+hash = "9afadc87213e3b08b6ff0e3bc3f76695158b4fe72902c210d217d94a40248f7e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bundle_workshop.snbt"
+hash = "a0a4c44b4169c6d7a86e7bbc6fda4a3d4273daceefc43db6782d85db4587d8d8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_crops.snbt"
+hash = "f6e38c7e50238d1e84f49c7788f888122703e36cdfb6c7c779caf7840908aaaf"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_drinks.snbt"
+hash = "57c71c91e7b64d5240f06d8f40cc087766b0c4ba401e8c0038382e644b96d6a5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_fish.snbt"
+hash = "954fa3f96ef32780091a1d2e0e5f6b8590080fca95593a4e01ffc95f095f03de"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_foods.snbt"
+hash = "9fa08571cf9a8a0ad97920da897ea901eb949d87c0f6bd6fbf6c8d132bec2cdb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_horse.snbt"
+hash = "8a0a099a57d7a5c7fc1610a538abae7e2d2e3f5ec01e7d2b86eab450bfcaa1d7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_machines.snbt"
+hash = "f8db2d69ca594b9bbbb9c1eac6eeb6a451a1f0964d0283dfb1233820d22c3484"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_minerals.snbt"
+hash = "48ca740579e28314ef74c5347e39681c05d5051ccd7459e390fea4955fbc959e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_perfection.snbt"
+hash = "23e8ed2f30d8dc3e041e7d7efbbd97e808fc3ae899ff3ecd24bdc82c578447c3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_plushies.snbt"
+hash = "15c2e9979be5a9eb96c4aeb749c6189faf12b868c6f525b793bb8c03eda7a443"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_seeds.snbt"
+hash = "c3200bf2f517f539d7d16e718c17c4c2b40db3cb547b8abb4730a26d52a91d86"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/col_tack.snbt"
+hash = "d1b4a9579dd03ae2087ffa0e6b0b854f27b715fe9b6816251efc5110e72bd84a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/combat_gear.snbt"
+hash = "54a8bd9c330388384c95c759423d503a37f2e8eab44c788ecc1411be9d2c2d28"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/decor_shop.snbt"
+hash = "8710bfe474b37eda1fa2874340e95f52e9495576a69046c5eb4b60b61fc094e8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/electric.snbt"
+hash = "5804cb5e0aa092e43a93af27b1db4b8e822cbacf0f8d40713b6dbd426d57ee83"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/endgame.snbt"
+hash = "ccdd91aa0e23c704a01cf843e73e53f9fbb4a4d92582f22f8fe9f67a1681efac"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/exploration.snbt"
+hash = "e8b57a1f9f4964dd38cd8ad48f5b96143898c289c32e91c702b71501ecb20024"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farm.snbt"
+hash = "ed7781d55b9d357ebce5b0c7eca43f29dd725597ff6b05e71fd6c5652ff627a2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/feed_shop.snbt"
+hash = "39fb6708536419c533e5431bac28dded9331af4f700e4af0f53d1d92994d4d46"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/fishing.snbt"
+hash = "05b7d0a6b48fee6004341058df568cf8bb85906ee143c6b57b9d1fe187549df0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/flight.snbt"
+hash = "c75fc00feb328d7118109af02bbb7b655844267d036ec1cf1d979bcc4f35edfb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/getting_started.snbt"
+hash = "4bf197ff65ca39a08e0d75cebe753d053555417d1be7a01f283c73bebe3706f3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_ae2.snbt"
+hash = "baec14ef6890a7e14254ab036c8ab8c80666d2761f5353ed4e68621b37e5e798"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_airships.snbt"
+hash = "656ea62bb4cb58b268d24527e9ac3f72711f03954840f17581a363467d58c774"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_create.snbt"
+hash = "d1102b37163008baf1b297a474af62981da08e9965c7e61a8be10d2df969982d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_economy.snbt"
+hash = "492ebe2019b091c2d38a700f454e8d07d6113eaf7c618b165941357aff9779c6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_engineering.snbt"
+hash = "51a3d9ff7cc3668d70ab35cec35305f9e4bd853aaccd4df32828e91a8b3f4669"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_horses.snbt"
+hash = "011b47e4596d6283a527c0d2c268084e697c33443aab6254c949c4a2524114ff"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_mekanism.snbt"
+hash = "435296ab6ad681d98520522ee6ac73b52af7d776c1dd9e2ab9e4550dae1f6ea3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_seasons.snbt"
+hash = "5be9f9765cf306df26dda091ddaedcf889ac35db949a2f6b2b6dfe87756cd5a2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guide_travel.snbt"
+hash = "86f62d5c373b5748cb1caf40de24692f9395117fb9d07030fd9fa1697c91ff0a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/home_decor.snbt"
+hash = "f030787add6a82c46fee11563f49de7a62c0c5c3eefee87e1b9d82dfbb3c50d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/homestead.snbt"
+hash = "dccf90af5037efcb1e9384b70fc0e72d109fbac30b04ed513a1fe8a25eeb6a1f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/horse_breeding.snbt"
+hash = "02a4f8d3857a3b0e0bb49e5bf2aa90ba83463b7e3e476c9a5fbe164d86248c6c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/horse_care.snbt"
+hash = "c1ad9dfc090d11e02a378b5a92341776963cc389e7a4fa7bd192854c28c7ec3d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/horse_stable.snbt"
+hash = "ddb81104ecd8dac4de6fcdb1f9aad6f5f3d9d49d91170b8c30e278877fd1041e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/horse_training.snbt"
+hash = "3a201f73663b4ed8fd933f8e95a9f41fc0b67038fea3bfcadaee62bd6d786ea6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kitchen.snbt"
+hash = "1b07a389c95329cced8b7999e12752cc5832c9f6c01561cd0e549b27309c7065"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/market.snbt"
+hash = "342bd700d7e84cd6cefbc60dcb510d1461b3455637b59d99adcabef030d64d81"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mechanical.snbt"
+hash = "958f08a24aba3cc9a8a5bc34ea00813878a0b5292ea35c749c7dc3e707cd8c53"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ranch_building.snbt"
+hash = "8de124aa8824ff5e5b0164d0647beadd426a59b5abae3b25e4f7561aefb2ded1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/rare_shop.snbt"
+hash = "8b56ba4d32bda3eb3f776f7a850cc5478643312b0507268a37f79ad235aeb4c0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/seed_shop.snbt"
+hash = "dff8071cf8150f7d1d9e62062c5cb37119be713454d8314a81918277144379eb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/steel.snbt"
+hash = "fc5b13d5b46deddd53520db8988bd216b7398826e4f3647e1257bb46b88290e4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/storage.snbt"
+hash = "287f04148e5ac3234dd4d6394280c777a87e81079af49d9c8798004d54bb088b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/town_building.snbt"
+hash = "146dc554e3c7b1ad850a647ea1de38f27795cd96bd2ba8f8691b8694d423c8d7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trail_riding.snbt"
+hash = "45745103033963e7a973874ab15677e5c105aeef066cadd4e16e8877d9dce70a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome.snbt"
+hash = "7ca4bce68f8b812252d00f915600220f8e46e9f89f9a787dca828598bd2bfa89"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/winery_brewery.snbt"
+hash = "fefea8e30b37e7ecc7fbe2f24e70cc791226503431b3f17b3d23bb0e7ff82352"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "c270d178fa37519ca49ed2d271781d01999e41883b6596d7c52c9c5736a57909"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "f3068e8894bd0e18cedcdc99125152c61da8ab136e8bbe6a43b4652516c1d6d4"
+
+[[files]]
+file = "config/progressivestages/stages/brass/progression.toml"
+hash = "9b886eebd00475c2becd3a4ffba02cf4663c48b5e752c6923023450747cf6650"
+
+[[files]]
+file = "config/progressivestages/stages/brass/stage.toml"
+hash = "77ac116abd8eb8833d1fc89d185f9c3bfb4fdacfc8416a7eff1c430d57217a7b"
+
+[[files]]
+file = "config/progressivestages/stages/electric/progression.toml"
+hash = "5b62e83624dfc4f8fa0756776bcff1cbd83334f516a1f93e9fa0092b1a873f7d"
+
+[[files]]
+file = "config/progressivestages/stages/electric/stage.toml"
+hash = "57c5cc226d615494f500c60c940a98d2ef3d041b63324a19e9c5cbb03ad37d57"
+
+[[files]]
+file = "config/progressivestages/stages/endgame/progression.toml"
+hash = "6188285e8334bf2ed74325a595229ac451de6b5e4c2ea75fe0b85f95080243df"
+
+[[files]]
+file = "config/progressivestages/stages/endgame/stage.toml"
+hash = "fbb6f0f4dc73db5dffb28365bf8c5c0f65480b82f4ca843bc32b088c20e70838"
+
+[[files]]
+file = "config/progressivestages/stages/flight/progression.toml"
+hash = "012c58dab379b0076d45ab6238d0c0d4cefd8d1051f786b1c7e5cf82a3cef437"
+
+[[files]]
+file = "config/progressivestages/stages/flight/stage.toml"
+hash = "79de1e617e8d586009983c77d52fb1f8c45b7d0625322a27294c33db711fb5d2"
+
+[[files]]
+file = "config/progressivestages/stages/mechanical/progression.toml"
+hash = "1f8605e58144e6073c370a772f83914736272444628fe8059c79a3f8fe9e51a4"
+
+[[files]]
+file = "config/progressivestages/stages/mechanical/stage.toml"
+hash = "c0fb747fdac198a4376a09addb11407dcb974f15b49da142b35385a868a652b9"
+
+[[files]]
+file = "config/progressivestages/stages/steel/progression.toml"
+hash = "2cb87268e92a816ee5c9acc81f796194fd52468d97beea94dc0c22cb2c18719b"
+
+[[files]]
+file = "config/progressivestages/stages/steel/stage.toml"
+hash = "bf4324d151c9743e73133b7dc2347ac3ca318e50e292146233d637352021ccd5"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "7e9fb86a2ac1abaf60038514ff4cc940b852c27ff5e60087df2cf2459044db76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_side.png"
+hash = "3a8b556c15ce8947158d3293c6662366f63aeb82db9c29ba4d6504c867c4d33f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_top.png"
+hash = "b1e2a3e2b3d9e42638526cda19d73f3c048f8f1cd0a3a8b46d84cc147269bdac"
+
+[[files]]
+file = "kubejs/server_scripts/recipes.js"
+hash = "7339a7330581683613c28544bebea2239b818c704941fae36b17d00b01665c52"
+
+[[files]]
+file = "kubejs/server_scripts/shipping_bin.js"
+hash = "f0a52b5c9071dd783450d86596699179c74709f1518405d13e19bfdfdf0e8110"
+
+[[files]]
+file = "kubejs/startup_scripts/shipping_bin.js"
+hash = "3e4712f006d39636d533e777ba15eb403aea03295e174d9a51f8e787afa34af3"
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "4b09d3ee1d3df38d224d796fa4875c061d8b0122dfcb26b1835d8c7a701ab693"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "e74d34a66cd110a193cfb3481ee30d12b0e03f118edec099e391dbf08787348d"
+metafile = true
+
+[[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "caf6c4d7b47594ae85c7d1b5bd3ac15c4a588e321aff5c98d1112b2a4e04b1da"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "e057e81006a8710e67e30bd83a06b3fb4340590394fe54e6269e3a5a48c46f76"
+metafile = true
+
+[[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "d89695db4599863c6fe275d735cb4ea26605df8bd096a00b6ba2ed9457bfcc41"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "2b76ed836cd3f2de485c58cba896a68116427a56be02d6001e7d62a6daf92312"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "51d63d169b62f12706f5b04ea1d9a2561b5a7fef98a3f9b9a4e449608b38e899"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "88215cb6e2dd2f9457d7424e0239c945ea61efa3fe25becc52c1ca04441f2037"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "4ec495a629e7a5dbca2cbf1d26eb7bb9bd1794410c7a3c4665e7403d8067d199"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "9f6370195457b1c21332e9d8ead5f9e1bc7af70023302fdc2e6d30ceee4e8e36"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "1a3b3828b7613810938115022af0372c727ac14f0951ba482ce8e816feb402b3"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "ca09b8c7471058f98c687a93bcbcb1ab9687e92a0e91fcb34d6097d445b13efa"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "b144fbfc967f79dfaee166ff3c0bb4cbaf48f08f450b92bccd9059f7b0025de5"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "5c468fde9301c74eca1d5bda7fd367ccc5152ccf0b5798e28280b3851d1aec2a"
+metafile = true
+
+[[files]]
+file = "mods/create-central-kitchen.pw.toml"
+hash = "cb4a3b8201d64b689ce41016fbffb6bcce70b540dd8f46eb0e2b4c44a86e5972"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "406a19b969a84bb0f7c07f1c62cde296ccfb9aed7240f02f7a7cfeba9940955b"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "0f9e653a1989fd186f4d268872a150f1fe84c0045d41559c5cb5321d86bf9c23"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "fc3636e729b3c7dcfa3bf2b7930d7f00e73f68a4545bd8ee230b26cac6f8266e"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "14718ec5468566bb8b95acdb6a57df7e75d613640d888c2af69669ffe8d6c234"
+metafile = true
+
+[[files]]
+file = "mods/every-compat.pw.toml"
+hash = "966f6997ce9329a2976cd5785839bafa224d9c74210c78adeb1adc7765093c18"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "8b102ca83c7f50dc729b206e1bcbe472807d32e8fa2e80165aa4012af2966eb8"
+metafile = true
+
+[[files]]
+file = "mods/farming-for-blockheads.pw.toml"
+hash = "23c841512334ade9c2c5eabccd106aad4de4e8f0834eaa3999853f895c15825b"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "4c13074da31dae6cb05af0e0693390f8c20c4b7cf9208b63e7800fffdcaa233e"
+metafile = true
+
+[[files]]
+file = "mods/filters-api.pw.toml"
+hash = "ec591c6ca42728790496b5b8190a3b8c4f8eb6dc05bbd2a8a4d178af613a4c6c"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks.pw.toml"
+hash = "73b74c3a64ef55651c5b30940611c363deaadfc619b3c4fa7a1311e90f8f7dea"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "5a72d69aabfdca564f8a2363a00fd1a35e1210f0a343b01850de9c03c0f69483"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "4b8a0daf8be7a45d34ccf1ef84dec47f53a7dc7b382773b6ea990f2446fd38d4"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "b5fd7a7df3ced34d6bf893a5d035e273a02854e0b0c642898c7ec388922793cf"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine.pw.toml"
+hash = "b13d724e34cd9c9010f3a11d4738f5a49bfbba6b2390cd85885515cb2331fa5f"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "05f87b960f203e02512943a2a251469f09c7e2373c325a1b50e1ddb8c895dbba"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "58eff66d1f88f1ecb161f52274c28c7bf808911fb003f032e875e0893c2537fa"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "9ffb4fa57443ffef4d9f425efcb5cf84bcd36f87003d11e96f3511630a636e52"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "3bc3599cc95c8b326a5744ec720f31d0141764addfca8d8e8f239359b9817f2d"
+metafile = true
+
+[[files]]
+file = "mods/immersiveengineering.pw.toml"
+hash = "1eb5f0c381938947a0e6e2927731142d8c18e02451483ff40a12eedfe6b0a183"
+metafile = true
+
+[[files]]
+file = "mods/iris-veil-compat.pw.toml"
+hash = "77341e737ed9bc007ecf9f8dc543e93177d584886d8490ff1a464ff9c7c7a667"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "07b8d895a54cb0b3f44ceb225cbbbba02705a699b69138a0904f1324f6fd3af0"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "f01133f037c01d5c0db70be8c5a7579dde8f487b33add967cd5a960506603566"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "e27a5d86d8b902c5e546e2e1d453ed73be9346444762e67a0eeee9b8675c665b"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-bakery-farmcharm-compat.pw.toml"
+hash = "806fb656c6349725e6a0eafa21c7e84b31db344a921740f91a36208976469774"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-brewery-farmcharm-compat.pw.toml"
+hash = "9fa246a0b21a4235460c757aca1c9a94641e1cc75256eeaee6acd2cdbc30f1de"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-farm-charm.pw.toml"
+hash = "da5a7f343840a91260e376d514f0aed460694a12c8af0dcf2e9d8ef63bca948d"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "800561f3794539e4355b6a888e1a9af653267420db482f75d9ca1313c5384a6b"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-herbalbrews.pw.toml"
+hash = "90fbc507b72a8e28de2d3b01cbda3af69b9a51505ed80d5dc7956ccdfabac96b"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-vinery.pw.toml"
+hash = "3fbfa85d446a60e74c15461c1bf666e7f4b8fedcfa346e8aaa7b328973068799"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "84fc8837d34e3bf3acc3e7f8f3ade094aae0f45fa704ecfdae75a2a986bffe26"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "0d0c0194abde618671ee2a851197c7c08223264c182e31de362aa63244c7058a"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "ca0de7cbe7a0449d7b7f0e9a809d5e3075dddec7d7d3b893c54c7901b6c7a8cf"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paintings.pw.toml"
+hash = "b43e22634c1447e0f6d01c883c4384b908ecd55185448c71d32a9428fcaad7eb"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "d5e57058cb26a38ceadf56c910a183ddeb90cac819098621013d888b08ff7c97"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "b61a4d29dface733820352b3e0f5645bb297e618e0e3c82173a6e06f1e79d1c2"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "1bc35d254927fa1c7bc60aba3555059fb4b98efc89e42bf36cc9df79337cca21"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "a8fb22c7730b3e7f77182d78e4784fed0bcb6505861dc0cce38814b945b29b53"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "6aa26656e73101e2366c614a1dae865595e2b3029ecc6679878ad108bf62cc1d"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "57bb8372b5f2d604f98e86e97e3b99719259ebfaa6360d956a3d4f6c6f6494aa"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "889deee2f31245a3d1895b2aa77ceec5483e6fa5e00bf0a645eb21ae66a7a113"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "8f90fe0e4fcdc8503648a8d7fe955d3e5ebed6508b69c38d2f04f83dfb3e6c6f"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "9a5602ec68d1211ef6a52d97d725a24818d863739ec9950c05e6cc0e05f2d89c"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "04058e3ca2f83ce558b1a7f97c013a5b1f0876c5e38a476ec7f6e68ea1535e7b"
+metafile = true
+
+[[files]]
+file = "mods/plushie-buddies.pw.toml"
+hash = "4f92fe7648abc222f4504c1edeee15f1e379b7a91ccf97bcd98580eca20654dc"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "582eb87e28509e321ee8e003ec6680d6775d793305bb25b94c83e3a54436791d"
+metafile = true
+
+[[files]]
+file = "mods/progressivestages.pw.toml"
+hash = "41afdf5afe5cf39ead6de8f61dc903a94f3a391088078b02d8141c6071b5831e"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "63129fbc993e777eb352ac1028ef959fa04264cfba9d3ad8c9cb93e631cee031"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e4e98a17bf3418623ac3b1d34716417d20b3458fe721f566dd42301961c2ff13"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "ac6671f269f12e6bdc06f515363aa02a8f64de233753309402327e25aff5573e"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "16c62920e28a927e23fbf6a8d56979d432dc91104738fd677184010131c47f5a"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "ed11a12b43d75b5852fa01451b5e66b9b8073eb3c8dd1a3d4f9afdeaf95ea100"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "afb648b9cf0ba5f67a13da37cf53df7d910c36ec49fdd26087333a3f2682e898"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "70bdbd4ef9ce1e04a5aad06a94f1768800695ab1d27d121b4bc6afc662097482"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "83d5e8771870bb018107ed9fb5473d19eb1d55df092acae648d02f839a07b081"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "36a5f2e6fb8abecf04ad153ec731c30abd3ef6d07dc8306b6d94ee0782930eb1"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "52446cd3ddaf5746ca6154fa4910771c976d80a81ecbbcbf8c331d74c5f3a04a"
+metafile = true
+
+[[files]]
+file = "mods/swem.pw.toml"
+hash = "6f91412b111b1e8e64e5ebf4c8fe60b09c4d2691b68a1de1b6f73d07f5643e4c"
+metafile = true
+
+[[files]]
+file = "mods/swemcull.pw.toml"
+hash = "21585e7b19341624c0d740557559b11f24b5f8cd2855503d8a5ab913469fa5a7"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "cc4284257c82df5512abc2ae963331e3d9bb3de17be277de5172793004f55cc5"
+metafile = true
+
+[[files]]
+file = "mods/tres-tack-shop.pw.toml"
+hash = "749ff903d47bfffd34a7f73aee85c8cc12a5d7c3d27ce6b358dfa66f92febeaf"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "426ed3dd46017944747f0601f8832d6f7d7b84aa6efbcb1d0b2ba7cc574b5156"
+metafile = true

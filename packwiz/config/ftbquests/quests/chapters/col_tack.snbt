@@ -1,0 +1,1046 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_tack"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "swem:adventure_saddle"
+	}
+	id: "1F448800824252C7"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "swem:western_saddle_white"
+			}
+			id: "74092B103C9BCDF8"
+			rewards: [
+				{
+					id: "28AFE43351EBAF0A"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "21202840B8DEEAEC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "4B137E1957FD5B7B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:western_bridle_white"
+			}
+			id: "4142A616D0056AE1"
+			rewards: [
+				{
+					id: "6D51F4B9B2D7167A"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "704D0270304296E6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "79908070F11711A9"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:western_blanket_white"
+			}
+			id: "6BAE1EAAE10ECAB3"
+			rewards: [
+				{
+					id: "6728D34A9AC8146C"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "0EF900B322E7E08F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "18332DB563831811"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_saddle_black"
+			}
+			id: "74D28A2253885AE5"
+			rewards: [
+				{
+					id: "14B128532132794F"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "0664AA6C6250B8FC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5E1839312B5B983D"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_bridle_black"
+			}
+			id: "3AD530954D08734D"
+			rewards: [
+				{
+					id: "45AB6A9D3C89AED1"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "0D23BBE4C5FB8622"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "4CC315C201496E07"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_blanket_white"
+			}
+			id: "6C7A0A953ED72A42"
+			rewards: [
+				{
+					id: "243D58F514F6A754"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "6B0E6CDD7BE0C51E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "217EEFABB3500DFB"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_breast_collar_black"
+			}
+			id: "0E4E6D4E0B301E8E"
+			rewards: [
+				{
+					id: "3F64CE924E2DB7B2"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "269CD917BAABB70B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "62929F5FE61F4019"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_girth_strap_black"
+			}
+			id: "2B303091EBC1860F"
+			rewards: [
+				{
+					id: "5F3671CF41DB64CC"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "07E193D5C92DC4D8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "65335A282F88B06D"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:english_leg_wraps_white"
+			}
+			id: "360B09C5E01137DD"
+			rewards: [
+				{
+					id: "04D998CE7EE18124"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "7B753CFE286FC400"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "394E5C0DF764D92D"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:halter_white"
+			}
+			id: "5866263180B6120A"
+			rewards: [
+				{
+					id: "3A419CA694188C7E"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "6807046317ACFE6E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5645720656FF1FF8"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:saddle_bag_white"
+			}
+			id: "6DAB8EC3CC5146C2"
+			rewards: [
+				{
+					id: "705BC9549E1A8FAE"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "0861666F0947627B"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "49C502EAC9BDF53C"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:pasture_blanket_white"
+			}
+			id: "289C0F40A2EAFA2C"
+			rewards: [
+				{
+					id: "55DABB859DDD38A3"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "1CA22A539D351882"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "466A1EB92927F298"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_saddle"
+			}
+			id: "15EE4ECCD8B9175D"
+			rewards: [
+				{
+					id: "33E48D299C47DBBD"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "5F508273320C4EA7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "3DF05289790D7459"
+					item: {
+						count: 1
+						id: "swem:adventure_saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_bridle"
+			}
+			id: "2C018F0A5FC5BB86"
+			rewards: [
+				{
+					id: "2AF3266973274145"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "068D90C07A1177DA"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "30316160B15C0314"
+					item: {
+						count: 1
+						id: "swem:adventure_bridle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_blanket"
+			}
+			id: "0BD138C9D5E4B93C"
+			rewards: [
+				{
+					id: "5759F8FBAA73EF8A"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "18E6C1A20DDC905E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "00BF38ED99246955"
+					item: {
+						count: 1
+						id: "swem:adventure_blanket"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_girth_strap"
+			}
+			id: "3C1B7966B261AF21"
+			rewards: [
+				{
+					id: "00378378E921CBB4"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "032043BC474782D8"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "50A69F728FE29121"
+					item: {
+						count: 1
+						id: "swem:adventure_girth_strap"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_breast_collar"
+			}
+			id: "2E55800735224A4D"
+			rewards: [
+				{
+					id: "2EDAAD99C4A07800"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "38A960E42A3DB77E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "520932D13F9E31AA"
+					item: {
+						count: 1
+						id: "swem:adventure_breast_collar"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:adventure_leg_wraps"
+			}
+			id: "28D1F448491E8F7C"
+			rewards: [
+				{
+					id: "05A173DF318785E6"
+					item: {
+						count: 1
+						id: "swem:leather_refined"
+					}
+					type: "item"
+				}
+				{
+					id: "1EFC501A0CF31481"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "28A3D83BD1334286"
+					item: {
+						count: 1
+						id: "swem:adventure_leg_wraps"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["74092B103C9BCDF8", "4142A616D0056AE1", "6BAE1EAAE10ECAB3", "74D28A2253885AE5", "3AD530954D08734D", "6C7A0A953ED72A42", "0E4E6D4E0B301E8E", "2B303091EBC1860F", "360B09C5E01137DD", "5866263180B6120A", "6DAB8EC3CC5146C2", "289C0F40A2EAFA2C", "15EE4ECCD8B9175D", "2C018F0A5FC5BB86", "0BD138C9D5E4B93C", "3C1B7966B261AF21", "2E55800735224A4D", "28D1F448491E8F7C"]
+			icon: {
+				count: 1
+				id: "swem:adventure_saddle"
+			}
+			id: "23859477CA7BACAC"
+			rewards: [
+				{
+					id: "5823D84C675E228C"
+					item: {
+						count: 1
+						id: "swem:horse_armor_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "78C05F01C628D22B"
+					item: {
+						count: 1
+						id: "swem:adventure_saddle_elven"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67EB9AE9092D3C1D"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "339827C160D5DE36"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "2FC88F0CCA73C7BE"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2C2F42CDA764CFB4"
+					type: "checkmark"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15EE4ECCD8B9175D", "2C018F0A5FC5BB86", "0BD138C9D5E4B93C", "3C1B7966B261AF21", "2E55800735224A4D", "28D1F448491E8F7C"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_leather"
+			}
+			id: "3B2A7976E7B4707B"
+			rewards: [
+				{
+					count: 6
+					id: "4F7E250C76BDC5BB"
+					item: {
+						count: 1
+						id: "minecraft:white_carpet"
+					}
+					type: "item"
+				}
+				{
+					id: "52273C83753D06C7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "032E5E438E5C4467"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "6C3490279CBCD4C2"
+					item: {
+						count: 1
+						id: "swem:horse_armor_leather"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3B2A7976E7B4707B"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_cloth"
+			}
+			id: "7DCEDCEEE63EF36F"
+			rewards: [
+				{
+					count: 6
+					id: "33121E629F63AED3"
+					item: {
+						count: 1
+						id: "swem:rivet_copper"
+					}
+					type: "item"
+				}
+				{
+					id: "720356B708432C3B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1FBF101A5AF85BDE"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5F2BD154AC821FB7"
+					item: {
+						count: 1
+						id: "swem:horse_armor_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7DCEDCEEE63EF36F"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_copper"
+			}
+			id: "294FB1817BF8CD8B"
+			rewards: [
+				{
+					count: 4
+					id: "1FAEFBF272141DF7"
+					item: {
+						count: 1
+						id: "swem:plate_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1CBBFFBACC2F778F"
+					item: {
+						count: 1
+						id: "swem:rivet_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "2E976EAA2DA18C30"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "15B95123A4D13FBA"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "34DE83E5DB3A0A73"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "1D94B12DAA8E1E55"
+					item: {
+						count: 1
+						id: "swem:horse_armor_copper"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["294FB1817BF8CD8B"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_iron"
+			}
+			id: "0BB4EF6E04B92C10"
+			rewards: [
+				{
+					count: 6
+					id: "18A8A4D26AC9DE9C"
+					item: {
+						count: 1
+						id: "swem:rivet_gold"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4BEDB6CFB9DA4FD2"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "06B3EB9CA080AB41"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "13BB23D44D73A9E4"
+					item: {
+						count: 1
+						id: "swem:horse_armor_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0BB4EF6E04B92C10"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_gold"
+			}
+			id: "3D397EF33AB0DFC3"
+			rewards: [
+				{
+					count: 4
+					id: "776C0DD74CF07C79"
+					item: {
+						count: 1
+						id: "swem:plate_diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "13847C42DC518846"
+					item: {
+						count: 1
+						id: "swem:rivet_diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "537AFDEE6BB4760E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6B1F94328A387DB0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4A679B336397F3E4"
+					item: {
+						count: 1
+						id: "swem:horse_armor_gold"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3D397EF33AB0DFC3"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_diamond"
+			}
+			id: "3546C8A4FB48ED3D"
+			rewards: [
+				{
+					id: "6E10ADF09E4C24A0"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					id: "64D719F7A586D2F2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E4A475DD9A41DDB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "445B1EEAEC73796E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "6D83ECBBA4285FA3"
+					item: {
+						count: 1
+						id: "swem:horse_armor_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3546C8A4FB48ED3D"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_netherite"
+			}
+			id: "5FA04EBCD40030FB"
+			rewards: [
+				{
+					count: 4
+					id: "3B49BBDE7C23A8EE"
+					item: {
+						count: 1
+						id: "swem:shining_amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5043B1B942CFA13C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "346056E32C78FD08"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0D3656373B7EC515"
+					item: {
+						count: 1
+						id: "swem:horse_armor_netherite"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5FA04EBCD40030FB"]
+			icon: {
+				count: 1
+				id: "swem:horse_armor_amethyst"
+			}
+			id: "210F133C61CEF58B"
+			rewards: [
+				{
+					id: "091D40F3190E4A10"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "129B8699073E1A8C"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7D34003962082E07"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1F60DF77C18638FA"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "60C2276F0558B308"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1F935730A2C37C17"
+					item: {
+						count: 1
+						id: "swem:horse_armor_amethyst"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 8.5d
+		}
+	]
+}

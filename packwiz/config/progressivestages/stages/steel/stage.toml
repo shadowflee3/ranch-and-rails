@@ -1,0 +1,21 @@
+[schema]
+version = 4
+
+[stage]
+id = "rr:steel"
+display_name = "Steam and Steel"
+description = "Coke ovens, steel and Immersive Engineering multiblocks."
+icon = "immersiveengineering:ingot_steel"
+dependencies = ["rr:brass"]
+dependency_mode = "all"
+category = "Main Path"
+color = "#8a8f96"
+hidden = false
+scope = "team"
+tags = ["ranch_and_rails", "main_path"]
+
+[display]
+frame = "goal"
+reveal = "always"
+sort_order = 30
+

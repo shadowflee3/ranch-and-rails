@@ -1,0 +1,877 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "rare_shop"
+	group: "163DE572F1755FB3"
+	icon: {
+		count: 1
+		id: "minecraft:beacon"
+	}
+	id: "4D9DD7A7A1B21619"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:slime_ball"
+			}
+			id: "40855079BB159D22"
+			rewards: [
+				{
+					count: 8
+					id: "4E7BDB933AD09769"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "47796517D5D43185"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "10994513E09DBBF1"
+			rewards: [
+				{
+					count: 4
+					id: "0C6C712BB8A7AC64"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "5EC4ECA3179A2DBF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:name_tag"
+			}
+			id: "16F3A56657917391"
+			rewards: [
+				{
+					count: 2
+					id: "10CF1A8D79201062"
+					item: {
+						count: 1
+						id: "minecraft:name_tag"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "66C91B06F922BEB0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:saddle"
+			}
+			id: "7FBD498D231981BD"
+			rewards: [
+				{
+					id: "55E824C43676DA99"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "674217474BB91323"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			id: "44FE1B89F4903BFA"
+			rewards: [
+				{
+					count: 4
+					id: "32586F66F3033D1B"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "27EC3D08AD6BE68A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "supplementaries:quiver"
+			}
+			id: "15EC77AE94CE11B1"
+			rewards: [
+				{
+					id: "6287965DB6364257"
+					item: {
+						count: 1
+						id: "supplementaries:quiver"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "071DF65451212D86"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:sentry_armor_trim_smithing_template"
+			}
+			id: "4C66F22F681879B6"
+			rewards: [
+				{
+					id: "1C6E462902C262C2"
+					item: {
+						count: 1
+						id: "minecraft:sentry_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "1AE6291F7F094038"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			id: "492214A9E131E2E0"
+			rewards: [
+				{
+					count: 16
+					id: "6259F6C6DC37E262"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "4A5A787D3E8F3380"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:star_worm"
+			}
+			id: "7B91B1CF6D1ADA51"
+			rewards: [
+				{
+					count: 8
+					id: "5F6111986EB51BC1"
+					item: {
+						count: 1
+						id: "swem:star_worm"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "256A3195DF2C0532"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "swem:all_xp_potion"
+			}
+			id: "5C6B58CBD9F7C881"
+			rewards: [
+				{
+					id: "53F8F47E080360FB"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5A7B07B5072B616E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:music_disc_blocks"
+			}
+			id: "1D74D6B41D6DF155"
+			rewards: [
+				{
+					id: "1C143073B3E7E0F7"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_blocks"
+					}
+					type: "item"
+				}
+				{
+					id: "5106AF238B498906"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_far"
+					}
+					type: "item"
+				}
+				{
+					id: "3880B50D8038522C"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_mall"
+					}
+					type: "item"
+				}
+				{
+					id: "7C2BDC76A26E1D53"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_mellohi"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "02251A46C615E516"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:music_disc_pigstep"
+			}
+			id: "48475A48813F5439"
+			rewards: [
+				{
+					id: "76D1E3D5719E76DB"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_pigstep"
+					}
+					type: "item"
+				}
+				{
+					id: "79E086EC9873CF36"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_otherside"
+					}
+					type: "item"
+				}
+				{
+					id: "12D524A0C932D6AD"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_relic"
+					}
+					type: "item"
+				}
+				{
+					id: "48BDC19C14791D7F"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_strad"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "6F1FB1A3207B94EA"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "plushie_buddies:plushie_bee"
+			}
+			id: "16BB6B7DE30BCF52"
+			rewards: [
+				{
+					id: "643A2A6562357A02"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_bee"
+					}
+					type: "item"
+				}
+				{
+					id: "4194E49C31843403"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_panda"
+					}
+					type: "item"
+				}
+				{
+					id: "0090C55F1E38F6AB"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_rabbit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "10E2341574CE3F08"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			id: "2928A339F033A5A2"
+			rewards: [
+				{
+					count: 2
+					id: "1A06B72BA61AFAC5"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "23E58B896D7620DF"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:sniffer_egg"
+			}
+			id: "65CC53CF07464B1E"
+			rewards: [
+				{
+					id: "79D5687FEC003D79"
+					item: {
+						count: 1
+						id: "minecraft:sniffer_egg"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "46BE128F3AA08805"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:trident"
+			}
+			id: "0D355D330680ABC3"
+			rewards: [
+				{
+					id: "03BC4D644D47704C"
+					item: {
+						count: 1
+						id: "minecraft:trident"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "66A2BE80EB89D1FC"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			id: "7C93924A003ED7B5"
+			rewards: [
+				{
+					id: "7034D3C25C4F6952"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "2E011B61DB6A65C2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			id: "3E52BD86CE96F69A"
+			rewards: [
+				{
+					id: "3D469ACB2DEBF5A8"
+					item: {
+						count: 1
+						id: "minecraft:netherite_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "12D802AE0FE55477"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+			id: "6DB8D8F3328A5FB9"
+			rewards: [
+				{
+					id: "0C53D2BC85EC1588"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "68E0E6273F4D8BE7"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+			}
+			id: "071DBF03046EDD0F"
+			rewards: [
+				{
+					id: "1D4F12A475D29000"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "01865F85A10CEC67"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			id: "16116BD8B444BFB6"
+			rewards: [
+				{
+					id: "1949C71BFCCA03C6"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "6F2E4530F9CAD062"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:dragon_head"
+			}
+			id: "24DF970C69C9F066"
+			rewards: [
+				{
+					id: "709949EBD8382357"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "54EC93868E57CE29"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			id: "1D2D552CA40FBACE"
+			rewards: [
+				{
+					id: "1B329549CEB6CD7E"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 6L
+					id: "1D29AD92799CE76D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+			}
+			id: "6FF57081F72D1488"
+			rewards: [
+				{
+					id: "06DD58597A6E5EE4"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "5A1E3C30C9BCDAC0"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			icon: {
+				count: 1
+				id: "minecraft:beacon"
+			}
+			id: "3584C58973E89CE3"
+			rewards: [
+				{
+					id: "7A028FA06C5D90FC"
+					item: {
+						count: 1
+						id: "minecraft:beacon"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "69BCACC7AA2D8975"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+	]
+}

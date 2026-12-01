@@ -1,0 +1,8 @@
+name = "SwemCull"
+filename = "swemcull-1.21.1-1.1.0.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9183/598/swemcull-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "5bbf26ec61d35dc4722d946bedf4f211de3989a0"

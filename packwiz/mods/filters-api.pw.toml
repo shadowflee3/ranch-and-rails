@@ -1,0 +1,8 @@
+name = "Filters API"
+filename = "filters-neoforge-1.1.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/naBrvjcq/versions/2cl6DiUN/filters-neoforge-1.1.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "1be9819040e39593bd938b51bf76281f282c02fc"

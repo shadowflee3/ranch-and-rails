@@ -1,0 +1,1472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "endgame"
+	group: "4EAE695AD1F489F7"
+	icon: {
+		count: 1
+		id: "mekanismgenerators:fusion_reactor_controller"
+	}
+	id: "01B29647535B406C"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7C6B9451E5C434A1"
+			rewards: [
+				{
+					count: 4
+					id: "2B73341E3D3834C7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "352800277187D79A"
+					item: {
+						count: 1
+						id: "mekanism:elite_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4D3CD02A19188C55"
+					item: {
+						count: 1
+						id: "mekanism:enriched_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "652E186194E078F2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "4D252602DFB85EF8"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "57E5876A450135AA"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C6B9451E5C434A1"]
+			id: "4326A332274946A2"
+			rewards: [
+				{
+					count: 4
+					id: "7378FE3BB5AD712C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "22641F42D31A075D"
+					item: {
+						count: 1
+						id: "mekanismgenerators:advanced_solar_generator"
+					}
+					type: "item"
+				}
+				{
+					id: "1BCF43B456950715"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "275F33E1B7636711"
+					item: {
+						count: 1
+						id: "mekanism:thermal_evaporation_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4135361C0355F7EB"
+					item: {
+						count: 1
+						id: "mekanism:thermal_evaporation_valve"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4326A332274946A2"]
+			id: "1ADFD5A588094819"
+			rewards: [
+				{
+					count: 4
+					id: "07E894A676FE6098"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5A519C6CA0FA932C"
+					item: {
+						count: 1
+						id: "mekanism:induction_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "7C97BE4976C81D2A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6B3A57F63ADB16A4"
+					item: {
+						count: 1
+						id: "mekanism:induction_port"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1ADFD5A588094819"]
+			id: "1FAFDDC5EB47655A"
+			rewards: [
+				{
+					count: 4
+					id: "1A8C61B466256306"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "536DDD428391182B"
+					item: {
+						count: 1
+						id: "mekanism:advanced_induction_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "5A26975CA4B36A96"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "48F2CB1F082A761A"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_cell"
+					}
+					type: "item"
+				}
+				{
+					id: "1C863A5C09CB5D1D"
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_provider"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7C6B9451E5C434A1"]
+			id: "5AD4B62133773EC5"
+			rewards: [
+				{
+					count: 4
+					id: "3227B25F2BD4FD2E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0DE00C58A7D3139D"
+					item: {
+						count: 1
+						id: "mekanism:advanced_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "1EBAFF48F3C1F3BE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "018B3FA0C7C0D907"
+					item: {
+						count: 1
+						id: "mekanism:electric_pump"
+					}
+					type: "item"
+				}
+				{
+					id: "5D81E43D4326E9FD"
+					item: {
+						count: 1
+						id: "mekanism:upgrade_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4326A332274946A2"]
+			id: "52E6803501EB1BF8"
+			rewards: [
+				{
+					count: 4
+					id: "425CDC02C0EA2C67"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6B92D65362A47299"
+					item: {
+						count: 1
+						id: "mekanism:advanced_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "1124F0D1A3E1E507"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "58CE94809814C0F0"
+					item: {
+						count: 1
+						id: "mekanism:solar_neutron_activator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["52E6803501EB1BF8", "5AD4B62133773EC5"]
+			id: "7F5735062A44E2C0"
+			rewards: [
+				{
+					count: 4
+					id: "728A0D781B745B62"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5F05E13A10C37884"
+					item: {
+						count: 1
+						id: "mekanism:elite_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "57F4345C355934A4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "381D8167BB06C3CD"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7C6B9451E5C434A1"]
+			id: "3CBDC3235729168E"
+			rewards: [
+				{
+					count: 4
+					id: "6D7B6FDB05BC27A0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "51547AEEE961394D"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "634FEA524D5B3BC3"
+					item: {
+						count: 1
+						id: "mekanism:block_bio_fuel"
+					}
+					type: "item"
+				}
+				{
+					id: "6B0DE3428E8FE50F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "182C9206FD6C5235"
+					item: {
+						count: 1
+						id: "mekanism:pressurized_reaction_chamber"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7B760CB9C007CF86"
+					item: {
+						count: 1
+						id: "mekanism:hdpe_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C6B9451E5C434A1"]
+			id: "154297A760785C15"
+			rewards: [
+				{
+					count: 2
+					id: "128FDB2B8B9EDB56"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0DB265A69063A25F"
+					item: {
+						count: 1
+						id: "mekanism:fluorite_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "383C638D57FC33E1"
+					item: {
+						count: 1
+						id: "mekanism:dust_sulfur"
+					}
+					type: "item"
+				}
+				{
+					id: "12269DB07F1983BA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1F26A635D7F6DA20"
+					item: {
+						count: 1
+						id: "mekanism:chemical_dissolution_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["154297A760785C15"]
+			id: "5DBA027F7607EBED"
+			rewards: [
+				{
+					count: 2
+					id: "000F23A6DDCD114C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0ACA4EADD36878DA"
+					item: {
+						count: 1
+						id: "mekanism:ingot_uranium"
+					}
+					type: "item"
+				}
+				{
+					id: "48B041E683B4CA81"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "40FBC26CA5AE36C7"
+					item: {
+						count: 1
+						id: "mekanism:isotopic_centrifuge"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DBA027F7607EBED"]
+			icon: {
+				count: 1
+				id: "mekanism:hazmat_mask"
+			}
+			id: "0CD1223D0331FF6D"
+			rewards: [
+				{
+					id: "2CD24027BEA82D8C"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
+				}
+				{
+					id: "29E7A05CB215171D"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_gown"
+					}
+					type: "item"
+				}
+				{
+					id: "08D735EFF667673D"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "3C4684F9D346310F"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "6093F64926D0AF43"
+					item: {
+						count: 1
+						id: "mekanism:geiger_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "4B2DC89D4D19A07C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "089537FC62D6B062"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5C817B040A71AD03"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5DBA027F7607EBED", "0CD1223D0331FF6D"]
+			id: "547DDF61A632F2B9"
+			rewards: [
+				{
+					id: "225533508ECD44A1"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "61D94A9740CAB866"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "7C0BB61F90B130FB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "36A8F056773D432F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_port"
+					}
+					type: "item"
+				}
+				{
+					id: "3D9EA21CA74B9616"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					type: "item"
+				}
+				{
+					id: "7A376E30A8B9B284"
+					item: {
+						count: 1
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["547DDF61A632F2B9"]
+			icon: {
+				count: 1
+				id: "mekanismgenerators:fission_reactor_port"
+			}
+			id: "368DF3DCF46CCF6B"
+			rewards: [
+				{
+					count: 4
+					id: "1F29429FAE9F973E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "09EAA60F02A4CA75"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "3BD575FA748A9687"
+					item: {
+						count: 1
+						id: "mekanism:dosimeter"
+					}
+					type: "item"
+				}
+				{
+					id: "2213DCAE598B70B8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5BA4EC3BA68A087C"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["368DF3DCF46CCF6B", "3CBDC3235729168E"]
+			id: "38013C495E2F2153"
+			rewards: [
+				{
+					id: "03605C6FAC378037"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3DDE034ED06F2947"
+					item: {
+						count: 1
+						id: "mekanism:radioactive_waste_barrel"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "11D25E79172F7ADF"
+					item: {
+						count: 1
+						id: "mekanism:dust_fluorite"
+					}
+					type: "item"
+				}
+				{
+					id: "5BF163A35FD9CF0A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7FF7C8F8516CF91D"
+					item: {
+						count: 1
+						id: "mekanism:pellet_polonium"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F5735062A44E2C0", "38013C495E2F2153"]
+			id: "49B6FC4A9377DC48"
+			rewards: [
+				{
+					id: "1DF89743F4F502DB"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "42968EED47AA0C82"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "63C603F42FE3EA60"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2C1D2B597218AB8B"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_control_circuit"
+					}
+					type: "item"
+				}
+				{
+					id: "33B22239BD67AE60"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					id: "404BF5B4341258CA"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0ED989A2E18C35D7"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_port"
+					}
+					type: "item"
+				}
+				{
+					id: "477E4EBF2D0EC314"
+					item: {
+						count: 1
+						id: "mekanismgenerators:laser_focus_matrix"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49B6FC4A9377DC48"]
+			id: "49B7F8B8F22392B4"
+			rewards: [
+				{
+					count: 4
+					id: "509401D8DA2FB862"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2A9A36ED86267005"
+					item: {
+						count: 1
+						id: "mekanism:laser"
+					}
+					type: "item"
+				}
+				{
+					id: "0AE3DFA3728C8F56"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6C3757660763563C"
+					item: {
+						count: 1
+						id: "mekanism:laser"
+					}
+					type: "item"
+				}
+				{
+					id: "27A446E81B861BD3"
+					item: {
+						count: 1
+						id: "mekanism:laser_amplifier"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49B7F8B8F22392B4"]
+			id: "4AF89B6B7C6711D3"
+			rewards: [
+				{
+					id: "4AA7FB8BFEF12933"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "64C0E1A9FC9CC751"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_energy_cube"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "4870E019A608DE52"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_universal_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "64EBDF7AE5D9D6CF"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_induction_provider"
+					}
+					type: "item"
+				}
+				{
+					id: "566255065C0EB186"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7C39AEBAC89F184D"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38013C495E2F2153"]
+			id: "64D8B921BB8C5E15"
+			rewards: [
+				{
+					id: "5C44A3E489719F3D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "42201AEA2627231B"
+					item: {
+						count: 1
+						id: "mekanism:module_energy_unit"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7FF4924B9EB217C8"
+					item: {
+						count: 1
+						id: "mekanism:module_base"
+					}
+					type: "item"
+				}
+				{
+					id: "35E12E1C5952E0C8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "029BA248A38A80C1"
+					item: {
+						count: 1
+						id: "mekanism:modification_station"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "43C04ADE1FC45081"
+					item: {
+						count: 1
+						id: "mekanism:module_base"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["64D8B921BB8C5E15"]
+			id: "498EDCA3C22CDFB4"
+			rewards: [
+				{
+					count: 2
+					id: "02C15DF3E5DBE6F2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B6F5D2067FD7FCC"
+					item: {
+						count: 1
+						id: "mekanism:module_energy_unit"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "43FB68B32AC50FF9"
+					item: {
+						count: 1
+						id: "mekanism:module_radiation_shielding_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "0BA6A424E0D9D125"
+					item: {
+						count: 1
+						id: "mekanism:module_vision_enhancement_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "42DB9CB518752B1C"
+					item: {
+						count: 1
+						id: "mekanism:module_nutritional_injection_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "7D07B285C70CF73B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "17BEA39DDB92A5F4"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "57855E3FF4A1E838"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+					type: "item"
+				}
+				{
+					id: "17B9163D1960C785"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_pants"
+					}
+					type: "item"
+				}
+				{
+					id: "08A2A05813533961"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["64D8B921BB8C5E15"]
+			id: "58DCD3956056BE49"
+			rewards: [
+				{
+					id: "4F3176E2BD62319B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "53DA4243F9CA6A96"
+					item: {
+						count: 1
+						id: "mekanism:module_excavation_escalation_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "1B0DE87E1DB1EAE5"
+					item: {
+						count: 1
+						id: "mekanism:module_vein_mining_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "04E739FFDAF91A73"
+					item: {
+						count: 1
+						id: "mekanism:module_farming_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "6E04855EF49DFF45"
+					item: {
+						count: 1
+						id: "mekanism:module_fortune_unit"
+					}
+					type: "item"
+				}
+				{
+					id: "657110EAAB7B0EB6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "49530C0AD49BFE5F"
+					item: {
+						count: 1
+						id: "mekanism:meka_tool"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4AF89B6B7C6711D3"]
+			id: "60E9EA8B8C26C48B"
+			rewards: [
+				{
+					count: 2
+					id: "535F380B607B850B"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "60B79684DBA01077"
+					item: {
+						count: 1
+						id: "mekanism:structural_glass"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "19A599B5EA3D4308"
+					item: {
+						count: 1
+						id: "mekanismgenerators:reactor_glass"
+					}
+					type: "item"
+				}
+				{
+					id: "72FE2B7D8062D1E0"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_chemical_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "2805794D2E0F81BB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 60L
+					id: "3B5DB536E9CD44B3"
+					item: {
+						count: 1
+						id: "mekanism:sps_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "735683C14D718F28"
+					item: {
+						count: 1
+						id: "mekanism:sps_port"
+					}
+					type: "item"
+				}
+				{
+					id: "298D57E0FEC8A130"
+					item: {
+						count: 1
+						id: "mekanism:supercharged_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60E9EA8B8C26C48B"]
+			id: "1E6D488C0685DB31"
+			rewards: [
+				{
+					count: 2
+					id: "17F376FD6CBFCBDA"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "326044F59E621DA9"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "54EA3A2CF40DFE6C"
+					item: {
+						count: 1
+						id: "minecraft:netherite_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "610ABDCD19879140"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+				{
+					id: "246C112D0F35A173"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "54A215F20A1E3C7B"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "45D483C0E75B57F8"
+			rewards: [
+				{
+					id: "1AE8F9CEC832D986"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "176E0A19BA55AD26"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_64k"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "16AFCDDA25A9D71F"
+					item: {
+						count: 1
+						id: "ae2:blank_pattern"
+					}
+					type: "item"
+				}
+				{
+					id: "5792D449BB4247F2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "61CF5C78803D0733"
+					item: {
+						count: 1
+						id: "ae2:16k_crafting_storage"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3B1DB4A70E3DD14D"
+					item: {
+						count: 1
+						id: "ae2:crafting_accelerator"
+					}
+					type: "item"
+				}
+				{
+					id: "7BBA6FFCD45DFF2C"
+					item: {
+						count: 1
+						id: "ae2:pattern_access_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45D483C0E75B57F8"]
+			id: "7B5021DAECDE097F"
+			rewards: [
+				{
+					id: "1A86907D543AE8E9"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3B5B073718928E09"
+					item: {
+						count: 1
+						id: "ae2:spatial_anchor"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "13CE2E7EAB878051"
+					item: {
+						count: 1
+						id: "ae2:fluix_smart_dense_cable"
+					}
+					type: "item"
+				}
+				{
+					id: "71C53FB1F00A6D18"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0AC04514B2FB60D2"
+					item: {
+						count: 1
+						id: "ae2:quantum_ring"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5F0C98925A88929E"
+					item: {
+						count: 1
+						id: "ae2:quantum_link"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7B5021DAECDE097F"]
+			id: "508283E79EC978BD"
+			rewards: [
+				{
+					id: "7201B80C9F938491"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "205C152E46B0ED06"
+					item: {
+						count: 1
+						id: "ae2:item_storage_cell_256k"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0F9FD31FF7C2F056"
+					item: {
+						count: 1
+						id: "minecraft:tnt"
+					}
+					type: "item"
+				}
+				{
+					id: "7EB543D73C934A0A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6004D8A32E82A8E8"
+					item: {
+						count: 1
+						id: "ae2:quantum_entangled_singularity"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["498EDCA3C22CDFB4", "60E9EA8B8C26C48B", "508283E79EC978BD"]
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "1554CCDBD28B6B65"
+			rewards: [
+				{
+					count: 2
+					id: "79E02FFAD59941FD"
+					item: {
+						count: 1
+						id: "numismatics:sun"
+					}
+					type: "item"
+				}
+				{
+					id: "30F3B1F64C43F9F8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "51CF4A942B442700"
+					item: {
+						count: 1
+						id: "swem:horse_armor_amethyst"
+					}
+					type: "item"
+				}
+				{
+					id: "604725A5842D4BBC"
+					item: {
+						count: 1
+						id: "minecraft:beacon"
+					}
+					type: "item"
+				}
+				{
+					id: "1F68632CEE8C008A"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "1CA989977563A764"
+					type: "checkmark"
+				}
+			]
+			x: 16.5d
+			y: 4.0d
+		}
+	]
+}

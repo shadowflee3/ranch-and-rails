@@ -1,0 +1,8 @@
+name = "Let's Do Farm & Charm"
+filename = "letsdo-farm_and_charm-neoforge-1.1.30.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HJetCzWo/versions/MHwqmUI6/letsdo-farm_and_charm-neoforge-1.1.30.jar"
+hash-format = "sha1"
+hash = "b9682783eba4ce1384b259497970e45095458056"

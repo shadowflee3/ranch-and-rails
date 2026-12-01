@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_mekanism"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "mekanism:configurator"
+	}
+	id: "3BAC68DC67E57131"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "mekanism:basic_universal_cable"
+			}
+			id: "74AC3D4AAB070D99"
+			rewards: [
+				{
+					id: "290AB21E6A13F556"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "231530106B0855F2"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:configuration_card"
+			}
+			id: "32A66D66A7A90904"
+			rewards: [
+				{
+					id: "664C79F501E79E52"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "662B3C5FF67BAF7B"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:basic_logistical_transporter"
+			}
+			id: "0340A247B3DDC93B"
+			rewards: [
+				{
+					id: "5E8D527EEAC7F75C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3BE4B458903FFB93"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:basic_tier_installer"
+			}
+			id: "2DF91D56FCB35DC9"
+			rewards: [
+				{
+					id: "793D297E4A2FE2F2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "491FFF7B5158A656"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:upgrade_speed"
+			}
+			id: "1D7DE9947C628DD1"
+			rewards: [
+				{
+					id: "15CB15559AA662D4"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "6CE5C70AC38CBDB6"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "7173F71CFA92F3EF"
+			rewards: [
+				{
+					id: "41D6375FFE0FE7DF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7E8B5AEE2A433F15"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:basic_chemical_tank"
+			}
+			id: "6567E47D4809C8F9"
+			rewards: [
+				{
+					id: "0FCD5098E3135CCA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "016B3AA524256C19"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mekanism:geiger_counter"
+			}
+			id: "1F290E27155CE2E5"
+			rewards: [
+				{
+					id: "6E14D53D0C70FC4A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2C812F020BCA111C"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

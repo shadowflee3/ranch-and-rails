@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_engineering"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "immersiveengineering:hammer"
+	}
+	id: "69CF4C6A289D5936"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:manual"
+			}
+			id: "1156B700AA263ADA"
+			rewards: [
+				{
+					id: "030A92EC74BD817B"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "54CCB137D9F6889C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:hammer"
+			}
+			id: "5E59394863AECCA0"
+			rewards: [
+				{
+					id: "574B2AC16D2372F7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7FE24664C9BB371F"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "5CEE52212693FF93"
+			rewards: [
+				{
+					id: "2946721E02E42129"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7654969EC8EE0826"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:wirecoil_copper"
+			}
+			id: "7A796EB543ECC531"
+			rewards: [
+				{
+					id: "1A700A0070D827CB"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "2A18103CCCCDF82A"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:connector_hv"
+			}
+			id: "43F43CA4CBCBD9BC"
+			rewards: [
+				{
+					id: "4D45BF4CC28E8E27"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0AFB9D0E4037A640"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:screwdriver"
+			}
+			id: "56A2F34A4CA253E0"
+			rewards: [
+				{
+					id: "5FC1F746D97A8B07"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3FAB4903F667C1B7"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:coresample"
+			}
+			id: "292E6390190266C3"
+			rewards: [
+				{
+					id: "0FD3C8DB9B7BE6FE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "0B1FD13399C4689B"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:cloche"
+			}
+			id: "44794DAB13636D0D"
+			rewards: [
+				{
+					id: "77696DC0D0E5AC53"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "1DC7C7E65773D28E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

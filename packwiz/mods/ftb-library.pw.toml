@@ -1,0 +1,8 @@
+name = "FTB Library"
+filename = "ftb-library-neoforge-2101.1.40.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9650/381/ftb-library-neoforge-2101.1.40.jar"
+hash-format = "sha1"
+hash = "e5f24391a447754dbc6d37d866981f47d67bb664"

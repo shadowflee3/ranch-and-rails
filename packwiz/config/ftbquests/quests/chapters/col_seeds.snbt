@@ -1,0 +1,1305 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "col_seeds"
+	group: "20B76C3F12ED49E1"
+	icon: {
+		count: 1
+		id: "minecraft:wheat_seeds"
+	}
+	id: "32ACEBB44200B9F4"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			id: "49578D1D72879D63"
+			rewards: [
+				{
+					count: 4
+					id: "12B6C4029A10058F"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "744BA258B04A6CF3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0F36DFD1123AE1BF"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:beetroot_seeds"
+			}
+			id: "7ED99C8514C1E72C"
+			rewards: [
+				{
+					count: 2
+					id: "1D868D9164E17E19"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "7F582A0FC20EE0EA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5E61DAA0F8524971"
+					item: {
+						count: 1
+						id: "minecraft:beetroot_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pumpkin_seeds"
+			}
+			id: "55CD83AC66B5A2DC"
+			rewards: [
+				{
+					id: "0C3B6ED62A3CB997"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "7A14BFF6F84BAD04"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "591692D84EA1D877"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:melon_seeds"
+			}
+			id: "448F4263F6B3DEDC"
+			rewards: [
+				{
+					id: "0CD7E9DF7964EC1A"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "21E48E8D6D547375"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "06468DA43B8B4C45"
+					item: {
+						count: 1
+						id: "minecraft:melon_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+			id: "3C857CDA3B8DC2EA"
+			rewards: [
+				{
+					id: "2B8BA8AF7B676A63"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "51FEBC4EB093BFA2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3FDA2A61EE8F0F3E"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+			id: "32C73172EF585B7B"
+			rewards: [
+				{
+					count: 4
+					id: "443041EC1CEFA890"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "52C5557C5A2BF0D3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "18D293B68CB5EBCC"
+					type: "checkmark"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:lettuce_seeds"
+			}
+			id: "1C1AAB1D86931C52"
+			rewards: [
+				{
+					count: 2
+					id: "3D2E119FB8B2F113"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "5D287613946851E9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6638B57EBA3E59E9"
+					item: {
+						count: 1
+						id: "farm_and_charm:lettuce_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:strawberry_seeds"
+			}
+			id: "4A30731FEB2F572A"
+			rewards: [
+				{
+					id: "70F6A41EC9105927"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "78BD7EB75650AF4F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6A801B73ED4FE930"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49578D1D72879D63", "7ED99C8514C1E72C", "55CD83AC66B5A2DC", "448F4263F6B3DEDC", "3C857CDA3B8DC2EA", "32C73172EF585B7B", "1C1AAB1D86931C52", "4A30731FEB2F572A"]
+			icon: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+			id: "1FDAD4F5882DE5EE"
+			rewards: [
+				{
+					count: 32
+					id: "2DA77F47F8C3553B"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1566852BC1319CA5"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "271D4A0718A914CF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1BF3B9BA93B88D18"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7B4A0D48CB59B6A3"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:barley_seeds"
+			}
+			id: "360B87F1F9016658"
+			rewards: [
+				{
+					id: "49DC5A59C595715A"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "723C473652C42C8D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "66034152820FC990"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:oat_seeds"
+			}
+			id: "1DA28E4A0C508CE8"
+			rewards: [
+				{
+					id: "4BB4D0C369A81069"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "278C64D169424DC7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5538075D31FC0EB9"
+					type: "checkmark"
+				}
+			]
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farm_and_charm:kernels"
+			}
+			id: "2C6335B2355C3BAE"
+			rewards: [
+				{
+					count: 4
+					id: "3A0DF3E184231075"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "1531D454782BD203"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0B2F83BF15717735"
+					item: {
+						count: 1
+						id: "farm_and_charm:kernels"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:red_grape_seeds"
+			}
+			id: "0EBCC45425048724"
+			rewards: [
+				{
+					count: 2
+					id: "5B1FD8ADC60B7714"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "39E0F0409C27C7C0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "4186299E56D88428"
+					item: {
+						count: 1
+						id: "vinery:red_grape_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:white_grape_seeds"
+			}
+			id: "1AB7F67F07619312"
+			rewards: [
+				{
+					id: "4E9FD0BC958FED23"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "5C670F9E06643C76"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7C909A425260B8D2"
+					item: {
+						count: 1
+						id: "vinery:white_grape_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "immersiveengineering:seed"
+			}
+			id: "54CDA2816465CE0D"
+			rewards: [
+				{
+					id: "730FA489A98A88D5"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "187763D69D352CDA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6C27BA1EDAA215A7"
+					item: {
+						count: 1
+						id: "immersiveengineering:seed"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:timothy_seeds"
+			}
+			id: "3215ECBD11DBA5A2"
+			rewards: [
+				{
+					id: "323D29B0EB3D2B7F"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "5654B50E2B890E62"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7F6B2BC72A39619C"
+					item: {
+						count: 1
+						id: "swem:timothy_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:alfalfa_seeds"
+			}
+			id: "0FC9A218FF41048E"
+			rewards: [
+				{
+					count: 4
+					id: "020800937DD8BBFA"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "048496C695706766"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "11B482EFD75D629E"
+					item: {
+						count: 1
+						id: "swem:alfalfa_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["360B87F1F9016658", "1DA28E4A0C508CE8", "2C6335B2355C3BAE", "0EBCC45425048724", "1AB7F67F07619312", "54CDA2816465CE0D", "3215ECBD11DBA5A2", "0FC9A218FF41048E"]
+			icon: {
+				count: 1
+				id: "farm_and_charm:fertilizer"
+			}
+			id: "1A99C8B33FCB42EF"
+			rewards: [
+				{
+					count: 16
+					id: "66B7198253C7682B"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "33AB246937277500"
+					item: {
+						count: 1
+						id: "vinery:grapevine_stem"
+					}
+					type: "item"
+				}
+				{
+					id: "4DF71E74757854E0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "43EC93F34CBDC10B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "428F16E7C1ACF858"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:oak_sapling"
+			}
+			id: "37DFB5E67C75100E"
+			rewards: [
+				{
+					count: 2
+					id: "445EE3189FAF0545"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "22274ADF834019F3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5AC4A4DE2641AB45"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:spruce_sapling"
+			}
+			id: "3762D6B860B9790D"
+			rewards: [
+				{
+					id: "3ACB8F9A7BCB7E4B"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "7533AFEE7EB85141"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3DA1068802D99E44"
+					item: {
+						count: 1
+						id: "minecraft:spruce_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:birch_sapling"
+			}
+			id: "7FE8103957719394"
+			rewards: [
+				{
+					id: "4D6553B45829CE2F"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "5F6A928DFCB1FAB8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "632F82E96C03F917"
+					item: {
+						count: 1
+						id: "minecraft:birch_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:jungle_sapling"
+			}
+			id: "532DA26A6C97C7B9"
+			rewards: [
+				{
+					id: "5FBEBCECD324EBC7"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "4A444F2EF59D1086"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6B69FB9F185B1628"
+					item: {
+						count: 1
+						id: "minecraft:jungle_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:acacia_sapling"
+			}
+			id: "6E42739C02EA10C5"
+			rewards: [
+				{
+					count: 4
+					id: "19CFE05EDCC26B2E"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "6C1953A2A842A0E8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "33AB6F6B9C835A11"
+					item: {
+						count: 1
+						id: "minecraft:acacia_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:dark_oak_sapling"
+			}
+			id: "04A435B09B8AAFC6"
+			rewards: [
+				{
+					count: 2
+					id: "1DEF4AF8DA6170DF"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "0E1EF97A6089F529"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5E813F4896A7A03D"
+					item: {
+						count: 1
+						id: "minecraft:dark_oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cherry_sapling"
+			}
+			id: "01811070685C1F47"
+			rewards: [
+				{
+					id: "527504D0C99DBA35"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "610CA37896AD334A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0D31D8BEB4775079"
+					item: {
+						count: 1
+						id: "minecraft:cherry_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:mangrove_propagule"
+			}
+			id: "077D11DE88154363"
+			rewards: [
+				{
+					id: "356A95AB5A4E116A"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "4C50894B5E8C4688"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "765D10C6038B5DE7"
+					item: {
+						count: 1
+						id: "minecraft:mangrove_propagule"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["37DFB5E67C75100E", "3762D6B860B9790D", "7FE8103957719394", "532DA26A6C97C7B9", "6E42739C02EA10C5", "04A435B09B8AAFC6", "01811070685C1F47", "077D11DE88154363"]
+			icon: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+			id: "33A41A7DBF372C8A"
+			rewards: [
+				{
+					count: 32
+					id: "1BF93CE3EF5EAD35"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "3D15AC9D362A5CD7"
+					item: {
+						count: 1
+						id: "minecraft:iron_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "286D4EBD8B591DE9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "63A1F558E3530916"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "44FEE0BCB430969C"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:apple_tree_sapling"
+			}
+			id: "54D5A5E365F77EB1"
+			rewards: [
+				{
+					id: "73BBA981EB5954B4"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "272FE60088DCC847"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "35FE9D76E4225336"
+					item: {
+						count: 1
+						id: "vinery:apple_tree_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "vinery:dark_cherry_sapling"
+			}
+			id: "0F5C17572BAAD583"
+			rewards: [
+				{
+					count: 4
+					id: "302B30B1D3B52B1B"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "27BA7A3BD454F6B3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "32C1F86C2DA8FD05"
+					item: {
+						count: 1
+						id: "vinery:dark_cherry_sapling"
+					}
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:azalea"
+			}
+			id: "215D542A1275074F"
+			rewards: [
+				{
+					count: 2
+					id: "7C00388A097FB1BE"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "29276E296079B8CD"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3ABF12E9C1150FEF"
+					item: {
+						count: 1
+						id: "minecraft:azalea"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cactus"
+			}
+			id: "6D3A4D281B1559A4"
+			rewards: [
+				{
+					id: "51E2215DD2438FC4"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "17D633EB10594EF0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2182FF974300C69B"
+					item: {
+						count: 1
+						id: "minecraft:cactus"
+					}
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:kelp"
+			}
+			id: "430B4A94B6A8ACFB"
+			rewards: [
+				{
+					id: "21569FE2D332B37B"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					id: "1FC72D5BE0ABD5BB"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7E1B431B887BF9C1"
+					item: {
+						count: 1
+						id: "minecraft:kelp"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:nether_wart"
+			}
+			id: "4ABED0882A72DF83"
+			rewards: [
+				{
+					id: "60A4E772BDC78E7F"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+				{
+					id: "0B94AB0A5ED149C7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "098340CFBBD52E07"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["54D5A5E365F77EB1", "0F5C17572BAAD583", "215D542A1275074F", "6D3A4D281B1559A4", "430B4A94B6A8ACFB", "4ABED0882A72DF83"]
+			icon: {
+				count: 1
+				id: "minecraft:flower_pot"
+			}
+			id: "45FB7F78BDC7E035"
+			rewards: [
+				{
+					count: 8
+					id: "7C49BA789BA4EDC7"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "183A1331EFCE09C9"
+					item: {
+						count: 1
+						id: "minecraft:shears"
+					}
+					type: "item"
+				}
+				{
+					id: "63A4F55BA1BA71C7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2F954577853842EA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "442290E0BB344E06"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["1FDAD4F5882DE5EE", "1A99C8B33FCB42EF", "33A41A7DBF372C8A", "45FB7F78BDC7E035"]
+			icon: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			id: "7A84C49E60892A54"
+			rewards: [
+				{
+					id: "782B01588EE6EB79"
+					item: {
+						count: 1
+						id: "farmingforblockheads:market"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "567F93A24EC0574F"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "7CFD6ABD72586496"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "2506F1AD84245528"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "33FC5BE241F05AFB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "111466EBAE5548C0"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "19F31C4DE72E8394"
+					type: "checkmark"
+				}
+			]
+			x: 13.75d
+			y: 1.875d
+		}
+	]
+}

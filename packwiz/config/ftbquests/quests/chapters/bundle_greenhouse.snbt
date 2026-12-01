@@ -1,0 +1,701 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_greenhouse"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "minecraft:glass"
+	}
+	id: "7C80B09760EB3272"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "41E7DD717A5C054F"
+			rewards: [
+				{
+					count: 2
+					id: "08AF47C77A57F03B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "068FD1BADA41BFA0"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "5BD79096720D5075"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -4.75d
+		}
+		{
+			id: "1ECDC15440828812"
+			rewards: [
+				{
+					count: 3
+					id: "446F141B053AF64B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "68671E59C865B489"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "25C5E3819881FC4B"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.75d
+		}
+		{
+			id: "014CA004AF5A2318"
+			rewards: [
+				{
+					count: 2
+					id: "1B69B1D8BD67D085"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2851FE58579D3576"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "4CF2589093D4BFAA"
+					item: {
+						count: 1
+						id: "minecraft:sweet_berries"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -4.75d
+		}
+		{
+			dependencies: ["41E7DD717A5C054F", "1ECDC15440828812", "014CA004AF5A2318"]
+			icon: {
+				count: 1
+				id: "minecraft:potato"
+			}
+			id: "347D940FF6C01EF4"
+			rewards: [
+				{
+					count: 8
+					id: "25C30517378B4D8C"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6D49F786DB70B1F1"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "18C380C52D407962"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6264CC29D500D558"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "476ABF97DB3F85ED"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			id: "0C6765CEB02B9BFD"
+			rewards: [
+				{
+					count: 2
+					id: "3B2FADE998EF1082"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2F6C6616090A8817"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "596149FDA38069A1"
+					item: {
+						count: 1
+						id: "minecraft:melon"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -1.5d
+		}
+		{
+			id: "189154A82A34F56A"
+			rewards: [
+				{
+					id: "445672EEB6AFCF97"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "20AB894F0867F5F3"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "25C4EB76F5E4C8BC"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			id: "4B477E2C4ECB9271"
+			rewards: [
+				{
+					count: 2
+					id: "6467D5283F6C8067"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5AC5DDB6F67AE1DA"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "3331B20607C3131B"
+					item: {
+						count: 1
+						id: "minecraft:sugar_cane"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0C6765CEB02B9BFD", "189154A82A34F56A", "4B477E2C4ECB9271"]
+			icon: {
+				count: 1
+				id: "minecraft:melon"
+			}
+			id: "1A8FCFF68F58D128"
+			rewards: [
+				{
+					count: 8
+					id: "4CCD43C4B30D3F9A"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "34D0D38EB1171BB5"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "4FFA8D3EE7911CFB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5256CD2C10C83959"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "73B5E3BAD5BD496C"
+					type: "checkmark"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			id: "6097047ACD595E30"
+			rewards: [
+				{
+					count: 2
+					id: "00FBEA08D0236977"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6737BCDF8C30CDE8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "3352006B7E9C51BC"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 4.75d
+		}
+		{
+			id: "7DE5C0A37374DDB0"
+			rewards: [
+				{
+					count: 3
+					id: "5AA35E237B613CD7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "39A255CDD62E0897"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "5B4D33919BA29A5A"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			id: "23D4A457BF4F116F"
+			rewards: [
+				{
+					count: 2
+					id: "190F2902ACBDE443"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "426309AF85D9EA6B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "03632B1FD0118324"
+					item: {
+						count: 1
+						id: "minecraft:beetroot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.75d
+		}
+		{
+			dependencies: ["6097047ACD595E30", "7DE5C0A37374DDB0", "23D4A457BF4F116F"]
+			icon: {
+				count: 1
+				id: "minecraft:pumpkin"
+			}
+			id: "46C3DEC25653A9A6"
+			rewards: [
+				{
+					count: 8
+					id: "75E02EABDEA4AF37"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0CD203757671F039"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "5E443F275E1A3170"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3D411DE54254B84F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6EA80327D88459EF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			id: "32FB319F4A4AC279"
+			rewards: [
+				{
+					count: 2
+					id: "261F56D50E42857E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2E0307AB253C2F8E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "4B61442D3BA072DA"
+					item: {
+						count: 1
+						id: "minecraft:red_mushroom"
+					}
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: -1.5d
+		}
+		{
+			id: "0D7F1BD4B48400EC"
+			rewards: [
+				{
+					count: 2
+					id: "333E5CC93517679F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "730BE5DC253E2EC1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "1C5B5521DD454B08"
+					item: {
+						count: 1
+						id: "minecraft:brown_mushroom"
+					}
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: 0.0d
+		}
+		{
+			id: "381A269207E54ACB"
+			rewards: [
+				{
+					count: 2
+					id: "3574F224D22EE89A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "637EEEFD79C37870"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "7678FD5CD7C68C1D"
+					item: {
+						count: 1
+						id: "minecraft:glow_berries"
+					}
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["32FB319F4A4AC279", "0D7F1BD4B48400EC", "381A269207E54ACB"]
+			icon: {
+				count: 1
+				id: "minecraft:red_mushroom"
+			}
+			id: "3498EAEF85D779A5"
+			rewards: [
+				{
+					count: 8
+					id: "0311A9427E86A618"
+					item: {
+						count: 1
+						id: "farm_and_charm:lettuce_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "34449A3E4337D9D3"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "703F2D62E1BA79EB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3031B27B336B3DB2"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "237F36F9E94447A8"
+					type: "checkmark"
+				}
+			]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["347D940FF6C01EF4", "1A8FCFF68F58D128", "46C3DEC25653A9A6", "3498EAEF85D779A5"]
+			icon: {
+				count: 1
+				id: "minecraft:glass"
+			}
+			id: "6439B27AF57558C7"
+			rewards: [
+				{
+					count: 64
+					id: "702F288DC4BC7EE5"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "24C54FCCE431D44B"
+					item: {
+						count: 1
+						id: "farmersdelight:rich_soil"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2DA5262FF6A72942"
+					item: {
+						count: 1
+						id: "farm_and_charm:water_sprinkler"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4D65771E2DD37BE1"
+					item: {
+						count: 1
+						id: "immersiveengineering:cloche"
+					}
+					type: "item"
+				}
+				{
+					id: "1D68302C1282C130"
+					item: {
+						count: 1
+						id: "sereneseasons:season_sensor"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "39924F4E40F0A7DE"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "43D068FDF79F9A96"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "390E693CF6ED984E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "536F8C232FF7E9B0"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

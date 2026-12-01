@@ -1,0 +1,8 @@
+name = "Let's Do Brewery"
+filename = "letsdo-brewery-neoforge-2.1.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/b7NV2plI/versions/fPV9Ioh1/letsdo-brewery-neoforge-2.1.14.jar"
+hash-format = "sha1"
+hash = "5ea87ac890410b08046d3e003ee8564759d4ccb7"

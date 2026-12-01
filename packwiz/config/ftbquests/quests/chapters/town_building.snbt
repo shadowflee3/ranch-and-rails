@@ -1,0 +1,890 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "town_building"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "minecraft:bell"
+	}
+	id: "0C2BC15E44E97E83"
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "supplementaries:flag_white"
+			}
+			id: "62C59DAD2D3C607B"
+			rewards: [
+				{
+					count: 4
+					id: "1672411DB3343129"
+					item: {
+						count: 1
+						id: "supplementaries:way_sign_oak"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "01B35D94F88D4B95"
+					item: {
+						count: 1
+						id: "supplementaries:flag_white"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "57E117A9CF3988C1"
+					item: {
+						count: 1
+						id: "minecraft:scaffolding"
+					}
+					type: "item"
+				}
+				{
+					id: "75F4D1809C811A7B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "11B3AA168011226A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "2B69E8EFB95C3576"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62C59DAD2D3C607B"]
+			icon: {
+				count: 1
+				id: "mcwlights:classic_street_lamp"
+			}
+			id: "191472ACCE870BF8"
+			rewards: [
+				{
+					count: 4
+					id: "5F0EA6D1EA7664A1"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0880F849F081F11C"
+					item: {
+						count: 1
+						id: "another_furniture:oak_bench"
+					}
+					type: "item"
+				}
+				{
+					id: "6B1293D02A9E9A3E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5028D239E41D920E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "51EB539D084700C1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "695DB502B60FB978"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["191472ACCE870BF8"]
+			icon: {
+				count: 1
+				id: "swem:timothy_bale"
+			}
+			id: "7B17F76EF12A4919"
+			rewards: [
+				{
+					count: 16
+					id: "4C80F00C1E6D9EBA"
+					item: {
+						count: 1
+						id: "swem:timothy_bale"
+					}
+					type: "item"
+				}
+				{
+					id: "2C40B99ECE8D11CF"
+					item: {
+						count: 1
+						id: "swem:pitchfork"
+					}
+					type: "item"
+				}
+				{
+					id: "7751F8C602234000"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2E3237ABE116292B"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "45CE9FD09C092BD6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "47254AA031E786DB"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7B17F76EF12A4919"]
+			icon: {
+				count: 1
+				id: "swem:western_hitching_post"
+			}
+			id: "22BC5B9B6941A844"
+			rewards: [
+				{
+					count: 2
+					id: "66F2197D85C75FF1"
+					item: {
+						count: 1
+						id: "swem:western_hitching_post"
+					}
+					type: "item"
+				}
+				{
+					id: "3752B6B3BFCB3A3D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "35578C7A7C5F7DFA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5D5F7EBA6645DF1E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["22BC5B9B6941A844"]
+			icon: {
+				count: 1
+				id: "swem:ribbon_champion"
+			}
+			id: "3DACF8B9752860AB"
+			rewards: [
+				{
+					id: "5AE29D6BEAD95D37"
+					item: {
+						count: 1
+						id: "swem:ribbon_champion"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "38737C277E61E7D1"
+					item: {
+						count: 1
+						id: "another_furniture:oak_bench"
+					}
+					type: "item"
+				}
+				{
+					id: "58AA3C4C8ABBD49A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5289C2C101103C45"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "040755E4F56B6E93"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "732934D0D7DDD1A9"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["191472ACCE870BF8"]
+			icon: {
+				count: 1
+				id: "supplementaries:awning"
+			}
+			id: "237C734DE971956D"
+			rewards: [
+				{
+					count: 6
+					id: "27C7FD51C81B7F9B"
+					item: {
+						count: 1
+						id: "supplementaries:awning"
+					}
+					type: "item"
+				}
+				{
+					id: "229ED06271CBF349"
+					item: {
+						count: 1
+						id: "supplementaries:notice_board"
+					}
+					type: "item"
+				}
+				{
+					id: "32C909BA892E0439"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5678151E645CCBED"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "359457F210009B3F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "1841C0DD1721BC6E"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["237C734DE971956D"]
+			id: "1FE85D692507D2BC"
+			rewards: [
+				{
+					count: 2
+					id: "0E4046D8CE20F662"
+					item: {
+						count: 1
+						id: "numismatics:white_id_card"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0161FE42850355C5"
+					item: {
+						count: 1
+						id: "supplementaries:awning"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2E7BEA216EAD6A6E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0C6BD258B1E00AC8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "26C32A66030CA88C"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					type: "item"
+				}
+				{
+					id: "529DB76BD5953AE9"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["1FE85D692507D2BC"]
+			icon: {
+				count: 1
+				id: "numismatics:bank_terminal"
+			}
+			id: "6AD60226506D8AFE"
+			rewards: [
+				{
+					id: "3258272EAA65BE97"
+					item: {
+						count: 1
+						id: "supplementaries:safe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2474F0D7C95A3EA7"
+					item: {
+						count: 1
+						id: "numismatics:andesite_depositor"
+					}
+					type: "item"
+				}
+				{
+					id: "5E366CDCA6772BED"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "00E750BEBBCAAF16"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2CA8721C44F2835C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6F1ED940A2827211"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["191472ACCE870BF8"]
+			icon: {
+				count: 1
+				id: "supplementaries:clock_block"
+			}
+			id: "27877B5F7622D431"
+			rewards: [
+				{
+					id: "18FAC687460B4F97"
+					item: {
+						count: 1
+						id: "supplementaries:clock_block"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6110330357AA69FD"
+					item: {
+						count: 1
+						id: "supplementaries:blackboard"
+					}
+					type: "item"
+				}
+				{
+					id: "5872A962C275F089"
+					item: {
+						count: 1
+						id: "minecraft:bell"
+					}
+					type: "item"
+				}
+				{
+					id: "08A9E3097A686AE9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "471C7CCF1DDF192D"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "406510C21ECA0F25"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6BCE62EEB83B6DD6"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["27877B5F7622D431"]
+			icon: {
+				count: 1
+				id: "another_furniture:service_bell"
+			}
+			id: "6C4DE2CD101FFE02"
+			rewards: [
+				{
+					id: "14667D348BE7A9B3"
+					item: {
+						count: 1
+						id: "another_furniture:service_bell"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1E2FC3F5CDEE188A"
+					item: {
+						count: 1
+						id: "handcrafted:wood_crockery_combo"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7BEA040BFE337DE9"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+				{
+					id: "560BB448444E7818"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6458DB88E61420D2"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "5E0733334DD5EA28"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "563B6D71F387590D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["6C4DE2CD101FFE02"]
+			icon: {
+				count: 1
+				id: "mcwlights:garden_light"
+			}
+			id: "0619EABC9BFC63DD"
+			rewards: [
+				{
+					count: 8
+					id: "793318A2AA8D7F67"
+					item: {
+						count: 1
+						id: "mcwlights:garden_light"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00449B07552AF5A8"
+					item: {
+						count: 1
+						id: "minecraft:rose_bush"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3FADB97445EDEF3C"
+					item: {
+						count: 1
+						id: "minecraft:lilac"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "159494A5F068EB40"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+				{
+					id: "64DD9565715ED0DA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5444294035D7D633"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "701A18BEB438C9BE"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["191472ACCE870BF8"]
+			id: "719F431F2E178411"
+			rewards: [
+				{
+					count: 4
+					id: "5C1D8AC739A80118"
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "61B8230FF167AC1A"
+					item: {
+						count: 1
+						id: "create:train_door"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "71DA18073E3B05E4"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+				{
+					id: "21BDBCD4445B23CF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "352E6092E543E796"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "640FC3F9829E1014"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+				{
+					id: "739800E346359C54"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["719F431F2E178411"]
+			icon: {
+				count: 1
+				id: "aeronautics:white_envelope"
+			}
+			id: "08D3165982E622A5"
+			rewards: [
+				{
+					count: 16
+					id: "5D85A58BEBC83E29"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0150422B84D719B0"
+					item: {
+						count: 1
+						id: "mcwlights:tower_garden_light"
+					}
+					type: "item"
+				}
+				{
+					id: "2B8731C952888BA9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5A768D55E8910AA6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "79CD138EEC2E7087"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7F0AC539D7E7BF8E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["08D3165982E622A5"]
+			icon: {
+				count: 1
+				id: "waystones:waystone"
+			}
+			id: "2BE7C0C0FD122B13"
+			rewards: [
+				{
+					count: 2
+					id: "56538520CBE899B9"
+					item: {
+						count: 1
+						id: "supplementaries:way_sign_oak"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2858C45E2A2CB1B2"
+					item: {
+						count: 1
+						id: "mcwlights:classic_street_lamp"
+					}
+					type: "item"
+				}
+				{
+					id: "6CE87B67C86FE235"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5DDF9479CE92F23F"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "22458F2ECBBBC7BF"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3DACF8B9752860AB", "6AD60226506D8AFE", "0619EABC9BFC63DD", "2BE7C0C0FD122B13"]
+			icon: {
+				count: 1
+				id: "minecraft:bell"
+			}
+			id: "4D41C3B87566CBB2"
+			rewards: [
+				{
+					id: "188A46A2F238D32F"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:restock_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "74A4132E612F2EB5"
+					item: {
+						count: 1
+						id: "supplementaries:statue"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3565B3EC753DA602"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					type: "item"
+				}
+				{
+					id: "1DAA3C84F23E022E"
+					item: {
+						count: 1
+						id: "plushie_buddies:plushie_villager"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "63D80DD74D542442"
+					item: {
+						count: 1
+						id: "mcwlights:golden_chandelier"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "58A3874C4AA07EA7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "68A51732C8504828"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "54DB272A7939ABE5"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+	]
+}

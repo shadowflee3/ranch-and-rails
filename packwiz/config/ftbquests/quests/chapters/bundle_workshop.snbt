@@ -1,0 +1,674 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bundle_workshop"
+	group: "6CB0DA2A0180314A"
+	icon: {
+		count: 1
+		id: "create:cogwheel"
+	}
+	id: "02EABB917D5DD0C9"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "688AD8BD38D215FF"
+			rewards: [
+				{
+					id: "54C5EBDB7B30B8CF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "24ADEAB6DFE74D0E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1A8CF6054425E941"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "6804472D5D8565D1"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: -4.75d
+		}
+		{
+			id: "442115B95B37396D"
+			rewards: [
+				{
+					id: "40AF9C74C50094CD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5AB732F5FAE761DB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "550DFBEF757C09EB"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -0.75d
+			y: -4.75d
+		}
+		{
+			id: "382B70C60309F0E2"
+			rewards: [
+				{
+					id: "1C5E5784B3CC05A6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "320DFEBB258100B1"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "504FCF3435CA758B"
+					item: {
+						count: 1
+						id: "create:zinc_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: -4.75d
+		}
+		{
+			id: "595944A4263A964A"
+			rewards: [
+				{
+					id: "6627404B35309BF3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "45ED191B29A4E733"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7B7D984F706DDEB8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "3CB39E39395ACB4B"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: -4.75d
+		}
+		{
+			dependencies: ["688AD8BD38D215FF", "442115B95B37396D", "382B70C60309F0E2", "595944A4263A964A"]
+			icon: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			id: "4B8E16EA51B5BE49"
+			rewards: [
+				{
+					id: "46AB8F822F774E83"
+					item: {
+						count: 1
+						id: "create:brown_toolbox"
+					}
+					type: "item"
+				}
+				{
+					id: "13433C0B892CCD55"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3812F0D6DC051137"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "776F2688379174B4"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "13E9ED7734187C4B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -2.75d
+		}
+		{
+			id: "52E2D9415D7AB042"
+			rewards: [
+				{
+					id: "6B4F67DC774D6890"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7A65326D380BB6B9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "14133607C15EBF9F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "4E8FCE5B821B132E"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 4.75d
+		}
+		{
+			id: "76EA16B286334B6A"
+			rewards: [
+				{
+					count: 3
+					id: "7E3D77B509B5DCE0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6B79B3C9A9EFF6E6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "65F24FF6649004CC"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: -0.75d
+			y: 4.75d
+		}
+		{
+			id: "2563B285CAF9EF86"
+			rewards: [
+				{
+					count: 2
+					id: "408383DE2C20E787"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F68BDCCE65D5525"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "089EEDDE0905380A"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: 4.75d
+		}
+		{
+			id: "5C4D1D8CEBBD76BF"
+			rewards: [
+				{
+					count: 3
+					id: "23EF24BF38A61CBD"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3EC4231564A6900E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "0F93AA7B9D203288"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 4.75d
+		}
+		{
+			dependencies: ["52E2D9415D7AB042", "76EA16B286334B6A", "2563B285CAF9EF86", "5C4D1D8CEBBD76BF"]
+			icon: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			id: "7AFBD1726AD50EA2"
+			rewards: [
+				{
+					count: 4
+					id: "3B0F51B0DD1C8BCB"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3A71FE11BBF95D6A"
+					item: {
+						count: 1
+						id: "create:encased_chain_drive"
+					}
+					type: "item"
+				}
+				{
+					id: "04BB4AB4D54F107E"
+					item: {
+						count: 1
+						id: "create:clutch"
+					}
+					type: "item"
+				}
+				{
+					id: "44C26FE8A9FEC294"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+					type: "item"
+				}
+				{
+					id: "232895DDD67DCD3C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "689C8DE2ED4524D3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "03347CD6FE0A7E3D"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0240408F8967CC8F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.75d
+		}
+		{
+			id: "6696FAE9CE0ECC70"
+			rewards: [
+				{
+					id: "5DB155F3EB49FA1B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2A67C34854686B89"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "2787FDE2011B313D"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -2.25d
+		}
+		{
+			id: "452D6F8EC3827DA0"
+			rewards: [
+				{
+					count: 3
+					id: "5D4306B5AA391E60"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "73E25916EC9D8218"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "2150E420E6C128AF"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -0.75d
+		}
+		{
+			id: "47B9BBD93AD731AF"
+			rewards: [
+				{
+					id: "790FE4AA4C8615A1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "64440A93C85006D6"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "2E3E4BC53BAA95A1"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 0.75d
+		}
+		{
+			id: "548351596DA87DCC"
+			rewards: [
+				{
+					id: "535D0A466FCF5921"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2BC69C81512AB83C"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "3A9923D65EA512DF"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["6696FAE9CE0ECC70", "452D6F8EC3827DA0", "47B9BBD93AD731AF", "548351596DA87DCC"]
+			icon: {
+				count: 1
+				id: "create:iron_sheet"
+			}
+			id: "543BD02AF22F371B"
+			rewards: [
+				{
+					count: 4
+					id: "4D4780688E8348EA"
+					item: {
+						count: 1
+						id: "create:andesite_tunnel"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6E72A8B652C1AE8A"
+					item: {
+						count: 1
+						id: "create:weighted_ejector"
+					}
+					type: "item"
+				}
+				{
+					id: "7F99431298061DB6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1FDE74744A242A54"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3ABB68225267F09E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "23EB6561DEA5CB67"
+					type: "checkmark"
+				}
+			]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B8E16EA51B5BE49", "7AFBD1726AD50EA2", "543BD02AF22F371B"]
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			id: "044848536A0C9C01"
+			rewards: [
+				{
+					id: "4252303071C82D63"
+					item: {
+						count: 1
+						id: "create:wand_of_symmetry"
+					}
+					type: "item"
+				}
+				{
+					id: "79B4608B2A8CA3D8"
+					item: {
+						count: 1
+						id: "create:extendo_grip"
+					}
+					type: "item"
+				}
+				{
+					id: "7F5941A24AA784C4"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_pickup_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1236C8D08FAFF71C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4B766312053CFB9C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					id: "60F9AB29E3E2B426"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "ProgressiveStages"
+filename = "progressivestages-3.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rY4mdP4Q/versions/pdUKI7Vh/progressivestages-3.1.1.jar"
+hash-format = "sha1"
+hash = "202159e52518f6e15d3694af0e4952e8dc99027e"

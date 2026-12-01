@@ -1,0 +1,165 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guide_travel"
+	group: "3C304D7725174FD3"
+	icon: {
+		count: 1
+		id: "waystones:waystone"
+	}
+	id: "60E7758E1B6C22AE"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "34B9AB90D51A034E"
+			rewards: [
+				{
+					id: "00A45BDD309D03A2"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "54C041FFDF7515F1"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "create:track"
+			}
+			id: "3889065702191823"
+			rewards: [
+				{
+					id: "67E1AEBEAD3420F9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "13406284F21A496C"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "swem:western_saddle_brown"
+			}
+			id: "24AFA5182271FE2F"
+			rewards: [
+				{
+					id: "139249C56CB00C00"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "32755D83C29ABD2C"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "waystones:warp_stone"
+			}
+			id: "1E5960AE7DF0D516"
+			rewards: [
+				{
+					id: "45994174CA88F35D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "704C4E24F4776080"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "waystones:warp_plate"
+			}
+			id: "5DB13E8FFF4574B0"
+			rewards: [
+				{
+					id: "33F6C3BC75FEFCDA"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "5C8AA4F1CBDCE234"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:map"
+			}
+			id: "7DA0998B7A38908C"
+			rewards: [
+				{
+					id: "4B90365D2130E6DD"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "3D906955858DA01D"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "comforts:sleeping_bag_white"
+			}
+			id: "7F09604ED623F1B6"
+			rewards: [
+				{
+					id: "29219109D901EA91"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "32EBDC41A57D15FA"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}
