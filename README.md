@@ -363,6 +363,9 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Polymorph | 1.1.0+1.21.1 | 2025-07-21 | both | modrinth |
 | Clumps | 19.0.0.1 | 2024-08-13 | both | modrinth |
 | Simple Voice Chat | neoforge-1.21.1-2.6.22 | 2026-08-08 | both | modrinth |
+| Alex's Mobs Continued | 2.3.0+1.21.1-neoforge | 2026-11-07 | both | modrinth |
+| Alex's Mobs Continued Delight | 1.0.1+1.21.1-neoforge | 2026-08-21 | both | modrinth |
+| CodxLib | 1.6.1+neoforge-1.21.1 | 2026-09-16 | both | modrinth |
 | FTB Essentials | ftb-essentials-neoforge-2101.1.10.jar | 2026-07-16 | server | curseforge |
 | FTB Ranks | ftb-ranks-neoforge-2101.1.5.jar | 2026-09-14 | server | curseforge |
 | Simple Backups | 1.21-4.0.21 | 2025-10-26 | server | modrinth |

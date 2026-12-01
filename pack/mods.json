@@ -534,6 +534,27 @@
    "source": "modrinth",
    "id": "vanishmod",
    "side": "server"
+  },
+  {
+   "group": "Libraries",
+   "name": "CodxLib",
+   "source": "modrinth",
+   "id": "codxlib",
+   "side": "both"
+  },
+  {
+   "group": "Wildlife",
+   "name": "Alex's Mobs Continued",
+   "source": "modrinth",
+   "id": "alexs-mobs-continued",
+   "side": "both"
+  },
+  {
+   "group": "Wildlife",
+   "name": "Alex's Mobs Continued Delight",
+   "source": "modrinth",
+   "id": "alexs-mobs-continued-delight",
+   "side": "both"
   }
  ]
 }

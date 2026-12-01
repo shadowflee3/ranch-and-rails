@@ -1247,6 +1247,48 @@
    "sha1": "6397006062d4d87e4573721183b70b746b593b8d",
    "side": "server",
    "wanted_by": "pack"
+  },
+  {
+   "name": "CodxLib",
+   "group": "Libraries",
+   "source": "modrinth",
+   "id": "codxlib",
+   "version": "1.6.1+neoforge-1.21.1",
+   "type": "release",
+   "date": "2026-09-16",
+   "file": "codxlib-1.6.1-neoforge+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/MMcDASmX/codxlib-1.6.1-neoforge%2B1.21.1.jar",
+   "sha1": "d11c51c10d86420c4ba9a18ce42b5b7bbc1fd3ca",
+   "side": "both",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "Alex's Mobs Continued",
+   "group": "Wildlife",
+   "source": "modrinth",
+   "id": "alexs-mobs-continued",
+   "version": "2.3.0+1.21.1-neoforge",
+   "type": "release",
+   "date": "2026-11-07",
+   "file": "alexsmobs-2.3.0-neoforge+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/kYIaHHfw/versions/W1GpuQLg/alexsmobs-2.3.0-neoforge%2B1.21.1.jar",
+   "sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "side": "both",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "Alex's Mobs Continued Delight",
+   "group": "Wildlife",
+   "source": "modrinth",
+   "id": "alexs-mobs-continued-delight",
+   "version": "1.0.1+1.21.1-neoforge",
+   "type": "release",
+   "date": "2026-08-21",
+   "file": "amcdelight-1.0.1-neoforge+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/iY124w4e/versions/1wR7GVQk/amcdelight-1.0.1-neoforge%2B1.21.1.jar",
+   "sha1": "9cbac8c99e4a7748ae81d7e0c8dbe7ffa83900fd",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }

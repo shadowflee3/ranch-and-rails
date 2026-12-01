@@ -370,6 +370,16 @@ hash = "4b09d3ee1d3df38d224d796fa4875c061d8b0122dfcb26b1835d8c7a701ab693"
 metafile = true
 
 [[files]]
+file = "mods/alexs-mobs-continued-delight.pw.toml"
+hash = "e4a5ef3cd397de0cf4f6d6375adab692c7215bb1b30fbae78bc4950c5db17e66"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs-continued.pw.toml"
+hash = "8456d6984cee81cad0fa442a67417c57d29f545f5e82450c93c3b61da3bc3f58"
+metafile = true
+
+[[files]]
 file = "mods/amendments.pw.toml"
 hash = "e74d34a66cd110a193cfb3481ee30d12b0e03f118edec099e391dbf08787348d"
 metafile = true
@@ -427,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "ca09b8c7471058f98c687a93bcbcb1ab9687e92a0e91fcb34d6097d445b13efa"
+metafile = true
+
+[[files]]
+file = "mods/codxlib.pw.toml"
+hash = "6ed20247c7b30e4f827343c61f23ba54c9639fde71c9b972b7e68b5e2aa5a41c"
 metafile = true
 
 [[files]]
