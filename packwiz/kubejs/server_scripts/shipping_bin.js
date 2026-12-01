@@ -83,6 +83,7 @@ function rrPay(player, today) {
     if (earned >= 64) rrCheck(player, 'rr_earned_64')
     if (earned >= 512) rrCheck(player, 'rr_earned_512')
     if (earned >= 4096) rrCheck(player, 'rr_earned_4096')
+    try { rrBoardAdd(player, paid) } catch (e) { }   // /top leaderboard (server_features.js)
   }
   data.pending = leftover
   data.day = today

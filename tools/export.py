@@ -89,6 +89,9 @@ with zipfile.ZipFile(sv, "w", zipfile.ZIP_DEFLATED) as z:
             z.write(os.path.join(CACHE, m["file"]), f"mods/{m['file']}")
             n += 1
     add_tree(z, OVR, "", skip=("kubejs/assets",))
+    # Server-only settings (backups, map, logging...) that players' launchers should not download.
+    if os.path.isdir(os.path.join(ROOT, "server-overrides")):
+        add_tree(z, os.path.join(ROOT, "server-overrides"), "")
     zi = zipfile.ZipInfo("start.sh"); zi.external_attr = 0o755 << 16
     z.writestr(zi, start)
     z.writestr("server.properties", "motd=Ranch & Rails\nview-distance=10\nsimulation-distance=8\nallow-flight=true\nspawn-protection=0\n")

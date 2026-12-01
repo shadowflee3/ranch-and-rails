@@ -1,0 +1,8 @@
+name = "Vanishmod"
+filename = "Vanishmod-1.21.1-1.1.21.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/MihN2cw5/versions/G52aWgtY/Vanishmod-1.21.1-1.1.21.jar"
+hash-format = "sha1"
+hash = "6397006062d4d87e4573721183b70b746b593b8d"

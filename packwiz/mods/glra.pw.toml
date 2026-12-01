@@ -1,0 +1,8 @@
+name = "GriefLogger Rollback Addon"
+filename = "griefloggerrollbackaddon_GLRA-1.0.0-neoforge1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/9zz45oFQ/versions/5tkgw70K/griefloggerrollbackaddon_GLRA-1.0.0-neoforge1.21.1.jar"
+hash-format = "sha1"
+hash = "111270db41d4c042d0df922fab8406fd5ed684bc"

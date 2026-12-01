@@ -12,6 +12,7 @@ for m in lock['mods']:
     if m['side']!='client': shutil.copy('/home/claude/ranch-and-rails/cache/'+m['file'],'mods/')
 PY
 [ -d "$PACK/overrides" ] && cp -r "$PACK/overrides/." "$SRV/"
+[ -d "$PACK/server-overrides" ] && cp -r "$PACK/server-overrides/." "$SRV/"
 rm -f console.fifo; mkfifo console.fifo
 ( exec 3>console.fifo; while [ ! -f stop.flag ]; do sleep 1; done; echo stop >&3; sleep 60 ) &
 HOLD=$!

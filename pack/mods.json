@@ -485,6 +485,55 @@
    "source": "curseforge",
    "id": 314905,
    "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "Simple Backups",
+   "source": "modrinth",
+   "id": "simple-backups",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "spark",
+   "source": "modrinth",
+   "id": "spark",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "GriefLogger",
+   "source": "modrinth",
+   "id": "grieflogger",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "SuperMartijn642's Config Lib",
+   "source": "modrinth",
+   "id": "supermartijn642s-config-lib",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "GriefLogger Rollback Addon",
+   "source": "modrinth",
+   "id": "glra",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "BlueMap",
+   "source": "modrinth",
+   "id": "bluemap",
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "Vanishmod",
+   "source": "modrinth",
+   "id": "vanishmod",
+   "side": "server"
   }
  ]
 }

@@ -353,8 +353,12 @@ file = "kubejs/server_scripts/recipes.js"
 hash = "7339a7330581683613c28544bebea2239b818c704941fae36b17d00b01665c52"
 
 [[files]]
+file = "kubejs/server_scripts/server_features.js"
+hash = "7df0bfb7a0d1906ba22628d825689fd24c0de98374ab107ba756082b5adb94e6"
+
+[[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
-hash = "bd58e7e8d28af6cf08374596308fe42563a8c2d70b92b49c7fa55105d607e54a"
+hash = "e832bef99a928a6a7ed90a5213ecf63d44c98a8a321a8bbf3f36f1caae66615c"
 
 [[files]]
 file = "kubejs/startup_scripts/shipping_bin.js"
@@ -403,6 +407,11 @@ metafile = true
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "4ec495a629e7a5dbca2cbf1d26eb7bb9bd1794410c7a3c4665e7403d8067d199"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "d36aea2559def1ae648e8758493d0a5babc74c60e8bbff26e344293c56159d68"
 metafile = true
 
 [[files]]
@@ -536,8 +545,18 @@ hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
 metafile = true
 
 [[files]]
+file = "mods/glra.pw.toml"
+hash = "2d6671ed1ddf76eb649fc737d95f079d5a9d4755c4b7f74db51ae82c3a1ef234"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "58eff66d1f88f1ecb161f52274c28c7bf808911fb003f032e875e0893c2537fa"
+metafile = true
+
+[[files]]
+file = "mods/grieflogger.pw.toml"
+hash = "27cae5cbeca1bb9c1fd594f3ba330683bbb61d0712c787ec6a9a2f54754815b5"
 metafile = true
 
 [[files]]
@@ -716,6 +735,11 @@ hash = "16c62920e28a927e23fbf6a8d56979d432dc91104738fd677184010131c47f5a"
 metafile = true
 
 [[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "e56f1f85580441635808d6caf5f93e36fc1d4d1153efc166ab709b401fcb2e63"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "ed11a12b43d75b5852fa01451b5e66b9b8073eb3c8dd1a3d4f9afdeaf95ea100"
 metafile = true
@@ -741,6 +765,16 @@ hash = "36a5f2e6fb8abecf04ad153ec731c30abd3ef6d07dc8306b6d94ee0782930eb1"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "7ae5b828796acff5a955054f376f2ac7341c3c2fe7b81d91964d5e9ad28c1d92"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "97b5a721373ef5caf6243b9ddd0f6fa7dee01b3508b48792f1d23758a1ef33cc"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "52446cd3ddaf5746ca6154fa4910771c976d80a81ecbbcbf8c331d74c5f3a04a"
 metafile = true
@@ -763,6 +797,11 @@ metafile = true
 [[files]]
 file = "mods/tres-tack-shop.pw.toml"
 hash = "749ff903d47bfffd34a7f73aee85c8cc12a5d7c3d27ce6b358dfa66f92febeaf"
+metafile = true
+
+[[files]]
+file = "mods/vanishmod.pw.toml"
+hash = "f639c62d1d50065ba04fd3b158c25968f80d58502c4df981e7102755b0db5dd9"
 metafile = true
 
 [[files]]

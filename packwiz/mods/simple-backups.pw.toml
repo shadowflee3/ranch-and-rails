@@ -1,0 +1,8 @@
+name = "Simple Backups"
+filename = "SimpleBackups-1.21-4.0.21.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/fzSKSXVK/versions/6JQL4qSR/SimpleBackups-1.21-4.0.21.jar"
+hash-format = "sha1"
+hash = "35bb3b98f330e0f6d08466860157a578a1ecfca2"
