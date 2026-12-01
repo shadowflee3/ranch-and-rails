@@ -53,7 +53,14 @@
 			tasks: [
 				{
 					id: "51D812DC1FA2E625"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:grapes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -256,7 +263,14 @@
 			tasks: [
 				{
 					id: "70EF848C4FB150B6"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:wines)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -296,7 +310,10 @@
 			tasks: [
 				{
 					id: "0E73B61F655BB621"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:wine_racks"
+					type: "observation"
 				}
 			]
 			x: 10.0d
@@ -428,8 +445,16 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "50D08CC6F1D0C6B0"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:dried_grains)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -509,7 +534,14 @@
 			tasks: [
 				{
 					id: "2D4FC323642F9DE6"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:beers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -554,7 +586,14 @@
 				}
 				{
 					id: "127EE389D5D1DA54"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:whiskeys)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -780,7 +819,14 @@
 			tasks: [
 				{
 					id: "33F5DFA256C90E9E"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:teas)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -879,7 +925,47 @@
 				}
 				{
 					id: "0466E85E993A7074"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:wines)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "6748FDBD5B6EA810"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:beers)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "4178439CA1832943"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:whiskeys)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "2BBDB80F7A917145"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:teas)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 12.5d

@@ -49,36 +49,8 @@
 				id: "numismatics:bevel"
 			}
 			id: "3781B53714983400"
-			rewards: [
-				{
-					id: "66A5F3B50763ACD0"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					count: 7
-					id: "033F78202AA1F6AF"
-					item: {
-						count: 1
-						id: "numismatics:spur"
-					}
-					type: "item"
-				}
-				{
-					id: "4642FE7BBB20D307"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "5F6809C1C0A5A100"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 0.0d
 		}
@@ -447,7 +419,9 @@
 			tasks: [
 				{
 					id: "7665B9D7CCBF08AF"
-					type: "checkmark"
+					interaction_type: "block"
+					to_interact: "kubejs:shipping_bin"
+					type: "interaction"
 				}
 			]
 			x: 2.0d
@@ -488,7 +462,7 @@
 			tasks: [
 				{
 					id: "140902EA5AEA2A8D"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -536,7 +510,7 @@
 			tasks: [
 				{
 					id: "493CBCA53DBB8FB3"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -576,14 +550,14 @@
 			tasks: [
 				{
 					id: "62761576D9B480A0"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
 			y: -2.0d
 		}
 		{
-			dependencies: ["3781B53714983400"]
+			dependencies: ["3DBC924AD40E50F0"]
 			id: "3A30CDAFFF56AA5A"
 			rewards: [
 				{
@@ -759,7 +733,9 @@
 			tasks: [
 				{
 					id: "28B5BC2F72E2513D"
-					type: "checkmark"
+					interaction_type: "block"
+					to_interact: "numismatics:bank_terminal"
+					type: "interaction"
 				}
 			]
 			x: 7.5d
@@ -815,7 +791,14 @@
 			tasks: [
 				{
 					id: "4DD1BC34C47D51EF"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(numismatics:cards)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 9.5d
@@ -901,7 +884,10 @@
 				}
 				{
 					id: "2597A6C9FCA86D8A"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "numismatics:vendor"
+					type: "observation"
 				}
 			]
 			x: 6.5d
@@ -948,8 +934,10 @@
 			]
 			tasks: [
 				{
+					advancement: "numismatics:questionable_investment"
+					criterion: ""
 					id: "4D137809FDA321D9"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 8.5d

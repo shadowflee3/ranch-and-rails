@@ -24,8 +24,10 @@
    "deps": [],
    "tasks": [
     [
-     "check",
-     "Wearing any piece of armor"
+     "item",
+     "item_tag(ranchrails:any_armor)",
+     1,
+     "Have any armor piece"
     ]
    ],
    "rewards": [
@@ -122,8 +124,21 @@
    ],
    "tasks": [
     [
-     "check",
-     "Packed iron armor, a shield and one gold armor piece"
+     "item",
+     "item_tag(ranchrails:iron_armor)",
+     4,
+     "4 iron armor pieces"
+    ],
+    [
+     "item",
+     "minecraft:shield",
+     1
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:gold_armor)",
+     1,
+     "1 gold armor piece"
     ]
    ],
    "rewards": [
@@ -404,29 +419,8 @@
    "deps": [
     "start"
    ],
-   "tasks": [
-    [
-     "check",
-     "I know how graves work"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:golden_apple",
-     2
-    ],
-    [
-     "item",
-     "minecraft:bread",
-     8
-    ],
-    [
-     "coins",
-     8
-    ]
-   ],
-   "icon": "gravestone:gravestone"
+   "icon": "gravestone:gravestone",
+   "info": true
   },
   {
    "key": "obituary",
@@ -444,24 +438,8 @@
    "deps": [
     "grave"
    ],
-   "tasks": [
-    [
-     "check",
-     "Read an Obituary, or never needed one"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:recovery_compass",
-     1
-    ],
-    [
-     "coins",
-     16
-    ]
-   ],
-   "icon": "gravestone:obituary"
+   "icon": "gravestone:obituary",
+   "info": true
   },
   {
    "key": "totem",
@@ -477,7 +455,7 @@
     3.5
    ],
    "deps": [
-    "obituary"
+    "start"
    ],
    "tasks": [
     [
@@ -559,8 +537,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Have a piece of Neptunium armor"
+     "item",
+     "item_tag(ranchrails:neptunium_armor)",
+     1,
+     "Have any Neptunium armor piece"
     ]
    ],
    "rewards": [
@@ -762,8 +742,9 @@
      1
     ],
     [
-     "check",
-     "Enchanted a piece of my gear"
+     "adv",
+     "minecraft:story/enchant_item",
+     "Enchant an item"
     ]
    ],
    "rewards": [

@@ -23,7 +23,11 @@ Sell prices: raw crops 0.25 spurs each, cooked food roughly 3-12, wine 12, beer 
    back more than the items sell for. Big quests give real, useful items (gear, machines, backpacks, upgrades),
    not only coins.
 2. **Never require a specific color or wood type** of an item when any would do (a halter is a halter).
-   If the game has many variants of the thing, use a checkmark task with a label instead of an item task.
+   If the game has many variants of the thing, use a filter: `item_tag(ranchrails:halters)` or `or(item(a)item(b))`.
+2b. **Nothing finishes on a click.** Checkmark tasks are banned (the checker fails on them). Every task must be
+   something the game checks: have/hand in items, an advancement, a stat, looking at a placed block, right-clicking,
+   a biome or structure, or one of our KubeJS checks. Pure tips go in a reading page (`"info": true`, no reward).
+   See README, "Quest tasks: no click-to-complete", for every task kind.
 3. **Nothing is locked.** Item gating was removed: every mod is usable from the start. Do not write that a quest
    "unlocks" a mod or item. The main path is a recommended order and a guide, not a gate.
 4. The book should **teach**: say what the thing is for, how to make or find it, and one useful tip. Be accurate.
@@ -66,7 +70,8 @@ Sell prices: raw crops 0.25 spurs each, cooked food roughly 3-12, wine 12, beer 
    "deps": ["tools", "homestead.gate"],   // keys in this chapter, or "chapter.key" for another chapter
    "tasks": [["item", "minecraft:oak_log", 16],   // have these items (not taken)
              ["give", "minecraft:bread", 16],     // hand in (taken!) - must pay back well
-             ["check", "Tame a horse"]],          // tick box with a label
+             ["ours", "rr_horse_owned", "Tame a horse"],   // checked by quest_checks.js
+             ["adv", "minecraft:husbandry/breed_an_animal", "Breed two animals"]],
    "rewards": [["item", "minecraft:apple", 4], ["coins", 64], ["xp", 50], ["stage", "rr:mechanical"]],
    "size": 1.5,                  // optional; 1 is normal, 2+ for the chapter's big quest
    "shape": "hexagon",           // optional: circle (default), square, hexagon, gear, diamond, pentagon, octagon, heart
@@ -77,7 +82,8 @@ Sell prices: raw crops 0.25 spurs each, cooked food roughly 3-12, wine 12, beer 
 }
 ```
 
-Rules the checker enforces: valid JSON; item ids registered; every quest has a reward; unique keys; deps exist;
+Rules the checker enforces: valid JSON; item, block, entity, tag, advancement and stat ids registered;
+no checkmark tasks; every quest has a task and a reward (except "info" reading pages); unique keys; deps exist;
 no two quests closer than 1.0 on both axes; no text line over 140 characters.
 
 Other rules:

@@ -166,8 +166,10 @@
      4
     ],
     [
-     "check",
-     "Have 4 electrum ingots (any mod)"
+     "item",
+     "item_tag(ranchrails:electrum_ingots)",
+     4,
+     "Have 4 electrum ingots"
     ]
    ],
    "desc": [
@@ -383,8 +385,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make 32 steel ingots (any mod's steel counts)"
+     "item",
+     "item_tag(ranchrails:steel_ingots)",
+     32,
+     "Have 32 steel ingots"
     ]
    ],
    "desc": [
@@ -1022,8 +1026,10 @@
    "icon": "immersiveengineering:plate_lead",
    "tasks": [
     [
-     "check",
-     "Smelt 8 lead ingots (any mod)"
+     "item",
+     "item_tag(ranchrails:lead_ingots)",
+     8,
+     "Have 8 lead ingots"
     ]
    ],
    "desc": [
@@ -1263,17 +1269,16 @@
    ],
    "tasks": [
     [
-     "check",
-     "I formed a Metal Press"
+     "adv",
+     "immersiveengineering:multiblocks/mb_metalpress",
+     "Form a Metal Press"
     ]
    ],
    "desc": [
     "The press stamps ingots into plates, rods, wire and gears.",
     "Bottom row: scaffolding, Redstone Engineering Block, scaffolding.",
     "Middle row: conveyor, &episton&r facing down, conveyor.",
-    "Top: a Heavy Engineering Block.",
-    "Right-click the &episton&r with the hammer.",
-    "Right-click the press with a mold to load it. Power goes in at the top."
+    "Top: a Heavy Engineering Block."
    ],
    "rewards": [
     [
@@ -1316,8 +1321,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "I formed a Crusher"
+     "adv",
+     "immersiveengineering:multiblocks/mb_crusher",
+     "Form a Crusher"
     ]
    ],
    "desc": [
@@ -1331,17 +1337,17 @@
     [
      "item",
      "minecraft:raw_iron",
-     32
+     8
     ],
     [
      "item",
      "minecraft:raw_copper",
-     32
+     8
     ],
     [
      "item",
      "minecraft:raw_gold",
-     16
+     4
     ],
     [
      "coins",
@@ -1364,8 +1370,10 @@
    "icon": "immersiveengineering:dust_iron",
    "tasks": [
     [
-     "check",
-     "Crush ore and smelt the dust into ingots"
+     "item",
+     "item_tag(c:dusts/iron)",
+     16,
+     "Crush ore: have 16 iron dust"
     ]
    ],
    "desc": [
@@ -1559,8 +1567,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "I formed a Diesel Generator"
+     "adv",
+     "immersiveengineering:multiblocks/mb_dieselgen",
+     "Form a Diesel Generator"
     ]
    ],
    "desc": [
@@ -1613,8 +1622,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "I formed an Arc Furnace"
+     "adv",
+     "immersiveengineering:multiblocks/mb_arcfurnace",
+     "Form an Arc Furnace"
     ]
    ],
    "desc": [
@@ -1715,8 +1725,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "I formed an Excavator"
+     "adv",
+     "immersiveengineering:multiblocks/mb_excavator",
+     "Form an Excavator"
     ]
    ],
    "desc": [
@@ -1763,8 +1774,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build any gadget: drill, revolver or railgun"
+     "item",
+     "item_tag(ranchrails:ie_gadgets)",
+     1,
+     "Build a drill, revolver, railgun or other gadget"
     ]
    ],
    "desc": [

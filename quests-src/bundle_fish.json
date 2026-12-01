@@ -142,15 +142,15 @@
    "icon": "aquaculture:smallmouth_bass",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "These bite in rivers and lakes.",
     "Different fish live in different biomes.",
     "The &6Fishing&r chapter shows rods, hooks and bait.",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -308,14 +308,14 @@
    "icon": "minecraft:salmon",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Cast from a beach or a boat.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -447,14 +447,14 @@
    "icon": "aquaculture:fish_fillet_cooked",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Craft a fish with a fillet knife to cut it into fillets.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -495,8 +495,8 @@
    "icon": "aquaculture:smallmouth_bass",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

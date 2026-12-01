@@ -151,14 +151,14 @@
    "icon": "minecraft:bread",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The basics every kitchen needs.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -316,8 +316,8 @@
    "icon": "farmersdelight:beef_stew",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -325,7 +325,7 @@
     "Put the pot on a lit stove or campfire.",
     "New to cooking? See the &6Kitchen and Bakery&r chapter.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -457,14 +457,14 @@
    "icon": "bakery:croissant",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Baking and country cooking from the Let's Do mods.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -505,8 +505,8 @@
    "icon": "minecraft:bread",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

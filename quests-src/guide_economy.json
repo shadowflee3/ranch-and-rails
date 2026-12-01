@@ -22,13 +22,8 @@
     "Hover over a coin to see its value.",
     "Coins are items. Keep them in a chest or in the bank."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:spur"
+   "icon": "numismatics:spur",
+   "info": true
   },
   {
    "key": "p1",
@@ -44,13 +39,8 @@
     "Offline at sunrise? You are paid when you log in.",
     "How to: &aMarket and Trade&r, quest The Shipping Bin."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "kubejs:shipping_bin"
+   "icon": "kubejs:shipping_bin",
+   "info": true
   },
   {
    "key": "p2",
@@ -68,13 +58,8 @@
     "Milk 2, and you get the bucket back. Emeralds 4. Diamonds 16.",
     "Blocks, tools and furniture do not sell."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "farmersdelight:cooking_pot"
+   "icon": "farmersdelight:cooking_pot",
+   "info": true
   },
   {
    "key": "p3",
@@ -92,13 +77,8 @@
     "Seed and Sapling Shop: seeds, trees, kelp, soil.",
     "Rare Goods: hard-to-find items, and big prizes for big coins."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "minecraft:bricks"
+   "icon": "minecraft:bricks",
+   "info": true
   },
   {
    "key": "p4",
@@ -114,13 +94,8 @@
     "Look for the square coin change quests at the start.",
     "A Bank Terminal swaps coins too."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:bevel"
+   "icon": "numismatics:bevel",
+   "info": true
   },
   {
    "key": "p5",
@@ -136,13 +111,8 @@
     "Blaze Banker: an extra account you can share.",
     "Steps: &aMarket and Trade&r, quests Open a bank account to Shared account."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:bank_terminal"
+   "icon": "numismatics:bank_terminal",
+   "info": true
   },
   {
    "key": "p6",
@@ -157,13 +127,8 @@
     "Sell mode sells your stock. Buy mode buys from players.",
     "Steps: &aMarket and Trade&r, quest Open a shop."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:vendor"
+   "icon": "numismatics:vendor",
+   "info": true
   },
   {
    "key": "p7",
@@ -178,13 +143,8 @@
     "Andesite: one kind of coin. Brass: mixed prices.",
     "Steps: &aMarket and Trade&r, quest Coin-operated."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:andesite_depositor"
+   "icon": "numismatics:andesite_depositor",
+   "info": true
   }
  ]
 }

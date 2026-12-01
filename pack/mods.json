@@ -110,6 +110,13 @@
   },
   {
    "group": "Quests and gating",
+   "name": "FTB Filter System",
+   "source": "curseforge",
+   "id": 943925,
+   "side": "both"
+  },
+  {
+   "group": "Quests and gating",
    "name": "FTB Library",
    "source": "curseforge",
    "id": 404465,

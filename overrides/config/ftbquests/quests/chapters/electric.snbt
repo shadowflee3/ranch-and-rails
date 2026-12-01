@@ -100,15 +100,23 @@
 					type: "item"
 				}
 				{
-					id: "5298F6225EC275DF"
-					type: "checkmark"
-				}
-				{
 					count: 4L
-					id: "791AFB8DDAB5D20B"
+					id: "5298F6225EC275DF"
 					item: {
 						count: 1
 						id: "mekanism:fluorite_gem"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "791AFB8DDAB5D20B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:lead_ingots)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -909,8 +917,10 @@
 			]
 			tasks: [
 				{
+					advancement: "mekanism:factory"
+					criterion: ""
 					id: "7DE8498EBB5450A0"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 12.0d
@@ -1269,8 +1279,22 @@
 			]
 			tasks: [
 				{
+					advancement: "mekanism:digital_miner"
+					criterion: ""
 					id: "77556AB7A1BA55E4"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					count: 64L
+					id: "6281DF4EAE623992"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ores)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 18.0d
@@ -1870,8 +1894,19 @@
 			]
 			tasks: [
 				{
+					count: 16L
 					id: "28D07E4745E6EE56"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "ae2:fluix_smart_cable"
+					}
+					type: "item"
+				}
+				{
+					advancement: "ae2:main/controller"
+					criterion: ""
+					id: "41AB9CB0517DCAB2"
+					type: "advancement"
 				}
 			]
 			x: 12.0d
@@ -2182,7 +2217,11 @@
 				}
 				{
 					id: "378952BF72C6D9F9"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "ae2:wireless_terminal"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d

@@ -32,8 +32,8 @@
    "icon": "minecraft:nether_star",
    "tasks": [
     [
-     "check",
-     "Claim the grand prize"
+     "auto",
+     "Finish every quest linked to this one"
     ]
    ],
    "desc": [

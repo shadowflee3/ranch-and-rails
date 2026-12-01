@@ -59,7 +59,9 @@
 			tasks: [
 				{
 					id: "707B89F91E0D5577"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 30000
 				}
 			]
 			x: 0.0d
@@ -109,7 +111,7 @@
 			tasks: [
 				{
 					id: "7932BA1AF3456E9A"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -161,10 +163,6 @@
 					}
 					type: "item"
 				}
-				{
-					id: "4D0497D96DFB7BC8"
-					type: "checkmark"
-				}
 			]
 			x: 2.0d
 			y: 2.0d
@@ -207,7 +205,9 @@
 			tasks: [
 				{
 					id: "3CFC556ED2AAA407"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 100000
 				}
 			]
 			x: 4.0d
@@ -259,7 +259,7 @@
 			tasks: [
 				{
 					id: "43039EF5D8FC7BB0"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -305,7 +305,8 @@
 			tasks: [
 				{
 					id: "27155979EC1CFE98"
-					type: "checkmark"
+					structure: "#minecraft:village"
+					type: "structure"
 				}
 			]
 			x: 6.0d
@@ -358,7 +359,7 @@
 				}
 				{
 					id: "5FC36732ECFF2014"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -411,7 +412,7 @@
 			tasks: [
 				{
 					id: "5C4FD98C426D92C4"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -457,7 +458,10 @@
 			tasks: [
 				{
 					id: "51D99B8B72033D2D"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:way_sign"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -502,7 +506,9 @@
 			tasks: [
 				{
 					id: "69FD3465343E4FC7"
-					type: "checkmark"
+					stat: "waystones:waystone_activated"
+					type: "stat"
+					value: 3
 				}
 			]
 			x: 8.0d
@@ -556,7 +562,9 @@
 			tasks: [
 				{
 					id: "65673EEDC8F3A742"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 500000
 				}
 			]
 			x: 8.0d
@@ -602,7 +610,7 @@
 			tasks: [
 				{
 					id: "5838C3D79E9B361D"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -647,7 +655,12 @@
 			tasks: [
 				{
 					id: "6A0744C61028DA13"
-					type: "checkmark"
+					type: "custom"
+				}
+				{
+					id: "0D4EA9D41DB52C77"
+					structure: "#minecraft:village"
+					type: "structure"
 				}
 			]
 			x: 10.0d
@@ -724,15 +737,17 @@
 			tasks: [
 				{
 					id: "2376F60E170C4DFE"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "5E35F0DA90B49285"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "43056134054FFDA6"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 1000000
 				}
 			]
 			x: 11.0d

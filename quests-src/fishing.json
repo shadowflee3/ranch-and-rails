@@ -131,8 +131,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put a hook on your rod"
+     "item",
+     "item_tag(ranchrails:hooks)",
+     1,
+     "Make any hook"
     ]
    ],
    "rewards": [
@@ -211,8 +213,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Catch 3 different kinds of fish"
+     "stat",
+     "minecraft:fish_caught",
+     10,
+     "Catch 10 fish"
     ]
    ],
    "rewards": [
@@ -383,8 +387,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Open a Box, Lockbox or Treasure Chest"
+     "stat",
+     "minecraft:fish_caught",
+     30,
+     "Catch 30 fish (boxes come up on the line)"
     ]
    ],
    "rewards": [
@@ -417,8 +423,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hang a fish on a Fish Mount"
+     "look",
+     "entity_type_tag",
+     "ranchrails:fish_mounts",
+     1,
+     "Hang a Fish Mount on a wall"
     ]
    ],
    "rewards": [
@@ -495,8 +504,10 @@
      1
     ],
     [
-     "check",
-     "Caught 10 different kinds of fish"
+     "stat",
+     "minecraft:fish_caught",
+     100,
+     "Catch 100 fish"
     ]
    ],
    "rewards": [

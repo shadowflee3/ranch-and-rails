@@ -71,8 +71,25 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a kitchen with a sink, counters and a table"
+     "look",
+     "block_tag",
+     "ranchrails:kitchen_sinks",
+     1,
+     "A sink"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:counters",
+     1,
+     "A counter"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:furniture_tables",
+     1,
+     "A table"
     ]
    ],
    "rewards": [
@@ -111,8 +128,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Set a table for two with plates and cups"
+     "look",
+     "block_tag",
+     "ranchrails:crockery",
+     1,
+     "Plates on the table"
     ]
    ],
    "rewards": [
@@ -151,8 +171,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Stock a pantry with 4 jars, sacks or shelves"
+     "look",
+     "block",
+     "supplementaries:jar",
+     1,
+     "A jar"
+    ],
+    [
+     "look",
+     "block",
+     "supplementaries:sack",
+     1,
+     "A sack"
     ]
    ],
    "rewards": [
@@ -196,8 +226,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make a living room with a couch and a table"
+     "look",
+     "block_tag",
+     "ranchrails:couches",
+     1,
+     "A couch"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:coffee_tables",
+     1,
+     "A low table"
     ]
    ],
    "rewards": [
@@ -236,8 +276,25 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make a reading corner: bookshelf, seat and lamp"
+     "look",
+     "block_tag",
+     "ranchrails:bookshelves",
+     1,
+     "A bookshelf"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:seats",
+     1,
+     "A seat"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:lamps",
+     1,
+     "A lamp"
     ]
    ],
    "rewards": [
@@ -281,8 +338,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Display 3 treasures on pedestals, shelves or frames"
+     "look",
+     "block_tag",
+     "ranchrails:pedestals",
+     1,
+     "A pedestal, shelf or frame"
     ]
    ],
    "rewards": [
@@ -326,8 +386,25 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make a bedroom with a bed, nightstand and wardrobe"
+     "look",
+     "block_tag",
+     "ranchrails:beds",
+     1,
+     "A bed"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:nightstands",
+     1,
+     "A nightstand"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:wardrobes",
+     1,
+     "A wardrobe"
     ]
    ],
    "rewards": [
@@ -372,8 +449,11 @@
      2
     ],
     [
-     "check",
-     "Hang a hammock of any color"
+     "look",
+     "block_tag",
+     "ranchrails:hammocks",
+     1,
+     "Hang a hammock"
     ]
    ],
    "rewards": [
@@ -459,8 +539,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a bathroom with a basin and a bath or shower"
+     "look",
+     "block_tag",
+     "ranchrails:baths",
+     1,
+     "A basin, tub or tap"
     ]
    ],
    "rewards": [
@@ -504,8 +587,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Lay rugs or a patterned floor in 2 rooms"
+     "look",
+     "block_tag",
+     "ranchrails:carpets",
+     1,
+     "A rug"
     ]
    ],
    "rewards": [
@@ -545,8 +631,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Light a room with 6 lamps of any kind"
+     "look",
+     "block_tag",
+     "ranchrails:lamps",
+     1,
+     "A lamp"
     ]
    ],
    "rewards": [
@@ -585,8 +674,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Add candles or sconces to a room"
+     "look",
+     "block_tag",
+     "ranchrails:lamps",
+     1,
+     "A candle or sconce"
     ]
    ],
    "rewards": [
@@ -630,8 +722,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hang 5 paintings in your home"
+     "look",
+     "entity_type",
+     "minecraft:painting",
+     1,
+     "A painting on the wall"
     ]
    ],
    "rewards": [
@@ -675,8 +770,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hang curtains or blinds on 4 windows"
+     "look",
+     "block_tag",
+     "ranchrails:curtains",
+     1,
+     "Curtains"
     ]
    ],
    "rewards": [
@@ -715,8 +813,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Add shutters and a flower box to a window"
+     "look",
+     "block_tag",
+     "ranchrails:shutters",
+     1,
+     "Shutters"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:flower_boxes",
+     1,
+     "A flower box"
     ]
    ],
    "rewards": [
@@ -760,8 +868,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put 6 plants around your home"
+     "look",
+     "block_tag",
+     "ranchrails:plant_pots",
+     1,
+     "A potted plant"
     ]
    ],
    "rewards": [
@@ -803,7 +914,6 @@
     "Kitchen, living room, bedroom, bathroom.",
     "Lights, art and plants in every room.",
     "",
-    "Give your partner the full tour, then tick the box.",
     "Your prize has a jukebox and a music disc for the living room."
    ],
    "deps": [
@@ -816,8 +926,46 @@
    ],
    "tasks": [
     [
-     "check",
-     "Every room is furnished and decorated"
+     "look",
+     "block_tag",
+     "ranchrails:kitchen_sinks",
+     1,
+     "Kitchen"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:couches",
+     1,
+     "Living room"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:wardrobes",
+     1,
+     "Bedroom"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:baths",
+     1,
+     "Bathroom"
+    ],
+    [
+     "look",
+     "entity_type",
+     "minecraft:painting",
+     1,
+     "Art"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:plant_pots",
+     1,
+     "Plants"
     ]
    ],
    "rewards": [

@@ -24,8 +24,9 @@
    "deps": [],
    "tasks": [
     [
-     "check",
-     "Opened the big map"
+     "biome",
+     "#minecraft:is_forest",
+     "Visit a forest"
     ]
    ],
    "rewards": [
@@ -52,7 +53,6 @@
    "title": "Mark a place",
    "desc": [
     "A waypoint is a pin on the map.",
-    "Right-click the map to add one.",
     "There is also a Quick Add Waypoint key.",
     "Tip: mark your ranch first, so you can always find home."
    ],
@@ -63,23 +63,7 @@
    "deps": [
     "map"
    ],
-   "tasks": [
-    [
-     "check",
-     "Added a waypoint"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:torch",
-     32
-    ],
-    [
-     "coins",
-     8
-    ]
-   ]
+   "info": true
   },
   {
    "key": "biomes",
@@ -94,20 +78,23 @@
     0
    ],
    "deps": [
-    "waypoint"
+    "map"
    ],
    "tasks": [
     [
-     "check",
-     "Visited a forest"
+     "biome",
+     "#minecraft:is_forest",
+     "Visit a forest"
     ],
     [
-     "check",
-     "Visited a hot or dry place"
+     "biome",
+     "#c:is_hot",
+     "Visit a hot or dry place"
     ],
     [
-     "check",
-     "Visited a snowy or mountain place"
+     "biome",
+     "#c:is_snowy",
+     "Visit a snowy place"
     ]
    ],
    "rewards": [
@@ -185,8 +172,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Visited a shipwreck"
+     "structure",
+     "minecraft:shipwreck",
+     "Find a shipwreck"
     ]
    ],
    "rewards": [
@@ -305,8 +293,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Activated a waystone I did not build"
+     "stat",
+     "waystones:waystone_activated",
+     2,
+     "Activate 2 waystones"
     ]
    ],
    "rewards": [
@@ -374,8 +364,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Placed two sharestones of one color"
+     "look",
+     "block_tag",
+     "ranchrails:sharestones",
+     1,
+     "Place a sharestone"
     ]
    ],
    "rewards": [
@@ -678,8 +671,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Followed or placed a way sign"
+     "look",
+     "block",
+     "supplementaries:way_sign",
+     1,
+     "Find or place a way sign"
     ]
    ],
    "rewards": [
@@ -714,8 +710,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Saw the valley in all four seasons"
+     "ours",
+     "rr_all_seasons",
+     "Play in all four seasons"
     ]
    ],
    "rewards": [
@@ -832,12 +829,20 @@
    ],
    "tasks": [
     [
-     "check",
-     "I have a waystone network of 3 or more"
+     "stat",
+     "waystones:waystone_activated",
+     3,
+     "Activate 3 waystones"
     ],
     [
-     "check",
-     "The valley is on my map"
+     "structure",
+     "#minecraft:village",
+     "Find a village"
+    ],
+    [
+     "structure",
+     "minecraft:shipwreck",
+     "Find a shipwreck"
     ]
    ],
    "rewards": [

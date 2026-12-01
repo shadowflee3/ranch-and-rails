@@ -128,8 +128,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Assemble a small glued build"
+     "adv",
+     "simulated:applied_kinematics",
+     "Get a Physics Assembler"
+    ],
+    [
+     "adv",
+     "create:super_glue",
+     "Glue blocks together"
     ]
    ],
    "desc": [
@@ -201,14 +207,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Place a Handle (any kind) and grab it"
+     "adv",
+     "simulated:get_a_grip",
+     "Grab on to a Handle"
     ]
    ],
    "desc": [
     "A moving ship can throw you off.",
     "A &eHandle&r is an Iron Nugget on top of Andesite Alloy.",
-    "Stick it on any block. Hold right-click to grab on.",
     "Scroll while holding to move closer or further away.",
     "Sneak and hold to pull the contraption around instead."
    ],
@@ -237,8 +243,10 @@
    "icon": "aeronautics:white_envelope",
    "tasks": [
     [
-     "check",
-     "Make 32 Envelope blocks (any colour)"
+     "item",
+     "item_tag(ranchrails:envelopes)",
+     32,
+     "Make 32 Envelope blocks, any colour"
     ]
    ],
    "desc": [
@@ -402,8 +410,9 @@
    "size": 1.5,
    "tasks": [
     [
-     "check",
-     "Fly your balloon up and land it again"
+     "adv",
+     "aeronautics:head_in_the_clouds",
+     "Fill an airtight envelope with hot air"
     ]
    ],
    "desc": [
@@ -532,8 +541,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make sails of any colour"
+     "item",
+     "item_tag(ranchrails:sails)",
+     8,
+     "Make 8 sails, any colour"
     ]
    ],
    "desc": [
@@ -654,8 +665,9 @@
    "icon": "simulated:white_nameplate",
    "tasks": [
     [
-     "check",
-     "Put a Nameplate (any colour) on your ship"
+     "adv",
+     "simulated:i_declare_thee",
+     "Name your ship with a Nameplate"
     ]
    ],
    "desc": [
@@ -731,7 +743,8 @@
    "icon": "aeronautics:levitite",
    "tasks": [
     [
-     "check",
+     "adv",
+     "aeronautics:unidentified_floating_object",
      "Turn Levitite Blend into Levitite"
     ]
    ],
@@ -747,7 +760,7 @@
     [
      "item",
      "minecraft:end_stone",
-     32
+     8
     ],
     [
      "item",
@@ -906,8 +919,9 @@
    "icon": "minecraft:campfire",
    "tasks": [
     [
-     "check",
-     "Land your ship and park it safely"
+     "adv",
+     "simulated:learning_the_ropes",
+     "Tie your ship down with rope"
     ]
    ],
    "desc": [
@@ -951,8 +965,9 @@
      1
     ],
     [
-     "check",
-     "Build a Portable Engine (any colour)"
+     "adv",
+     "simulated:steamless_engine",
+     "Place and power a Portable Engine"
     ]
    ],
    "desc": [
@@ -1035,15 +1050,17 @@
      4
     ],
     [
-     "check",
-     "Fit a tire on each mount (any size)"
+     "look",
+     "block",
+     "offroad:wheel_mount",
+     1,
+     "Place a Wheel Mount with a tire"
     ]
    ],
    "desc": [
     "A &eWheel Mount&r holds one wheel.",
     "Recipe: Andesite Casing, Spring, Iron Sheet, top to bottom.",
     "A Tire is a Shaft with 4 Dried Kelp around it.",
-    "Right-click the front of the mount with a tire to fit it.",
     "Rotation into the mount drives the wheel.",
     "Redstone on top is the brake. Redstone on a side steers to that side."
    ],
@@ -1080,8 +1097,22 @@
    "icon": "offroad:tire",
    "tasks": [
     [
-     "check",
-     "Drive your truck around the ranch"
+     "adv",
+     "simulated:steamless_engine",
+     "A powered Portable Engine"
+    ],
+    [
+     "look",
+     "block",
+     "offroad:wheel_mount",
+     1,
+     "Wheel mounts with tires"
+    ],
+    [
+     "stat",
+     "simulated:interact_with_steering_wheel",
+     1,
+     "Grab a steering wheel"
     ]
    ],
    "desc": [
@@ -1211,8 +1242,9 @@
    "icon": "swem:western_saddle_brown",
    "tasks": [
     [
-     "check",
-     "Fly a horse to another town and back"
+     "ours",
+     "rr_horse_flew",
+     "Fly with a horse on board, 50 blocks up"
     ]
    ],
    "desc": [
@@ -1265,14 +1297,19 @@
    "icon": "aeronautics:propeller_bearing",
    "tasks": [
     [
-     "check",
-     "Land your airship at home with a horse on board"
+     "ours",
+     "rr_horse_flew",
+     "Fly with a horse on board"
+    ],
+    [
+     "adv",
+     "aeronautics:for_every_action",
+     "Power a Propeller"
     ]
    ],
    "desc": [
     "You can fly, and your horses can fly with you.",
     "Bring the airship home and park it by the barn.",
-    "Tick the box when you have landed with a horse on board.",
     "The prize is a kit for a second, bigger ship.",
     "",
     "Next on the Main Path: &66 · Electric Age&r."

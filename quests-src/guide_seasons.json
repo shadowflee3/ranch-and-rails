@@ -20,13 +20,8 @@
     "Each has an early, a mid and a late part of 8 days.",
     "A full year is 96 days."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "sereneseasons:calendar"
+   "icon": "sereneseasons:calendar",
+   "info": true
   },
   {
    "key": "p2",
@@ -40,13 +35,8 @@
     "It shows the season and the day.",
     "Hover over a seed or crop to see its &eFertile Seasons&r."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "minecraft:clock"
+   "icon": "minecraft:clock",
+   "info": true
   },
   {
    "key": "p3",
@@ -63,13 +53,8 @@
     "All year: mushrooms, nether wart, glow berries.",
     "Out of season, a crop still grows, but very slowly."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "minecraft:wheat"
+   "icon": "minecraft:wheat",
+   "info": true
   },
   {
    "key": "p5",
@@ -85,13 +70,8 @@
     "All of them are slowest in winter.",
     "Two mods add tomatoes and onions. Most recipes take either kind."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "farm_and_charm:corn"
+   "icon": "farm_and_charm:corn",
+   "info": true
   },
   {
    "key": "p1",
@@ -105,13 +85,8 @@
     "That crop then grows in every season.",
     "A glass roof over a field is all you need."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "minecraft:glass"
+   "icon": "minecraft:glass",
+   "info": true
   },
   {
    "key": "p4",
@@ -126,13 +101,8 @@
     "Crops in a cave below Y 48, with no sky above, grow all year.",
     "Mushrooms do not care about seasons."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "minecraft:snowball"
+   "icon": "minecraft:snowball",
+   "info": true
   },
   {
    "key": "p6",
@@ -147,13 +117,8 @@
     "Wine, beer, whiskey and tea need no season to make.",
     "Fishing and animals work all year too."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "numismatics:cog"
+   "icon": "numismatics:cog",
+   "info": true
   }
  ]
 }

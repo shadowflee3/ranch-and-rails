@@ -245,8 +245,16 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "617468F996DB253D"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:electrum_ingots)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -513,8 +521,16 @@
 			]
 			tasks: [
 				{
+					count: 32L
 					id: "54BF731B56A2C02E"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:steel_ingots)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -1299,8 +1315,16 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "762B8A7079E6C863"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:lead_ingots)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1630,8 +1654,10 @@
 			]
 			tasks: [
 				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
 					id: "162ECD629204C9B7"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 12.0d
@@ -1646,7 +1672,7 @@
 			id: "462A0564E0C7CA91"
 			rewards: [
 				{
-					count: 32
+					count: 8
 					id: "4A6E30439C677963"
 					item: {
 						count: 1
@@ -1655,7 +1681,7 @@
 					type: "item"
 				}
 				{
-					count: 32
+					count: 8
 					id: "2850B51EE4A5D5F2"
 					item: {
 						count: 1
@@ -1664,7 +1690,7 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 4
 					id: "7C0773BAF8CFBB2B"
 					item: {
 						count: 1
@@ -1697,8 +1723,10 @@
 			]
 			tasks: [
 				{
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
+					criterion: ""
 					id: "6AC6AAF851D4EFF0"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 14.0d
@@ -1746,8 +1774,16 @@
 			]
 			tasks: [
 				{
+					count: 16L
 					id: "72B89A23B812A474"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/iron)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 16.0d
@@ -1996,8 +2032,10 @@
 			size: 1.5d
 			tasks: [
 				{
+					advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+					criterion: ""
 					id: "2370F626ABD726B2"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 20.0d
@@ -2047,8 +2085,10 @@
 			size: 1.5d
 			tasks: [
 				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
 					id: "36B830AF4ACA7D24"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 21.0d
@@ -2171,8 +2211,10 @@
 			size: 1.5d
 			tasks: [
 				{
+					advancement: "immersiveengineering:multiblocks/mb_excavator"
+					criterion: ""
 					id: "7D3008F8CE4D5842"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 20.0d
@@ -2216,7 +2258,14 @@
 			tasks: [
 				{
 					id: "551FD96ACDEEAD8A"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:ie_gadgets)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 22.0d

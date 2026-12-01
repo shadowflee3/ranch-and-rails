@@ -22,12 +22,7 @@
     "Other mods' machines can use the same power through Universal Cable."
    ],
    "icon": "mekanism:basic_universal_cable",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p1",
@@ -45,12 +40,7 @@
     "Tip: a Configuration Card copies the setup from one machine to another."
    ],
    "icon": "mekanism:configuration_card",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p2",
@@ -68,12 +58,7 @@
     "Transporter: items. Mechanical Pipe: liquids. Pressurized Tube: chemicals."
    ],
    "icon": "mekanism:basic_logistical_transporter",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p3",
@@ -91,12 +76,7 @@
     "A Tier Installer upgrades a machine in place. Go one tier at a time."
    ],
    "icon": "mekanism:basic_tier_installer",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p4",
@@ -115,12 +95,7 @@
     "Tip: add Energy Upgrades together with Speed Upgrades."
    ],
    "icon": "mekanism:upgrade_speed",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p5",
@@ -138,12 +113,7 @@
     "Tip: x2 is plenty for a long time. Build x3 when you want more ingots."
    ],
    "icon": "mekanism:enrichment_chamber",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p6",
@@ -162,12 +132,7 @@
     "Rotary Condensentrator: swaps between chemical and liquid."
    ],
    "icon": "mekanism:basic_chemical_tank",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p7",
@@ -186,12 +151,7 @@
     "So does a MekaSuit with Radiation Shielding Units."
    ],
    "icon": "mekanism:geiger_counter",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   }
  ]
 }

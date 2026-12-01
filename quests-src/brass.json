@@ -345,8 +345,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Automated a Cutting Board or Cooking Pot with Create"
+     "adv",
+     "create:deployer",
+     "Build a Deployer"
+    ],
+    [
+     "adv",
+     "create:mechanical_arm",
+     "Build a Mechanical Arm"
     ]
    ],
    "desc": [
@@ -1079,8 +1085,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ran a train between the ranch and the mine"
+     "adv",
+     "create:train",
+     "Assemble a train"
+    ],
+    [
+     "adv",
+     "create:long_travel",
+     "Travel a long way by train"
     ]
    ],
    "desc": [

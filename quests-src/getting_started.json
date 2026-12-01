@@ -19,8 +19,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Look up a recipe with R"
+     "item",
+     "farmersdelight:cooking_pot",
+     1,
+     "Make a Cooking Pot (press R on it in EMI for the recipe)"
     ]
    ],
    "desc": [
@@ -54,12 +56,6 @@
     2.5,
     0
    ],
-   "tasks": [
-    [
-     "check",
-     "Save a favorite with A"
-    ]
-   ],
    "desc": [
     "Point at an item and press &eA&r to save it as a favorite.",
     "Type in the search box to find items.",
@@ -68,17 +64,7 @@
     "",
     "Two recipes with the same shape? A small button lets you pick the result."
    ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:paper",
-     16
-    ],
-    [
-     "coins",
-     16
-    ]
-   ]
+   "info": true
   },
   {
    "key": "jade",
@@ -86,7 +72,7 @@
    "sub": "Jade",
    "icon": "minecraft:spyglass",
    "deps": [
-    "emi2"
+    "emi"
    ],
    "pos": [
     5,
@@ -94,8 +80,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Look at a block and read the box"
+     "look",
+     "entity_type",
+     "swem:swem_horse",
+     2,
+     "Look at a horse and read the box at the top"
     ]
    ],
    "desc": [
@@ -131,8 +120,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Check a food tooltip"
+     "adv",
+     "farmersdelight:main/eat_nourishing_food",
+     "Eat a Farmer's Delight meal"
     ]
    ],
    "desc": [
@@ -168,15 +158,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Open the map with M"
+     "structure",
+     "#minecraft:village",
+     "Use the map to find a village"
     ]
    ],
    "desc": [
     "Press &eM&r to open the big map.",
     "The small map on your screen is the minimap.",
     "The &e=&r and &e-&r keys zoom the minimap in and out.",
-    "Right-click the big map for a menu. You can add a waypoint there.",
     "A waypoint is a saved spot you can find again."
    ],
    "rewards": [
@@ -203,12 +193,6 @@
     5,
     -2
    ],
-   "tasks": [
-    [
-     "check",
-     "Force-load the land around your home"
-    ]
-   ],
    "desc": [
     "You claimed land in the Welcome chapter.",
     "Next step: keep it running while you are away.",
@@ -216,17 +200,7 @@
     "&eShift + left-click&r drag force-loads claimed land.",
     "Force-loaded land keeps running when you are far away."
    ],
-   "rewards": [
-    [
-     "item",
-     "waystones:waystone",
-     1
-    ],
-    [
-     "coins",
-     16
-    ]
-   ]
+   "info": true
   },
   {
    "key": "waystone",
@@ -234,7 +208,7 @@
    "sub": "Waystones",
    "icon": "waystones:waystone",
    "deps": [
-    "claim"
+    "map"
    ],
    "pos": [
     7.5,
@@ -242,7 +216,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "stat",
+     "waystones:waystone_activated",
+     1,
      "Activate a waystone"
     ]
    ],
@@ -280,8 +256,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Teleport with a warp stone or scroll"
+     "stat",
+     "waystones:waystone_activated",
+     2,
+     "Activate a second waystone, then warp between them"
     ]
    ],
    "desc": [
@@ -318,8 +296,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Open a backpack with B"
+     "item",
+     "sophisticatedbackpacks:backpack",
+     1,
+     "Have a backpack"
     ]
    ],
    "desc": [
@@ -327,7 +307,6 @@
     "The barn quest in &61 · Homestead&r gives you one.",
     "Or craft one. The &aStorage&r chapter shows how.",
     "Press &eB&r to open it while you wear it.",
-    "Sneak and right-click the ground to set it down as a block.",
     "&eMiddle-click&r inside it to sort."
    ],
    "rewards": [
@@ -359,12 +338,6 @@
     5,
     2
    ],
-   "tasks": [
-    [
-     "check",
-     "Got it"
-    ]
-   ],
    "desc": [
     "Upgrades go in the slots on the left side of the backpack.",
     "Most are crafted from an &eUpgrade Base&r.",
@@ -372,17 +345,7 @@
     "",
     "The &aStorage&r chapter teaches each upgrade."
    ],
-   "rewards": [
-    [
-     "item",
-     "sophisticatedbackpacks:upgrade_base",
-     2
-    ],
-    [
-     "coins",
-     16
-    ]
-   ]
+   "info": true
   },
   {
    "key": "storage",
@@ -390,7 +353,7 @@
    "sub": "Sophisticated Storage",
    "icon": "sophisticatedstorage:chest",
    "deps": [
-    "bag_up"
+    "bag"
    ],
    "pos": [
     7.5,
@@ -398,7 +361,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:soph_storage",
+     1,
      "Place a Sophisticated chest or barrel"
     ]
    ],
@@ -436,14 +402,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Upgrade a chest to a higher tier"
+     "item",
+     "sophisticatedstorage:iron_chest",
+     1,
+     "Have an iron-tier chest"
     ]
    ],
    "desc": [
     "Tier upgrades make a chest bigger without emptying it.",
     "&eBasic to Iron&r: 8 iron ingots around a lever.",
-    "Right-click the placed chest with it.",
     "",
     "A &eStack Upgrade&r lets each slot hold more.",
     "A &eController&r joins touching chests into one big store."
@@ -479,8 +446,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Chop a whole tree with the ` key"
+     "item",
+     "item_tag(minecraft:logs)",
+     32,
+     "Fell trees with the ` key: have 32 logs"
     ]
    ],
    "desc": [
@@ -516,31 +485,14 @@
     6.25,
     -4
    ],
-   "tasks": [
-    [
-     "check",
-     "Pick up and move a chest"
-    ]
-   ],
    "desc": [
     "Empty your hands.",
     "Hold &eLeft Shift&r and right-click a chest.",
     "You pick it up with everything still inside.",
-    "Right-click the ground to put it down.",
     "It works on small animals too.",
     "It does not work on Sophisticated chests."
    ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:chest",
-     4
-    ],
-    [
-     "coins",
-     24
-    ]
-   ]
+   "info": true
   },
   {
    "key": "mouse",
@@ -554,12 +506,6 @@
     10,
     -4
    ],
-   "tasks": [
-    [
-     "check",
-     "Try a drag or a scroll"
-    ]
-   ],
    "desc": [
     "These work in any chest or inventory.",
     "Hold right-click and drag: one item into each slot.",
@@ -567,17 +513,7 @@
     "Hold Shift, left-click and drag: move many stacks fast.",
     "Scroll the wheel over a stack: move items one at a time."
    ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:bundle",
-     1
-    ],
-    [
-     "coins",
-     24
-    ]
-   ]
+   "info": true
   },
   {
    "key": "grave",
@@ -591,12 +527,6 @@
     2.5,
     4
    ],
-   "tasks": [
-    [
-     "check",
-     "Got it"
-    ]
-   ],
    "desc": [
     "Your items are not lost.",
     "A grave appears where you died. It holds everything.",
@@ -605,17 +535,7 @@
     "You also get an Obituary note. It shows where you died.",
     "The map marks the spot as well."
    ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:recovery_compass",
-     1
-    ],
-    [
-     "coins",
-     16
-    ]
-   ]
+   "info": true
   },
   {
    "key": "sleep",
@@ -623,7 +543,7 @@
    "sub": "Comforts sleeping bag",
    "icon": "comforts:sleeping_bag_red",
    "deps": [
-    "grave"
+    "emi"
    ],
    "pos": [
     6.25,
@@ -631,7 +551,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:sleeping_bags)",
+     1,
      "Make a sleeping bag"
     ]
    ],
@@ -679,7 +601,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:hammocks",
+     1,
      "Hang a hammock"
     ]
    ],
@@ -715,32 +640,16 @@
     0,
     2.5
    ],
-   "tasks": [
-    [
-     "check",
-     "Open the voice menu with V"
-    ]
-   ],
    "desc": [
     "This pack has voice chat. You hear players near you.",
     "&eV&r opens the voice menu. It helps you set up your mic.",
-    "&eG&r makes a group. Groups can talk at any distance.",
+    "The &eGroup&r button in the V menu makes a group. Groups can talk at any distance.",
     "",
-    "Some keys clash. &eM&r is mute and also the map.",
-    "&eG&r and &eH&r are also the horse speed keys.",
+    "&eU&r mutes your mic. &eY&r turns voice chat on or off.",
+    "Press &eK&r to see every key on a picture of your keyboard.",
     "Change them in Options, Controls, Key Binds."
    ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:goat_horn",
-     1
-    ],
-    [
-     "coins",
-     32
-    ]
-   ]
+   "info": true
   },
   {
    "key": "done",
@@ -760,12 +669,6 @@
     12.5,
     0
    ],
-   "tasks": [
-    [
-     "check",
-     "I know my keys"
-    ]
-   ],
    "desc": [
     "You know the handy keys now.",
     "",
@@ -774,31 +677,7 @@
     "",
     "Here is some gear for the road."
    ],
-   "rewards": [
-    [
-     "item",
-     "sophisticatedbackpacks:stack_upgrade_starter_tier",
-     1
-    ],
-    [
-     "item",
-     "minecraft:golden_carrot",
-     16
-    ],
-    [
-     "item",
-     "minecraft:lantern",
-     8
-    ],
-    [
-     "coins",
-     128
-    ],
-    [
-     "xp",
-     100
-    ]
-   ]
+   "info": true
   }
  ]
 }

@@ -431,8 +431,16 @@
    "icon": "mekanism:hazmat_mask",
    "tasks": [
     [
-     "check",
-     "I read the safety rules"
+     "item",
+     "mekanism:geiger_counter",
+     1,
+     "Make a Geiger Counter"
+    ],
+    [
+     "item",
+     "mekanism:hazmat_mask",
+     1,
+     "Make a Hazmat Mask"
     ]
    ],
    "desc": [
@@ -538,8 +546,14 @@
    "icon": "mekanismgenerators:fission_reactor_port",
    "tasks": [
     [
-     "check",
-     "Run the reactor at a low burn rate"
+     "adv",
+     "mekanism:plutonium",
+     "Make plutonium"
+    ],
+    [
+     "adv",
+     "mekanismgenerators:burn_the_gas",
+     "Burn gas for power"
     ]
    ],
    "desc": [
@@ -725,8 +739,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ignite the Fusion Reactor"
+     "item",
+     "mekanismgenerators:fusion_reactor_controller",
+     1,
+     "Make a Fusion Reactor Controller"
+    ],
+    [
+     "adv",
+     "mekanism:sps",
+     "Run the Supercritical Phase Shifter"
     ]
    ],
    "desc": [
@@ -1186,14 +1207,24 @@
    ],
    "tasks": [
     [
-     "check",
-     "My ranch town is finished"
+     "adv",
+     "mekanism:sps",
+     "Run the SPS"
+    ],
+    [
+     "ours",
+     "rr_horse_flew",
+     "Fly a horse home by airship"
+    ],
+    [
+     "adv",
+     "create:train",
+     "Run a train"
     ]
    ],
    "desc": [
     "Barns, a train line, an airship port, shops and happy horses.",
     "Fusion power hums behind the hill.",
-    "Tick this when your town feels done.",
     "The Amethyst Horse Armor goes on over Adventure tack.",
     "Congratulations, and thank you for playing &6Ranch & Rails&r!"
    ],

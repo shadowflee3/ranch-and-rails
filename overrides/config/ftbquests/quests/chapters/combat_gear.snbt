@@ -50,7 +50,14 @@
 			tasks: [
 				{
 					id: "7FA620152FDB08DB"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:any_armor)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -177,8 +184,35 @@
 			]
 			tasks: [
 				{
+					count: 4L
 					id: "1DA1EEE5A808429E"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:iron_armor)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					id: "74086B994005C621"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					type: "item"
+				}
+				{
+					id: "082FEBA6CE55B04B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:gold_armor)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 4.0d
@@ -498,45 +532,8 @@
 				id: "gravestone:gravestone"
 			}
 			id: "545E9C0C1DB6480A"
-			rewards: [
-				{
-					count: 2
-					id: "44B58C31F37D23AB"
-					item: {
-						count: 1
-						id: "minecraft:golden_apple"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "21A5BBB549CB899B"
-					item: {
-						count: 1
-						id: "minecraft:bread"
-					}
-					type: "item"
-				}
-				{
-					id: "5A558E3553453D6A"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "113ABC4D840A82DB"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "75FB347E722C4D09"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 3.5d
 		}
@@ -547,40 +544,13 @@
 				id: "gravestone:obituary"
 			}
 			id: "05BC147D874EDDDC"
-			rewards: [
-				{
-					id: "6050A3FAFE48B2E8"
-					item: {
-						count: 1
-						id: "minecraft:recovery_compass"
-					}
-					type: "item"
-				}
-				{
-					id: "007454B69263B176"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "4D8F3C238A2066D8"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "30DCBB4FA379D78A"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 3.5d
 		}
 		{
-			dependencies: ["05BC147D874EDDDC"]
+			dependencies: ["160A2D027F71B7A3"]
 			id: "1F16A307487F39F7"
 			optional: true
 			rewards: [
@@ -715,7 +685,14 @@
 			tasks: [
 				{
 					id: "3A9497A7344B0A0B"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:neptunium_armor)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -985,8 +962,10 @@
 					type: "item"
 				}
 				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
 					id: "0F445075F6B8C23B"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 11.0d

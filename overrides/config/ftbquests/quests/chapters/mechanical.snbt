@@ -939,8 +939,10 @@
 			]
 			tasks: [
 				{
+					advancement: "create:fan_processing"
+					criterion: ""
 					id: "0869CA0C3F0BD1D1"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 10.0d
@@ -983,8 +985,19 @@
 			]
 			tasks: [
 				{
+					advancement: "create:fan_processing"
+					criterion: ""
 					id: "6ADF1A12F02D0D5C"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					count: 16L
+					id: "3F0DF132F728017C"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1661,8 +1674,22 @@
 					type: "item"
 				}
 				{
+					advancement: "create:mechanical_press"
+					criterion: ""
 					id: "257D66BCBC66D946"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:mechanical_mixer"
+					criterion: ""
+					id: "18FD7C5BF3C7A859"
+					type: "advancement"
+				}
+				{
+					advancement: "create:encased_fan"
+					criterion: ""
+					id: "7A76941F16128724"
+					type: "advancement"
 				}
 			]
 			x: 16.5d

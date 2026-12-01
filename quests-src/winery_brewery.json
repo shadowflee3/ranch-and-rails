@@ -22,7 +22,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:grapes)",
+     1,
      "Pick up any grapes"
     ]
    ],
@@ -179,8 +181,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Bottle your first wine, any kind"
+     "item",
+     "item_tag(ranchrails:wines)",
+     1,
+     "Bottle any wine"
     ]
    ],
    "rewards": [
@@ -215,8 +219,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Store wine in a wine rack or Wine Box"
+     "look",
+     "block_tag",
+     "ranchrails:wine_racks",
+     1,
+     "Place a wine rack or Wine Box"
     ]
    ],
    "rewards": [
@@ -323,8 +330,10 @@
      1
     ],
     [
-     "check",
-     "Dry any grain in the Silo"
+     "item",
+     "item_tag(ranchrails:dried_grains)",
+     4,
+     "Dry 4 grain in the Silo"
     ]
    ],
    "rewards": [
@@ -387,13 +396,13 @@
     "Fill the kettle with a water bucket. Put fuel in the oven.",
     "Add Hops, a dried grain and Yeast. Press the timer button.",
     "Brewing takes 1 minute. Parts act up while it brews.",
-    "Right-click them fast to fix them. Good care means better beer.",
-    "Then right-click the kettle with a Beer Mug. Beer sells for &68 spurs&r.",
     "Reward: a &eSentry Armor Trim&r template. You need it for whiskey."
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:beers)",
+     1,
      "Brew any beer"
     ]
    ],
@@ -435,7 +444,9 @@
      1
     ],
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:whiskeys)",
+     1,
      "Brew any whiskey"
     ]
    ],
@@ -616,7 +627,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:teas)",
+     1,
      "Brew any tea or coffee"
     ]
    ],
@@ -645,7 +658,6 @@
    ],
    "desc": [
     "Wine, beer, whiskey and tea, all made at home.",
-    "Tick the box when you have made one of each.",
     "Drinks are your steadiest income. They need no season.",
     "The template in the reward upgrades a Copper Station to Netherite.",
     "That upgrade also needs a Netherite Ingot."
@@ -667,8 +679,28 @@
      1
     ],
     [
-     "check",
-     "Made a wine, a beer, a whiskey and a tea"
+     "item",
+     "item_tag(ranchrails:wines)",
+     1,
+     "A wine"
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:beers)",
+     1,
+     "A beer"
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:whiskeys)",
+     1,
+     "A whiskey"
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:teas)",
+     1,
+     "A tea"
     ]
    ],
    "rewards": [

@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -244,7 +244,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -269,15 +269,15 @@
    "icon": "plushie_buddies:fabric",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Plushies are sewn at the &eSewing Machine&r.",
     "Each one needs fabric, stuffing, thread and a sewing needle.",
     "The &6Home Decor&r chapter shows the Sewing Machine.",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -332,7 +332,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -362,7 +362,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -392,7 +392,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -422,7 +422,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -452,7 +452,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -482,7 +482,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -512,7 +512,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -542,7 +542,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -567,14 +567,14 @@
    "icon": "plushie_buddies:fabric",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Animals you ride, lead or keep at your side.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -629,7 +629,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -659,7 +659,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -689,7 +689,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -719,7 +719,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -749,7 +749,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -779,7 +779,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -809,7 +809,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -839,7 +839,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -864,14 +864,14 @@
    "icon": "plushie_buddies:fabric",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Animals from far away.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -926,7 +926,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -956,7 +956,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -986,7 +986,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1016,7 +1016,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1046,7 +1046,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1076,7 +1076,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1106,7 +1106,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1136,7 +1136,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1161,14 +1161,14 @@
    "icon": "plushie_buddies:fabric",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Sea creatures and village folk.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1223,7 +1223,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1253,7 +1253,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1283,7 +1283,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1313,7 +1313,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1343,7 +1343,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1373,7 +1373,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1403,7 +1403,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1433,7 +1433,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1458,14 +1458,14 @@
    "icon": "plushie_buddies:fabric",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The monsters are much nicer as plushies.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1513,8 +1513,8 @@
    "icon": "plushie_buddies:plushie_cat",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

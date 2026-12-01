@@ -59,7 +59,11 @@
 			tasks: [
 				{
 					id: "1909EDFF46E7CA6B"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -72,35 +76,8 @@
 				id: "minecraft:bookshelf"
 			}
 			id: "6C24D93BA31846FB"
-			rewards: [
-				{
-					id: "595B5EDDD2DCF474"
-					item: {
-						count: 1
-						id: "ftbquests:book"
-					}
-					type: "item"
-				}
-				{
-					id: "5D70DA735E4D1CE5"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "43839114D922C536"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "6A5BBFBFDC46C867"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 3.0d
 			y: -2.5d
 		}
@@ -111,44 +88,8 @@
 				id: "create:cogwheel"
 			}
 			id: "4CF36F7DE4B0AA35"
-			rewards: [
-				{
-					count: 4
-					id: "5916C838E0454040"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "40FB69BE88742136"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "7B156108371C6A26"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "699B032542BC1874"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "14E56C12A5B475C6"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 5.5d
 			y: -2.5d
 		}
@@ -159,33 +100,13 @@
 				id: "numismatics:cog"
 			}
 			id: "1C7B4041D27C4D6D"
-			rewards: [
-				{
-					count: 2
-					id: "2F0399C958430FED"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "78FEBDA9330C21E9"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "3C5C9F88F0DF5627"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 3.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["1C7B4041D27C4D6D"]
+			dependencies: ["6FD788128882ED4A"]
 			id: "0FBE8C683DBBA57C"
 			rewards: [
 				{
@@ -259,7 +180,7 @@
 			tasks: [
 				{
 					id: "3682AF652598BA1F"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -299,7 +220,7 @@
 			tasks: [
 				{
 					id: "1D39F91EAAEB2175"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 3.0d
@@ -340,7 +261,9 @@
 			tasks: [
 				{
 					id: "3F9D0380D82E21F5"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 5.5d
@@ -353,37 +276,10 @@
 				id: "swem:western_saddle_brown"
 			}
 			id: "2B73454D1D2D12EA"
-			rewards: [
-				{
-					id: "613FF3216857C0B6"
-					item: {
-						count: 1
-						id: "minecraft:bundle"
-					}
-					type: "item"
-				}
-				{
-					id: "6074A9E7A0E5A89F"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					id: "593B72DAE870613D"
-					type: "xp"
-					xp: 50
-				}
-			]
+			rewards: [ ]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [
-				{
-					id: "3553B7DFABC10D62"
-					type: "checkmark"
-				}
-			]
+			tasks: [ ]
 			x: 10.5d
 			y: 0.0d
 		}

@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -244,7 +244,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -269,14 +269,14 @@
    "icon": "minecraft:iron_pickaxe",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Found in caves and mines.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -326,7 +326,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -356,7 +356,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -386,7 +386,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -416,7 +416,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -446,7 +446,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -476,7 +476,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -506,7 +506,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -536,7 +536,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -561,14 +561,14 @@
    "icon": "ae2:certus_quartz_crystal",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Gems, crystals and useful rocks.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -618,7 +618,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -648,7 +648,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -678,7 +678,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -708,7 +708,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -738,7 +738,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -768,7 +768,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -798,7 +798,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -829,7 +829,7 @@
    ],
    "desc": [
     "This is bauxite ore.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -854,14 +854,14 @@
    "icon": "create:crushing_wheel",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Ores added by Create, Mekanism and Immersive Engineering.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -906,7 +906,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -936,7 +936,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -966,7 +966,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -996,7 +996,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1026,7 +1026,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1056,7 +1056,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1086,7 +1086,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1116,7 +1116,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1141,14 +1141,14 @@
    "icon": "create:brass_ingot",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Metals you mix yourself.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1199,7 +1199,7 @@
    ],
    "desc": [
     "An ore from the SWEM horse mod.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1230,7 +1230,7 @@
    ],
    "desc": [
     "From Neptune's Bounty chests. You fish those up. See the &6Fishing&r chapter.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1260,7 +1260,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1290,7 +1290,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1320,7 +1320,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1350,7 +1350,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1381,7 +1381,7 @@
    ],
    "desc": [
     "A bucket of Levitite Blend from Create Aeronautics.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1411,7 +1411,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1436,14 +1436,14 @@
    "icon": "minecraft:diamond",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Hard to find. Worth the trip.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1486,8 +1486,8 @@
    "icon": "minecraft:diamond",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

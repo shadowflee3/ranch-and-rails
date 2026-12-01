@@ -24,7 +24,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_horse_led",
      "Lead your horse on a lead"
     ]
    ],
@@ -128,7 +129,7 @@
     "The order is Walk, Trot, Canter, Extended Canter, Gallop.",
     "A gallop only lasts a short time. Then the horse needs a rest.",
     "You need a bridle to steer.",
-    "G and H are also voice chat keys. Change one set in Options, Controls, Key Binds."
+    "Press K to see every key on a picture of your keyboard."
    ],
    "pos": [
     2,
@@ -139,8 +140,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ride at every gait, from walk to gallop"
+     "stat",
+     "minecraft:horse_one_cm",
+     50000,
+     "Ride 500 blocks, trying every gait"
     ]
    ],
    "rewards": [
@@ -248,8 +251,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ride out of sight of home and back"
+     "stat",
+     "minecraft:horse_one_cm",
+     150000,
+     "Ride 1,500 blocks in total"
     ]
    ],
    "rewards": [
@@ -283,8 +288,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Set up cones and ride a pattern"
+     "look",
+     "block_tag",
+     "ranchrails:cones",
+     1,
+     "Set out cones"
     ]
    ],
    "rewards": [
@@ -342,8 +350,7 @@
     "Your horse earns &eSpeed&r XP for every block you ride.",
     "Faster gaits cover more ground, so they earn XP faster.",
     "Walk, trot and canter never change speed.",
-    "A higher Speed level makes the extended canter and the gallop faster.",
-    "Check the level in the horse inventory. Sneak + right-click the horse, or press E while riding."
+    "A higher Speed level makes the extended canter and the gallop faster."
    ],
    "pos": [
     6,
@@ -354,8 +361,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Reach Speed level 2"
+     "ours",
+     "rr_speed_2",
+     "A horse at Speed level 2"
     ]
    ],
    "rewards": [
@@ -389,8 +397,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Reach Jump level 2"
+     "ours",
+     "rr_jump_2",
+     "A horse at Jump level 2"
     ]
    ],
    "rewards": [
@@ -424,8 +433,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Raise your horse's Affinity by one level"
+     "ours",
+     "rr_affinity_1",
+     "Raise a horse's Affinity by one level"
     ]
    ],
    "rewards": [
@@ -507,7 +517,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_golden_treat",
      "Feed your horse a golden treat"
     ]
    ],
@@ -571,7 +582,6 @@
    "desc": [
     "In the Jump Builder you pick what the jump looks like.",
     "&eAdd Layer&r makes it one block taller. A jump can have up to 5 layers.",
-    "Click the buttons to change rails, planks, colors and the side posts.",
     "Right-click a jump with the tool to edit it again.",
     "To remove a jump, use the &eDestroy&r button. Do not break it by hand."
    ],
@@ -584,7 +594,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:jumps",
+     1,
      "Build a jump with the Jump Builder"
     ]
    ],
@@ -700,7 +713,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:rosettes)",
+     1,
      "Craft any rosette"
     ]
    ],
@@ -746,12 +761,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Reach Speed level 5"
+     "ours",
+     "rr_speed_5",
+     "A horse at Speed level 5"
     ],
     [
-     "check",
-     "Reach Jump level 5"
+     "ours",
+     "rr_jump_5",
+     "A horse at Jump level 5"
     ]
    ],
    "rewards": [

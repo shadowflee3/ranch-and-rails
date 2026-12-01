@@ -188,7 +188,9 @@
 			tasks: [
 				{
 					id: "052BE670E026D4AA"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 0.0d
@@ -377,7 +379,9 @@
 			tasks: [
 				{
 					id: "362F580291420F36"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 0.0d
@@ -525,7 +529,9 @@
 			tasks: [
 				{
 					id: "4978BC49A8D7E935"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: -3.75d
@@ -652,7 +658,9 @@
 			tasks: [
 				{
 					id: "6AEC44A5095DFD9E"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 0.0d

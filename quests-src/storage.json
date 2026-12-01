@@ -1027,8 +1027,11 @@
      1
     ],
     [
-     "check",
-     "My storage room is sorted"
+     "look",
+     "block",
+     "sophisticatedstorage:controller",
+     1,
+     "Place the storage controller"
     ]
    ],
    "rewards": [

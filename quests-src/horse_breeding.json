@@ -24,8 +24,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Find out the gender of your horses"
+     "ours",
+     "rr_horse_owned",
+     "Own a horse"
     ]
    ],
    "rewards": [
@@ -60,8 +61,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own a mare and a stallion"
+     "ours",
+     "rr_mare_stallion",
+     "Own an adult mare and an adult stallion"
     ]
    ],
    "rewards": [
@@ -214,8 +216,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Feed opened Rose Feed to a mare and a stallion"
+     "ours",
+     "rr_rose_feed",
+     "Feed opened Rose Feed to two of your horses"
     ]
    ],
    "rewards": [
@@ -249,7 +252,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_horse_pregnant",
      "Your mare is pregnant"
     ]
    ],
@@ -290,7 +294,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_foal_owned",
      "A foal is born on your ranch"
     ]
    ],
@@ -338,7 +343,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_foal_grown",
      "Your foal has grown up"
     ]
    ],
@@ -378,8 +384,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Compare your foal's coat with its parents"
+     "ours",
+     "rr_coat_lapis",
+     "Change a horse's coat with lapis lazuli"
     ]
    ],
    "rewards": [
@@ -419,7 +426,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:gender_potions)",
+     1,
      "Brew any gender potion"
     ]
    ],
@@ -491,8 +500,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Breed a second generation foal"
+     "ours",
+     "rr_second_gen",
+     "A horse born on your ranch has a foal"
     ]
    ],
    "rewards": [
@@ -532,8 +542,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own 6 horses, with at least 2 born on your ranch"
+     "ours",
+     "rr_herd",
+     "Own 6 horses, 2 of them born on your ranch"
     ]
    ],
    "rewards": [

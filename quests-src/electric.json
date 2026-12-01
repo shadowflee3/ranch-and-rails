@@ -63,13 +63,15 @@
      8
     ],
     [
-     "check",
-     "Have 8 lead ingots (any mod)"
-    ],
-    [
      "item",
      "mekanism:fluorite_gem",
      4
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:lead_ingots)",
+     8,
+     "Have 8 lead ingots"
     ]
    ],
    "desc": [
@@ -723,8 +725,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Make any Factory with a Tier Installer"
+     "adv",
+     "mekanism:factory",
+     "Make any Factory"
     ]
    ],
    "desc": [
@@ -1012,8 +1015,15 @@
    "icon": "minecraft:diamond_ore",
    "tasks": [
     [
-     "check",
-     "Start the Digital Miner and collect its ores"
+     "adv",
+     "mekanism:digital_miner",
+     "Build a Digital Miner"
+    ],
+    [
+     "item",
+     "item_tag(c:ores)",
+     64,
+     "Have 64 ore blocks it mined"
     ]
    ],
    "desc": [
@@ -1483,8 +1493,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Place ME Smart Cable and look at the lit channel lines"
+     "item",
+     "ae2:fluix_smart_cable",
+     16,
+     "Have 16 ME Smart Cable"
+    ],
+    [
+     "adv",
+     "ae2:main/controller",
+     "Build an ME Controller"
     ]
    ],
    "desc": [
@@ -1744,8 +1761,10 @@
      1
     ],
     [
-     "check",
-     "Link a Wireless Terminal to your network"
+     "item",
+     "ae2:wireless_terminal",
+     1,
+     "Have a Wireless Terminal"
     ]
    ],
    "desc": [

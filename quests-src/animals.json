@@ -23,26 +23,12 @@
    ],
    "tasks": [
     [
-     "check",
+     "adv",
+     "minecraft:husbandry/breed_an_animal",
      "Breed two farm animals"
     ]
    ],
    "rewards": [
-    [
-     "item",
-     "minecraft:wheat",
-     16
-    ],
-    [
-     "item",
-     "minecraft:wheat_seeds",
-     16
-    ],
-    [
-     "item",
-     "minecraft:carrot",
-     8
-    ],
     [
      "item",
      "minecraft:lead",
@@ -216,8 +202,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Shear a sheep"
+     "item",
+     "item_tag(minecraft:wool)",
+     8,
+     "Shear sheep: have 8 wool, any color"
     ]
    ],
    "rewards": [
@@ -549,7 +537,6 @@
    "desc": [
     "Cows, sheep, pigs and chickens, all fed and watered.",
     "Bring eggs, milk and honey.",
-    "Tick the box when all four animals live on your ranch.",
     "",
     "Your barn now pays for itself."
    ],
@@ -570,8 +557,10 @@
      4
     ],
     [
-     "check",
-     "Keep cows, sheep, pigs and chickens"
+     "stat",
+     "minecraft:animals_bred",
+     8,
+     "Breed 8 farm animals"
     ]
    ],
    "rewards": [

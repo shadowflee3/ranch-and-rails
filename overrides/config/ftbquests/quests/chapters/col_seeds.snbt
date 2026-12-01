@@ -208,7 +208,14 @@
 			tasks: [
 				{
 					id: "18D293B68CB5EBCC"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:tomato_seeds)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.25d
@@ -327,7 +334,9 @@
 			tasks: [
 				{
 					id: "7B4A0D48CB59B6A3"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -391,7 +400,14 @@
 			tasks: [
 				{
 					id: "5538075D31FC0EB9"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:oat_seeds)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 1.25d
@@ -648,7 +664,9 @@
 			tasks: [
 				{
 					id: "428F16E7C1ACF858"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -972,7 +990,9 @@
 			tasks: [
 				{
 					id: "44FEE0BCB430969C"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1227,7 +1247,9 @@
 			tasks: [
 				{
 					id: "442290E0BB344E06"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1295,7 +1317,9 @@
 			tasks: [
 				{
 					id: "19F31C4DE72E8394"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 13.75d

@@ -1107,6 +1107,20 @@
    "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
    "side": "client",
    "wanted_by": "pack"
+  },
+  {
+   "name": "FTB Filter System",
+   "group": "Quests and gating",
+   "source": "curseforge",
+   "id": 943925,
+   "version": "9698388",
+   "type": "release",
+   "date": "2026-11-19",
+   "file": "ftb-filter-system-neoforge-21.1.5.jar",
+   "url": "https://edge.forgecdn.net/files/9698/388/ftb-filter-system-neoforge-21.1.5.jar",
+   "sha1": "77181915b5850f6e6685f4a3145b0dce84e01f73",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }

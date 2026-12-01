@@ -21,13 +21,8 @@
     "Shafts, cogwheels and belts carry it to your machines.",
     "Everything joined together is one network and shares one power pool."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:shaft"
+   "icon": "create:shaft",
+   "info": true
   },
   {
    "key": "p1",
@@ -44,13 +39,8 @@
     "Add more power, remove a machine, or slow it down.",
     "Engineer's Goggles show the numbers when you look at a part."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:goggles"
+   "icon": "create:goggles",
+   "info": true
   },
   {
    "key": "p2",
@@ -67,13 +57,8 @@
     "A small animated scene shows how the part works.",
     "Use the arrows at the bottom to see more scenes."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:clipboard"
+   "icon": "create:clipboard",
+   "info": true
   },
   {
    "key": "p3",
@@ -90,13 +75,8 @@
     "A machine at double speed uses double the stress.",
     "Some machines, like the Mixer, refuse to run when too slow."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:large_cogwheel"
+   "icon": "create:large_cogwheel",
+   "info": true
   },
   {
    "key": "p4",
@@ -114,13 +94,8 @@
     "&aSuperheated:&r feed it a Blaze Cake. Needed for a few late recipes.",
     "EMI shows which heat a recipe needs under the Basin picture."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:blaze_burner"
+   "icon": "create:blaze_burner",
+   "info": true
   },
   {
    "key": "p5",
@@ -137,13 +112,8 @@
     "&eFire or campfire:&r smoking. Cooks food.",
     "&aSoul fire:&r haunting. Makes soul sand and other spooky things."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:encased_fan"
+   "icon": "create:encased_fan",
+   "info": true
   },
   {
    "key": "p6",
@@ -160,13 +130,8 @@
     "If the recipe repeats, loop the belt or send the item back to the start.",
     "The half-built item shows its next step in its tooltip."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:precision_mechanism"
+   "icon": "create:precision_mechanism",
+   "info": true
   },
   {
    "key": "p7",
@@ -183,13 +148,8 @@
     "Drills, saws, harvesters and ploughs work while they move.",
     "Chests on a contraption collect what those tools gather."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:super_glue"
+   "icon": "create:super_glue",
+   "info": true
   },
   {
    "key": "p8",
@@ -206,13 +166,8 @@
     "Drive it yourself, or hand a Schedule to a seated mob or Blaze Burner.",
     "Signals keep two trains out of the same section of track."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:track"
+   "icon": "create:track",
+   "info": true
   },
   {
    "key": "p9",
@@ -229,13 +184,8 @@
     "A Stock Ticker lets you order anything on the network.",
     "Belts, Frogports on chains, or trains carry the packages to you."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "create:cardboard_package_12x12"
+   "icon": "create:cardboard_package_12x12",
+   "info": true
   }
  ]
 }

@@ -117,14 +117,14 @@
    "icon": "aeronautics:adjustable_burner",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Hot air and levitite keep a ship in the sky.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -247,15 +247,15 @@
    "icon": "aeronautics:propeller_bearing",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Propellers push the ship along.",
     "A propeller sits on a Propeller Bearing.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -410,14 +410,14 @@
    "icon": "simulated:steering_wheel",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The parts a pilot uses to steer.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -458,8 +458,8 @@
    "icon": "aeronautics:propeller_bearing",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

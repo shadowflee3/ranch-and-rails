@@ -112,15 +112,15 @@
    "icon": "minecraft:potato",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Crops only grow in their own seasons.",
     "Hold a seed and read its tooltip to see which seasons it likes.",
     "The &6Farm and Garden&r chapter and the &6Seasons&r guide explain more.",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -250,14 +250,14 @@
    "icon": "minecraft:melon",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Summer is the best time for melons, rice and sugar cane.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -385,14 +385,14 @@
    "icon": "minecraft:pumpkin",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Autumn is harvest time for pumpkins, cabbage and beetroot.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -520,15 +520,15 @@
    "icon": "minecraft:red_mushroom",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Little grows outside in winter.",
     "Mushrooms and glow berries grow all year round.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -570,8 +570,8 @@
    "icon": "minecraft:glass",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

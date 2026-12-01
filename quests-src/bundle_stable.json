@@ -146,15 +146,15 @@
    "icon": "swem:timothy_bale",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Hay is what SWEM horses eat every day.",
     "Seeds for timothy, alfalfa and oats drop when you break grass.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -314,14 +314,14 @@
    "icon": "minecraft:carrot",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Treats keep a horse happy.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -452,14 +452,14 @@
    "icon": "swem:sweet_feed",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The small jobs that keep a barn running.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus."
+    "Fill every slot in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -500,8 +500,8 @@
    "icon": "swem:timothy_bale",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

@@ -24,12 +24,7 @@
     "All lift gets weaker the higher you go.",
     "A ship rises until its lift and its weight are equal."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p1",
@@ -48,12 +43,7 @@
     "Parts that are not connected split off.",
     "A Slime Ball can join two contraptions into one."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p2",
@@ -71,12 +61,7 @@
     "A balloon with a hole leaks. Check the shell for gaps.",
     "Tie down or dock a parked ship so it stays put."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p3",
@@ -95,12 +80,7 @@
     "Several Burners can fill one balloon.",
     "Shafts can pass through the shell inside an Envelope block."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p4",
@@ -119,12 +99,7 @@
     "You cannot pick Levitite up again. Make it in place.",
     "It fights slow movement and lets fast movement through."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p5",
@@ -143,12 +118,7 @@
     "A Comparator on a Steering Wheel reads how far it is turned.",
     "Symmetric Sails work as rudders and fins."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p6",
@@ -167,12 +137,7 @@
     "Each mount has a suspension strength setting.",
     "A Swivel Bearing makes a joint, for a trailer or a turning axle."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p7",
@@ -191,12 +156,7 @@
     "A locked pair can pass items and fluids.",
     "Shears remove a rope. Pull a connector back in to undock."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p8",
@@ -215,12 +175,7 @@
     "Navigation Table: which way to a Compass or Map target.",
     "A Display Link can show their numbers on a board."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p9",
@@ -239,12 +194,7 @@
     "Fly low and slow on your first trip.",
     "Land and park before you lead the horse off."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   }
  ]
 }

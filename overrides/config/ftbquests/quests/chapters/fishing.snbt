@@ -187,7 +187,14 @@
 			tasks: [
 				{
 					id: "333A750078EC74B8"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:hooks)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -284,7 +291,9 @@
 			tasks: [
 				{
 					id: "2A0BE81BA3863192"
-					type: "checkmark"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 10
 				}
 			]
 			x: 4.0d
@@ -496,7 +505,9 @@
 			tasks: [
 				{
 					id: "62732D9EFE2D3C26"
-					type: "checkmark"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 30
 				}
 			]
 			x: 10.0d
@@ -544,7 +555,10 @@
 			tasks: [
 				{
 					id: "566F504DE4FC401F"
-					type: "checkmark"
+					observation_type: "entity_type_tag"
+					timer: 20L
+					to_observe: "ranchrails:fish_mounts"
+					type: "observation"
 				}
 			]
 			x: 10.0d
@@ -647,7 +661,9 @@
 				}
 				{
 					id: "1F769759528177A5"
-					type: "checkmark"
+					stat: "minecraft:fish_caught"
+					type: "stat"
+					value: 100
 				}
 			]
 			x: 12.5d

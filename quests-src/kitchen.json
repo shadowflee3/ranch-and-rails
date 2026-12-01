@@ -28,7 +28,9 @@
      1
     ],
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:knives)",
+     1,
      "Craft any knife"
     ]
    ],
@@ -66,8 +68,15 @@
      1
     ],
     [
-     "check",
-     "Cook any meal in the Cooking Pot"
+     "adv",
+     "farmersdelight:main/place_cooking_pot",
+     "Place the Cooking Pot"
+    ],
+    [
+     "item",
+     "item_tag(c:foods/soup)",
+     1,
+     "Cook a soup or stew in it"
     ]
    ],
    "rewards": [
@@ -222,8 +231,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Sell 16 cooked meals in a Shipping Bin"
+     "ours",
+     "rr_sold_16_cooked",
+     "Sell 16 cooked meals in total"
     ]
    ],
    "rewards": [
@@ -372,8 +382,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Automate one kitchen job with Create"
+     "adv",
+     "create:deployer",
+     "Build a Deployer"
+    ],
+    [
+     "adv",
+     "create:mechanical_arm",
+     "Build a Mechanical Arm"
     ]
    ],
    "rewards": [
@@ -725,7 +741,9 @@
      1
     ],
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:jams)",
+     1,
      "Bottle any jam"
     ]
    ],
@@ -816,15 +834,16 @@
    ],
    "desc": [
     "Place Cake Dough on the Caking Station.",
-    "Right-click the cake base with a jar of jam.",
     "Strawberry Jam makes a Strawberry Cake.",
     "Chocolate Truffles make a Chocolate Cake.",
     "Right-click a placed cake with a knife to cut slices."
    ],
    "tasks": [
     [
-     "check",
-     "Finish any cake on the Caking Station"
+     "item",
+     "item_tag(ranchrails:cakes)",
+     1,
+     "Finish any cake"
     ]
    ],
    "rewards": [
@@ -875,8 +894,10 @@
      1
     ],
     [
-     "check",
-     "A finished cake from the Caking Station"
+     "item",
+     "item_tag(ranchrails:cakes)",
+     1,
+     "A finished cake"
     ]
    ],
    "rewards": [

@@ -22,12 +22,7 @@
     "An Energy Acceptor turns power from other mods into AE2 power."
    ],
    "icon": "ae2:drive",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p1",
@@ -46,12 +41,7 @@
     "No Controller? Then the whole network gets 8 devices in total."
    ],
    "icon": "ae2:fluix_smart_cable",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p2",
@@ -70,12 +60,7 @@
     "Cable colour changes nothing. Different colours just do not connect."
    ],
    "icon": "ae2:fluix_covered_dense_cable",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p3",
@@ -93,12 +78,7 @@
     "A Controller can be several blocks, up to 7 x 7 x 7."
    ],
    "icon": "ae2:me_p2p_tunnel",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p4",
@@ -116,12 +96,7 @@
     "Tip: a cell is a Cell Housing plus a Storage Component."
    ],
    "icon": "ae2:item_storage_cell_4k",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p5",
@@ -139,12 +114,7 @@
     "Tip: keep damaged tools and armour out. Each one counts as its own kind."
    ],
    "icon": "ae2:cell_workbench",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p6",
@@ -163,12 +133,7 @@
     "Have some in stock already? Middle-click it to order more."
    ],
    "icon": "ae2:pattern_provider",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p7",
@@ -186,12 +151,7 @@
     "Tip: a provider always sends a full set of ingredients at once."
    ],
    "icon": "ae2:processing_pattern",
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   }
  ]
 }

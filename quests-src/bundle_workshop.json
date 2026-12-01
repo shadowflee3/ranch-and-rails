@@ -148,15 +148,15 @@
    "icon": "minecraft:iron_ingot",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Raw metal for the workshop.",
     "Gold is pressed into golden sheets for goggles and wrenches.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Fill every slot in this row. The bonus then completes by itself.",
     "Bonus: a Toolbox. Dye it any color."
    ],
    "rewards": [
@@ -314,14 +314,14 @@
    "icon": "create:andesite_alloy",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The parts that every Create build uses.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Fill every slot in this row. The bonus then completes by itself.",
     "Bonus: gearboxes, chain drives, a Clutch and a Gearshift."
    ],
    "rewards": [
@@ -502,14 +502,14 @@
    "icon": "create:iron_sheet",
    "tasks": [
     [
-     "check",
-     "Claim the set bonus"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Parts that need a machine to make.",
     "",
-    "Fill every slot in this row. Then tick the box for a bonus.",
+    "Fill every slot in this row. The bonus then completes by itself.",
     "Bonus: belt tunnels and Weighted Ejectors that throw items across a gap."
    ],
    "rewards": [
@@ -551,8 +551,8 @@
    "icon": "create:cogwheel",
    "tasks": [
     [
-     "check",
-     "Claim the bundle prize"
+     "auto",
+     "Fill every slot in this bundle"
     ]
    ],
    "desc": [

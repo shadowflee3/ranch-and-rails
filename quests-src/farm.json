@@ -23,8 +23,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Find a wild crop and plant what it drops"
+     "adv",
+     "farm_and_charm:main/find_wild_crops",
+     "Find a wild crop"
     ]
    ],
    "rewards": [
@@ -112,8 +113,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a glass roof over a field"
+     "item",
+     "minecraft:glass",
+     32,
+     "Have 32 glass for the roof"
     ]
    ],
    "rewards": [
@@ -153,8 +156,16 @@
      16
     ],
     [
-     "check",
-     "Also grow tomatoes and onions (any kind)"
+     "item",
+     "item_tag(ranchrails:tomatoes)",
+     8,
+     "8 tomatoes, any kind"
+    ],
+    [
+     "item",
+     "item_tag(ranchrails:onions)",
+     8,
+     "8 onions, any kind"
     ]
    ],
    "rewards": [
@@ -274,8 +285,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Cook or brew something from your own harvest"
+     "ours",
+     "rr_sold_cooked",
+     "Sell something you cooked or brewed"
     ]
    ],
    "rewards": [
@@ -345,8 +357,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Till Rich Soil and plant on it"
+     "adv",
+     "farmersdelight:main/get_rich_soil",
+     "Make Rich Soil"
     ]
    ],
    "rewards": [
@@ -426,8 +439,10 @@
      32
     ],
     [
-     "check",
-     "Grow 32 oat (Farm & Charm oat or SWEM Oat Bushels)"
+     "item",
+     "item_tag(ranchrails:oats)",
+     32,
+     "32 oat, either kind"
     ]
    ],
    "rewards": [
@@ -713,7 +728,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:grapes)",
+     16,
      "Harvest 16 grapes of any kind"
     ]
    ],
@@ -748,7 +765,6 @@
    "desc": [
     "A full year of farming.",
     "Bring a big harvest.",
-    "Tick the box when you have farmed in all four seasons.",
     "",
     "Reward: the Neptunium Hoe.",
     "Farmland tilled with it stays wet."
@@ -773,10 +789,6 @@
      "item",
      "minecraft:pumpkin",
      16
-    ],
-    [
-     "check",
-     "Farmed through all four seasons"
     ]
    ],
    "rewards": [

@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -244,7 +244,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -269,14 +269,14 @@
    "icon": "farmersdelight:cooking_pot",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Simple food from the vanilla game.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -326,7 +326,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -356,7 +356,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -386,7 +386,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -416,7 +416,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -446,7 +446,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -476,7 +476,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -506,7 +506,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -536,7 +536,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -561,8 +561,8 @@
    "icon": "farmersdelight:stove",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -570,7 +570,7 @@
     "The pot needs heat under it. Most soups need a bowl.",
     "The &6Kitchen and Bakery&r chapter shows each tool.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -620,7 +620,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -650,7 +650,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -680,7 +680,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -711,7 +711,7 @@
    ],
    "desc": [
     "This is the Farmer's Delight plate. Farm & Charm has its own Bacon with Eggs.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -742,7 +742,7 @@
    ],
    "desc": [
     "This is the Farmer's Delight dish. Brewery has another one.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -772,7 +772,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -802,7 +802,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -832,7 +832,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -857,14 +857,14 @@
    "icon": "farmersdelight:skillet",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Bigger Farmer's Delight meals.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -914,7 +914,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -944,7 +944,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -974,7 +974,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1004,7 +1004,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1034,7 +1034,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1064,7 +1064,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1094,7 +1094,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1124,7 +1124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1149,15 +1149,15 @@
    "icon": "farm_and_charm:roaster",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Farm & Charm dishes.",
     "They use the Farm & Charm Cooking Pot, Roaster, Stove and Crafting Bowl.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1207,7 +1207,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1238,7 +1238,7 @@
    ],
    "desc": [
     "Put strawberry jam on a plain Bakery cake.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1268,7 +1268,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1298,7 +1298,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1328,7 +1328,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1358,7 +1358,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1388,7 +1388,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1418,7 +1418,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1443,14 +1443,14 @@
    "icon": "bakery:baker_station",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Baked goods from the Bakery mod.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1493,8 +1493,8 @@
    "icon": "farmersdelight:beef_stew",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

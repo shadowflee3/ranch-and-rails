@@ -40,7 +40,7 @@
 			tasks: [
 				{
 					id: "031F45B60CEE30D5"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -85,7 +85,7 @@
 			tasks: [
 				{
 					id: "4F105E026FE819B9"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -263,7 +263,7 @@
 			tasks: [
 				{
 					id: "72596B8A606A9E89"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -307,7 +307,7 @@
 			tasks: [
 				{
 					id: "40834AEAD820FDEA"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -362,7 +362,7 @@
 			tasks: [
 				{
 					id: "0378EF05011CF3A1"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.5d
@@ -414,7 +414,7 @@
 			tasks: [
 				{
 					id: "65DA7D671671C0DC"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 10.5d
@@ -460,7 +460,7 @@
 			tasks: [
 				{
 					id: "22CB669AC5975641"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 10.5d
@@ -496,7 +496,14 @@
 			tasks: [
 				{
 					id: "794C756AFE0F3B51"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:gender_potions)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -583,7 +590,7 @@
 			tasks: [
 				{
 					id: "4E82EB3F94B137B3"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.5d
@@ -648,7 +655,7 @@
 			tasks: [
 				{
 					id: "61A123F5BB6C5B44"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 5.5d

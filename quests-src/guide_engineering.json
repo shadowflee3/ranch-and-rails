@@ -23,13 +23,8 @@
     "Click a coloured word to jump to that page.",
     "When a quest says 'see the manual', this is the book it means."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:manual"
+   "icon": "immersiveengineering:manual",
+   "info": true
   },
   {
    "key": "p1",
@@ -47,13 +42,8 @@
     "Nothing happens? A block is wrong, or you hit the wrong block.",
     "Break any part and the machine turns back into its blocks."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:hammer"
+   "icon": "immersiveengineering:hammer",
+   "info": true
   },
   {
    "key": "p2",
@@ -71,13 +61,8 @@
     "Refinery: the Heavy Engineering Block in the middle layer.",
     "Diesel Generator: the middle Generator Block."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:coke_oven"
+   "icon": "immersiveengineering:coke_oven",
+   "info": true
   },
   {
    "key": "p3",
@@ -95,13 +80,8 @@
     "Bare wires with power can shock you and your animals. Hang them high.",
     "LV and MV also come as safe insulated coils."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:wirecoil_copper"
+   "icon": "immersiveengineering:wirecoil_copper",
+   "info": true
   },
   {
    "key": "p4",
@@ -119,13 +99,8 @@
     "A Transformer joins LV and MV. An HV Transformer joins HV to the others.",
     "Too many connectors feeding one wire can burn it out."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:connector_hv"
+   "icon": "immersiveengineering:connector_hv",
+   "info": true
   },
   {
    "key": "p5",
@@ -142,13 +117,8 @@
     "Most big machines stop when their control panel gets a redstone signal.",
     "Right-click the panel with the Screwdriver to flip that."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:screwdriver"
+   "icon": "immersiveengineering:screwdriver",
+   "info": true
   },
   {
    "key": "p6",
@@ -166,13 +136,8 @@
     "Right-click a placed core sample with a map to mark the spot.",
     "A vein holds a lot of ore, but it does run out."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:coresample"
+   "icon": "immersiveengineering:coresample",
+   "info": true
   },
   {
    "key": "p7",
@@ -189,13 +154,8 @@
     "Treated wood makes good-looking barns, fences and posts.",
     "Later, hemp and sugar cane from your fields become biodiesel."
    ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ],
-   "icon": "immersiveengineering:cloche"
+   "icon": "immersiveengineering:cloche",
+   "info": true
   }
  ]
 }

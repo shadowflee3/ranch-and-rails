@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -245,7 +245,7 @@
    ],
    "desc": [
     "Not found in hot oceans.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -270,8 +270,8 @@
    "icon": "aquaculture:iron_fishing_rod",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -279,7 +279,7 @@
     "A better rod and hook help a lot.",
     "The &6Fishing&r chapter shows rods, hooks and bait.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -329,7 +329,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -359,7 +359,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -389,7 +389,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -419,7 +419,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -449,7 +449,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -479,7 +479,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -509,7 +509,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -539,7 +539,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -569,7 +569,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -595,15 +595,15 @@
    "icon": "aquaculture:worm_farm",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Freshwater fish. Fish away from the ocean.",
     "They do not bite in deserts or jungles.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -653,7 +653,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -683,7 +683,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -713,7 +713,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -743,7 +743,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -773,7 +773,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -803,7 +803,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -834,7 +834,7 @@
    ],
    "desc": [
     "Any ocean that is not hot.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -858,14 +858,14 @@
    "icon": "aquaculture:gold_fishing_rod",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Fish in cold oceans and on cold beaches.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -916,7 +916,7 @@
    ],
    "desc": [
     "Jungle.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -947,7 +947,7 @@
    ],
    "desc": [
     "Jungle.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -978,7 +978,7 @@
    ],
    "desc": [
     "Jungle.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1009,7 +1009,7 @@
    ],
    "desc": [
     "Dry biomes like deserts and savannas.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1040,7 +1040,7 @@
    ],
    "desc": [
     "Dry biomes like deserts and savannas.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1071,7 +1071,7 @@
    ],
    "desc": [
     "Dry biomes like deserts and savannas.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1102,7 +1102,7 @@
    ],
    "desc": [
     "Dry biomes like deserts and savannas.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1133,7 +1133,7 @@
    ],
    "desc": [
     "Swamp.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1158,14 +1158,14 @@
    "icon": "aquaculture:tackle_box",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Fish in jungles, dry lands and swamps.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1215,7 +1215,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1245,7 +1245,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1275,7 +1275,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1305,7 +1305,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1335,7 +1335,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1365,7 +1365,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1395,7 +1395,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1425,7 +1425,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1450,14 +1450,14 @@
    "icon": "aquaculture:diamond_hook",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Not everything on the hook is a fish.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1507,7 +1507,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ],
    "optional": true
   },
@@ -1538,7 +1538,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ],
    "optional": true
   },
@@ -1559,8 +1559,8 @@
    "icon": "plushie_buddies:plushie_mooshroom",
    "tasks": [
     [
-     "check",
-     "Claim the bonus"
+     "auto",
+     "Finish every quest linked to this one"
     ]
    ],
    "desc": [
@@ -1604,8 +1604,8 @@
    "icon": "aquaculture:smallmouth_bass",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

@@ -723,8 +723,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Washed items with a fan and water"
+     "adv",
+     "create:fan_processing",
+     "Process items with a fan"
     ]
    ],
    "desc": [
@@ -763,8 +764,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Cooked or smelted items with a fan"
+     "adv",
+     "create:fan_processing",
+     "Process items with a fan"
+    ],
+    [
+     "item",
+     "minecraft:cooked_beef",
+     16,
+     "16 steak cooked by a fan"
     ]
    ],
    "desc": [
@@ -1297,8 +1305,19 @@
      16
     ],
     [
-     "check",
-     "Ran a Press, a Mixer and a Fan from one power line"
+     "adv",
+     "create:mechanical_press",
+     "A Press"
+    ],
+    [
+     "adv",
+     "create:mechanical_mixer",
+     "A Mixer"
+    ],
+    [
+     "adv",
+     "create:encased_fan",
+     "A Fan"
     ]
    ],
    "desc": [

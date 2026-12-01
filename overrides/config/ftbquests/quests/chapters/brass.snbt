@@ -485,8 +485,16 @@
 			]
 			tasks: [
 				{
+					advancement: "create:deployer"
+					criterion: ""
 					id: "7E0E37E3268B0FB3"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:mechanical_arm"
+					criterion: ""
+					id: "6BD7EC976BE99535"
+					type: "advancement"
 				}
 			]
 			x: 12.0d
@@ -1428,8 +1436,16 @@
 			shape: "square"
 			tasks: [
 				{
+					advancement: "create:train"
+					criterion: ""
 					id: "1D80DC6B71B82E1D"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:long_travel"
+					criterion: ""
+					id: "1B8C4BB37C43306D"
+					type: "advancement"
 				}
 			]
 			x: 14.0d

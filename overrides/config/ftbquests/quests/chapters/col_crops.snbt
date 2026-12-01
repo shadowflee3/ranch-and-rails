@@ -330,7 +330,9 @@
 			tasks: [
 				{
 					id: "0E7B4519B31BF6BD"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -361,7 +363,14 @@
 			tasks: [
 				{
 					id: "47526467260B1367"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:tomatoes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -425,7 +434,14 @@
 			tasks: [
 				{
 					id: "50D07DC33ACFECA7"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:onions)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.5d
@@ -647,7 +663,9 @@
 			tasks: [
 				{
 					id: "38873E0FBE4F60EB"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -677,7 +695,14 @@
 			tasks: [
 				{
 					id: "58ED5F994E0AE5B5"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:oats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -967,7 +992,9 @@
 			tasks: [
 				{
 					id: "12C188717B323E97"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1306,7 +1333,9 @@
 			tasks: [
 				{
 					id: "09B3B77A3BE16142"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1639,7 +1668,9 @@
 			tasks: [
 				{
 					id: "6D7FBAEBF3AED025"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1727,7 +1758,9 @@
 			tasks: [
 				{
 					id: "54D66CE10F5DBEFF"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 13.75d

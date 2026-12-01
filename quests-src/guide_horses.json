@@ -21,17 +21,7 @@
     0,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p1",
@@ -48,17 +38,7 @@
     2,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p2",
@@ -75,17 +55,7 @@
     4,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p3",
@@ -102,17 +72,7 @@
     6,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p4",
@@ -121,7 +81,7 @@
     "&eH&r: one gait faster. &eG&r: one gait slower.",
     "&eS&r: back to a walk. &eSpace&r: hold and let go to jump.",
     "&eN&r: steer with A and D. The mouse then only looks around.",
-    "&eLeft Alt&r: camera lock. &eK&r: open the saddle bag while riding.",
+    "&eLeft Alt&r: camera lock. &eI&r: open the saddle bag while riding.",
     "&eE&r while riding: the horse inventory.",
     "Change any of these in Options, Controls, under SWEM."
    ],
@@ -129,17 +89,7 @@
     8,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p5",
@@ -156,17 +106,7 @@
     10,
     0
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p6",
@@ -183,17 +123,7 @@
     0,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p7",
@@ -210,17 +140,7 @@
     2,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p8",
@@ -237,17 +157,7 @@
     4,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p9",
@@ -264,17 +174,7 @@
     6,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p10",
@@ -291,17 +191,7 @@
     8,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   },
   {
    "key": "p11",
@@ -318,17 +208,7 @@
     10,
     2
    ],
-   "tasks": [
-    [
-     "check"
-    ]
-   ],
-   "rewards": [
-    [
-     "xp",
-     10
-    ]
-   ]
+   "info": true
   }
  ]
 }

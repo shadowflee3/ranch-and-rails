@@ -17,8 +17,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Gather 16 logs of any wood"
+     "item",
+     "item_tag(minecraft:logs)",
+     16,
+     "Have 16 logs of any wood"
     ]
    ],
    "desc": [
@@ -91,12 +93,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a shelter with a door"
+     "item",
+     "item_tag(minecraft:wooden_doors)",
+     1,
+     "Make a door"
     ],
     [
-     "check",
-     "Place a bed and sleep"
+     "adv",
+     "minecraft:adventure/sleep_in_bed",
+     "Sleep in a bed"
     ]
    ],
    "desc": [
@@ -184,8 +189,10 @@
      1
     ],
     [
-     "check",
-     "Cook a piece of meat or bake bread"
+     "item",
+     "item_tag(c:foods/cooked_meat)",
+     4,
+     "Cook 4 pieces of meat"
     ]
    ],
    "desc": [
@@ -275,14 +282,14 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_sold_cooked",
      "Sell cooked food in the Shipping Bin"
     ]
    ],
    "desc": [
     "You learned the &6Shipping Bin&r in the Welcome chapter.",
     "Now sell cooked food. It pays far more than raw crops.",
-    "Hold the stack and right-click the bin.",
     "You get paid at sunrise."
    ],
    "rewards": [
@@ -558,7 +565,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_horse_owned",
      "Tame a horse"
     ]
    ],
@@ -654,19 +662,15 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put a halter on your horse"
-    ],
-    [
-     "check",
-     "Lead your horse home"
+     "ours",
+     "rr_horse_led",
+     "Lead your horse on a lead"
     ]
    ],
    "desc": [
     "You got a halter and 2 leads when you tamed your horse.",
     "A halter goes on the head. Use it to lead and tie up.",
     "&eShift + right-click&r the horse with an empty hand. Put the halter in its slot.",
-    "Then hold a lead and right-click the horse. Walk it home.",
     "",
     "More halters: 4 carpet and 1 iron nugget. Any color works."
    ],
@@ -701,8 +705,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Fence in a paddock with a gate"
+     "look",
+     "block_tag",
+     "minecraft:fence_gates",
+     1,
+     "Put a gate in your paddock fence"
     ]
    ],
    "desc": [
@@ -749,8 +756,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put out hay for your horse"
+     "look",
+     "block_tag",
+     "ranchrails:hay_bales",
+     1,
+     "Put a hay bale out for your horse"
     ]
    ],
    "desc": [
@@ -790,8 +800,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Give your horse water: a filled trough or a pond"
+     "look",
+     "block_tag",
+     "ranchrails:waterers",
+     1,
+     "Place a water trough or half barrel"
     ]
    ],
    "desc": [
@@ -836,19 +849,23 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_tack_bridle",
      "Bridle on"
     ],
     [
-     "check",
+     "ours",
+     "rr_tack_blanket",
      "Blanket on"
     ],
     [
-     "check",
+     "ours",
+     "rr_tack_saddle",
      "Saddle on"
     ],
     [
-     "check",
+     "ours",
+     "rr_tack_girth",
      "Girth strap on"
     ]
    ],
@@ -891,17 +908,21 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ride at a canter"
+     "stat",
+     "minecraft:horse_one_cm",
+     20000,
+     "Ride your horse 200 blocks"
     ],
     [
-     "check",
-     "Try a jump"
+     "stat",
+     "minecraft:jump",
+     50,
+     "Jump 50 times (on foot or on horseback)"
     ]
    ],
    "desc": [
     "&eH&r speeds up. &eG&r slows down. &eS&r drops back to a walk.",
-    "G and H are voice chat keys too. Change one set in Options, Controls.",
+    "Press K to see every key on a picture of your keyboard.",
     "The gaits: walk, trot, canter, extended canter, gallop.",
     "Hold &eSpace&r to charge a jump. Let go to jump.",
     "Take the bridle off after the ride.",
@@ -939,12 +960,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a barn with a roof"
-    ],
-    [
-     "check",
-     "Place stalls for your horses"
+     "look",
+     "block_tag",
+     "ranchrails:stall_doors",
+     1,
+     "Place a stall door in your barn"
     ]
    ],
    "desc": [
@@ -989,8 +1009,16 @@
    ],
    "tasks": [
     [
-     "check",
-     "My homestead is ready"
+     "ours",
+     "rr_tack_saddle",
+     "A saddled horse"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:stall_doors",
+     1,
+     "A barn with a stall"
     ]
    ],
    "desc": [

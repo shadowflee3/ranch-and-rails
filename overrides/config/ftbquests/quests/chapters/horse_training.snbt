@@ -41,7 +41,7 @@
 			tasks: [
 				{
 					id: "534616B6CACF3F12"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -174,7 +174,9 @@
 			tasks: [
 				{
 					id: "5EBD131A00E2CEF6"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 50000
 				}
 			]
 			x: 2.0d
@@ -300,7 +302,9 @@
 			tasks: [
 				{
 					id: "1727630CFF83B43F"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 150000
 				}
 			]
 			x: 4.0d
@@ -344,7 +348,10 @@
 			tasks: [
 				{
 					id: "681142080795AC0F"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:cones"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -422,7 +429,7 @@
 			tasks: [
 				{
 					id: "0A6A30EFEF3D5D2A"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -459,7 +466,7 @@
 			tasks: [
 				{
 					id: "0A543C69A2072C7D"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -504,7 +511,7 @@
 			tasks: [
 				{
 					id: "442B3E10FBA8FCDA"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -596,7 +603,7 @@
 			tasks: [
 				{
 					id: "4C495E80B2515421"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -681,7 +688,10 @@
 			tasks: [
 				{
 					id: "52B701BC6B3C3376"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:jumps"
+					type: "observation"
 				}
 			]
 			x: 10.0d
@@ -830,7 +840,14 @@
 			tasks: [
 				{
 					id: "4ED5625F955EF785"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:rosettes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -875,11 +892,11 @@
 			tasks: [
 				{
 					id: "375E3D7351442DEF"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "38B63F211E02161E"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d

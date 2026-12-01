@@ -24,8 +24,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Mark out a barn with at least two stalls"
+     "look",
+     "block_tag",
+     "ranchrails:stall_doors",
+     1,
+     "Place a stall door"
     ]
    ],
    "rewards": [
@@ -66,8 +69,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hang a stall door of any wood"
+     "item",
+     "item_tag(ranchrails:stall_door_items)",
+     2,
+     "Have 2 stall doors"
     ]
    ],
    "rewards": [
@@ -100,8 +105,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Place Friendly Bars of any shade"
+     "look",
+     "block_tag",
+     "ranchrails:friendly_bars",
+     1,
+     "Place Friendly Bars"
     ]
    ],
    "rewards": [
@@ -136,8 +144,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Lay rubber mats in a stall"
+     "look",
+     "block_tag",
+     "ranchrails:rubber_mats",
+     1,
+     "Lay a rubber mat"
     ]
    ],
    "rewards": [
@@ -172,8 +183,32 @@
    ],
    "tasks": [
     [
-     "check",
-     "One stall has water, hay, grain and bedding"
+     "look",
+     "block_tag",
+     "ranchrails:waterers",
+     1,
+     "Water"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:slow_feeders",
+     1,
+     "A slow feeder for hay"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:grain_feeders",
+     1,
+     "A grain feeder"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:shavings",
+     1,
+     "Shavings on the floor"
     ]
    ],
    "rewards": [
@@ -301,8 +336,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Link a tack box to your horse and place it"
+     "look",
+     "block_tag",
+     "ranchrails:tack_boxes",
+     1,
+     "Place a linked tack box"
     ]
    ],
    "rewards": [
@@ -370,7 +408,6 @@
     "English: 1 iron ingot and 2 planks make 4.",
     "Western: 1 iron nugget and 2 logs make 4.",
     "Pasture: 1 plank and 2 logs make 4.",
-    "Lead your horse to the post and right-click the post.",
     "A tied horse cannot eat or drink, so do not leave it there all day."
    ],
    "pos": [
@@ -382,8 +419,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Tie a horse to a hitching post"
+     "ours",
+     "rr_horse_tied",
+     "Tie a horse to a post"
     ]
    ],
    "rewards": [
@@ -464,8 +502,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Fence a paddock with grass, hay and water"
+     "look",
+     "block",
+     "swem:paddock_feeder",
+     1,
+     "Place a paddock feeder"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:waterers",
+     1,
+     "Place a trough"
     ]
    ],
    "rewards": [
@@ -552,15 +600,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a fenced arena with a flat sand or grass floor"
+     "look",
+     "block_tag",
+     "ranchrails:jumps",
+     1,
+     "Put a show jump in your arena"
     ]
    ],
    "rewards": [
     [
      "item",
      "minecraft:sand",
-     64
+     16
     ],
     [
      "item",
@@ -634,8 +685,30 @@
    ],
    "tasks": [
     [
-     "check",
-     "Barn, tack room, paddock and arena are all built"
+     "ours",
+     "rr_horse_tied",
+     "A horse tied up"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:stall_doors",
+     1,
+     "Stalls"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:tack_boxes",
+     1,
+     "A tack room"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:jumps",
+     1,
+     "An arena with a jump"
     ]
    ],
    "rewards": [

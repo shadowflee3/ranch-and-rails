@@ -20,8 +20,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own a Western saddle in any color"
+     "item",
+     "item_tag(ranchrails:western_saddles)",
+     1,
+     "Have a Western saddle, any color"
     ]
    ],
    "rewards": [
@@ -50,8 +52,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own a Western bridle in any color"
+     "item",
+     "item_tag(ranchrails:western_bridles)",
+     1,
+     "Have a Western bridle, any color"
     ]
    ],
    "rewards": [
@@ -80,8 +84,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own a Western blanket in any color"
+     "item",
+     "item_tag(ranchrails:western_blankets)",
+     1,
+     "Have a Western blanket, any color"
     ]
    ],
    "rewards": [
@@ -110,8 +116,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own an English saddle in any color"
+     "item",
+     "item_tag(ranchrails:english_saddles)",
+     1,
+     "Have a English saddle, any color"
     ]
    ],
    "rewards": [
@@ -140,8 +148,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own an English bridle in any color"
+     "item",
+     "item_tag(ranchrails:english_bridles)",
+     1,
+     "Have a English bridle, any color"
     ]
    ],
    "rewards": [
@@ -170,8 +180,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own an English blanket in any color"
+     "item",
+     "item_tag(ranchrails:english_blankets)",
+     1,
+     "Have a English blanket, any color"
     ]
    ],
    "rewards": [
@@ -202,8 +214,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any breast collar"
+     "item",
+     "item_tag(ranchrails:breast_collars)",
+     1,
+     "Have a breast collar, any color"
     ]
    ],
    "rewards": [
@@ -234,8 +248,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any girth strap"
+     "item",
+     "item_tag(ranchrails:girth_straps)",
+     1,
+     "Have a girth strap, any color"
     ]
    ],
    "rewards": [
@@ -266,8 +282,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any leg wraps"
+     "item",
+     "item_tag(ranchrails:leg_wraps)",
+     1,
+     "Have a set of leg wraps, any color"
     ]
    ],
    "rewards": [
@@ -297,8 +315,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any halter"
+     "item",
+     "item_tag(ranchrails:halters)",
+     1,
+     "Have a halter, any color"
     ]
    ],
    "rewards": [
@@ -320,7 +340,7 @@
    "desc": [
     "Storage on your horse. It needs a saddle.",
     "Recipe: 2 chests, 3 Refined Leather, 3 carpets of one color.",
-    "Press &eK&r while riding to open it.",
+    "Press &eI&r while riding to open it.",
     "Any color counts."
    ],
    "pos": [
@@ -329,8 +349,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any saddle bag"
+     "item",
+     "item_tag(ranchrails:saddle_bags)",
+     1,
+     "Have a saddle bag, any color"
     ]
    ],
    "rewards": [
@@ -361,8 +383,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Own any pasture blanket"
+     "item",
+     "item_tag(ranchrails:pasture_blankets)",
+     1,
+     "Have a pasture blanket, any color"
     ]
    ],
    "rewards": [
@@ -565,7 +589,7 @@
    "sub": "One of every type",
    "desc": [
     "Collect one of every kind of tack. Color never matters.",
-    "Tick a box when you own that piece.",
+    "Each one completes when that piece is in your inventory.",
     "Prize: Diamond Horse Armor and the Elven Adventure Saddle.",
     "A horse needs the full Adventure tack set to wear armor."
    ],
@@ -595,8 +619,8 @@
    ],
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "rewards": [

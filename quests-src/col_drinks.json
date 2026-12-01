@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -244,7 +244,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -269,8 +269,8 @@
    "icon": "vinery:wine_bottle",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -278,7 +278,7 @@
     "It needs grape juice, a wine bottle and the extra item in the recipe.",
     "The &6Winery and Brewery&r chapter shows each step.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -328,7 +328,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -358,7 +358,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -388,7 +388,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -418,7 +418,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -448,7 +448,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -478,7 +478,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -508,7 +508,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -538,7 +538,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -563,15 +563,15 @@
    "icon": "vinery:wine_box",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "These need juice from savanna, taiga or jungle grapes.",
     "Look up each one in EMI.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -621,7 +621,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -651,7 +651,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -681,7 +681,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -711,7 +711,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -741,7 +741,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -772,7 +772,7 @@
    ],
    "desc": [
     "This is the Vinery cider.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -802,7 +802,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -833,7 +833,7 @@
    ],
    "desc": [
     "Made from three other wines.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -858,14 +858,14 @@
    "icon": "vinery:oak_wine_rack_big",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Strange recipes with strange effects.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -915,7 +915,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -945,7 +945,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -975,7 +975,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1005,7 +1005,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1036,7 +1036,7 @@
    ],
    "desc": [
     "Needs wild nettle. It grows in the world.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1066,7 +1066,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1096,7 +1096,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1126,7 +1126,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1151,8 +1151,8 @@
    "icon": "brewery:beer_mug",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -1161,7 +1161,7 @@
     "To make one you need a &eSentry Armor Trim&r template.",
     "The beer quest in &6Winery and Brewery&r gives you a template.",
     "The Brewery bundle gives you a finished copper station.",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1211,7 +1211,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1241,7 +1241,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1271,7 +1271,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1301,7 +1301,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1331,7 +1331,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1361,7 +1361,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1391,7 +1391,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1421,7 +1421,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1446,8 +1446,8 @@
    "icon": "herbalbrews:copper_tea_kettle",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -1455,7 +1455,7 @@
     "Green and black tea leaves must be dried first.",
     "See the tea quests in the &6Winery and Brewery&r chapter.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1498,8 +1498,8 @@
    "icon": "vinery:red_wine",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

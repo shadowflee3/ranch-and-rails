@@ -25,8 +25,10 @@
    "deps": [],
    "tasks": [
     [
-     "check",
-     "Rode my horse out of the ranch"
+     "stat",
+     "minecraft:horse_one_cm",
+     30000,
+     "Ride 300 blocks"
     ]
    ],
    "rewards": [
@@ -67,8 +69,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "My horse wears a saddle bag"
+     "ours",
+     "rr_tack_saddlebag",
+     "Your horse wears a saddle bag"
     ]
    ],
    "rewards": [
@@ -110,10 +113,6 @@
      "item",
      "supplementaries:lunch_basket",
      1
-    ],
-    [
-     "check",
-     "Filled it with cooked food"
     ]
    ],
    "rewards": [
@@ -150,8 +149,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Rode 1 km from the ranch"
+     "stat",
+     "minecraft:horse_one_cm",
+     100000,
+     "Ride 1 km in total"
     ]
    ],
    "rewards": [
@@ -188,8 +189,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Watered my horse on the trail"
+     "ours",
+     "rr_far_ride",
+     "Ride 500 blocks away from spawn"
     ]
    ],
    "rewards": [
@@ -226,8 +228,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Rode to a village"
+     "structure",
+     "#minecraft:village",
+     "Ride to a village"
     ]
    ],
    "rewards": [
@@ -270,8 +273,9 @@
      1
     ],
     [
-     "check",
-     "Slept in a sleeping bag on the trail"
+     "ours",
+     "rr_camp_trail",
+     "Sleep in a sleeping bag far from home"
     ]
    ],
    "rewards": [
@@ -308,8 +312,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Ate a cooked meal on a picnic"
+     "ours",
+     "rr_picnic",
+     "Eat a cooked meal far from home"
     ]
    ],
    "rewards": [
@@ -351,8 +356,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Marked a trail from the ranch"
+     "look",
+     "block",
+     "supplementaries:way_sign",
+     1,
+     "Place a way sign"
     ]
    ],
    "rewards": [
@@ -389,8 +397,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Placed a waystone on the trail"
+     "stat",
+     "waystones:waystone_activated",
+     3,
+     "Activate 3 waystones"
     ]
    ],
    "rewards": [
@@ -427,8 +437,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Rode 5 km from the ranch"
+     "stat",
+     "minecraft:horse_one_cm",
+     500000,
+     "Ride 5 km in total"
     ]
    ],
    "rewards": [
@@ -466,8 +478,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Went on a trail ride together"
+     "ours",
+     "rr_ride_together",
+     "Ride side by side with another player, far from spawn"
     ]
    ],
    "rewards": [
@@ -504,8 +517,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Rode to a village and back together"
+     "ours",
+     "rr_ride_together",
+     "Ride together"
+    ],
+    [
+     "structure",
+     "#minecraft:village",
+     "Reach a village"
     ]
    ],
    "rewards": [
@@ -548,16 +567,20 @@
    ],
    "tasks": [
     [
-     "check",
-     "Two riders set out together"
+     "ours",
+     "rr_ride_together",
+     "Ride together"
     ],
     [
-     "check",
-     "Camped overnight on the trail"
+     "ours",
+     "rr_camp_trail",
+     "Camp overnight on the trail"
     ],
     [
-     "check",
-     "Rode home again"
+     "stat",
+     "minecraft:horse_one_cm",
+     1000000,
+     "Ride 10 km in total"
     ]
    ],
    "rewards": [

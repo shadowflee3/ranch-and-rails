@@ -54,19 +54,8 @@
    "deps": [
     "ship"
    ],
-   "tasks": [
-    [
-     "check",
-     "I know where to change coins"
-    ]
-   ],
-   "rewards": [
-    [
-     "coins",
-     15
-    ]
-   ],
-   "icon": "numismatics:bevel"
+   "icon": "numismatics:bevel",
+   "info": true
   },
   {
    "key": "x_sun_crowns",
@@ -408,8 +397,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Right-click the bin with an empty hand to see what you are owed"
+     "use",
+     "block",
+     "kubejs:shipping_bin",
+     "Right-click the Shipping Bin"
     ]
    ],
    "rewards": [
@@ -439,7 +430,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_sold_16_day",
      "Sell 16 cooked meals or drinks in one day"
     ]
    ],
@@ -474,7 +466,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_sold_3_kinds_day",
      "Sell 3 different kinds of goods in one day"
     ]
    ],
@@ -509,7 +502,8 @@
    ],
    "tasks": [
     [
-     "check",
+     "ours",
+     "rr_paid_500",
      "Get paid 500 Spurs or more in one morning"
     ]
    ],
@@ -541,7 +535,7 @@
     "Your reward is a &6Bank Terminal&r. It swaps coin sizes for you."
    ],
    "deps": [
-    "change"
+    "ship"
    ],
    "tasks": [
     [
@@ -671,8 +665,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put coins into your bank account"
+     "use",
+     "block",
+     "numismatics:bank_terminal",
+     "Open your account at the Bank Terminal"
     ]
    ],
    "rewards": [
@@ -707,8 +703,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Bind a Bank Card to your account"
+     "item",
+     "item_tag(numismatics:cards)",
+     1,
+     "Have a Bank Card"
     ]
    ],
    "rewards": [
@@ -791,8 +789,11 @@
      1
     ],
     [
-     "check",
-     "Set up a Vendor that sells something"
+     "look",
+     "block",
+     "numismatics:vendor",
+     1,
+     "Place your Vendor"
     ]
    ],
    "rewards": [
@@ -826,8 +827,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Another player buys from your Vendor"
+     "adv",
+     "numismatics:questionable_investment",
+     "Buy something from a Vendor"
     ]
    ],
    "rewards": [

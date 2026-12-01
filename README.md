@@ -111,21 +111,54 @@ Stage files are split the way ProgressiveStages 3.1 requires: `stage.toml` (id, 
 
 ### Questbook layout
 
-37 chapters, 285 quests, in folders like the Society: Sunlit Valley book:
+63 chapters, 1,383 quests, in folders like the Society: Sunlit Valley book: Welcome, Shop, Main Path,
+Side Chapters, Bundles, Guides and Collections. Every chapter is open from the start.
 
-| Folder | Chapters |
+The source of truth is `quests-src/<chapter>.json`. Run `python3 tools/gen_quests.py` to write the
+FTB Quests files into `overrides/config/ftbquests/quests/` (text goes in `lang/en_us.snbt`).
+`--check` only checks. Regenerating overwrites edits made in game, so edit the JSON, not the game.
+
+### Quest tasks: no click-to-complete
+
+No quest can be finished by clicking. The generator refuses a checkmark task, and refuses a quest with no
+task unless it is a reading page (`"info": true`: no task and no reward). Task kinds in the JSON:
+
+| Task | Meaning |
 | --- | --- |
-| (top) | Welcome |
-| Shop | Building Shop, Feed and Tack Shop (repeatable: coins in, goods out) |
-| Main Path | Homestead, Mechanical Age, Brass and Rail, Steam and Steel, Flight, Electric Age, Endgame |
-| Side Chapters | Horse Training and Shows, Breeding and Horse Care, Kitchen and Brewing, Farm Garden and Fishing, Ranch Building, Market and Trade, Getting Started |
-| Bundles | Stable, Pantry, Workshop, Fish Tank, Brewery, Vault |
-| Guides | Horses, Create Basics, Airships, Economy, Seasons, Travel |
-| Collection | Crops, Fish, Foods, Drinks, Plushies, Tack, Minerals, Perfection |
+| `["item", id-or-filter, n, title]` | Have it in your inventory (you keep it) |
+| `["give", id-or-filter, n, title]` | Hand it in (it is taken) |
+| `["adv", advancement, title]` | Earn a vanilla or mod advancement |
+| `["stat", stat, value, title]` | A stat reaches a value. Distances are in cm: 100000 is 1 km |
+| `["look", type, target, seconds, title]` | Look at a placed block or an entity (type `block`, `block_tag`, `entity_type`, `entity_type_tag`) |
+| `["use", type, target, title]` | Right-click a block or entity |
+| `["biome"/"structure", id, title]` | Visit a biome or find a structure |
+| `["ours", check, title]` | Done by our KubeJS checks (below) |
+| `["auto", title]` | Completes by itself once every quest it depends on is done (bundle and collection prizes) |
 
-Quest text lives in `quests/lang/en_us.snbt` (FTB Quests 2101 keeps text in translation files).
-Edit in game with FTB Quests' editor, then copy the saved files back into `overrides/`, or edit
-`tools/gen_quests.py` and regenerate (regenerating overwrites in-game edits).
+"Any color" and "either kind" use FTB Filter System filters, for example `item_tag(ranchrails:western_saddles)`
+or `or(item(a)item(b))`. The pack's own tags are in `overrides/kubejs/server_scripts/quest_tags.js`.
+
+Every id is checked against what a real server registers: `pack/registered-items.json` and
+`pack/registered-other.json` (blocks, entities, tags, advancements, stats, biomes, structures). They are
+dumped by a test-only KubeJS script on the sandbox server. Re-dump them after adding mods.
+
+**Our checks** (`quest_checks.js`) watch for things FTB Quests can't see on its own, then complete the task
+with `ftbquests change_progress <player> complete <task id>`. The task ids come from `quest_check_ids.js`,
+which the generator writes. Each check runs once per player (remembered in the player's data).
+
+* Horses, every 5 s, for horses you own within 48 blocks: tamed, tack on (bridle, blanket, saddle, girth strap,
+  saddle bag), led on a lead or tied to a post, Speed/Jump/Health/Affinity levels, no missed meals or drinks,
+  mare and stallion, pregnant, foals born and grown, a second generation, a herd of 6, a horse on an airship
+  (160 blocks up).
+* Right-clicking your horse with a golden treat, lapis (coat change) or opened Rose Feed (two horses).
+* Out and about: riding 500 blocks from spawn, two riders side by side 300+ blocks out, sleeping in a
+  sleeping bag 300+ blocks out, eating a cooked meal 300+ blocks out, all four seasons, being in a team.
+* Selling (`shipping_bin.js`): first sale, first cooked sale, 16 cooked in total, 16 cooked in one day,
+  3 kinds in one day, a 500 Spur payout.
+
+To add a check: write it in `quest_checks.js` as `rrCheck(player, 'rr_name')`, use `["ours", "rr_name", title]`
+in a quest, regenerate. Use `let`, not `const`, inside functions there: Rhino throws "redeclaration" errors
+for `const` inside `try` blocks.
 
 ## Tested
 
@@ -217,6 +250,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
 | FTB Quests | ftb-quests-neoforge-2101.1.39.jar | 2026-11-16 | both | curseforge |
+| FTB Filter System | ftb-filter-system-neoforge-21.1.5.jar | 2026-11-19 | both | curseforge |
 | FTB Library | ftb-library-neoforge-2101.1.40.jar | 2026-11-16 | both | curseforge |
 | FTB Teams | ftb-teams-neoforge-2101.1.12.jar | 2026-11-04 | both | curseforge |
 | ProgressiveStages | 3.1.1 | 2026-10-21 | both | modrinth |

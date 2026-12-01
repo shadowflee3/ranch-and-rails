@@ -34,7 +34,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -64,7 +64,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -94,7 +94,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -124,7 +124,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -154,7 +154,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -184,7 +184,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -214,7 +214,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -244,7 +244,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -269,14 +269,14 @@
    "icon": "minecraft:bone_meal",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "The crops every farm starts with.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -308,8 +308,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hold a tomato (either kind)"
+     "item",
+     "item_tag(ranchrails:tomatoes)",
+     1,
+     "Have a tomato, either kind"
     ]
    ],
    "icon": "farmersdelight:tomato",
@@ -325,8 +327,7 @@
     ]
    ],
    "desc": [
-    "Farmer's Delight and Farm & Charm both add a tomato.",
-    "Either kind counts. Tick the box when you have one."
+    "Farmer's Delight and Farm & Charm both add a tomato."
    ]
   },
   {
@@ -356,7 +357,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -368,8 +369,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hold an onion (either kind)"
+     "item",
+     "item_tag(ranchrails:onions)",
+     1,
+     "Have an onion, either kind"
     ]
    ],
    "icon": "farmersdelight:onion",
@@ -385,8 +388,7 @@
     ]
    ],
    "desc": [
-    "Farmer's Delight and Farm & Charm both add an onion.",
-    "Either kind counts. Tick the box when you have one."
+    "Farmer's Delight and Farm & Charm both add an onion."
    ]
   },
   {
@@ -417,7 +419,7 @@
    ],
    "desc": [
     "Rice grows in shallow water.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -447,7 +449,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -477,7 +479,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -507,7 +509,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -537,7 +539,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -562,8 +564,8 @@
    "icon": "farmersdelight:rich_soil",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -571,7 +573,7 @@
     "Look for wild plants in the world and break them for seeds.",
     "The &6Farm and Garden&r chapter shows soil, seasons and sprinklers.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -603,8 +605,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hold oat (Farm & Charm oat or a SWEM Oat Bushel)"
+     "item",
+     "item_tag(ranchrails:oats)",
+     1,
+     "Have oat, either kind"
     ]
    ],
    "icon": "farm_and_charm:oat",
@@ -620,8 +624,7 @@
     ]
    ],
    "desc": [
-    "Farm & Charm oat is for the kitchen. SWEM oat is for horses.",
-    "Either kind counts. Tick the box when you have one."
+    "Farm & Charm oat is for the kitchen. SWEM oat is for horses."
    ]
   },
   {
@@ -652,7 +655,7 @@
    ],
    "desc": [
     "Break wild hops to get started.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -682,7 +685,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -712,7 +715,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -742,7 +745,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -772,7 +775,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -802,7 +805,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -832,7 +835,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -857,15 +860,15 @@
    "icon": "farm_and_charm:water_sprinkler",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Plants for beer, tea and coffee.",
     "The &6Winery and Brewery&r chapter shows what to brew from them.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -915,7 +918,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -945,7 +948,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -975,7 +978,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1005,7 +1008,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1035,7 +1038,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1065,7 +1068,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1095,7 +1098,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1125,7 +1128,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1150,8 +1153,8 @@
    "icon": "vinery:grapevine_stem",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
@@ -1159,7 +1162,7 @@
     "Savanna, taiga and jungle each have their own grapes.",
     "Grow them on Grapevine Stems. See the &6Winery and Brewery&r chapter.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1210,7 +1213,7 @@
    ],
    "desc": [
     "Cherries grow on dark cherry trees.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1240,7 +1243,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1270,7 +1273,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1300,7 +1303,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1330,7 +1333,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1360,7 +1363,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1390,7 +1393,7 @@
     ]
    ],
    "desc": [
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1421,7 +1424,7 @@
    ],
    "desc": [
     "Industrial Hemp seeds drop when you break grass.",
-    "Hold one to tick this off. You keep it."
+    "Have one in your inventory. You keep it."
    ]
   },
   {
@@ -1446,14 +1449,14 @@
    "icon": "vinery:apple_tree_sapling",
    "tasks": [
     [
-     "check",
-     "Claim the row reward"
+     "auto",
+     "Finish the quests in this set"
     ]
    ],
    "desc": [
     "Fruit, berries and horse hay.",
     "",
-    "Collect every item in this row. Then tick the box."
+    "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
@@ -1496,8 +1499,8 @@
    "icon": "minecraft:wheat",
    "tasks": [
     [
-     "check",
-     "Claim the collection prize"
+     "auto",
+     "Collect every item in this collection"
     ]
    ],
    "desc": [

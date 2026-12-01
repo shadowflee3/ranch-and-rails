@@ -35,7 +35,14 @@
 			tasks: [
 				{
 					id: "4B137E1957FD5B7B"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:western_saddles)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -65,7 +72,14 @@
 			tasks: [
 				{
 					id: "79908070F11711A9"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:western_bridles)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -95,7 +109,14 @@
 			tasks: [
 				{
 					id: "18332DB563831811"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:western_blankets)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 3.0d
@@ -125,7 +146,14 @@
 			tasks: [
 				{
 					id: "5E1839312B5B983D"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:english_saddles)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 4.5d
@@ -155,7 +183,14 @@
 			tasks: [
 				{
 					id: "4CC315C201496E07"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:english_bridles)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -185,7 +220,14 @@
 			tasks: [
 				{
 					id: "217EEFABB3500DFB"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:english_blankets)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 7.5d
@@ -215,7 +257,14 @@
 			tasks: [
 				{
 					id: "62929F5FE61F4019"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:breast_collars)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -245,7 +294,14 @@
 			tasks: [
 				{
 					id: "65335A282F88B06D"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:girth_straps)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 1.5d
@@ -275,7 +331,14 @@
 			tasks: [
 				{
 					id: "394E5C0DF764D92D"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:leg_wraps)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 3.0d
@@ -305,7 +368,14 @@
 			tasks: [
 				{
 					id: "5645720656FF1FF8"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:halters)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 4.5d
@@ -335,7 +405,14 @@
 			tasks: [
 				{
 					id: "49C502EAC9BDF53C"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:saddle_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -365,7 +442,14 @@
 			tasks: [
 				{
 					id: "466A1EB92927F298"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:pasture_blankets)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 7.5d
@@ -627,7 +711,9 @@
 			tasks: [
 				{
 					id: "2C2F42CDA764CFB4"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 3.75d

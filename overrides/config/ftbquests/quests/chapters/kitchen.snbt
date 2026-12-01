@@ -47,7 +47,14 @@
 				}
 				{
 					id: "5938C2D2825D7935"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:knives)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -98,8 +105,21 @@
 					type: "item"
 				}
 				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
 					id: "2A82ECFE242F4A41"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					id: "6F7EBEA3585B4035"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:foods/soup)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -295,7 +315,7 @@
 			tasks: [
 				{
 					id: "4F1BE3B311E2DBE5"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -466,8 +486,16 @@
 			]
 			tasks: [
 				{
+					advancement: "create:deployer"
+					criterion: ""
 					id: "16B6744AE928C094"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:mechanical_arm"
+					criterion: ""
+					id: "12756EE8E26DC0C4"
+					type: "advancement"
 				}
 			]
 			x: 8.0d
@@ -932,7 +960,14 @@
 				}
 				{
 					id: "4301834AD9ED2475"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:jams)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -1046,7 +1081,14 @@
 			tasks: [
 				{
 					id: "726C2181A2542B1C"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:cakes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -1120,7 +1162,14 @@
 				}
 				{
 					id: "6AA9A4D946F322A7"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:cakes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 14.0d

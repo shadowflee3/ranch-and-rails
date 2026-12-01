@@ -22,8 +22,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Choose a place and a name for your town"
+     "item",
+     "item_tag(ranchrails:way_signs)",
+     1,
+     "Make a way sign for the town entrance"
     ]
    ],
    "rewards": [
@@ -68,8 +70,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a square with a well, benches and lamps"
+     "look",
+     "block_tag",
+     "ranchrails:benches",
+     1,
+     "Benches"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:garden_lights",
+     1,
+     "Street lamps"
     ]
    ],
    "rewards": [
@@ -108,8 +120,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a barn with a hay loft"
+     "look",
+     "block_tag",
+     "ranchrails:hay_bales",
+     1,
+     "Hay in the loft"
     ]
    ],
    "rewards": [
@@ -148,8 +163,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Link the stable yard to the square with a road"
+     "look",
+     "block_tag",
+     "ranchrails:hitching_posts",
+     1,
+     "A hitching post in town"
     ]
    ],
    "rewards": [
@@ -183,8 +201,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build stands for people to watch at the arena"
+     "look",
+     "block_tag",
+     "ranchrails:benches",
+     1,
+     "Benches for the crowd"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:jumps",
+     1,
+     "A show jump"
     ]
    ],
    "rewards": [
@@ -223,8 +251,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build 3 market stalls"
+     "look",
+     "block_tag",
+     "ranchrails:awnings",
+     1,
+     "Awnings over the stalls"
     ]
    ],
    "rewards": [
@@ -268,8 +299,11 @@
      2
     ],
     [
-     "check",
-     "Both Vendors stand in your market stalls"
+     "look",
+     "block",
+     "numismatics:vendor",
+     1,
+     "A Vendor in a stall"
     ]
    ],
    "rewards": [
@@ -307,8 +341,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a bank building around your Bank Terminal"
+     "look",
+     "block",
+     "numismatics:bank_terminal",
+     1,
+     "The Bank Terminal"
+    ],
+    [
+     "look",
+     "block",
+     "supplementaries:safe",
+     1,
+     "A Safe"
     ]
    ],
    "rewards": [
@@ -347,8 +391,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a town hall with a meeting room"
+     "look",
+     "block",
+     "supplementaries:clock_block",
+     1,
+     "A clock"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:bells",
+     1,
+     "A bell"
     ]
    ],
    "rewards": [
@@ -392,8 +446,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build an inn or café with seats for 8"
+     "look",
+     "block",
+     "another_furniture:service_bell",
+     1,
+     "A service bell"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:crockery",
+     1,
+     "Plates on the tables"
     ]
    ],
    "rewards": [
@@ -436,8 +500,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Link the town with lit paths and plant a park"
+     "look",
+     "block_tag",
+     "ranchrails:paths",
+     1,
+     "A path"
+    ],
+    [
+     "look",
+     "block_tag",
+     "minecraft:saplings",
+     1,
+     "A young tree"
     ]
    ],
    "rewards": [
@@ -491,8 +565,11 @@
      1
     ],
     [
-     "check",
-     "Build a platform and a station building"
+     "look",
+     "block",
+     "create:track_station",
+     1,
+     "Place the station"
     ]
    ],
    "rewards": [
@@ -535,8 +612,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a tower or pad where an airship can land"
+     "look",
+     "block_tag",
+     "ranchrails:envelopes",
+     1,
+     "An airship docked in town"
     ]
    ],
    "rewards": [
@@ -575,8 +655,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Place and name a waystone in town"
+     "look",
+     "block_tag",
+     "ranchrails:waystones",
+     1,
+     "A waystone in town"
     ]
    ],
    "rewards": [
@@ -608,8 +691,7 @@
     "A square, a market, a bank and a town hall.",
     "Barn, stables and a grandstand. Trains and airships come and go.",
     "",
-    "You built a whole town. Well done, both of you.",
-    "Tick the box and enjoy the view from the town hall steps."
+    "You built a whole town. Well done, both of you."
    ],
    "deps": [
     "arena",
@@ -619,8 +701,32 @@
    ],
    "tasks": [
     [
-     "check",
-     "Every town project is built"
+     "look",
+     "block",
+     "numismatics:vendor",
+     1,
+     "Market"
+    ],
+    [
+     "look",
+     "block",
+     "numismatics:bank_terminal",
+     1,
+     "Bank"
+    ],
+    [
+     "look",
+     "block",
+     "create:track_station",
+     1,
+     "Station"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:envelopes",
+     1,
+     "Airship dock"
     ]
    ],
    "rewards": [

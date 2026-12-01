@@ -24,8 +24,9 @@
    ],
    "tasks": [
     [
-     "check",
-     "Open your horse's inventory"
+     "ours",
+     "rr_horse_owned",
+     "Own a horse"
     ]
    ],
    "rewards": [
@@ -214,7 +215,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:grain_feeders",
+     1,
      "Place a grain feeder"
     ]
    ],
@@ -285,7 +289,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:grain_bins)",
+     1,
      "Make any grain bin"
     ]
    ],
@@ -468,7 +474,6 @@
     "Shavings are bedding for the stall floor.",
     "Smelt leaves in a furnace to get a bag.",
     "The kind of leaf sets the shade: light, medium or dark.",
-    "Right-click with the bag to open it. Then right-click the floor.",
     "One bag has 8 uses.",
     "8 bags and 1 dried kelp make a Deluxe bag with 64 uses."
    ],
@@ -481,7 +486,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:shavings",
+     1,
      "Lay shavings in a stall"
     ]
    ],
@@ -554,8 +562,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Fill a wheelbarrow until it makes Wet Compost"
+     "item",
+     "swem:wet_compost",
+     1,
+     "Get a Wet Compost block from your wheelbarrow"
     ]
    ],
    "rewards": [
@@ -628,7 +638,9 @@
    ],
    "tasks": [
     [
-     "check",
+     "item",
+     "item_tag(ranchrails:tack_boxes)",
+     1,
      "Make any tack box"
     ]
    ],
@@ -669,12 +681,14 @@
    ],
    "tasks": [
     [
-     "check",
-     "Vet bag shows 0 missed meals and 0 missed drinks"
+     "ours",
+     "rr_care_routine",
+     "A horse with 0 missed meals and drinks"
     ],
     [
-     "check",
-     "Your horse reached Health level 2"
+     "ours",
+     "rr_health_2",
+     "A horse at Health level 2"
     ]
    ],
    "rewards": [
@@ -723,24 +737,8 @@
    "deps": [
     "routine"
    ],
-   "tasks": [
-    [
-     "check",
-     "I know where to go next"
-    ]
-   ],
-   "rewards": [
-    [
-     "item",
-     "minecraft:carrot",
-     8
-    ],
-    [
-     "coins",
-     16
-    ]
-   ],
-   "optional": true
+   "optional": true,
+   "info": true
   }
  ]
 }

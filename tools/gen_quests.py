@@ -93,18 +93,110 @@ lang = {}
 quest_ids = {}  # chapter-local key -> id ; "chapter.key" -> id (global)
 
 
+OTHER = json.load(open(os.path.join(ROOT, "pack", "registered-other.json")))
+OTHER = {k: set(v) for k, v in OTHER.items()}
+# Item tags the pack adds itself (overrides/kubejs/server_scripts/quest_tags.js) also count as real.
+PACK_TAGS = set(re.findall(r"'(ranchrails:[a-z0-9_/]+)'", open(os.path.join(ROOT, "overrides", "kubejs", "server_scripts", "quest_tags.js")).read())) \
+    if os.path.exists(os.path.join(ROOT, "overrides", "kubejs", "server_scripts", "quest_tags.js")) else set()
+OURS = {}  # rr_check -> [task ids], written to kubejs/server_scripts/quest_check_ids.js
+# Checks the pack's KubeJS script can complete (overrides/kubejs/server_scripts/quest_checks.js).
+PACK_STAGES = set()
+for _js in ("quest_checks.js", "shipping_bin.js"):
+    _p = os.path.join(ROOT, "overrides", "kubejs", "server_scripts", _js)
+    if os.path.exists(_p):
+        PACK_STAGES |= set(re.findall(r"rrCheck\([a-z]+, '(rr_[a-z0-9_]+)'\)", open(_p).read()))
+
+
+def real(kind, v):
+    """Check a non-item target (block, entity, advancement, ...) against the test server dump."""
+    if v.startswith("#"):
+        pool = {"blocks": "block_tags", "entities": "entity_tags", "biomes": "biome_tags", "structures": "structure_tags"}[kind]
+        if v[1:] not in OTHER[pool] and v[1:] not in PACK_TAGS:
+            prob(f"not a registered {pool[:-1]}: {v}")
+    elif v not in OTHER[kind]:
+        prob(f"not a registered {kind[:-1]}: {v}")
+    return v
+
+
+def item_or_filter(spec):
+    """An item id, or an FTB Filter System filter such as item_tag(ranchrails:western_saddles) / or(item(a)item(b))."""
+    if "(" not in spec:
+        return {"id": iid(spec), "count": 1}
+    for kind, val in re.findall(r"(item_tag|item)\(([^()]+)\)", spec):
+        if kind == "item":
+            iid(val)
+        elif val not in OTHER["item_tags"] and val not in PACK_TAGS:
+            prob(f"not an item tag: {val}")
+    return {"id": "ftbfiltersystem:smart_filter", "count": 1, "components": {"ftbfiltersystem:filter": spec}}
+
+
+def title(tid, t, n):
+    if len(t) > n and t[n]:
+        lang[f"task.{tid}.title"] = t[n]
+
+
 def build_task(qid, i, t):
+    """Task kinds. Every one of them is checked by the game; there is no click-to-complete task.
+    ("item"|"give", item-or-filter, count[, title])  have it on you | hand it in (consumed)
+    ("adv", advancement[, title])                      earn an advancement
+    ("stat", stat, value[, title])                     a vanilla/mod stat reaches value (cm for *_one_cm stats)
+    ("look", type, target, seconds[, title])           look at a block/entity (type: block, block_tag, entity_type, ...)
+    ("use", type, target[, title])                     right-click a block/entity
+    ("ours", rr_check[, title])                        completed by our KubeJS checks (quest_checks.js)
+    ("kill", entity, count[, title]) ("biome", id[, title]) ("structure", id[, title]) ("dim", id[, title])
+    ("auto", title)                                    completes by itself as soon as the quest unlocks (prize quests)
+    """
     tid = hid(qid, "task", str(i))
-    if t[0] in ("item", "give"):
-        d = {"id": tid, "type": "item", "item": {"id": iid(t[1]), "count": 1}}
+    k = t[0]
+    if k in ("item", "give"):
+        d = {"id": tid, "type": "item", "item": item_or_filter(t[1])}
         if t[2] > 1:
             d["count"] = L(t[2])
-        if t[0] == "give":
+        if k == "give":
             d["consume_items"] = True
+        title(tid, t, 3)
         return d
-    if t[0] == "check":
-        if len(t) > 1 and t[1]:
-            lang[f"task.{tid}.title"] = t[1]
+    if k == "adv":
+        title(tid, t, 2)
+        return {"id": tid, "type": "advancement", "advancement": real("advancements", t[1]), "criterion": ""}
+    if k == "stat":
+        if t[1] not in OTHER["custom_stats"]:
+            prob(f"not a custom stat: {t[1]}")
+        title(tid, t, 3)
+        return {"id": tid, "type": "stat", "stat": t[1], "value": int(t[2])}
+    if k == "auto":
+        title(tid, t, 1)
+        return {"id": tid, "type": "stat", "stat": "minecraft:play_time", "value": 1}
+    if k in ("look", "use"):
+        typ, target = t[1], t[2]
+        pool = "entities" if typ.startswith("entity") else "blocks"
+        real(pool, ("#" + target) if typ.endswith("_tag") else target)
+        if k == "look":
+            title(tid, t, 4)
+            return {"id": tid, "type": "observation", "observation_type": typ, "to_observe": target, "timer": L(int(t[3] * 20))}
+        title(tid, t, 3)
+        return {"id": tid, "type": "interaction", "interaction_type": typ, "to_interact": target}
+    if k == "ours":
+        # Completed by our KubeJS checks (quest_checks.js) with "ftbquests change_progress <player> complete <task id>".
+        if t[1] not in PACK_STAGES:
+            prob(f"check not done by quest_checks.js: {t[1]}")
+        OURS.setdefault(t[1], []).append(tid)
+        title(tid, t, 2)
+        return {"id": tid, "type": "custom"}
+    if k == "kill":
+        title(tid, t, 3)
+        return {"id": tid, "type": "kill", "entity": real("entities", t[1]), "value": L(t[2])}
+    if k == "biome":
+        title(tid, t, 2)
+        return {"id": tid, "type": "biome", "biome": real("biomes", t[1])}
+    if k == "structure":
+        title(tid, t, 2)
+        return {"id": tid, "type": "structure", "structure": real("structures", t[1])}
+    if k == "dim":
+        title(tid, t, 2)
+        return {"id": tid, "type": "dimension", "dimension": t[1]}
+    if k == "check":
+        prob(f"checkmark task in {qid} - every task must be something the game checks")
         return {"id": tid, "type": "checkmark"}
     raise ValueError(t)
 
@@ -210,17 +302,25 @@ def chapter(name, title, icon, group, order, quests, subtitle=None, repeatable=F
         if q.get("desc"):
             lang[f"quest.{qid}.quest_desc"] = q["desc"]
         rw = list(q.get("rewards", []))
-        if not rw:
-            prob(f"quest with no reward: {q['key']} ({q['title']})")
-        if not any(r[0] == "xp" for r in rw) and not (repeatable or q.get("repeat")):
-            rw.append(("xp", 25))
+        if q.get("info"):
+            # Info pages: something to read, no task and no reward.
+            if q.get("tasks") or rw:
+                prob(f"info page with a task or reward: {q['key']}")
+            rw = []
+        else:
+            if not q.get("tasks"):
+                prob(f"quest with no task: {q['key']} ({q['title']})")
+            if not rw:
+                prob(f"quest with no reward: {q['key']} ({q['title']})")
+            if not any(r[0] == "xp" for r in rw) and not (repeatable or q.get("repeat")):
+                rw.append(("xp", 25))
         q["rewards"] = rw
         deps = []
         for dkey in q.get("deps", []):
             full = dkey if "." in dkey else f"{name}.{dkey}"
             deps.append(full)
         qd = {"id": qid, "x": D(q["pos"][0]), "y": D(q["pos"][1]),
-              "tasks": [build_task(qid, i, t) for i, t in enumerate(q.get("tasks", [("check",)]))],
+              "tasks": [build_task(qid, i, t) for i, t in enumerate(q.get("tasks") or [])],
               "rewards": build_rewards(qid, q.get("rewards", []))}
         if deps:
             qd["_deps"] = deps
@@ -701,6 +801,11 @@ for c in CH:
     if c["group"]:
         data["group"] = c["group"]
     open(os.path.join(OUT, "chapters", c["name"] + ".snbt"), "w").write(snbt(data) + "\n")
+
+# Task ids for our own KubeJS checks (generated - do not edit by hand).
+open(os.path.join(ROOT, "overrides", "kubejs", "server_scripts", "quest_check_ids.js"), "w").write(
+    "// priority: 10\n// Generated by tools/gen_quests.py. Which FTB quest tasks each of our checks completes.\n"
+    "const RR_CHECK_TASKS = " + json.dumps(dict(sorted(OURS.items())), indent=1) + "\n")
 
 groups = [{"id": G[k]} for k in ["shop", "main", "side", "bundles", "guides", "collection"]]
 for k in G:

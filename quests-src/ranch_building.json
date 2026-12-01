@@ -22,8 +22,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Mark out where the house will go"
+     "item",
+     "minecraft:torch",
+     16,
+     "16 torches to mark the corners"
     ]
    ],
    "rewards": [
@@ -228,8 +230,10 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build the walls and floor of a house"
+     "item",
+     "supplementaries:timber_frame",
+     8,
+     "Make 8 Timber Frames"
     ]
    ],
    "rewards": [
@@ -269,7 +273,10 @@
    ],
    "tasks": [
     [
-     "check",
+     "look",
+     "block_tag",
+     "ranchrails:roofs",
+     1,
      "Put a Macaw's roof on your house"
     ]
    ],
@@ -309,8 +316,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Fit 4 windows of any kind"
+     "look",
+     "block_tag",
+     "ranchrails:mcw_windows",
+     1,
+     "Fit a Macaw's window"
     ]
    ],
    "rewards": [
@@ -349,8 +359,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Hang a new front door of any kind"
+     "look",
+     "block_tag",
+     "ranchrails:mcw_doors",
+     1,
+     "Hang a Macaw's door"
     ]
    ],
    "rewards": [
@@ -389,8 +402,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Light the yard with 8 lamps of any kind"
+     "look",
+     "block_tag",
+     "ranchrails:garden_lights",
+     1,
+     "A garden light, street lamp or wall lantern"
     ]
    ],
    "rewards": [
@@ -429,8 +445,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Add 5 small decorations to the outside of your home"
+     "look",
+     "block",
+     "supplementaries:doormat",
+     1,
+     "A doormat"
+    ],
+    [
+     "look",
+     "block",
+     "supplementaries:wind_vane",
+     1,
+     "A wind vane"
     ]
    ],
    "rewards": [
@@ -469,8 +495,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Fence your yard and add a gate"
+     "look",
+     "block_tag",
+     "minecraft:fence_gates",
+     1,
+     "A gate in your fence"
     ]
    ],
    "rewards": [
@@ -508,8 +537,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Lay a path from your door to the barn"
+     "look",
+     "block_tag",
+     "ranchrails:paths",
+     1,
+     "A path"
     ]
    ],
    "rewards": [
@@ -547,8 +579,18 @@
    ],
    "tasks": [
     [
-     "check",
-     "Build a porch with seats and plants"
+     "look",
+     "block_tag",
+     "ranchrails:benches",
+     1,
+     "A bench"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:plant_pots",
+     1,
+     "A potted plant"
     ]
    ],
    "rewards": [
@@ -587,8 +629,11 @@
    ],
    "tasks": [
     [
-     "check",
-     "Put a waystone near your front door"
+     "look",
+     "block_tag",
+     "ranchrails:waystones",
+     1,
+     "A waystone"
     ]
    ],
    "rewards": [
@@ -613,7 +658,6 @@
    ],
    "desc": [
     "Walls, roof, lights and a yard. That is a home.",
-    "Walk your partner through it, then tick the box.",
     "The Carpenter's Table Upgrade puts that bench inside your backpack.",
     "",
     "Next: the &aHome Decor&r chapter for the rooms inside,",
@@ -626,8 +670,32 @@
    ],
    "tasks": [
     [
-     "check",
-     "Finish your home and give a tour"
+     "look",
+     "block_tag",
+     "ranchrails:roofs",
+     1,
+     "Roof"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:mcw_windows",
+     1,
+     "Windows"
+    ],
+    [
+     "look",
+     "block_tag",
+     "ranchrails:garden_lights",
+     1,
+     "Yard lights"
+    ],
+    [
+     "look",
+     "block",
+     "supplementaries:doormat",
+     1,
+     "Doormat"
     ]
    ],
    "rewards": [
