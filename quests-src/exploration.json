@@ -364,10 +364,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:sharestones",
-     1,
+     "place",
+     "#ranchrails:sharestones",
      "Place a sharestone"
     ]
    ],
@@ -671,10 +669,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:way_sign",
-     1,
      "Find or place a way sign"
     ]
    ],

@@ -57,10 +57,7 @@
 			tasks: [
 				{
 					id: "36C684C8129F40F7"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:stall_doors"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -150,10 +147,7 @@
 			tasks: [
 				{
 					id: "4D5756810294F948"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:friendly_bars"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -196,10 +190,7 @@
 			tasks: [
 				{
 					id: "75DCDB0D38BF4A63"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:rubber_mats"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -254,31 +245,19 @@
 			tasks: [
 				{
 					id: "473482FDA689A020"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:waterers"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "35AE0A6839EC8B96"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:slow_feeders"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "594A432BD2E30C62"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:grain_feeders"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "59DAA33F684F32DB"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:shavings"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -428,10 +407,7 @@
 			tasks: [
 				{
 					id: "036BAA633E7BCBA5"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:tack_boxes"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -628,17 +604,11 @@
 			tasks: [
 				{
 					id: "6CE6089F74241FA3"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "swem:paddock_feeder"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "1BACE483CE19A926"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:waterers"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -765,10 +735,7 @@
 			tasks: [
 				{
 					id: "7AAFFE002FA81027"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:jumps"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -869,24 +836,15 @@
 				}
 				{
 					id: "5DAA9DC37B8F8608"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:stall_doors"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "20B026F57DBB50A2"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:tack_boxes"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "04EDB97B00619871"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:jumps"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.5d

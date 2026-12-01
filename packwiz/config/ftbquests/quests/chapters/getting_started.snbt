@@ -107,10 +107,7 @@
 			tasks: [
 				{
 					id: "575364ABD266FE82"
-					observation_type: "entity_type"
-					timer: 40L
-					to_observe: "swem:swem_horse"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 5.0d
@@ -414,10 +411,7 @@
 			tasks: [
 				{
 					id: "3AF7B32D86DA8CF6"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:soph_storage"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 7.5d
@@ -666,10 +660,7 @@
 			tasks: [
 				{
 					id: "24A05477FB7B1FC2"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:hammocks"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.0d

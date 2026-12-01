@@ -1283,10 +1283,7 @@
 				}
 				{
 					id: "66BD7F9ACD8B67E7"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "offroad:wheel_mount"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 12.0d
@@ -1342,10 +1339,7 @@
 				}
 				{
 					id: "2555EE794E5C8F82"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "offroad:wheel_mount"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "36F82643CF9F13BB"

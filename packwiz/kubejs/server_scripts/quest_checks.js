@@ -9,24 +9,60 @@ const RR_FAR = 300          // blocks from home (bed or respawn point) that coun
 const RR_SCAN = 48          // how far around a player we look for their horses
 
 // ---------- completing a check ----------
-function rrDoneList(player) {
-  let raw = player.persistentData.getString('rr_checks')
-  if (!raw) return []
-  try { return JSON.parse(raw) } catch (e) { return [] }
+// rrCheck records that the player did the thing (a "fact"). A task is only completed once its quest
+// is unlocked (all the quests before it are done), so nothing finishes out of order. Facts are kept,
+// and rrTryFacts runs every 5 seconds, so a task completes as soon as its quest unlocks later.
+function rrFacts(player) {
+  let facts = []
+  for (let key of ['rr_facts', 'rr_checks']) {  // rr_checks: the list 1.3.0 used, merged in
+    let raw = player.persistentData.getString(key)
+    if (!raw) continue
+    try { for (let c of JSON.parse(raw)) if (facts.indexOf(c) < 0) facts.push(c) } catch (e) { }
+  }
+  return facts
+}
+
+// Task lookup by id text. (Quest ids are 64-bit; passing them through JavaScript numbers loses digits.)
+let rrTaskCache = { file: null, map: {} }
+function rrTask(file, id) {
+  if (rrTaskCache.file !== file || !rrTaskCache.map[id]) {
+    rrTaskCache = { file: file, map: {} }
+    file.getAllTasks().forEach(t => { rrTaskCache.map[String(t.getCodeString())] = t })
+  }
+  return rrTaskCache.map[id] || null
+}
+
+function rrTryTasks(player, check) {
+  let tasks = RR_CHECK_TASKS[check]
+  if (!tasks) return
+  let SQF = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
+  let file = SQF.INSTANCE
+  let data = file.getTeamData(player)
+  if (!data.isPresent()) return
+  data = data.get()
+  for (let id of tasks) {
+    let task = rrTask(file, id)
+    if (task == null || data.isCompleted(task)) continue
+    if (!data.canStartTasks(task.getQuest())) continue
+    player.server.runCommandSilent(`ftbquests change_progress ${player.username} complete ${id}`)
+  }
 }
 
 function rrCheck(player, check) {
-  if (!player || typeof RR_CHECK_TASKS === 'undefined') return
-  let tasks = RR_CHECK_TASKS[check]
-  if (!tasks) return
-  let done = rrDoneList(player)
-  if (done.indexOf(check) >= 0) return
-  for (let id of tasks) {
-    player.server.runCommandSilent(`ftbquests change_progress ${player.username} complete ${id}`)
+  if (!player || typeof RR_CHECK_TASKS === 'undefined' || !RR_CHECK_TASKS[check]) return
+  let facts = rrFacts(player)
+  if (facts.indexOf(check) < 0) {
+    facts.push(check)
+    player.persistentData.putString('rr_facts', JSON.stringify(facts))
+    console.info(`[rr quests] ${player.username}: ${check}`)
   }
-  done.push(check)
-  player.persistentData.putString('rr_checks', JSON.stringify(done))
-  console.info(`[rr quests] ${player.username}: ${check}`)
+  try { rrTryTasks(player, check) } catch (e) { console.warn('[rr quests] complete: ' + e) }
+}
+
+function rrTryFacts(player) {
+  for (let check of rrFacts(player)) {
+    try { rrTryTasks(player, check) } catch (e) { console.warn('[rr quests] complete: ' + e) }
+  }
 }
 
 function rrJson(player, key, fallback) {
@@ -49,6 +85,12 @@ function rrAboveGround(e) {
   // Physics ships are not part of the world's height map, so this is the real ground under the horse.
   let ground = e.level.getHeight(HM.MOTION_BLOCKING_NO_LEAVES, Math.floor(e.x), Math.floor(e.z))
   return e.y - ground
+}
+
+// Plain distance between two entities (Entity.distanceTo is ambiguous to Rhino).
+function rrDist(a, b) {
+  let dx = a.x - b.x, dy = a.y - b.y, dz = a.z - b.z
+  return Math.sqrt(dx * dx + dy * dy + dz * dz)
 }
 
 function rrIsSwemHorse(e) { return e && String(e.type) === 'swem:swem_horse' }
@@ -141,7 +183,7 @@ function rrScanHorses(player) {
     }
 
     // A horse high in the sky, near its owner: it is on an airship
-    if (!h.isPassenger() && h.distanceTo(player) < 32 && rrAboveGround(h) >= 50) rrCheck(player, 'rr_horse_flew')
+    if (!h.isPassenger() && rrDist(h, player) < 32 && rrAboveGround(h) >= 50) rrCheck(player, 'rr_horse_flew')
   }
   if (mare && stallion) rrCheck(player, 'rr_mare_stallion')
   // A week of good care: 7 in-game days in a row where your horses were fed and missed nothing.
@@ -165,7 +207,7 @@ function rrScanPlayer(player) {
   if (onHorse && far >= RR_FAR) {
     player.server.players.forEach(other => {
       if (String(other.uuid) !== String(player.uuid) && rrIsSwemHorse(other.getVehicle()) &&
-          other.level === player.level && other.distanceTo(player) <= 16) {
+          other.level === player.level && rrDist(other, player) <= 16) {
         rrCheck(player, 'rr_ride_together'); rrCheck(other, 'rr_ride_together')
         if (far >= 1000) { rrCheck(player, 'rr_ride_together_far'); rrCheck(other, 'rr_ride_together_far') }
       }
@@ -219,6 +261,7 @@ ServerEvents.tick(event => {
   event.server.players.forEach(p => {
     try { rrScanHorses(p) } catch (e) { console.warn('[rr quests] horses: ' + e) }
     try { rrScanPlayer(p) } catch (e) { console.warn('[rr quests] player: ' + e) }
+    try { rrTryFacts(p) } catch (e) { console.warn('[rr quests] facts: ' + e) }
   })
 })
 
@@ -274,6 +317,15 @@ BlockEvents.placed(event => {
   if (!player || !player.isPlayer()) return
   let b = event.block
   for (let [check, test] of RR_PLACED) { try { if (test(b)) rrCheck(player, check) } catch (e) { } }
+  // Place-it-yourself quest tasks (rules written by tools/gen_quests.py into quest_check_ids.js)
+  if (typeof RR_PLACE_RULES !== 'undefined') {
+    let id = String(b.id)
+    for (let check in RR_PLACE_RULES) {
+      let rule = RR_PLACE_RULES[check]
+      if (rule.charAt(0) === '@') continue
+      try { if (rule.charAt(0) === '#' ? b.hasTag(rule.substring(1)) : id === rule) rrCheck(player, check) } catch (e) { }
+    }
+  }
   if (String(b.id) === 'minecraft:glass' || b.hasTag('c:glass_blocks')) {
     let n = player.persistentData.getInt('rr_glass_placed') + 1
     player.persistentData.putInt('rr_glass_placed', n)
@@ -286,4 +338,21 @@ BlockEvents.rightClicked(event => {
   let player = event.player
   if (!player || String(event.block.id) !== 'minecraft:grass_block') return
   if (event.item.hasTag('minecraft:shovels') || String(event.item.id).indexOf('shovel') >= 0) rrCheck(player, 'rr_made_path')
+})
+
+
+// Hanging a painting or a fish mount: these are entities, not blocks. Credit the nearest player.
+EntityEvents.spawned(event => {
+  if (typeof RR_PLACE_RULES === 'undefined') return
+  let e = event.entity
+  let type = String(e.type)
+  for (let check in RR_PLACE_RULES) {
+    let rule = RR_PLACE_RULES[check]
+    if (rule.charAt(0) !== '@') continue
+    let match = false
+    try { match = rule.charAt(1) === '#' ? (RR_ENTITY_TAGS[rule.substring(2)] || /^$/).test(type) : type === rule.substring(1) } catch (err) { match = false }
+    if (!match) continue
+    let p = e.level.getNearestPlayer(e, 8)
+    if (p) rrCheck(p, check)
+  }
 })

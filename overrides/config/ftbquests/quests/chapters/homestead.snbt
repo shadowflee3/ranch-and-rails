@@ -957,10 +957,7 @@
 			tasks: [
 				{
 					id: "647A41ACA1554C42"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:hay_bales"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 15.0d
@@ -1010,10 +1007,7 @@
 			tasks: [
 				{
 					id: "4163F160D17EA5D7"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:waterers"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 15.0d
@@ -1187,10 +1181,7 @@
 			tasks: [
 				{
 					id: "16E8E6B435F94F70"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:stall_doors"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 17.5d
@@ -1252,10 +1243,7 @@
 				}
 				{
 					id: "1FA09B96738E72D1"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:stall_doors"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 20.5d

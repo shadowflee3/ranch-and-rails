@@ -15,6 +15,6 @@
 	}
 	lock_message: ""
 	pause_game: false
-	progression_mode: "flexible"
+	progression_mode: "linear"
 	version: 13
 }

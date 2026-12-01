@@ -872,10 +872,7 @@
 				}
 				{
 					id: "2597A6C9FCA86D8A"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "numismatics:vendor"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 6.5d

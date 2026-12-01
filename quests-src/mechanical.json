@@ -1122,10 +1122,8 @@
      16
     ],
     [
-     "look",
-     "block",
+     "place",
      "create:mechanical_harvester",
-     1,
      "A Mechanical Harvester at work"
     ]
    ],

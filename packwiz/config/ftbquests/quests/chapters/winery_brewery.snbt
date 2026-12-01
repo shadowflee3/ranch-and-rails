@@ -310,10 +310,7 @@
 			tasks: [
 				{
 					id: "0E73B61F655BB621"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:wine_racks"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.0d

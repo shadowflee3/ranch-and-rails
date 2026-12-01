@@ -423,10 +423,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "entity_type_tag",
-     "ranchrails:fish_mounts",
-     1,
+     "place",
+     "@#ranchrails:fish_mounts",
      "Hang a Fish Mount on a wall"
     ]
    ],

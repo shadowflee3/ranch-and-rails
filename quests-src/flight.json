@@ -1050,10 +1050,8 @@
      4
     ],
     [
-     "look",
-     "block",
+     "place",
      "offroad:wheel_mount",
-     1,
      "Place a Wheel Mount with a tire"
     ]
    ],
@@ -1102,10 +1100,8 @@
      "A powered Portable Engine"
     ],
     [
-     "look",
-     "block",
+     "place",
      "offroad:wheel_mount",
-     1,
      "Wheel mounts with tires"
     ],
     [

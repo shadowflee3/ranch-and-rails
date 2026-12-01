@@ -24,10 +24,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:stall_doors",
-     1,
+     "place",
+     "#ranchrails:stall_doors",
      "Place a stall door"
     ]
    ],
@@ -105,10 +103,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:friendly_bars",
-     1,
+     "place",
+     "#ranchrails:friendly_bars",
      "Place Friendly Bars"
     ]
    ],
@@ -144,10 +140,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:rubber_mats",
-     1,
+     "place",
+     "#ranchrails:rubber_mats",
      "Lay a rubber mat"
     ]
    ],
@@ -183,31 +177,23 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:waterers",
-     1,
+     "place",
+     "#ranchrails:waterers",
      "Water"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:slow_feeders",
-     1,
+     "place",
+     "#ranchrails:slow_feeders",
      "A slow feeder for hay"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:grain_feeders",
-     1,
+     "place",
+     "#ranchrails:grain_feeders",
      "A grain feeder"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:shavings",
-     1,
+     "place",
+     "#ranchrails:shavings",
      "Shavings on the floor"
     ]
    ],
@@ -336,10 +322,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:tack_boxes",
-     1,
+     "place",
+     "#ranchrails:tack_boxes",
      "Place a linked tack box"
     ]
    ],
@@ -502,17 +486,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "swem:paddock_feeder",
-     1,
      "Place a paddock feeder"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:waterers",
-     1,
+     "place",
+     "#ranchrails:waterers",
      "Place a trough"
     ]
    ],
@@ -600,10 +580,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:jumps",
-     1,
+     "place",
+     "#ranchrails:jumps",
      "Put a show jump in your arena"
     ]
    ],
@@ -690,24 +668,18 @@
      "A horse tied up"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:stall_doors",
-     1,
+     "place",
+     "#ranchrails:stall_doors",
      "Stalls"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:tack_boxes",
-     1,
+     "place",
+     "#ranchrails:tack_boxes",
      "A tack room"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:jumps",
-     1,
+     "place",
+     "#ranchrails:jumps",
      "An arena with a jump"
     ]
    ],

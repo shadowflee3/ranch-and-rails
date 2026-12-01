@@ -348,10 +348,7 @@
 			tasks: [
 				{
 					id: "681142080795AC0F"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:cones"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -688,10 +685,7 @@
 			tasks: [
 				{
 					id: "52B701BC6B3C3376"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:jumps"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.0d

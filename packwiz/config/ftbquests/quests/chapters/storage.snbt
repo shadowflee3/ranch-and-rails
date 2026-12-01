@@ -1329,10 +1329,7 @@
 				}
 				{
 					id: "70414488FB89F22D"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "sophisticatedstorage:controller"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 12.5d

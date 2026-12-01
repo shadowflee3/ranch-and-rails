@@ -288,10 +288,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:cones",
-     1,
+     "place",
+     "#ranchrails:cones",
      "Set out cones"
     ]
    ],
@@ -594,10 +592,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:jumps",
-     1,
+     "place",
+     "#ranchrails:jumps",
      "Build a jump with the Jump Builder"
     ]
    ],

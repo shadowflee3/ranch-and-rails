@@ -272,10 +272,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:roofs",
-     1,
+     "place",
+     "#ranchrails:roofs",
      "Put a Macaw's roof on your house"
     ]
    ],
@@ -315,10 +313,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:mcw_windows",
-     1,
+     "place",
+     "#ranchrails:mcw_windows",
      "Fit a Macaw's window"
     ]
    ],
@@ -358,10 +354,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:mcw_doors",
-     1,
+     "place",
+     "#ranchrails:mcw_doors",
      "Hang a Macaw's door"
     ]
    ],
@@ -401,10 +395,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:garden_lights",
-     1,
+     "place",
+     "#ranchrails:garden_lights",
      "A garden light, street lamp or wall lantern"
     ]
    ],
@@ -444,17 +436,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:doormat",
-     1,
      "A doormat"
     ],
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:wind_vane",
-     1,
      "A wind vane"
     ]
    ],
@@ -574,17 +562,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:benches",
-     1,
+     "place",
+     "#ranchrails:benches",
      "A bench"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:plant_pots",
-     1,
+     "place",
+     "#ranchrails:plant_pots",
      "A potted plant"
     ]
    ],
@@ -624,10 +608,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:waystones",
-     1,
+     "place",
+     "#ranchrails:waystones",
      "A waystone"
     ]
    ],
@@ -665,31 +647,23 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:roofs",
-     1,
+     "place",
+     "#ranchrails:roofs",
      "Roof"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:mcw_windows",
-     1,
+     "place",
+     "#ranchrails:mcw_windows",
      "Windows"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:garden_lights",
-     1,
+     "place",
+     "#ranchrails:garden_lights",
      "Yard lights"
     ],
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:doormat",
-     1,
      "Doormat"
     ]
    ],

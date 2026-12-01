@@ -103,6 +103,8 @@ ServerEvents.tags('block', event => {
   event.add('ranchrails:bells', /^minecraft:bell$/)
 })
 
+// Entity tags, also used by quest_checks.js to match hung-up entities.
+const RR_ENTITY_TAGS = { 'ranchrails:fish_mounts': /^aquaculture:[a-z_]+_fish_mount$/ }
 ServerEvents.tags('entity_type', event => {
-  event.add('ranchrails:fish_mounts', /^aquaculture:[a-z_]+_fish_mount$/)
+  for (let name in RR_ENTITY_TAGS) event.add(name, RR_ENTITY_TAGS[name])
 })

@@ -1430,10 +1430,7 @@
 				}
 				{
 					id: "17278C08643D64AE"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "create:mechanical_harvester"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 14.0d

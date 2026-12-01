@@ -753,10 +753,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:hay_bales",
-     1,
+     "place",
+     "#ranchrails:hay_bales",
      "Put a hay bale out for your horse"
     ]
    ],
@@ -797,10 +795,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:waterers",
-     1,
+     "place",
+     "#ranchrails:waterers",
      "Place a water trough or half barrel"
     ]
    ],
@@ -957,10 +953,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:stall_doors",
-     1,
+     "place",
+     "#ranchrails:stall_doors",
      "Place a stall door in your barn"
     ]
    ],
@@ -1011,10 +1005,8 @@
      "A saddled horse"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:stall_doors",
-     1,
+     "place",
+     "#ranchrails:stall_doors",
      "A barn with a stall"
     ]
    ],

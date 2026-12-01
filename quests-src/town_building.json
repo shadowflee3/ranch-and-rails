@@ -70,17 +70,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:benches",
-     1,
+     "place",
+     "#ranchrails:benches",
      "Benches"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:garden_lights",
-     1,
+     "place",
+     "#ranchrails:garden_lights",
      "Street lamps"
     ]
    ],
@@ -120,10 +116,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:hay_bales",
-     1,
+     "place",
+     "#ranchrails:hay_bales",
      "Hay in the loft"
     ]
    ],
@@ -163,10 +157,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:hitching_posts",
-     1,
+     "place",
+     "#ranchrails:hitching_posts",
      "A hitching post in town"
     ]
    ],
@@ -201,17 +193,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:benches",
-     1,
+     "place",
+     "#ranchrails:benches",
      "Benches for the crowd"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:jumps",
-     1,
+     "place",
+     "#ranchrails:jumps",
      "A show jump"
     ]
    ],
@@ -251,10 +239,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:awnings",
-     1,
+     "place",
+     "#ranchrails:awnings",
      "Awnings over the stalls"
     ]
    ],
@@ -299,10 +285,8 @@
      2
     ],
     [
-     "look",
-     "block",
+     "place",
      "numismatics:vendor",
-     1,
      "A Vendor in a stall"
     ]
    ],
@@ -341,17 +325,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "numismatics:bank_terminal",
-     1,
      "The Bank Terminal"
     ],
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:safe",
-     1,
      "A Safe"
     ]
    ],
@@ -391,17 +371,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:clock_block",
-     1,
      "A clock"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:bells",
-     1,
+     "place",
+     "#ranchrails:bells",
      "A bell"
     ]
    ],
@@ -446,17 +422,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "another_furniture:service_bell",
-     1,
      "A service bell"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:crockery",
-     1,
+     "place",
+     "#ranchrails:crockery",
      "Plates on the tables"
     ]
    ],
@@ -505,10 +477,8 @@
      "Make a path with a shovel"
     ],
     [
-     "look",
-     "block_tag",
-     "minecraft:saplings",
-     1,
+     "place",
+     "#minecraft:saplings",
      "A young tree"
     ]
    ],
@@ -563,10 +533,8 @@
      1
     ],
     [
-     "look",
-     "block",
+     "place",
      "create:track_station",
-     1,
      "Place the station"
     ]
    ],
@@ -610,10 +578,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:envelopes",
-     1,
+     "place",
+     "#ranchrails:envelopes",
      "An airship docked in town"
     ]
    ],
@@ -653,10 +619,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:waystones",
-     1,
+     "place",
+     "#ranchrails:waystones",
      "A waystone in town"
     ]
    ],
@@ -699,31 +663,23 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "numismatics:vendor",
-     1,
      "Market"
     ],
     [
-     "look",
-     "block",
+     "place",
      "numismatics:bank_terminal",
-     1,
      "Bank"
     ],
     [
-     "look",
-     "block",
+     "place",
      "create:track_station",
-     1,
      "Station"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:envelopes",
-     1,
+     "place",
+     "#ranchrails:envelopes",
      "Airship dock"
     ]
    ],

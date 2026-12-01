@@ -71,24 +71,18 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:kitchen_sinks",
-     1,
+     "place",
+     "#ranchrails:kitchen_sinks",
      "A sink"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:counters",
-     1,
+     "place",
+     "#ranchrails:counters",
      "A counter"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:furniture_tables",
-     1,
+     "place",
+     "#ranchrails:furniture_tables",
      "A table"
     ]
    ],
@@ -128,10 +122,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:crockery",
-     1,
+     "place",
+     "#ranchrails:crockery",
      "Plates on the table"
     ]
    ],
@@ -171,17 +163,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:jar",
-     1,
      "A jar"
     ],
     [
-     "look",
-     "block",
+     "place",
      "supplementaries:sack",
-     1,
      "A sack"
     ]
    ],
@@ -226,17 +214,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:couches",
-     1,
+     "place",
+     "#ranchrails:couches",
      "A couch"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:coffee_tables",
-     1,
+     "place",
+     "#ranchrails:coffee_tables",
      "A low table"
     ]
    ],
@@ -276,24 +260,18 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:bookshelves",
-     1,
+     "place",
+     "#ranchrails:bookshelves",
      "A bookshelf"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:seats",
-     1,
+     "place",
+     "#ranchrails:seats",
      "A seat"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:lamps",
-     1,
+     "place",
+     "#ranchrails:lamps",
      "A lamp"
     ]
    ],
@@ -338,10 +316,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:pedestals",
-     1,
+     "place",
+     "#ranchrails:pedestals",
      "A pedestal or item shelf"
     ]
    ],
@@ -386,24 +362,18 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:beds",
-     1,
+     "place",
+     "#ranchrails:beds",
      "A bed"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:nightstands",
-     1,
+     "place",
+     "#ranchrails:nightstands",
      "A nightstand"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:wardrobes",
-     1,
+     "place",
+     "#ranchrails:wardrobes",
      "A wardrobe"
     ]
    ],
@@ -449,10 +419,8 @@
      2
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:hammocks",
-     1,
+     "place",
+     "#ranchrails:hammocks",
      "Hang a hammock"
     ]
    ],
@@ -714,10 +682,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "entity_type",
-     "minecraft:painting",
-     1,
+     "place",
+     "@minecraft:painting",
      "A painting on the wall"
     ]
    ],
@@ -762,10 +728,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:curtains",
-     1,
+     "place",
+     "#ranchrails:curtains",
      "Curtains"
     ]
    ],
@@ -805,17 +769,13 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:shutters",
-     1,
+     "place",
+     "#ranchrails:shutters",
      "Shutters"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:flower_boxes",
-     1,
+     "place",
+     "#ranchrails:flower_boxes",
      "A flower box"
     ]
    ],
@@ -917,45 +877,33 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:kitchen_sinks",
-     1,
+     "place",
+     "#ranchrails:kitchen_sinks",
      "Kitchen"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:couches",
-     1,
+     "place",
+     "#ranchrails:couches",
      "Living room"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:wardrobes",
-     1,
+     "place",
+     "#ranchrails:wardrobes",
      "Bedroom"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:baths",
-     1,
+     "place",
+     "#ranchrails:baths",
      "Bathroom"
     ],
     [
-     "look",
-     "entity_type",
-     "minecraft:painting",
-     1,
+     "place",
+     "@minecraft:painting",
      "Art"
     ],
     [
-     "look",
-     "block_tag",
-     "ranchrails:plant_pots",
-     1,
+     "place",
+     "#ranchrails:plant_pots",
      "Plants"
     ]
    ],

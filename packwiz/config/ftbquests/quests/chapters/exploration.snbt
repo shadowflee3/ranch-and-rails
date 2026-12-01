@@ -447,10 +447,7 @@
 			tasks: [
 				{
 					id: "0367560A1DA1EDA7"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:sharestones"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -821,10 +818,7 @@
 			tasks: [
 				{
 					id: "21645F54FE7E8465"
-					observation_type: "block"
-					timer: 20L
-					to_observe: "supplementaries:way_sign"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 6.0d

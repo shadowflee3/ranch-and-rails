@@ -219,10 +219,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:wine_racks",
-     1,
+     "place",
+     "#ranchrails:wine_racks",
      "Place a wine rack or Wine Box"
     ]
    ],

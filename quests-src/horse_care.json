@@ -215,10 +215,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:grain_feeders",
-     1,
+     "place",
+     "#ranchrails:grain_feeders",
      "Place a grain feeder"
     ]
    ],
@@ -486,10 +484,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:shavings",
-     1,
+     "place",
+     "#ranchrails:shavings",
      "Lay shavings in a stall"
     ]
    ],

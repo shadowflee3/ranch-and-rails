@@ -80,11 +80,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "entity_type",
-     "swem:swem_horse",
-     2,
-     "Look at a horse and read the box at the top"
+     "ours",
+     "rr_horse_owned",
+     "Own a horse (then look at it to read its box)"
     ]
    ],
    "desc": [
@@ -371,10 +369,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:soph_storage",
-     1,
+     "place",
+     "#ranchrails:soph_storage",
      "Place a Sophisticated chest or barrel"
     ]
    ],
@@ -611,10 +607,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:hammocks",
-     1,
+     "place",
+     "#ranchrails:hammocks",
      "Hang a hammock"
     ]
    ],

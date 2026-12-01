@@ -555,10 +555,7 @@
 			tasks: [
 				{
 					id: "566F504DE4FC401F"
-					observation_type: "entity_type_tag"
-					timer: 20L
-					to_observe: "ranchrails:fish_mounts"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.0d

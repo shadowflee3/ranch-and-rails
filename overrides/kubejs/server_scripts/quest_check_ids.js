@@ -56,6 +56,7 @@ const RR_CHECK_TASKS = {
  "rr_horse_owned": [
   "3428BE158E554F91",
   "657715C254FE8F3C",
+  "575364ABD266FE82",
   "031F45B60CEE30D5"
  ],
  "rr_horse_pregnant": [
@@ -92,6 +93,222 @@ const RR_CHECK_TASKS = {
  ],
  "rr_picnic": [
   "5C4FD98C426D92C4"
+ ],
+ "rr_place_awnings": [
+  "1841C0DD1721BC6E"
+ ],
+ "rr_place_bank_terminal": [
+  "6F1ED940A2827211",
+  "40B67978D68B993D"
+ ],
+ "rr_place_baths": [
+  "29C370BA38996F46"
+ ],
+ "rr_place_beds": [
+  "420D3935ECCCF411"
+ ],
+ "rr_place_bells": [
+  "0ED998D135CE5A11"
+ ],
+ "rr_place_benches": [
+  "1FA3FC9BB9252853",
+  "695DB502B60FB978",
+  "732934D0D7DDD1A9"
+ ],
+ "rr_place_bookshelves": [
+  "21BED07218A312F3"
+ ],
+ "rr_place_clock_block": [
+  "6BCE62EEB83B6DD6"
+ ],
+ "rr_place_coffee_tables": [
+  "624C300E3E08EA34"
+ ],
+ "rr_place_cones": [
+  "681142080795AC0F"
+ ],
+ "rr_place_controller": [
+  "70414488FB89F22D"
+ ],
+ "rr_place_couches": [
+  "1FB03DBA83BC5EFC",
+  "6A8EA87AB2A54FD3"
+ ],
+ "rr_place_counters": [
+  "6C25E36FA44FC07B"
+ ],
+ "rr_place_crockery": [
+  "043A01A99EBDB924",
+  "2236817EDF9337A5"
+ ],
+ "rr_place_curtains": [
+  "38A359B3C5440A8D"
+ ],
+ "rr_place_doormat": [
+  "34A3DB21F9CB9673",
+  "26EC7E3DA2A9EE53"
+ ],
+ "rr_place_envelopes": [
+  "7F0AC539D7E7BF8E",
+  "57F38A230B520E6B"
+ ],
+ "rr_place_fish_mounts": [
+  "566F504DE4FC401F"
+ ],
+ "rr_place_flower_boxes": [
+  "1C4AFC956740001B"
+ ],
+ "rr_place_friendly_bars": [
+  "4D5756810294F948"
+ ],
+ "rr_place_furniture_tables": [
+  "321ADF37E9AB80E1"
+ ],
+ "rr_place_garden_lights": [
+  "0BE5C6DAAE479874",
+  "4DAB477F5FB9539B",
+  "59C1A59F0D119E08"
+ ],
+ "rr_place_grain_feeders": [
+  "599E988D57352F8F",
+  "594A432BD2E30C62"
+ ],
+ "rr_place_hammocks": [
+  "24A05477FB7B1FC2",
+  "17501E3B4135C587"
+ ],
+ "rr_place_hay_bales": [
+  "647A41ACA1554C42",
+  "47254AA031E786DB"
+ ],
+ "rr_place_hitching_posts": [
+  "5D5F7EBA6645DF1E"
+ ],
+ "rr_place_jar": [
+  "209E9044A93194F0"
+ ],
+ "rr_place_jumps": [
+  "52B701BC6B3C3376",
+  "7AAFFE002FA81027",
+  "04EDB97B00619871",
+  "33EB8F1F020C4C9F"
+ ],
+ "rr_place_kitchen_sinks": [
+  "65BF779F41866F4A",
+  "295D85CBEB33AAAC"
+ ],
+ "rr_place_lamps": [
+  "6B5319C27CDD3EB0"
+ ],
+ "rr_place_mcw_doors": [
+  "71190F3A1027CC6A"
+ ],
+ "rr_place_mcw_windows": [
+  "6280C61AAC0F5AC5",
+  "6A5F50E32F31651D"
+ ],
+ "rr_place_mechanical_harvester": [
+  "17278C08643D64AE"
+ ],
+ "rr_place_nightstands": [
+  "073DC295D861CF20"
+ ],
+ "rr_place_paddock_feeder": [
+  "6CE6089F74241FA3"
+ ],
+ "rr_place_painting": [
+  "0F4536A1D6E76CCB",
+  "049719866A5501C5"
+ ],
+ "rr_place_pedestals": [
+  "7A0551CD563AA6E8"
+ ],
+ "rr_place_plant_pots": [
+  "19F08452CA8C3948",
+  "3A0F88551CF5FF4D"
+ ],
+ "rr_place_roofs": [
+  "06464FFFD671105B",
+  "1B399E1AD2838CA9"
+ ],
+ "rr_place_rubber_mats": [
+  "75DCDB0D38BF4A63"
+ ],
+ "rr_place_sack": [
+  "69D28C76420CF70C"
+ ],
+ "rr_place_safe": [
+  "7FCEE351B022BD00"
+ ],
+ "rr_place_saplings": [
+  "13F700EB1DF7FEC7"
+ ],
+ "rr_place_seats": [
+  "4A7B677C6831194F"
+ ],
+ "rr_place_service_bell": [
+  "563B6D71F387590D"
+ ],
+ "rr_place_sharestones": [
+  "0367560A1DA1EDA7"
+ ],
+ "rr_place_shavings": [
+  "051B1F96D8AB0E6F",
+  "59DAA33F684F32DB"
+ ],
+ "rr_place_shutters": [
+  "716AB4EB8B6729E2"
+ ],
+ "rr_place_slow_feeders": [
+  "35AE0A6839EC8B96"
+ ],
+ "rr_place_soph_storage": [
+  "3AF7B32D86DA8CF6"
+ ],
+ "rr_place_stall_doors": [
+  "16E8E6B435F94F70",
+  "1FA09B96738E72D1",
+  "36C684C8129F40F7",
+  "5DAA9DC37B8F8608"
+ ],
+ "rr_place_tack_boxes": [
+  "036BAA633E7BCBA5",
+  "20B026F57DBB50A2"
+ ],
+ "rr_place_track_station": [
+  "739800E346359C54",
+  "143A99CCD66BFB92"
+ ],
+ "rr_place_vendor": [
+  "2597A6C9FCA86D8A",
+  "529DB76BD5953AE9",
+  "54DB272A7939ABE5"
+ ],
+ "rr_place_wardrobes": [
+  "4942960395D8D017",
+  "45DEBFBAA0EE936B"
+ ],
+ "rr_place_waterers": [
+  "4163F160D17EA5D7",
+  "473482FDA689A020",
+  "1BACE483CE19A926"
+ ],
+ "rr_place_way_sign": [
+  "21645F54FE7E8465"
+ ],
+ "rr_place_waystones": [
+  "7455D9EAF1DCAD32",
+  "22458F2ECBBBC7BF"
+ ],
+ "rr_place_wheel_mount": [
+  "66BD7F9ACD8B67E7",
+  "2555EE794E5C8F82"
+ ],
+ "rr_place_wind_vane": [
+  "162CC1CE49EDD5B0"
+ ],
+ "rr_place_wine_racks": [
+  "0E73B61F655BB621"
  ],
  "rr_placed_bath": [
   "650547413CC358B2"
@@ -169,4 +386,68 @@ const RR_CHECK_TASKS = {
  "rr_tack_saddlebag": [
   "7932BA1AF3456E9A"
  ]
+}
+// Place-it-yourself tasks: check -> block id, #block tag, @entity or @#entity tag
+const RR_PLACE_RULES = {
+ "rr_place_awnings": "#ranchrails:awnings",
+ "rr_place_bank_terminal": "numismatics:bank_terminal",
+ "rr_place_baths": "#ranchrails:baths",
+ "rr_place_beds": "#ranchrails:beds",
+ "rr_place_bells": "#ranchrails:bells",
+ "rr_place_benches": "#ranchrails:benches",
+ "rr_place_bookshelves": "#ranchrails:bookshelves",
+ "rr_place_clock_block": "supplementaries:clock_block",
+ "rr_place_coffee_tables": "#ranchrails:coffee_tables",
+ "rr_place_cones": "#ranchrails:cones",
+ "rr_place_controller": "sophisticatedstorage:controller",
+ "rr_place_couches": "#ranchrails:couches",
+ "rr_place_counters": "#ranchrails:counters",
+ "rr_place_crockery": "#ranchrails:crockery",
+ "rr_place_curtains": "#ranchrails:curtains",
+ "rr_place_doormat": "supplementaries:doormat",
+ "rr_place_envelopes": "#ranchrails:envelopes",
+ "rr_place_fish_mounts": "@#ranchrails:fish_mounts",
+ "rr_place_flower_boxes": "#ranchrails:flower_boxes",
+ "rr_place_friendly_bars": "#ranchrails:friendly_bars",
+ "rr_place_furniture_tables": "#ranchrails:furniture_tables",
+ "rr_place_garden_lights": "#ranchrails:garden_lights",
+ "rr_place_grain_feeders": "#ranchrails:grain_feeders",
+ "rr_place_hammocks": "#ranchrails:hammocks",
+ "rr_place_hay_bales": "#ranchrails:hay_bales",
+ "rr_place_hitching_posts": "#ranchrails:hitching_posts",
+ "rr_place_jar": "supplementaries:jar",
+ "rr_place_jumps": "#ranchrails:jumps",
+ "rr_place_kitchen_sinks": "#ranchrails:kitchen_sinks",
+ "rr_place_lamps": "#ranchrails:lamps",
+ "rr_place_mcw_doors": "#ranchrails:mcw_doors",
+ "rr_place_mcw_windows": "#ranchrails:mcw_windows",
+ "rr_place_mechanical_harvester": "create:mechanical_harvester",
+ "rr_place_nightstands": "#ranchrails:nightstands",
+ "rr_place_paddock_feeder": "swem:paddock_feeder",
+ "rr_place_painting": "@minecraft:painting",
+ "rr_place_pedestals": "#ranchrails:pedestals",
+ "rr_place_plant_pots": "#ranchrails:plant_pots",
+ "rr_place_roofs": "#ranchrails:roofs",
+ "rr_place_rubber_mats": "#ranchrails:rubber_mats",
+ "rr_place_sack": "supplementaries:sack",
+ "rr_place_safe": "supplementaries:safe",
+ "rr_place_saplings": "#minecraft:saplings",
+ "rr_place_seats": "#ranchrails:seats",
+ "rr_place_service_bell": "another_furniture:service_bell",
+ "rr_place_sharestones": "#ranchrails:sharestones",
+ "rr_place_shavings": "#ranchrails:shavings",
+ "rr_place_shutters": "#ranchrails:shutters",
+ "rr_place_slow_feeders": "#ranchrails:slow_feeders",
+ "rr_place_soph_storage": "#ranchrails:soph_storage",
+ "rr_place_stall_doors": "#ranchrails:stall_doors",
+ "rr_place_tack_boxes": "#ranchrails:tack_boxes",
+ "rr_place_track_station": "create:track_station",
+ "rr_place_vendor": "numismatics:vendor",
+ "rr_place_wardrobes": "#ranchrails:wardrobes",
+ "rr_place_waterers": "#ranchrails:waterers",
+ "rr_place_way_sign": "supplementaries:way_sign",
+ "rr_place_waystones": "#ranchrails:waystones",
+ "rr_place_wheel_mount": "offroad:wheel_mount",
+ "rr_place_wind_vane": "supplementaries:wind_vane",
+ "rr_place_wine_racks": "#ranchrails:wine_racks"
 }
