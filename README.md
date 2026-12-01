@@ -179,6 +179,36 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 * Airships flying over FTB Chunks claims.
 * Server RAM with a full stable of SWEM horses.
 
+## Server features
+
+All server-side. Players' launchers don't download any of this. Server-only settings live in `server-overrides/`
+(copied into the server zip and the test server, never sent to players).
+
+| Feature | How | Where to change it |
+| --- | --- | --- |
+| Backups every 6 h, keep 12 (3 days) | Simple Backups | `server-overrides/config/simplebackups-common.toml`; backups go to `simplebackups/` on the server |
+| Daily restart 05:00 Pacific, warnings at 10/5/1 min | systemd timer `ranchrails-restart.timer` on the wings host (CT 101) running `/root/ranchandrails/daily-restart.sh`; log `/var/log/ranchrails-restart.log` | the script; it also handles the "container hangs after stop" issue |
+| Lag checks | spark: `/spark tps`, `/spark profiler start` / `stop` | admins |
+| Whitelist | vanilla, on; shadowflee and LoveHorses1234 added | `/whitelist add <name>` |
+| Welcome message, starter kit (first join), `/rules` | KubeJS `server_features.js` | `RR_RULES`, `RR_STARTER` at the top of the script |
+| Tips every 20 min | KubeJS | `RR_TIPS`, `RR_TIP_EVERY` |
+| AFK after 5 min idle, `/afk` | KubeJS (announces only, no kick) | `RR_AFK_AFTER` |
+| Daily login reward: a Sprocket, plus a Cog every 7th day in a row (Pacific days) | KubeJS | `RR_DAILY`, `RR_DAILY_STREAK` |
+| `/top`: most earned from the Shipping Bin; `/leaderboard`: playtime, deaths... | KubeJS + FTB Essentials | |
+| One-player sleep | gamerule `playersSleepingPercentage 1` | |
+| No explosions or mob griefing in claimed land | FTB Chunks defaults (`def_allow_explosions`, `def_mob_griefing`) | `config/ftbchunks-world.snbt` |
+| Block logging: who placed/broke/took what | GriefLogger: `/grieflogger inspect`, `/grieflogger lookup user:<name> time:1d radius:20` | admins |
+| Rollback | GriefLogger Rollback Addon: `/gl rollback u:<name> t:2h r:30` (undo: `/gl rollback undo`). Its web UI is off | admins |
+| Vanish | Vanishmod: `/vanish` | admins |
+| Staff chat | KubeJS: `/sc <message>` (ops only) | |
+| Horse races | KubeJS: `/race start`, `/race finish` (stand on the line), `/race go`, `/race stop`. Everyone within 30 blocks of the start races; top 3 win a Cog / 2 Sprockets / 1 Sprocket | `RR_RACE_PRIZES` |
+| Warps | FTB Essentials: admins `/setwarp <name>`, everyone `/warp <name>`, `/listwarps` | |
+| Web map | BlueMap, 1 render thread. Reachable inside the network at http://192.168.0.101:8100 through the forwarder `ranchrails-map.service` on the wings host | `server-overrides/config/bluemap/` |
+
+**Web map, public address (not done):** `*.ethernode.org` is a wildcard pointing at the Aegis box (184.23.228.150),
+and ethernode.org's DNS can't be edited from the session's tools. To make it public, add a `map.ethernode.org`
+record and route it to 192.168.0.101:8100 (for example a reverse proxy on CT 102, which already serves ethernode.org).
+
 ## Commands and permissions
 
 Server-only mods (players don't need them): **FTB Essentials** (commands) and **FTB Ranks** (permissions).
@@ -334,6 +364,13 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Simple Voice Chat | neoforge-1.21.1-2.6.22 | 2026-08-08 | both | modrinth |
 | FTB Essentials | ftb-essentials-neoforge-2101.1.10.jar | 2026-07-16 | server | curseforge |
 | FTB Ranks | ftb-ranks-neoforge-2101.1.5.jar | 2026-09-14 | server | curseforge |
+| Simple Backups | 1.21-4.0.21 | 2025-10-26 | server | modrinth |
+| spark | 1.10.124-neoforge | 2025-02-23 | server | modrinth |
+| GriefLogger | 1.2.10-1.21.1 | 2026-07-31 | server | modrinth |
+| SuperMartijn642's Config Lib | 1.1.8 | 2024-07-19 | server | modrinth |
+| GriefLogger Rollback Addon | 1.0.0 | 2025-11-29 | server | modrinth |
+| BlueMap | 5.7-neoforge | 2025-02-26 | server | modrinth |
+| Vanishmod | 1.1.21 | 2026-02-23 | server | modrinth |
 | Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
 | Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
 | Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |
