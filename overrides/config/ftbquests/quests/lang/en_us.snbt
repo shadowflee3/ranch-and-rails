@@ -948,6 +948,9 @@
 	quest.2292E193C4D34B25.quest_desc: ["Baking and country cooking from the Let's Do mods.", "", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.2292E193C4D34B25.quest_subtitle: "Set bonus"
 	quest.2292E193C4D34B25.title: "Farm Kitchen"
+	quest.2299D2DF06BBBAAF.quest_desc: ["Tired of opening ten chests to find one item?", "An Inventory Connector joins every chest", "or barrel that touches it into one storage.", "", "Needs a diamond, an ender pearl and a comparator."]
+	quest.2299D2DF06BBBAAF.quest_subtitle: "Tom's Simple Storage"
+	quest.2299D2DF06BBBAAF.title: "Join your chests"
 	quest.22B1945F62A65AA9.quest_desc: ["Some treats are special. They give a huge amount of Affinity.", "Golden Carrot and Glistening Melon: a big boost.", "Golden Apple: twice as much.", "Enchanted Golden Apple: five times as much.", "They also heal the horse to full.", "Glistening Melon: 1 glistering melon slice and 1 Cantazarite."]
 	quest.22B1945F62A65AA9.title: "Golden treats"
 	quest.22BC5B9B6941A844.quest_desc: ["You build stalls and a tack room in &aStable and Arena&r.", "Here you tie the stable yard into the town.", "Lay a road from the yard to the square.", "Put a hitching post by the town hall or the inn."]
@@ -1233,6 +1236,9 @@
 	quest.2F31712B286AD089.title: "16 Glowstone"
 	quest.2F4CEEA6FB913604.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.2F4CEEA6FB913604.title: "Red Jungle Grapes"
+	quest.2F58807BE58F745D.quest_desc: ["The Crafting Terminal has a crafting table built in.", "It pulls ingredients straight from your chests.", "No more running back and forth!"]
+	quest.2F58807BE58F745D.quest_subtitle: "The big one"
+	quest.2F58807BE58F745D.title: "Craft from your chests"
 	quest.2F6123A465658DC8.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.2F6123A465658DC8.title: "Jo's Special Mixture"
 	quest.2F6CB292B0762B9A.quest_desc: ["Put the mare and the stallion in the same pen.", "Right-click each one with the &eopened&r Rose Feed.", "Only the owner of a horse can do this.", "Both horses must be adults.", "They stay in the mood for 30 minutes, so do not rush.", "Tip: keep them close with no fence between them."]
@@ -1632,6 +1638,8 @@
 	quest.3F16B2A68497C65F.quest_desc: ["Big bakes for the shop window.", "", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.3F16B2A68497C65F.quest_subtitle: "Set bonus"
 	quest.3F16B2A68497C65F.title: "Cake Window"
+	quest.3F2EBAA1EE96615D.quest_desc: ["Inventory Cable runs any distance.", "Put an Inventory Cable Connector on each far chest.", "The cable carries it back to your network."]
+	quest.3F2EBAA1EE96615D.title: "Reach far chests"
 	quest.3F368C7D378597AA.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.3F368C7D378597AA.title: "Smallmouth Bass"
 	quest.3F4659FF7B97D00E.quest_desc: ["A tack box stores one horse's gear.", "Recipe: 1 chest, 2 Star Worms, 1 iron ingot, 4 iron nuggets, 1 dye. Any color works.", "Star Worms come from Star Worm Cobble, underground.", "The &eStable and Arena&r chapter shows how to link it and build a tack room."]
@@ -1932,6 +1940,8 @@
 	quest.4B19B03ADF2550C3.quest_desc: ["You got a halter and 2 leads when you tamed your horse.", "A halter goes on the head. Use it to lead and tie up.", "&eShift + right-click&r the horse with an empty hand. Put the halter in its slot.", "Then hold a lead and right-click the horse. Walk it home.", "", "More halters: 4 carpet and 1 iron nugget. Any color works."]
 	quest.4B19B03ADF2550C3.quest_subtitle: "Halter and lead"
 	quest.4B19B03ADF2550C3.title: "Bring it home"
+	quest.4B3674E7D96898C8.quest_desc: ["The Advanced Wireless Terminal reaches much further.", "Sneak and right-click a terminal to bind it.", "A beacon near the terminal makes it reach", "your whole world."]
+	quest.4B3674E7D96898C8.title: "Storage from anywhere"
 	quest.4B37B42B6B294537.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.4B37B42B6B294537.title: "Timothy Bale"
 	quest.4B477E2C4ECB9271.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin."]
@@ -2104,6 +2114,8 @@
 	quest.538D9F97F18213A2.title: "Diesel Generator"
 	quest.53B7675E8E93B579.quest_desc: ["&eCompacting&r presses items into their packed form.", "The basic one only does 2x2 recipes.", "Advanced also does 3x3, like ingots into blocks.", "&eVoid&r destroys the items you pick in its filter.", "&6Careful:&r voided items are gone for good."]
 	quest.53B7675E8E93B579.title: "Compacting and Void"
+	quest.53C94FBC256637C9.quest_desc: ["A Storage Terminal shows every item in the network.", "Place it on a connected chest.", "Needs glowstone, so it comes after a Nether trip."]
+	quest.53C94FBC256637C9.title: "See everything"
 	quest.53E8A6CCF84AC72B.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.53E8A6CCF84AC72B.title: "White Grape"
 	quest.53FBA173797E2A69.quest_desc: ["Price: 4 Cogs (256 Spurs).", "Adds XP to every horse skill at once.", "Right-click a tamed horse with it.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
@@ -2251,6 +2263,8 @@
 	quest.5922B28D74F6C279.quest_desc: ["Stomp grapes in a Grapevine Pot to make juice.", "Then ferment the juice in a Fermentation Barrel.", "The &6Winery and Brewery&r chapter shows each step.", "Fill every slot in this row. Then tick the box for a bonus."]
 	quest.5922B28D74F6C279.quest_subtitle: "Set bonus"
 	quest.5922B28D74F6C279.title: "Wine Cellar"
+	quest.592D4941682D7D12.quest_desc: ["Trim blocks link chests that are a few blocks apart.", "Place trim between them and they all join."]
+	quest.592D4941682D7D12.title: "Bridge the gaps"
 	quest.593B7A5996CB7CC4.quest_desc: ["Hold one to tick this off. You keep it."]
 	quest.593B7A5996CB7CC4.title: "Black Tea"
 	quest.5941DA3C66E21B39.quest_desc: ["The Modular Accumulator is a big battery for FE.", "It needs &6electrum&r wire. Electrum is gold that has been charged.", "A Tesla Coil with FE charges gold on a depot below it into electrum.", "Roll an electrum sheet into wire in the Rolling Mill.", "Tip: place accumulators together to build a bigger one."]
@@ -3143,6 +3157,8 @@
 	quest.7E0A668DE226DED7.title: "Brewer's Field"
 	quest.7E1D2FAB642CADA6.quest_desc: ["Dry biomes like deserts and savannas.", "Hold one to tick this off. You keep it."]
 	quest.7E1D2FAB642CADA6.title: "Bayad"
+	quest.7E2D8ED94F0338FF.quest_desc: ["The Wireless Terminal opens your storage", "from a short distance away.", "Handy in a big barn or workshop."]
+	quest.7E2D8ED94F0338FF.title: "Take it with you"
 	quest.7E72A6A6DE256C32.quest_desc: ["A bucket of Levitite Blend from Create Aeronautics.", "Hold one to tick this off. You keep it."]
 	quest.7E72A6A6DE256C32.title: "Levitite Blend"
 	quest.7EB2158591CA1EC6.quest_desc: ["Hand in 8.", "You get coins right away. The big prize comes when the bundle is full."]

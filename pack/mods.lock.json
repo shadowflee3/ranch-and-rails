@@ -1065,6 +1065,20 @@
    "sha1": "b5a2a4dfa3f95502b1f83b627820b14e7a9a2108",
    "side": "both",
    "wanted_by": "Sophisticated Backpacks"
+  },
+  {
+   "name": "Tom's Simple Storage",
+   "group": "Quality of life",
+   "source": "modrinth",
+   "id": "toms-storage",
+   "version": "1.21-2.4.2",
+   "type": "release",
+   "date": "2026-08-30",
+   "file": "toms_storage-1.21-2.4.2.jar",
+   "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar",
+   "sha1": "592af3bc4768c804c4929af16961ca2a1a916942",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }

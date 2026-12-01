@@ -1110,6 +1110,267 @@
    ],
    "optional": true,
    "size": 1.5
+  },
+  {
+   "key": "toms_chests",
+   "title": "Join your chests",
+   "sub": "Tom's Simple Storage",
+   "pos": [
+    0,
+    7.5
+   ],
+   "shape": "square",
+   "desc": [
+    "Tired of opening ten chests to find one item?",
+    "An Inventory Connector joins every chest",
+    "or barrel that touches it into one storage.",
+    "",
+    "Needs a diamond, an ender pearl and a comparator."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:inventory_connector",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:chest",
+     8
+    ],
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "toms_trim",
+   "title": "Bridge the gaps",
+   "deps": [
+    "toms_chests"
+   ],
+   "pos": [
+    2,
+    6.5
+   ],
+   "desc": [
+    "Trim blocks link chests that are a few blocks apart.",
+    "Place trim between them and they all join."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:trim",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:barrel",
+     8
+    ],
+    [
+     "coins",
+     24
+    ],
+    [
+     "xp",
+     30
+    ]
+   ]
+  },
+  {
+   "key": "toms_cable",
+   "title": "Reach far chests",
+   "deps": [
+    "toms_trim"
+   ],
+   "pos": [
+    4,
+    6.5
+   ],
+   "desc": [
+    "Inventory Cable runs any distance.",
+    "Put an Inventory Cable Connector on each far chest.",
+    "The cable carries it back to your network."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:inventory_cable",
+     16
+    ],
+    [
+     "item",
+     "toms_storage:inventory_cable_connector",
+     2
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "xp",
+     40
+    ]
+   ]
+  },
+  {
+   "key": "toms_terminal",
+   "title": "See everything",
+   "deps": [
+    "toms_chests"
+   ],
+   "pos": [
+    2,
+    8.5
+   ],
+   "desc": [
+    "A Storage Terminal shows every item in the network.",
+    "Place it on a connected chest.",
+    "Needs glowstone, so it comes after a Nether trip."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:storage_terminal",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glowstone_dust",
+     8
+    ],
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     40
+    ]
+   ]
+  },
+  {
+   "key": "toms_craft",
+   "title": "Craft from your chests",
+   "sub": "The big one",
+   "deps": [
+    "toms_terminal"
+   ],
+   "pos": [
+    4,
+    8.5
+   ],
+   "size": 1.5,
+   "shape": "hexagon",
+   "desc": [
+    "The Crafting Terminal has a crafting table built in.",
+    "It pulls ingredients straight from your chests.",
+    "No more running back and forth!"
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:crafting_terminal",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:diamond",
+     2
+    ],
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     100
+    ]
+   ]
+  },
+  {
+   "key": "toms_wireless",
+   "title": "Take it with you",
+   "deps": [
+    "toms_craft"
+   ],
+   "pos": [
+    6,
+    8.5
+   ],
+   "desc": [
+    "The Wireless Terminal opens your storage",
+    "from a short distance away.",
+    "Handy in a big barn or workshop."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:wireless_terminal",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "xp",
+     60
+    ]
+   ]
+  },
+  {
+   "key": "toms_adv",
+   "title": "Storage from anywhere",
+   "deps": [
+    "toms_wireless"
+   ],
+   "pos": [
+    8,
+    8.5
+   ],
+   "optional": true,
+   "desc": [
+    "The Advanced Wireless Terminal reaches much further.",
+    "Sneak and right-click a terminal to bind it.",
+    "A beacon near the terminal makes it reach",
+    "your whole world."
+   ],
+   "tasks": [
+    [
+     "item",
+     "toms_storage:adv_wireless_terminal",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ],
+    [
+     "xp",
+     100
+    ]
+   ]
   }
  ]
 }

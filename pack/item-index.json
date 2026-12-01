@@ -16566,6 +16566,30 @@
 "swem.shop": {
 "description": "Access to Community Content"
 },
+"toms_storage": {
+"adv_wireless_terminal": "Advanced Wireless Terminal",
+"basic_inventory_hopper": "Basic Inventory Hopper",
+"crafting_terminal": "Crafting Terminal",
+"filing_cabinet": "Filing Cabinet",
+"inventory_cable": "Inventory Cable",
+"inventory_cable_connector": "Inventory Cable Connector",
+"inventory_cable_connector_framed": "Inventory Cable Connector (Framed)",
+"inventory_cable_framed": "Framed Inventory Cable",
+"inventory_configurator": "Inventory Configurator",
+"inventory_connector": "Inventory Connector",
+"inventory_interface": "Inventory Interface",
+"inventory_proxy": "Inventory Proxy",
+"item_filter": "Item Filter",
+"level_emitter": "Level Emitter",
+"open_crate": "Open Crate",
+"paint_kit": "Paint Kit",
+"painted_trim": "Inventory Trim",
+"polymorphic_item_filter": "Polymorphic Item Filter",
+"storage_terminal": "Storage Terminal",
+"tag_item_filter": "Tag Item Filter",
+"trim": "Inventory Trim",
+"wireless_terminal": "Wireless Terminal"
+},
 "tretackshop": {
 "adventure_blanket_1": "Rose Adventure Blanket",
 "adventure_blanket_10": "Emerald Adventure Blanket",
