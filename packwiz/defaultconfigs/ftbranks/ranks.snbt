@@ -8,8 +8,9 @@
 		power: 1
 		condition: "always_active"
 		"ftbessentials.home.max": 3
-		"ftbessentials.back.max": 10
 		"command.enderchest": false
+		"command.back": false
+		"command.near": false
 	}
 	vip: {
 		name: "VIP"
