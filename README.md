@@ -172,6 +172,7 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 
 ## Not tested yet (needs a real client)
 
+* Chunky pausing when a player joins (the test server has no players). Resuming with nobody on, and after a restart, is tested.
 * Client-only mods (Sodium, Iris, Iris Veil Compat, SwemCull, Mouse Tweaks) and the shipping bin texture.
 * Right-click selling and the sunrise payout with a real player.
 * Whether Create machines can make a locked item (press, mixer, deployer). If they can, remove those recipes in KubeJS or switch to Restage.
@@ -204,6 +205,7 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | Staff chat | KubeJS: `/sc <message>` (ops only) | |
 | Horse races | KubeJS: `/race start`, `/race finish` (stand on the line), `/race go`, `/race stop`. Everyone within 30 blocks of the start races; top 3 win a Cog / 2 Sprockets / 1 Sprocket | `RR_RACE_PRIZES` |
 | Warps | FTB Essentials: admins `/setwarp <name>`, everyone `/warp <name>`, `/listwarps` | |
+| World pre-generation, only while nobody is online | Chunky + KubeJS `chunky_pause.js`: pauses the moment anyone joins, resumes when the server is empty (checked every 10 s, re-sent every 2.5 min, so it also resumes after the daily restart). Progress is logged once a minute. Admins: `/chunky progress`, `/chunky pause`, `/chunky continue`, `/chunky cancel` | `server-overrides/kubejs/server_scripts/chunky_pause.js`, `server-overrides/config/chunky/config.json`. First task (1.7.0): overworld, square 3000 blocks around spawn (~140k chunks, ~3 h of empty-server time, ~3 GB) |
 | Web map | BlueMap, 1 render thread. Reachable inside the network at http://192.168.0.101:8100 through the forwarder `ranchrails-map.service` on the wings host | `server-overrides/config/bluemap/` |
 
 **Web map, public address (not done):** `*.ethernode.org` is a wildcard pointing at the Aegis box (184.23.228.150),
@@ -379,6 +381,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | GriefLogger Rollback Addon | 1.0.0 | 2025-11-29 | server | modrinth |
 | BlueMap | 5.7-neoforge | 2025-02-26 | server | modrinth |
 | Vanishmod | 1.1.21 | 2026-02-23 | server | modrinth |
+| Chunky | 1.4.23 | 2025-04-04 | server | modrinth |
 | Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
 | Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
 | Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |

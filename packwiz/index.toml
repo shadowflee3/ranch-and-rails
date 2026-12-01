@@ -420,6 +420,11 @@ hash = "4ec495a629e7a5dbca2cbf1d26eb7bb9bd1794410c7a3c4665e7403d8067d199"
 metafile = true
 
 [[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "a87d279e84e6abc8b7d682ce806235c3338b1a8c459bc219178051c99b748571"
+metafile = true
+
+[[files]]
 file = "mods/bluemap.pw.toml"
 hash = "d36aea2559def1ae648e8758493d0a5babc74c60e8bbff26e344293c56159d68"
 metafile = true
@@ -432,6 +437,11 @@ metafile = true
 [[files]]
 file = "mods/chipped.pw.toml"
 hash = "1a3b3828b7613810938115022af0372c727ac14f0951ba482ce8e816feb402b3"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "d2a15c523820d0e8a34bd531e4ffabc302c23da90703d469e00bda9a2be99d0b"
 metafile = true
 
 [[files]]
@@ -477,6 +487,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "b94bca5ee8690abf72ab431c62314876887a22831f59fd2aa131bc4ea2b69d43"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "d3c3c8381a390573eab7eee40345330ba156c83458a8d024cb43ef4d9ed50fe0"
 metafile = true
 
 [[files]]
@@ -805,6 +820,16 @@ hash = "21585e7b19341624c0d740557559b11f24b5f8cd2855503d8a5ab913469fa5a7"
 metafile = true
 
 [[files]]
+file = "mods/terrablender.pw.toml"
+hash = "17b83659e23ebdd2470faeb926ebb97af4b8ccd47388553b0e70520b360d2b5d"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "6f7c499137ad4710fbbf91dbc64944c6a06f568b48a95d707194dffadbfab34c"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "cc4284257c82df5512abc2ae963331e3d9bb3de17be277de5172793004f55cc5"
 metafile = true
@@ -822,4 +847,59 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "426ed3dd46017944747f0601f8832d6f7d7b84aa6efbcb1d0b2ba7cc574b5156"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "2d421207a6d4ec77256e5a97dce2dbd344226caa38563047ae92147addfe04f4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "b305ea7f916e38fa6f2df94f2a032ba20552eb0ddae1fd10a31a1344e50fd8ff"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-desert-temples.pw.toml"
+hash = "6017a44dde5af2e1199c6f72898fa19e39bafcd559f044dafb5d3d75833d0109"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "4910852b8ac10df64dd8cb908047f0c8d92f1e1e6ae6c53543821763c5dcbaf9"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "ffb3b49b564d85be85f3495571c7f333bd92bbbac0c6f0dab113aa62e72a5ffc"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-jungle-temples.pw.toml"
+hash = "dbb0f09b174016f14001d9f7bf6acc9ceb421e8348d084c5df69d7de2bcd86fa"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "f066786f02b4187560e9a43c6be7c489bc2af96cc7855c90f6a29a378827830a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "852bae624dfea7ff0bb2d129e9e381a2c65216f66bf94d10786eb171c995f52e"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-ocean-monuments.pw.toml"
+hash = "d9af39c1dc5521592c9a038da0162c0170d205ccfb61110f7d824e7213128fd9"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "0d5ff39228eb66fd5fe38e4487dada26614639a4bca08a54547b4c21b944556b"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-witch-huts.pw.toml"
+hash = "728f99169e21027de9e0b84a0eb17ea0e940312993e9f78c2b27aaa01635e6c1"
 metafile = true

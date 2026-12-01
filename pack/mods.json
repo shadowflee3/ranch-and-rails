@@ -646,6 +646,13 @@
    "source": "modrinth",
    "id": "dungeons-and-taverns",
    "side": "both"
+  },
+  {
+   "group": "Server",
+   "name": "Chunky",
+   "source": "modrinth",
+   "id": "chunky",
+   "side": "server"
   }
  ]
 }
