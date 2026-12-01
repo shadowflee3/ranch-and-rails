@@ -185,9 +185,9 @@ Server-only mods (players don't need them): **FTB Essentials** (commands) and **
 
 | Who | Gets |
 | --- | --- |
-| Everyone (rank `member`) | `/home`, `/sethome`, `/delhome`, `/listhomes` (3 homes), `/spawn`, `/back`, `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny`, `/rtp`, `/warp`, `/listwarps`, `/trashcan`, `/near` |
+| Everyone (rank `member`) | `/home`, `/sethome`, `/delhome`, `/listhomes` (3 homes), `/spawn`, `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny`, `/rtp`, `/warp`, `/listwarps`, `/trashcan` (no `/back`, `/near`) |
 | `vip` (added by an admin: `/ftbranks add <player> vip`) | Same, 6 homes, `/enderchest` |
-| Ops (rank `admin`) | Every command, 20 homes, `/setspawn`, `/setwarp`, `/fly`, `/heal`, `/invsee` ... |
+| Ops (rank `admin`) | Every command, 20 homes, `/back`, `/near`, `/setspawn`, `/setwarp`, `/fly`, `/heal`, `/invsee` ... |
 
 `/setspawn` (admins) sets the world spawn where you stand, so `/spawn` and new players land there. It is a KubeJS
 command in `overrides/kubejs/server_scripts/commands.js`.
