@@ -19,35 +19,8 @@
 			id: "62BFE8E402ACBD6A"
 			rewards: [
 				{
-					count: 16
-					id: "203B7D3E164570B3"
-					item: {
-						count: 1
-						id: "minecraft:wheat"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "019AC59DAC766E9C"
-					item: {
-						count: 1
-						id: "minecraft:wheat_seeds"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "51CBB2F8DF1B4EA5"
-					item: {
-						count: 1
-						id: "minecraft:carrot"
-					}
-					type: "item"
-				}
-				{
 					count: 2
-					id: "0F2F107D81E4E945"
+					id: "203B7D3E164570B3"
 					item: {
 						count: 1
 						id: "minecraft:lead"
@@ -55,7 +28,7 @@
 					type: "item"
 				}
 				{
-					id: "43B10C55453FAB49"
+					id: "019AC59DAC766E9C"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -63,15 +36,17 @@
 					type: "item"
 				}
 				{
-					id: "6FF63B87B372546B"
+					id: "51CBB2F8DF1B4EA5"
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
+					advancement: "minecraft:husbandry/breed_an_animal"
+					criterion: ""
 					id: "1F05AB8DC83B674D"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 0.0d
@@ -304,8 +279,16 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "10CBC5D98BA71BE9"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:wool)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 4.0d
@@ -790,7 +773,9 @@
 				}
 				{
 					id: "3BFED654BA576B86"
-					type: "checkmark"
+					stat: "minecraft:animals_bred"
+					type: "stat"
+					value: 8
 				}
 			]
 			x: 10.0d

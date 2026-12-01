@@ -739,12 +739,12 @@
     [
      "item",
      "minecraft:gravel",
-     64
+     16
     ],
     [
      "item",
      "minecraft:iron_nugget",
-     18
+     9
     ],
     [
      "coins",
@@ -1120,6 +1120,13 @@
      "item",
      "swem:timothy_bale",
      16
+    ],
+    [
+     "look",
+     "block",
+     "create:mechanical_harvester",
+     1,
+     "A Mechanical Harvester at work"
     ]
    ],
    "desc": [
@@ -1332,11 +1339,6 @@
     [
      "stage",
      "rr:brass"
-    ],
-    [
-     "item",
-     "sophisticatedbackpacks:iron_backpack",
-     1
     ],
     [
      "item",

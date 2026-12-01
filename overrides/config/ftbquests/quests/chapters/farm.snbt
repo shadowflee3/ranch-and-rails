@@ -145,7 +145,7 @@
 			id: "075FDE9534DE53B3"
 			rewards: [
 				{
-					count: 64
+					count: 32
 					id: "062E5D90465FF351"
 					item: {
 						count: 1
@@ -170,13 +170,8 @@
 			]
 			tasks: [
 				{
-					count: 32L
 					id: "552B781E4ACA7EE9"
-					item: {
-						count: 1
-						id: "minecraft:glass"
-					}
-					type: "item"
+					type: "custom"
 				}
 			]
 			x: 4.0d

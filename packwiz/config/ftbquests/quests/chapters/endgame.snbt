@@ -553,7 +553,19 @@
 			tasks: [
 				{
 					id: "5C817B040A71AD03"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "mekanism:geiger_counter"
+					}
+					type: "item"
+				}
+				{
+					id: "34E8CF8A102E6D65"
+					item: {
+						count: 1
+						id: "mekanism:hazmat_mask"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -658,8 +670,26 @@
 			]
 			tasks: [
 				{
+					advancement: "mekanism:plutonium"
+					criterion: ""
 					id: "5BA4EC3BA68A087C"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					id: "6FA2AE377CC02F30"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					type: "item"
+				}
+				{
+					id: "78FD9B36E8F656AF"
+					item: {
+						count: 1
+						id: "mekanismgenerators:rotational_complex"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -886,7 +916,19 @@
 			tasks: [
 				{
 					id: "7C39AEBAC89F184D"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+				{
+					id: "6A921F98B4C79D7D"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
 				}
 			]
 			x: 14.0d
@@ -1211,16 +1253,7 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "610ABDCD19879140"
-					item: {
-						count: 1
-						id: "mekanism:pellet_antimatter"
-					}
-					type: "item"
-				}
-				{
-					id: "246C112D0F35A173"
 					type: "xp"
 					xp: 25
 				}
@@ -1431,38 +1464,43 @@
 					id: "30F3B1F64C43F9F8"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:netherite_backpack"
-					}
-					type: "item"
-				}
-				{
-					id: "51CF4A942B442700"
-					item: {
-						count: 1
-						id: "swem:horse_armor_amethyst"
-					}
-					type: "item"
-				}
-				{
-					id: "604725A5842D4BBC"
-					item: {
-						count: 1
 						id: "minecraft:beacon"
 					}
 					type: "item"
 				}
 				{
-					id: "1F68632CEE8C008A"
+					id: "51CF4A942B442700"
 					type: "xp"
 					xp: 2000
+				}
+				{
+					count: 4
+					id: "604725A5842D4BBC"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.5d
 			tasks: [
 				{
+					advancement: "mekanism:polonium"
+					criterion: ""
 					id: "1CA989977563A764"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					id: "11A4C54B3373EC2A"
+					type: "custom"
+				}
+				{
+					advancement: "create:train"
+					criterion: ""
+					id: "15D2E9A181F6A288"
+					type: "advancement"
 				}
 			]
 			x: 16.5d

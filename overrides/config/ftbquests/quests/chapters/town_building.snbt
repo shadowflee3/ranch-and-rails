@@ -704,10 +704,7 @@
 			tasks: [
 				{
 					id: "701A18BEB438C9BE"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:paths"
-					type: "observation"
+					type: "custom"
 				}
 				{
 					id: "13F700EB1DF7FEC7"

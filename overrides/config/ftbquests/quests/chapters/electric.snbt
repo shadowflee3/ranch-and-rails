@@ -1289,7 +1289,7 @@
 					id: "6281DF4EAE623992"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "item_tag(c:ores)"
+							"ftbfiltersystem:filter": "or(item_tag(c:ores)item_tag(c:raw_materials))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -2242,16 +2242,8 @@
 					type: "stage"
 				}
 				{
-					id: "30B7CC3E68FC6C3A"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:diamond_backpack"
-					}
-					type: "item"
-				}
-				{
 					count: 4
-					id: "0F4759FA8C7B66EA"
+					id: "30B7CC3E68FC6C3A"
 					item: {
 						count: 1
 						id: "minecraft:netherite_ingot"
@@ -2259,7 +2251,7 @@
 					type: "item"
 				}
 				{
-					id: "1C6D953BDE4127EF"
+					id: "0F4759FA8C7B66EA"
 					item: {
 						count: 1
 						id: "mekanism:elite_tier_installer"
@@ -2268,7 +2260,7 @@
 				}
 				{
 					count: 2
-					id: "56DF0A44D048DD24"
+					id: "1C6D953BDE4127EF"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -2276,7 +2268,7 @@
 					type: "item"
 				}
 				{
-					id: "1D68A26505CA81D7"
+					id: "56DF0A44D048DD24"
 					type: "xp"
 					xp: 800
 				}

@@ -40,7 +40,7 @@
 			tasks: [
 				{
 					id: "657715C254FE8F3C"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -267,7 +267,10 @@
 			tasks: [
 				{
 					id: "599E988D57352F8F"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:grain_feeders"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -347,7 +350,14 @@
 			tasks: [
 				{
 					id: "64A2ADF8554DFC43"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:grain_bins)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
@@ -570,7 +580,10 @@
 			tasks: [
 				{
 					id: "051B1F96D8AB0E6F"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:shavings"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -648,7 +661,11 @@
 			tasks: [
 				{
 					id: "4ED468244A053413"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "swem:wet_compost"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -737,7 +754,14 @@
 			tasks: [
 				{
 					id: "7F1595C8C186AE29"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:tack_boxes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -801,11 +825,11 @@
 			tasks: [
 				{
 					id: "4B6CC17B48C19357"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "6D2A2CE37FD0B439"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -815,36 +839,8 @@
 			dependencies: ["59678AC378B33DA4"]
 			id: "0FFAB941AD4F9FCE"
 			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "3321C9DBF7C712AB"
-					item: {
-						count: 1
-						id: "minecraft:carrot"
-					}
-					type: "item"
-				}
-				{
-					id: "2ED247D3C9BE9A9C"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "3773BB6D5879AC46"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "4C702C3D71B69AE2"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 10.0d
 			y: 0.0d
 		}

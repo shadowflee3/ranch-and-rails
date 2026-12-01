@@ -104,7 +104,9 @@ PACK_STAGES = set()
 for _js in ("quest_checks.js", "shipping_bin.js"):
     _p = os.path.join(ROOT, "overrides", "kubejs", "server_scripts", _js)
     if os.path.exists(_p):
-        PACK_STAGES |= set(re.findall(r"rrCheck\([a-z]+, '(rr_[a-z0-9_]+)'\)", open(_p).read()))
+        _t = open(_p).read()
+        PACK_STAGES |= set(re.findall(r"rrCheck\([a-z]+, '(rr_[a-z0-9_]+)'\)", _t))
+        PACK_STAGES |= set(re.findall(r"\['(rr_placed_[a-z0-9_]+)', b =>", _t))  # RR_PLACED table
 
 
 def real(kind, v):

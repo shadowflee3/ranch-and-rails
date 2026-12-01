@@ -1855,21 +1855,13 @@
 					id: "4B9BD1C2A7889C85"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
-					}
-					type: "item"
-				}
-				{
-					id: "5A58807018155142"
-					item: {
-						count: 1
 						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
 					}
 					type: "item"
 				}
 				{
 					count: 6
-					id: "7F1F090896050C71"
+					id: "5A58807018155142"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1877,7 +1869,7 @@
 					type: "item"
 				}
 				{
-					id: "692A114B7161389C"
+					id: "7F1F090896050C71"
 					type: "xp"
 					xp: 300
 				}

@@ -63,7 +63,14 @@
 			tasks: [
 				{
 					id: "2B69E8EFB95C3576"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:way_signs)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -120,7 +127,17 @@
 			tasks: [
 				{
 					id: "695DB502B60FB978"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:benches"
+					type: "observation"
+				}
+				{
+					id: "59C1A59F0D119E08"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:garden_lights"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -176,7 +193,10 @@
 			tasks: [
 				{
 					id: "47254AA031E786DB"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:hay_bales"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -216,7 +236,10 @@
 			tasks: [
 				{
 					id: "5D5F7EBA6645DF1E"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:hitching_posts"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -272,7 +295,17 @@
 			tasks: [
 				{
 					id: "732934D0D7DDD1A9"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:benches"
+					type: "observation"
+				}
+				{
+					id: "33EB8F1F020C4C9F"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:jumps"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -328,7 +361,10 @@
 			tasks: [
 				{
 					id: "1841C0DD1721BC6E"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:awnings"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -383,7 +419,10 @@
 				}
 				{
 					id: "529DB76BD5953AE9"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "numismatics:vendor"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -439,7 +478,17 @@
 			tasks: [
 				{
 					id: "6F1ED940A2827211"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "numismatics:bank_terminal"
+					type: "observation"
+				}
+				{
+					id: "7FCEE351B022BD00"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:safe"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -503,7 +552,17 @@
 			tasks: [
 				{
 					id: "6BCE62EEB83B6DD6"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:clock_block"
+					type: "observation"
+				}
+				{
+					id: "0ED998D135CE5A11"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:bells"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -568,7 +627,17 @@
 			tasks: [
 				{
 					id: "563B6D71F387590D"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "another_furniture:service_bell"
+					type: "observation"
+				}
+				{
+					id: "2236817EDF9337A5"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:crockery"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -635,7 +704,14 @@
 			tasks: [
 				{
 					id: "701A18BEB438C9BE"
-					type: "checkmark"
+					type: "custom"
+				}
+				{
+					id: "13F700EB1DF7FEC7"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "minecraft:saplings"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -697,7 +773,10 @@
 				}
 				{
 					id: "739800E346359C54"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "create:track_station"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -754,7 +833,10 @@
 			tasks: [
 				{
 					id: "7F0AC539D7E7BF8E"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:envelopes"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -803,7 +885,10 @@
 			tasks: [
 				{
 					id: "22458F2ECBBBC7BF"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:waystones"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -880,7 +965,31 @@
 			tasks: [
 				{
 					id: "54DB272A7939ABE5"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "numismatics:vendor"
+					type: "observation"
+				}
+				{
+					id: "40B67978D68B993D"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "numismatics:bank_terminal"
+					type: "observation"
+				}
+				{
+					id: "143A99CCD66BFB92"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "create:track_station"
+					type: "observation"
+				}
+				{
+					id: "57F38A230B520E6B"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:envelopes"
+					type: "observation"
 				}
 			]
 			x: 11.0d

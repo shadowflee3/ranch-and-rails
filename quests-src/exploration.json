@@ -9,11 +9,11 @@
  "quests": [
   {
    "key": "map",
-   "title": "Open the map",
+   "title": "Into the woods",
    "sub": "Start here",
    "desc": [
     "FTB Chunks draws a map as you walk.",
-    "Press the Open Map key to see it full size.",
+    "Press &eM&r to see it full size.",
     "Scroll to zoom. Drag to move around.",
     "Tip: you can also claim your ranch chunks on this map."
    ],
@@ -133,9 +133,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "minecraft:emerald",
-     1
+     "adv",
+     "minecraft:adventure/trade",
+     "Trade with a villager"
     ]
    ],
    "rewards": [
@@ -897,9 +897,9 @@
    "deps": [],
    "tasks": [
     [
-     "item",
-     "minecraft:quartz",
-     8
+     "adv",
+     "minecraft:story/enter_the_nether",
+     "Enter the Nether"
     ]
    ],
    "rewards": [

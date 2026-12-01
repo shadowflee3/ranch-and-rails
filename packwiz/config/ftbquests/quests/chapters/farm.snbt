@@ -61,8 +61,10 @@
 			]
 			tasks: [
 				{
+					advancement: "farm_and_charm:main/find_wild_crops"
+					criterion: ""
 					id: "1BEAD2370EB0C256"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 0.0d
@@ -143,7 +145,7 @@
 			id: "075FDE9534DE53B3"
 			rewards: [
 				{
-					count: 64
+					count: 32
 					id: "062E5D90465FF351"
 					item: {
 						count: 1
@@ -169,7 +171,7 @@
 			tasks: [
 				{
 					id: "552B781E4ACA7EE9"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -223,8 +225,28 @@
 					type: "item"
 				}
 				{
+					count: 8L
 					id: "55214F35D4C7ADE5"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:tomatoes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7D0EED678E6E636B"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:onions)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -367,7 +389,7 @@
 			tasks: [
 				{
 					id: "62D84B4D7B37126E"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 6.0d
@@ -457,8 +479,10 @@
 			]
 			tasks: [
 				{
+					advancement: "farmersdelight:main/get_rich_soil"
+					criterion: ""
 					id: "70B6462EDE98FA26"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 4.0d
@@ -553,8 +577,16 @@
 					type: "item"
 				}
 				{
+					count: 32L
 					id: "7E39918927AA51FA"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:oats)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -901,8 +933,16 @@
 			]
 			tasks: [
 				{
+					count: 16L
 					id: "16A7B08F8B92DE57"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:grapes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1003,10 +1043,6 @@
 						id: "minecraft:pumpkin"
 					}
 					type: "item"
-				}
-				{
-					id: "425E6770304DF1D7"
-					type: "checkmark"
 				}
 			]
 			x: 13.0d

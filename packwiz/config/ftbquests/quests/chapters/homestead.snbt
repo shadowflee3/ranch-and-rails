@@ -44,8 +44,16 @@
 			]
 			tasks: [
 				{
+					count: 16L
 					id: "5385D4219705DBA4"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:logs)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -143,11 +151,20 @@
 			tasks: [
 				{
 					id: "1C873C01E96FAF85"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:wooden_doors)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 				{
+					advancement: "minecraft:adventure/sleep_in_bed"
+					criterion: ""
 					id: "609E14D2DF53E47E"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 5.0d
@@ -253,8 +270,16 @@
 					type: "item"
 				}
 				{
+					count: 4L
 					id: "2F640EEAE96F9956"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:foods/cooked_meat)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 5.0d
@@ -351,7 +376,7 @@
 			tasks: [
 				{
 					id: "2C649FF38820DFA8"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 10.0d
@@ -727,7 +752,7 @@
 			tasks: [
 				{
 					id: "3428BE158E554F91"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 7.5d
@@ -825,11 +850,7 @@
 			tasks: [
 				{
 					id: "7DFF9F6AF9F9BFE1"
-					type: "checkmark"
-				}
-				{
-					id: "3D7A8D19B454788E"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 10.0d
@@ -887,7 +908,7 @@
 			tasks: [
 				{
 					id: "7EC0BD4ABEEE6086"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 12.5d
@@ -936,7 +957,10 @@
 			tasks: [
 				{
 					id: "647A41ACA1554C42"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:hay_bales"
+					type: "observation"
 				}
 			]
 			x: 15.0d
@@ -986,7 +1010,10 @@
 			tasks: [
 				{
 					id: "4163F160D17EA5D7"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:waterers"
+					type: "observation"
 				}
 			]
 			x: 15.0d
@@ -1034,19 +1061,19 @@
 			tasks: [
 				{
 					id: "5B4718473B777858"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "7A2F649E0445221D"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "1625E68D09AF8EEC"
-					type: "checkmark"
+					type: "custom"
 				}
 				{
 					id: "30D08C95B2422172"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 12.5d
@@ -1094,11 +1121,15 @@
 			tasks: [
 				{
 					id: "73565C62D5C567FE"
-					type: "checkmark"
+					stat: "minecraft:horse_one_cm"
+					type: "stat"
+					value: 20000
 				}
 				{
 					id: "17E588462991A97D"
-					type: "checkmark"
+					stat: "minecraft:jump"
+					type: "stat"
+					value: 50
 				}
 			]
 			x: 15.0d
@@ -1156,11 +1187,10 @@
 			tasks: [
 				{
 					id: "16E8E6B435F94F70"
-					type: "checkmark"
-				}
-				{
-					id: "3EFAC19F77A8A4D0"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:stall_doors"
+					type: "observation"
 				}
 			]
 			x: 17.5d
@@ -1190,16 +1220,8 @@
 					type: "item"
 				}
 				{
-					id: "521FF4255C40C871"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:refill_upgrade"
-					}
-					type: "item"
-				}
-				{
 					count: 32
-					id: "4CCF4291FCA3C37D"
+					id: "521FF4255C40C871"
 					item: {
 						count: 1
 						id: "minecraft:andesite"
@@ -1208,7 +1230,7 @@
 				}
 				{
 					count: 4
-					id: "37BB64A5C5E11A8C"
+					id: "4CCF4291FCA3C37D"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1216,7 +1238,7 @@
 					type: "item"
 				}
 				{
-					id: "2E1BEC30C9EFE9E3"
+					id: "37BB64A5C5E11A8C"
 					type: "xp"
 					xp: 100
 				}
@@ -1226,7 +1248,14 @@
 			tasks: [
 				{
 					id: "5B3EA92925A917FE"
-					type: "checkmark"
+					type: "custom"
+				}
+				{
+					id: "1FA09B96738E72D1"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:stall_doors"
+					type: "observation"
 				}
 			]
 			x: 20.5d

@@ -261,9 +261,7 @@
 			tasks: [
 				{
 					id: "3F9D0380D82E21F5"
-					stat: "minecraft:play_time"
-					type: "stat"
-					value: 1
+					type: "custom"
 				}
 			]
 			x: 5.5d

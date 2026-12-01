@@ -243,8 +243,9 @@
    ],
    "tasks": [
     [
-     "auto",
-     "Finish every quest linked to this one"
+     "ours",
+     "rr_land_claimed",
+     "Claim land on the map (M, then C)"
     ]
    ],
    "desc": [

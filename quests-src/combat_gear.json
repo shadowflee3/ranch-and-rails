@@ -33,13 +33,8 @@
    "rewards": [
     [
      "item",
-     "minecraft:iron_helmet",
-     1
-    ],
-    [
-     "item",
      "minecraft:torch",
-     32
+     8
     ],
     [
      "coins",
@@ -428,8 +423,7 @@
    "desc": [
     "When you die you also get an Obituary.",
     "It is a note in your inventory.",
-    "It shows where you died and what you were carrying.",
-    "Tip: the reward compass points to the place you last died."
+    "It shows where you died and what you were carrying."
    ],
    "pos": [
     2,
@@ -459,9 +453,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "minecraft:totem_of_undying",
-     1
+     "adv",
+     "minecraft:adventure/totem_of_undying",
+     "Be saved by a Totem of Undying"
     ]
    ],
    "rewards": [

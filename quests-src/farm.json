@@ -113,17 +113,16 @@
    ],
    "tasks": [
     [
-     "item",
-     "minecraft:glass",
-     32,
-     "Have 32 glass for the roof"
+     "ours",
+     "rr_placed_glass_32",
+     "Place 32 glass blocks"
     ]
    ],
    "rewards": [
     [
      "item",
      "minecraft:glass",
-     64
+     32
     ],
     [
      "coins",

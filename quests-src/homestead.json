@@ -490,7 +490,6 @@
     "A bucket is 3 iron ingots.",
     "It carries water and milk.",
     "",
-    "Horse gear also uses &edried kelp&r. You got some with your horse.",
     "Kelp grows in the sea. Plant it in deep water to grow your own.",
     "Smelt kelp in a furnace to dry it."
    ],
@@ -705,11 +704,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "minecraft:fence_gates",
-     1,
-     "Put a gate in your paddock fence"
+     "ours",
+     "rr_placed_gate",
+     "Place a gate in your paddock fence"
     ]
    ],
    "desc": [
@@ -1038,11 +1035,6 @@
      "item",
      "swem:all_xp_potion",
      2
-    ],
-    [
-     "item",
-     "sophisticatedbackpacks:refill_upgrade",
-     1
     ],
     [
      "item",

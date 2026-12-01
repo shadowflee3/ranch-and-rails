@@ -393,13 +393,13 @@
    ],
    "rewards": [
     [
-     "item",
-     "minecraft:iron_block",
-     4
-    ],
-    [
      "coins",
      64
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:upgrade_base",
+     2
     ]
    ]
   },

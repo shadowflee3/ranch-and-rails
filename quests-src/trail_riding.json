@@ -136,7 +136,7 @@
    "key": "km1",
    "title": "One kilometer",
    "desc": [
-    "Ride 1000 blocks from home.",
+    "Ride 1,000 blocks in total. Every ride counts.",
     "Check the distance on your map.",
     "Gallop has a cooldown. Save it for open ground."
    ],
@@ -178,7 +178,7 @@
    "desc": [
     "Horses get thirsty on long rides.",
     "A thirsty horse will not go fast.",
-    "Stop at a river or lake and let it drink."
+    "Ride at least 500 blocks from home. Stop at a river or lake to let it drink."
    ],
    "pos": [
     4,
@@ -356,10 +356,8 @@
    ],
    "tasks": [
     [
-     "look",
-     "block",
-     "supplementaries:way_sign",
-     1,
+     "ours",
+     "rr_placed_way_sign",
      "Place a way sign"
     ]
    ],
@@ -424,7 +422,7 @@
    "key": "km5",
    "title": "Five kilometers",
    "desc": [
-    "A real journey. 5000 blocks from home.",
+    "A real journey: 5,000 blocks ridden in total.",
     "Pack food, a sleeping bag and feed for the horse.",
     "Take it in stages. Camp when it gets dark."
    ],
@@ -518,8 +516,8 @@
    "tasks": [
     [
      "ours",
-     "rr_ride_together",
-     "Ride together"
+     "rr_ride_together_far",
+     "Ride together 1,000 blocks from home"
     ],
     [
      "structure",

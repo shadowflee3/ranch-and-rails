@@ -15,16 +15,8 @@
 			id: "160A2D027F71B7A3"
 			rewards: [
 				{
+					count: 8
 					id: "415DD2ECC1E57D49"
-					item: {
-						count: 1
-						id: "minecraft:iron_helmet"
-					}
-					type: "item"
-				}
-				{
-					count: 32
-					id: "6AAD35E5015FF53E"
 					item: {
 						count: 1
 						id: "minecraft:torch"
@@ -32,7 +24,7 @@
 					type: "item"
 				}
 				{
-					id: "15A3DA684CE3026E"
+					id: "6AAD35E5015FF53E"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -40,7 +32,7 @@
 					type: "item"
 				}
 				{
-					id: "35DE3DFB4E070B91"
+					id: "15A3DA684CE3026E"
 					type: "xp"
 					xp: 25
 				}
@@ -580,12 +572,10 @@
 			]
 			tasks: [
 				{
+					advancement: "minecraft:adventure/totem_of_undying"
+					criterion: ""
 					id: "365F214FDB04DB33"
-					item: {
-						count: 1
-						id: "minecraft:totem_of_undying"
-					}
-					type: "item"
+					type: "advancement"
 				}
 			]
 			x: 4.0d

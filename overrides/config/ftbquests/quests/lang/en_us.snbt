@@ -239,7 +239,7 @@
 	quest.05A33167E6D7468A.quest_desc: ["Everything a horse eats and drinks from.", "", "Collect every item in this row. The bonus then completes by itself."]
 	quest.05A33167E6D7468A.quest_subtitle: "Row reward"
 	quest.05A33167E6D7468A.title: "Feed Room"
-	quest.05BC147D874EDDDC.quest_desc: ["When you die you also get an Obituary.", "It is a note in your inventory.", "It shows where you died and what you were carrying.", "Tip: the reward compass points to the place you last died."]
+	quest.05BC147D874EDDDC.quest_desc: ["When you die you also get an Obituary.", "It is a note in your inventory.", "It shows where you died and what you were carrying."]
 	quest.05BC147D874EDDDC.title: "The Obituary"
 	quest.05D9A65AC8DC1085.quest_desc: ["Huge ore veins hide under the ground. You cannot mine them by hand.", "Use &eSurvey Tools&r on stone or dirt. They point toward a vein.", "Walk a little and test again to close in.", "Then place a &eCore Sample Drill&r and give it power.", "Right-click the drill to take the &ecore sample&r.", "It lists the ores in the vein."]
 	quest.05D9A65AC8DC1085.quest_subtitle: "Survey Tools and Core Sample Drill"
@@ -619,7 +619,7 @@
 	quest.15900844B452E834.title: "Sturdy Sheet"
 	quest.1598985C0A2222D8.quest_desc: ["Meteorites leave big craters in the ground.", "A Meteorite Compass points to the nearest one.", "You make the compass in &a6 · Electric Age&r (quest: Find a meteorite).", "Inside you find Sky Stone, certus quartz and a Mysterious Cube.", "Bring home 8 Sky Stone to finish this quest."]
 	quest.1598985C0A2222D8.title: "Hunt a meteorite"
-	quest.15A06C8CBF73420C.quest_desc: ["Horses get thirsty on long rides.", "A thirsty horse will not go fast.", "Stop at a river or lake and let it drink."]
+	quest.15A06C8CBF73420C.quest_desc: ["Horses get thirsty on long rides.", "A thirsty horse will not go fast.", "Ride at least 500 blocks from home. Stop at a river or lake to let it drink."]
 	quest.15A06C8CBF73420C.title: "Water stop"
 	quest.15ADF8818A40F5D8.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.15ADF8818A40F5D8.title: "Zombie Plushie"
@@ -783,7 +783,7 @@
 	quest.1C378674D1B32381.title: "A paddock"
 	quest.1C3EA88586EA9E65.quest_desc: ["Proud of a catch?", "Craft a Fish Mount and hang it on a wall.", "Right-click it with a fish to show it off."]
 	quest.1C3EA88586EA9E65.title: "Trophy wall"
-	quest.1C41405A2E9AA25F.quest_desc: ["A bucket is 3 iron ingots.", "It carries water and milk.", "", "Horse gear also uses &edried kelp&r. You got some with your horse.", "Kelp grows in the sea. Plant it in deep water to grow your own.", "Smelt kelp in a furnace to dry it."]
+	quest.1C41405A2E9AA25F.quest_desc: ["A bucket is 3 iron ingots.", "It carries water and milk.", "", "Kelp grows in the sea. Plant it in deep water to grow your own.", "Smelt kelp in a furnace to dry it."]
 	quest.1C41405A2E9AA25F.title: "Make a bucket"
 	quest.1C7B4041D27C4D6D.quest_desc: ["Money is coins. The smallest coin is the Spur.", "Bevel = 8 Spurs. Sprocket = 16. Cog = 64.", "Crown = 512. Sun = 4096.", "", "You earn coins from quests and from the &6Shipping Bin&r.", "Spend them in the &eShop&r chapters."]
 	quest.1C7B4041D27C4D6D.quest_subtitle: "Coins"
@@ -955,7 +955,7 @@
 	quest.22B1945F62A65AA9.title: "Golden treats"
 	quest.22BC5B9B6941A844.quest_desc: ["You build stalls and a tack room in &aStable and Arena&r.", "Here you tie the stable yard into the town.", "Lay a road from the yard to the square.", "Put a hitching post by the town hall or the inn."]
 	quest.22BC5B9B6941A844.title: "Road to the stables"
-	quest.230886FFD8D0F83D.quest_desc: ["A waystone is a teleport point.", "You got one from the last quest. Place it at home.", "Right-click it to activate it.", "Then you can teleport between waystones you have activated.", "", "To make more: 3 stone bricks, 1 warp stone, 3 obsidian."]
+	quest.230886FFD8D0F83D.quest_desc: ["A waystone is a teleport point.", "Right-click it to activate it.", "Then you can teleport between waystones you have activated.", "", "To make more: 3 stone bricks, 1 warp stone, 3 obsidian."]
 	quest.230886FFD8D0F83D.quest_subtitle: "Waystones"
 	quest.230886FFD8D0F83D.title: "Fast travel"
 	quest.230B25B6F7A75643.quest_desc: ["Price: 2 Sprockets (32 Spurs).", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
@@ -1447,7 +1447,7 @@
 	quest.3747ACA7D5AEED44.title: "Dolphin Plushie"
 	quest.3762D6B860B9790D.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.3762D6B860B9790D.title: "Spruce Sapling"
-	quest.3781B53714983400.quest_desc: ["Shops want exact coins. A Cog will not pay a 2 Sprocket price.", "You cannot craft coins into other coins.", "Use the square &ecoin change&r quests just below. They are free.", "You can repeat them as often as you like.", "Here are 15 Spurs in small coins to try it."]
+	quest.3781B53714983400.quest_desc: ["Shops want exact coins. A Cog will not pay a 2 Sprocket price.", "You cannot craft coins into other coins.", "Use the square &ecoin change&r quests just below. They are free.", "You can repeat them as often as you like."]
 	quest.3781B53714983400.title: "Making change"
 	quest.3788F42A3AAE28B9.quest_desc: ["Without a Controller, a network can only run 8 devices.", "The ME Controller lifts that limit. Each face gives 32 channels.", "Craft it from Smooth Sky Stone, Fluix Crystals and an Engineering Processor.", "Smooth Sky Stone: smelt the Sky Stone from the meteorite.", "Only one Controller per network. It needs power all the time."]
 	quest.3788F42A3AAE28B9.title: "ME Controller"
@@ -1699,7 +1699,7 @@
 	quest.4269A0A7084CD634.title: "Turtle Plushie"
 	quest.42A29399D0A7236D.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.42A29399D0A7236D.title: "Amethyst Shard"
-	quest.42A7B16DE5830ED8.quest_desc: ["You know the handy keys now.", "", "R and U: recipes. M: map. B: backpack.", "` : mine a vein. V: voice chat.", "", "Here is some gear for the road."]
+	quest.42A7B16DE5830ED8.quest_desc: ["You know the handy keys now.", "", "R and U: recipes. M: map. B: backpack.", "` : mine a vein. V: voice chat.", ""]
 	quest.42A7B16DE5830ED8.quest_subtitle: "All tips read"
 	quest.42A7B16DE5830ED8.title: "Settled in"
 	quest.42B018D8CAD526C7.quest_desc: ["Have one in your inventory. You keep it."]
@@ -1961,7 +1961,7 @@
 	quest.4BFC0C0EE348A40D.title: "Rice paddy"
 	quest.4C1661883536AA30.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.4C1661883536AA30.title: "Obsidian"
-	quest.4C254850E1D0FFE1.quest_desc: ["Ride 1000 blocks from home.", "Check the distance on your map.", "Gallop has a cooldown. Save it for open ground."]
+	quest.4C254850E1D0FFE1.quest_desc: ["Ride 1,000 blocks in total. Every ride counts.", "Check the distance on your map.", "Gallop has a cooldown. Save it for open ground."]
 	quest.4C254850E1D0FFE1.title: "One kilometer"
 	quest.4C5FFA9A2D07B435.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.4C5FFA9A2D07B435.title: "LV Wire Coil"
@@ -2238,7 +2238,7 @@
 	quest.5832EC3E250B7B1A.quest_desc: ["Turn the farm into electricity.", "Crush crops in the Crusher to get Bio Fuel.", "Most crops give 2. A melon or pumpkin gives 6. Seeds give 1.", "Put Bio Fuel in the Bio Generator. It burns it for power.", "Tip: spare seeds and extra harvest are free fuel."]
 	quest.5832EC3E250B7B1A.quest_subtitle: "The ranch feeds the factory"
 	quest.5832EC3E250B7B1A.title: "Crops to power"
-	quest.58440B48986F1166.quest_desc: ["A real journey. 5000 blocks from home.", "Pack food, a sleeping bag and feed for the horse.", "Take it in stages. Camp when it gets dark."]
+	quest.58440B48986F1166.quest_desc: ["A real journey: 5,000 blocks ridden in total.", "Pack food, a sleeping bag and feed for the horse.", "Take it in stages. Camp when it gets dark."]
 	quest.58440B48986F1166.title: "Five kilometers"
 	quest.58447C75514AD8D8.quest_desc: ["&eRefined Leather&r: 1 leather, 1 water bucket, 1 dried kelp make 4.", "&eStar Worm&r: mine Star Worm Cobble underground. 4 cobble make 16 worms.", "&eShining Amethyst&r: found in amethyst geodes. Look for clusters with blue streaks.", "&eCantazarite&r: an ore found deep underground.", "&ePlates&r: 4 ingots make 4. &eRivets&r: 2 ingots make 16.", "Dried kelp is in almost every recipe. Start a kelp farm."]
 	quest.58447C75514AD8D8.title: "Materials"
@@ -2372,7 +2372,7 @@
 	quest.5CE898DEA2662A8C.title: "Roasted Corn"
 	quest.5CEE52212693FF93.quest_desc: ["Coke Oven and Blast Furnaces: the middle block of one side.", "Alloy Kiln: any side. Metal Press: the piston.", "Crusher: the middle fence on the side with the redstone block.", "Squeezer: the middle barrel. Fermenter and Arc Furnace: the cauldron.", "Refinery: the Heavy Engineering Block in the middle layer.", "Diesel Generator: the middle Generator Block."]
 	quest.5CEE52212693FF93.title: "Where to hammer"
-	quest.5CFC4BC8F06BD248.quest_desc: ["Upgrades go in the slots on the left side of the backpack.", "Most are crafted from an &eUpgrade Base&r.", "Here are 2 bases to start with.", "", "The &aStorage&r chapter teaches each upgrade."]
+	quest.5CFC4BC8F06BD248.quest_desc: ["Upgrades go in the slots on the left side of the backpack.", "Most are crafted from an &eUpgrade Base&r.", "", "The &aStorage&r chapter teaches each upgrade."]
 	quest.5CFC4BC8F06BD248.quest_subtitle: "Where they go"
 	quest.5CFC4BC8F06BD248.title: "Backpack upgrades"
 	quest.5D155C56C1309A8F.quest_desc: ["Have one in your inventory. You keep it."]
@@ -2877,9 +2877,9 @@
 	quest.72CD6DFD2511F894.title: "Cherry Wine"
 	quest.734DB0F899A0E1E3.quest_desc: ["Enchantments make gear stronger.", "You pay with XP levels and lapis lazuli.", "Craft: 1 book, 2 diamonds and 4 obsidian.", "Tip: Protection on armor is the best first pick."]
 	quest.734DB0F899A0E1E3.title: "Enchanting table"
-	quest.734EB71966EC3CD3.quest_desc: ["FTB Chunks draws a map as you walk.", "Press the Open Map key to see it full size.", "Scroll to zoom. Drag to move around.", "Tip: you can also claim your ranch chunks on this map."]
+	quest.734EB71966EC3CD3.quest_desc: ["FTB Chunks draws a map as you walk.", "Press &eM&r to see it full size.", "Scroll to zoom. Drag to move around.", "Tip: you can also claim your ranch chunks on this map."]
 	quest.734EB71966EC3CD3.quest_subtitle: "Start here"
-	quest.734EB71966EC3CD3.title: "Open the map"
+	quest.734EB71966EC3CD3.title: "Into the woods"
 	quest.73761EA912652182.quest_desc: ["Hand in 16.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.73761EA912652182.title: "Alfalfa Bale"
 	quest.737CBB61075B2D04.quest_desc: ["More slots, and more room for upgrades.", "Craft it with your backpack and 8 iron ingots.", "Tip: you can skip copper and go straight to iron."]
@@ -3219,9 +3219,10 @@
 	task.09B3B77A3BE16142.title: "Finish the quests in this set"
 	task.0A543C69A2072C7D.title: "A horse at Jump level 2"
 	task.0A6A30EFEF3D5D2A.title: "A horse at Speed level 2"
-	task.0B44C8915B5AD202.title: "A candle or sconce"
+	task.0B44C8915B5AD202.title: "Place a candle or sconce"
 	task.0BE5C6DAAE479874.title: "A garden light, street lamp or wall lantern"
 	task.0D4EA9D41DB52C77.title: "Reach a village"
+	task.0D872E5ACC127281.title: "Force-load some of your claimed land"
 	task.0DD85CBF880D6A93.title: "Fill every slot in this bundle"
 	task.0E1856F6557E253F.title: "Have an iron-tier chest"
 	task.0E2E379BA3E50717.title: "Turn Levitite Blend into Levitite"
@@ -3234,7 +3235,7 @@
 	task.0F5BD560C3FE536A.title: "Finish the quests in this set"
 	task.0FD0716385B4BD90.title: "Collect every item in this collection"
 	task.10CBC5D98BA71BE9.title: "Shear sheep: have 8 wool, any color"
-	task.11A4C54B3373EC2A.title: "Fly a horse home by airship"
+	task.11A4C54B3373EC2A.title: "Fly a horse by airship"
 	task.1271B4D6F07BE5B4.title: "Activate a second waystone, then warp between them"
 	task.12756EE8E26DC0C4.title: "Build a Mechanical Arm"
 	task.127EE389D5D1DA54.title: "Brew any whiskey"
@@ -3249,7 +3250,7 @@
 	task.15D2E9A181F6A288.title: "Run a train"
 	task.1609C9A48A9213E8.title: "Finish the quests in this set"
 	task.161B99F5A43B804A.title: "Finish the quests in this set"
-	task.1625CEFCBBAE63C1.title: "A path"
+	task.1625CEFCBBAE63C1.title: "Make a path with a shovel"
 	task.1625E68D09AF8EEC.title: "Saddle on"
 	task.162CC1CE49EDD5B0.title: "A wind vane"
 	task.162ECD629204C9B7.title: "Form a Metal Press"
@@ -3257,6 +3258,7 @@
 	task.16B6744AE928C094.title: "Build a Deployer"
 	task.16E8E6B435F94F70.title: "Place a stall door in your barn"
 	task.1727630CFF83B43F.title: "Ride 1,500 blocks in total"
+	task.17278C08643D64AE.title: "A Mechanical Harvester at work"
 	task.17501E3B4135C587.title: "Hang a hammock"
 	task.17E588462991A97D.title: "Jump 50 times (on foot or on horseback)"
 	task.18332DB563831811.title: "Have a Western blanket, any color"
@@ -3272,11 +3274,12 @@
 	task.1B728438D19D8CAD.title: "Finish the quests in this set"
 	task.1B8C4BB37C43306D.title: "Travel a long way by train"
 	task.1BACE483CE19A926.title: "Place a trough"
+	task.1BD36765B026345E.title: "Enter the Nether"
 	task.1BEAD2370EB0C256.title: "Find a wild crop"
 	task.1C4AFC956740001B.title: "A flower box"
 	task.1C85FAFA7D283F42.title: "Finish the quests in this set"
 	task.1C873C01E96FAF85.title: "Make a door"
-	task.1CA989977563A764.title: "Run the SPS"
+	task.1CA989977563A764.title: "Make polonium"
 	task.1D39F91EAAEB2175.title: "Make or join a team"
 	task.1D80DC6B71B82E1D.title: "Assemble a train"
 	task.1DA1EEE5A808429E.title: "4 iron armor pieces"
@@ -3340,7 +3343,7 @@
 	task.31576365141F9377.title: "Finish the quests in this set"
 	task.321ADF37E9AB80E1.title: "A table"
 	task.322A2DBFB972F8EA.title: "Finish the quests in this set"
-	task.3269884E839EEF35.title: "A gate in your fence"
+	task.3269884E839EEF35.title: "Place a gate in your fence"
 	task.3315EFC26F445028.title: "Tie your ship down with rope"
 	task.33191C96F713BAA5.title: "Collect every item in this collection"
 	task.333A750078EC74B8.title: "Make any hook"
@@ -3356,6 +3359,7 @@
 	task.35AE0A6839EC8B96.title: "A slow feeder for hay"
 	task.35C15A402AC89735.title: "Finish the quests in this set"
 	task.362F580291420F36.title: "Finish the quests in this set"
+	task.365F214FDB04DB33.title: "Be saved by a Totem of Undying"
 	task.3682AF652598BA1F.title: "Sell something in the Shipping Bin"
 	task.36A3D2CB44DF4CB5.title: "Finish the quests in this set"
 	task.36AD7A8E45D041FD.title: "Find a village"
@@ -3378,7 +3382,7 @@
 	task.3CFC556ED2AAA407.title: "Ride 1 km in total"
 	task.3E9B77527A30495A.title: "Visit a forest"
 	task.3F0DF132F728017C.title: "16 steak cooked by a fan"
-	task.3F9D0380D82E21F5.title: "Finish every quest linked to this one"
+	task.3F9D0380D82E21F5.title: "Claim land on the map (M, then C)"
 	task.3FE27F00FE065253.title: "Finish the quests in this set"
 	task.3FF4AFB1A519AFFB.title: "Get a Physics Assembler"
 	task.40834AEAD820FDEA.title: "Your mare is pregnant"
@@ -3423,7 +3427,7 @@
 	task.4D4128E9413A6F71.title: "Finish the quests in this set"
 	task.4D5756810294F948.title: "Place Friendly Bars"
 	task.4DAB477F5FB9539B.title: "Yard lights"
-	task.4DB1768DEB812FDA.title: "16 torches to mark the corners"
+	task.4DB1768DEB812FDA.title: "Place a torch to mark a corner"
 	task.4DD1BC34C47D51EF.title: "Have a Bank Card"
 	task.4DDB41A65EFAEFB8.title: "Grab on to a Handle"
 	task.4E82EB3F94B137B3.title: "A horse born on your ranch has a foal"
@@ -3448,10 +3452,11 @@
 	task.54DB272A7939ABE5.title: "Market"
 	task.551FD96ACDEEAD8A.title: "Build a drill, revolver, railgun or other gadget"
 	task.55214F35D4C7ADE5.title: "8 tomatoes, any kind"
-	task.5526B4D53A1734DA.title: "A potted plant"
-	task.552B781E4ACA7EE9.title: "Have 32 glass for the roof"
+	task.5526B4D53A1734DA.title: "Pot a plant"
+	task.552B781E4ACA7EE9.title: "Place 32 glass blocks"
 	task.5538075D31FC0EB9.title: "Have oat seeds, either kind"
 	task.555C811335616FD9.title: "Finish the quests in this set"
+	task.556CEDFF1604EF19.title: "Earn 64 Spurs from the Shipping Bin"
 	task.55AED126D050AA75.title: "Finish the quests in this set"
 	task.55F9DD9C929FDD3A.title: "Collect every item in this collection"
 	task.563B6D71F387590D.title: "A service bell"
@@ -3478,6 +3483,7 @@
 	task.5D06F3DF0B616DC4.title: "Finish the quests in this set"
 	task.5D5F7EBA6645DF1E.title: "A hitching post in town"
 	task.5DAA9DC37B8F8608.title: "Stalls"
+	task.5DC4409522C0F012.title: "Earn 512 Spurs from the Shipping Bin"
 	task.5E1839312B5B983D.title: "Have a English saddle, any color"
 	task.5E35F0DA90B49285.title: "Camp overnight on the trail"
 	task.5EBD131A00E2CEF6.title: "Ride 500 blocks, trying every gait"
@@ -3486,11 +3492,12 @@
 	task.60F9AB29E3E2B426.title: "Fill every slot in this bundle"
 	task.617468F996DB253D.title: "Have 4 electrum ingots"
 	task.61A123F5BB6C5B44.title: "Own 6 horses, 2 of them born on your ranch"
+	task.61EC6F866A835404.title: "Earn 4,096 Spurs from the Shipping Bin"
 	task.624C300E3E08EA34.title: "A low table"
 	task.62732D9EFE2D3C26.title: "Catch 30 fish (boxes come up on the line)"
 	task.62761576D9B480A0.title: "Get paid 500 Spurs or more in one morning"
 	task.6280C61AAC0F5AC5.title: "Fit a Macaw's window"
-	task.6281DF4EAE623992.title: "Have 64 ore blocks it mined"
+	task.6281DF4EAE623992.title: "Have 64 ores or raw ores it mined"
 	task.62929F5FE61F4019.title: "Have a breast collar, any color"
 	task.62D84B4D7B37126E.title: "Sell something you cooked or brewed"
 	task.6428738E2484A179.title: "Finish the quests in this set"
@@ -3499,7 +3506,7 @@
 	task.647A41ACA1554C42.title: "Put a hay bale out for your horse"
 	task.64A2ADF8554DFC43.title: "Make any grain bin"
 	task.64EB80B3CF98BB5C.title: "Finish the quests in this set"
-	task.650547413CC358B2.title: "A basin, tub or tap"
+	task.650547413CC358B2.title: "Place a basin, tub or tap"
 	task.65335A282F88B06D.title: "Have a girth strap, any color"
 	task.65673EEDC8F3A742.title: "Ride 5 km in total"
 	task.657715C254FE8F3C.title: "Own a horse"
@@ -3515,11 +3522,11 @@
 	task.69D8F67EA404694D.title: "Finish the quests in this set"
 	task.69E9562053977892.title: "Finish the quests in this set"
 	task.69FD3465343E4FC7.title: "Activate 3 waystones"
-	task.6A0744C61028DA13.title: "Ride together"
+	task.6A0744C61028DA13.title: "Ride together 1,000 blocks from home"
 	task.6A207C3D5FC85E41.title: "Finish the quests in this set"
 	task.6A5F50E32F31651D.title: "Windows"
 	task.6A8EA87AB2A54FD3.title: "Living room"
-	task.6A921F98B4C79D7D.title: "Run the Supercritical Phase Shifter"
+	task.6A921F98B4C79D7D.title: "A Hohlraum to light it"
 	task.6AA9A4D946F322A7.title: "A finished cake"
 	task.6AC6AAF851D4EFF0.title: "Form a Crusher"
 	task.6ADF1A12F02D0D5C.title: "Process items with a fan"
@@ -3533,6 +3540,7 @@
 	task.6D2A2CE37FD0B439.title: "A horse at Health level 2"
 	task.6D3467F0A8BAF492.title: "Collect every item in this collection"
 	task.6D5C6B948B095D37.title: "Finish the quests in this set"
+	task.6D6E1DD4815B8CB1.title: "Trade with a villager"
 	task.6D7FBAEBF3AED025.title: "Finish the quests in this set"
 	task.6DEF7BCDEE7A1851.title: "Finish the quests in this set"
 	task.6E1FA29C79A33731.title: "Place and power a Portable Engine"
@@ -3541,9 +3549,9 @@
 	task.6F1ED940A2827211.title: "The Bank Terminal"
 	task.6F7EBEA3585B4035.title: "Cook a soup or stew in it"
 	task.6F8439386A0BA4C3.title: "Have a backpack"
-	task.6FA2AE377CC02F30.title: "Burn gas for power"
+	task.6FA2AE377CC02F30.title: "Turbine rotor"
 	task.6FDC3E1D34CB3C0E.title: "Fell trees with the ` key: have 32 logs"
-	task.701A18BEB438C9BE.title: "A path"
+	task.701A18BEB438C9BE.title: "Make a path with a shovel"
 	task.70414488FB89F22D.title: "Place the storage controller"
 	task.707B89F91E0D5577.title: "Ride 300 blocks"
 	task.70B6462EDE98FA26.title: "Make Rich Soil"
@@ -3558,7 +3566,7 @@
 	task.73565C62D5C567FE.title: "Ride your horse 200 blocks"
 	task.739800E346359C54.title: "Place the station"
 	task.73B5E3BAD5BD496C.title: "Finish the quests in this set"
-	task.73DD6F54127E9A56.title: "A lamp"
+	task.73DD6F54127E9A56.title: "Place a lamp"
 	task.744146CF1710E6C0.title: "Finish the quests in this set"
 	task.7455D9EAF1DCAD32.title: "A waystone"
 	task.7464C17E999ED11F.title: "Fill every slot in this bundle"
@@ -3574,26 +3582,27 @@
 	task.7775AC1589B08255.title: "Finish the quests in this set"
 	task.78C63CD61599DE1B.title: "Finish the quests in this set"
 	task.78F372ECF6C6A8D6.title: "Fly with a horse on board, 50 blocks up"
+	task.78FD9B36E8F656AF.title: "Rotational complex"
 	task.791AFB8DDAB5D20B.title: "Have 8 lead ingots"
 	task.7932BA1AF3456E9A.title: "Your horse wears a saddle bag"
 	task.794C756AFE0F3B51.title: "Brew any gender potion"
 	task.79908070F11711A9.title: "Have a Western bridle, any color"
-	task.7A0551CD563AA6E8.title: "A pedestal, shelf or frame"
+	task.7A0551CD563AA6E8.title: "A pedestal or item shelf"
 	task.7A2F649E0445221D.title: "Blanket on"
 	task.7A76941F16128724.title: "A Fan"
 	task.7AAFFE002FA81027.title: "Put a show jump in your arena"
 	task.7B4A0D48CB59B6A3.title: "Finish the quests in this set"
-	task.7C39AEBAC89F184D.title: "Make a Fusion Reactor Controller"
+	task.7C39AEBAC89F184D.title: "A Fusion Reactor Controller"
 	task.7D0EED678E6E636B.title: "8 onions, any kind"
 	task.7D3008F8CE4D5842.title: "Form an Excavator"
-	task.7DBAD184428C50BE.title: "A rug"
+	task.7DBAD184428C50BE.title: "Lay a rug"
 	task.7DE8498EBB5450A0.title: "Make any Factory"
 	task.7DFF9F6AF9F9BFE1.title: "Lead your horse on a lead"
 	task.7E0E37E3268B0FB3.title: "Build a Deployer"
 	task.7E39918927AA51FA.title: "32 oat, either kind"
 	task.7E7B884F2373B339.title: "Eat a Farmer's Delight meal"
 	task.7E9BE7F422FD194F.title: "Fill every slot in this bundle"
-	task.7EC0BD4ABEEE6086.title: "Put a gate in your paddock fence"
+	task.7EC0BD4ABEEE6086.title: "Place a gate in your paddock fence"
 	task.7F0AC539D7E7BF8E.title: "An airship docked in town"
 	task.7F1595C8C186AE29.title: "Make any tack box"
 	task.7FA620152FDB08DB.title: "Have any armor piece"

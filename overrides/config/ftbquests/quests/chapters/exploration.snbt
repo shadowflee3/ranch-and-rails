@@ -158,12 +158,10 @@
 			]
 			tasks: [
 				{
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
 					id: "6D6E1DD4815B8CB1"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "advancement"
 				}
 			]
 			x: 6.0d
@@ -1091,13 +1089,10 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 8L
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
 					id: "1BD36765B026345E"
-					item: {
-						count: 1
-						id: "minecraft:quartz"
-					}
-					type: "item"
+					type: "advancement"
 				}
 			]
 			x: 0.0d

@@ -335,7 +335,9 @@
 			tasks: [
 				{
 					id: "337801C7B8565F6B"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -674,7 +676,9 @@
 			tasks: [
 				{
 					id: "322A2DBFB972F8EA"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1013,7 +1017,9 @@
 			tasks: [
 				{
 					id: "161B99F5A43B804A"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1343,7 +1349,9 @@
 			tasks: [
 				{
 					id: "3FE27F00FE065253"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1674,7 +1682,9 @@
 			tasks: [
 				{
 					id: "1AA397235EE25E03"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 11.0d
@@ -1733,7 +1743,9 @@
 			tasks: [
 				{
 					id: "0FD0716385B4BD90"
-					type: "checkmark"
+					stat: "minecraft:play_time"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 13.75d

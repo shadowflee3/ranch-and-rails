@@ -17,19 +17,8 @@
 				id: "numismatics:spur"
 			}
 			id: "614717A1ECF426CF"
-			rewards: [
-				{
-					id: "2CB434DBB6CB6D6D"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "7B48F98529A6BE12"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -39,19 +28,8 @@
 				id: "kubejs:shipping_bin"
 			}
 			id: "0D7B9FE12A11BF13"
-			rewards: [
-				{
-					id: "17E0220193FD15BC"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "5B25015B67C5EBB3"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 0.0d
 		}
@@ -61,19 +39,8 @@
 				id: "farmersdelight:cooking_pot"
 			}
 			id: "18D1226882869E35"
-			rewards: [
-				{
-					id: "3B597C1DB8D794DC"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "4265A8C54B37A0C6"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 0.0d
 		}
@@ -83,19 +50,8 @@
 				id: "minecraft:bricks"
 			}
 			id: "5D588A707E51D355"
-			rewards: [
-				{
-					id: "21FBC8ADCF9E877B"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "35CE656704C8B928"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 0.0d
 		}
@@ -105,19 +61,8 @@
 				id: "numismatics:bevel"
 			}
 			id: "2A021AD47A3BC665"
-			rewards: [
-				{
-					id: "27B4346AE7630EFE"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "5D5EAEE106D803EC"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 2.0d
 		}
@@ -127,19 +72,8 @@
 				id: "numismatics:bank_terminal"
 			}
 			id: "00F44A8F8D6673FF"
-			rewards: [
-				{
-					id: "50D683DEEE3F405D"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "3A4804F29E5C48C0"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 2.0d
 		}
@@ -149,19 +83,8 @@
 				id: "numismatics:vendor"
 			}
 			id: "1FD824AB302BC52B"
-			rewards: [
-				{
-					id: "76D4510370783A1E"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "4EA9FEF6A875A753"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 2.0d
 		}
@@ -171,19 +94,8 @@
 				id: "numismatics:andesite_depositor"
 			}
 			id: "11AA40AF68942BBE"
-			rewards: [
-				{
-					id: "68483FDF6281CDF8"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "72A90728C254CF63"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 2.0d
 		}

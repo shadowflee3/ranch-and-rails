@@ -49,8 +49,9 @@
 			size: 1.5d
 			tasks: [
 				{
+					biome: "#minecraft:is_forest"
 					id: "643AA3753E8F8518"
-					type: "checkmark"
+					type: "biome"
 				}
 			]
 			x: 0.0d
@@ -59,41 +60,13 @@
 		{
 			dependencies: ["734EB71966EC3CD3"]
 			id: "6DF9E5299BEDA377"
-			rewards: [
-				{
-					count: 32
-					id: "5200B30DFC0B990B"
-					item: {
-						count: 1
-						id: "minecraft:torch"
-					}
-					type: "item"
-				}
-				{
-					id: "3BF0D09607BD214F"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "2D5FCFF44417F74D"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "206DB1210D2299F2"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6DF9E5299BEDA377"]
+			dependencies: ["734EB71966EC3CD3"]
 			id: "0D4A63EC92AF4744"
 			rewards: [
 				{
@@ -129,16 +102,19 @@
 			]
 			tasks: [
 				{
+					biome: "#minecraft:is_forest"
 					id: "3E9B77527A30495A"
-					type: "checkmark"
+					type: "biome"
 				}
 				{
+					biome: "#c:is_hot"
 					id: "71F4ED3F2B605C8B"
-					type: "checkmark"
+					type: "biome"
 				}
 				{
+					biome: "#c:is_snowy"
 					id: "53C1C25D8550D44A"
-					type: "checkmark"
+					type: "biome"
 				}
 			]
 			x: 4.0d
@@ -182,12 +158,10 @@
 			]
 			tasks: [
 				{
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
 					id: "6D6E1DD4815B8CB1"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
-					type: "item"
+					type: "advancement"
 				}
 			]
 			x: 6.0d
@@ -238,7 +212,8 @@
 			tasks: [
 				{
 					id: "003485DD2EE92A63"
-					type: "checkmark"
+					structure: "minecraft:shipwreck"
+					type: "structure"
 				}
 			]
 			x: 8.0d
@@ -373,7 +348,9 @@
 			tasks: [
 				{
 					id: "0167D9C5D0EBC208"
-					type: "checkmark"
+					stat: "waystones:waystone_activated"
+					type: "stat"
+					value: 2
 				}
 			]
 			x: 4.0d
@@ -470,7 +447,10 @@
 			tasks: [
 				{
 					id: "0367560A1DA1EDA7"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:sharestones"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -841,7 +821,10 @@
 			tasks: [
 				{
 					id: "21645F54FE7E8465"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:way_sign"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -890,7 +873,7 @@
 			tasks: [
 				{
 					id: "43B257289FC0154B"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -1049,11 +1032,19 @@
 			tasks: [
 				{
 					id: "2C60DA369F40D0E0"
-					type: "checkmark"
+					stat: "waystones:waystone_activated"
+					type: "stat"
+					value: 3
 				}
 				{
 					id: "36AD7A8E45D041FD"
-					type: "checkmark"
+					structure: "#minecraft:village"
+					type: "structure"
+				}
+				{
+					id: "44857DA13FAAC7DB"
+					structure: "minecraft:shipwreck"
+					type: "structure"
 				}
 			]
 			x: 11.0d
@@ -1098,13 +1089,10 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 8L
+					advancement: "minecraft:story/enter_the_nether"
+					criterion: ""
 					id: "1BD36765B026345E"
-					item: {
-						count: 1
-						id: "minecraft:quartz"
-					}
-					type: "item"
+					type: "advancement"
 				}
 			]
 			x: 0.0d

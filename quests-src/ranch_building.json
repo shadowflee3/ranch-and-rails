@@ -22,10 +22,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "minecraft:torch",
-     16,
-     "16 torches to mark the corners"
+     "ours",
+     "rr_placed_torch",
+     "Place a torch to mark a corner"
     ]
    ],
    "rewards": [
@@ -495,11 +494,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "minecraft:fence_gates",
-     1,
-     "A gate in your fence"
+     "ours",
+     "rr_placed_gate",
+     "Place a gate in your fence"
     ]
    ],
    "rewards": [
@@ -537,11 +534,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:paths",
-     1,
-     "A path"
+     "ours",
+     "rr_made_path",
+     "Make a path with a shovel"
     ]
    ],
    "rewards": [

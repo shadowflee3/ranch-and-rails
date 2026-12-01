@@ -52,7 +52,11 @@
 			tasks: [
 				{
 					id: "1ACC80D52C6813B4"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
 				}
 			]
 			x: 0.0d
@@ -65,41 +69,13 @@
 				id: "minecraft:name_tag"
 			}
 			id: "36B8A94D006114A6"
-			rewards: [
-				{
-					count: 16
-					id: "51408351CCB9486A"
-					item: {
-						count: 1
-						id: "minecraft:paper"
-					}
-					type: "item"
-				}
-				{
-					id: "4251C61BFDC58B1D"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "5A176AC39AE9A62B"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "14C4D53A707B748F"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			dependencies: ["36B8A94D006114A6"]
+			dependencies: ["20421A649527E734"]
 			icon: {
 				count: 1
 				id: "minecraft:spyglass"
@@ -131,7 +107,10 @@
 			tasks: [
 				{
 					id: "575364ABD266FE82"
-					type: "checkmark"
+					observation_type: "entity_type"
+					timer: 40L
+					to_observe: "swem:swem_horse"
+					type: "observation"
 				}
 			]
 			x: 5.0d
@@ -170,8 +149,10 @@
 			]
 			tasks: [
 				{
+					advancement: "farmersdelight:main/eat_nourishing_food"
+					criterion: ""
 					id: "7E7B884F2373B339"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 7.5d
@@ -210,7 +191,8 @@
 			tasks: [
 				{
 					id: "0EC8D0AE45C0A696"
-					type: "checkmark"
+					structure: "#minecraft:village"
+					type: "structure"
 				}
 			]
 			x: 2.5d
@@ -228,20 +210,12 @@
 					id: "5C0187CBB41E6F10"
 					item: {
 						count: 1
-						id: "waystones:waystone"
-					}
-					type: "item"
-				}
-				{
-					id: "53BEA34621E2BD0E"
-					item: {
-						count: 1
 						id: "numismatics:sprocket"
 					}
 					type: "item"
 				}
 				{
-					id: "7375015B56988D47"
+					id: "53BEA34621E2BD0E"
 					type: "xp"
 					xp: 25
 				}
@@ -249,14 +223,14 @@
 			tasks: [
 				{
 					id: "0D872E5ACC127281"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 5.0d
 			y: -2.0d
 		}
 		{
-			dependencies: ["6EC93DB779BC9AB8"]
+			dependencies: ["0293F61339607C92"]
 			icon: {
 				count: 1
 				id: "waystones:waystone"
@@ -289,7 +263,9 @@
 			tasks: [
 				{
 					id: "00A05B5BDD6D1AB8"
-					type: "checkmark"
+					stat: "waystones:waystone_activated"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 7.5d
@@ -330,7 +306,9 @@
 			tasks: [
 				{
 					id: "1271B4D6F07BE5B4"
-					type: "checkmark"
+					stat: "waystones:waystone_activated"
+					type: "stat"
+					value: 2
 				}
 			]
 			x: 10.0d
@@ -379,7 +357,11 @@
 			tasks: [
 				{
 					id: "6F8439386A0BA4C3"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
 				}
 			]
 			x: 2.5d
@@ -392,41 +374,13 @@
 				id: "sophisticatedbackpacks:crafting_upgrade"
 			}
 			id: "5CFC4BC8F06BD248"
-			rewards: [
-				{
-					count: 2
-					id: "7F4D501693F47955"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:upgrade_base"
-					}
-					type: "item"
-				}
-				{
-					id: "4A3EE8DE44CE3E6C"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "391ADBD66547AD4B"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "3AA061ED610BEB02"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 5.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["5CFC4BC8F06BD248"]
+			dependencies: ["5C8EC6AFCF0A896C"]
 			icon: {
 				count: 1
 				id: "sophisticatedstorage:chest"
@@ -460,7 +414,10 @@
 			tasks: [
 				{
 					id: "3AF7B32D86DA8CF6"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:soph_storage"
+					type: "observation"
 				}
 			]
 			x: 7.5d
@@ -509,7 +466,11 @@
 			tasks: [
 				{
 					id: "0E1856F6557E253F"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_chest"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -548,8 +509,16 @@
 			]
 			tasks: [
 				{
+					count: 32L
 					id: "6FDC3E1D34CB3C0E"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(minecraft:logs)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 2.5d
@@ -562,44 +531,8 @@
 				id: "minecraft:chest"
 			}
 			id: "1A03F4B622874D0F"
-			rewards: [
-				{
-					count: 4
-					id: "625EC0FA09480654"
-					item: {
-						count: 1
-						id: "minecraft:chest"
-					}
-					type: "item"
-				}
-				{
-					id: "59BA9F587A47B3F5"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "4EEF5346E43FE991"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "23FF232444EB802A"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "237755A1AE798161"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.25d
 			y: -4.0d
 		}
@@ -610,43 +543,8 @@
 				id: "minecraft:hopper"
 			}
 			id: "262540CE129D60F7"
-			rewards: [
-				{
-					id: "0C1ED040F22ECD7F"
-					item: {
-						count: 1
-						id: "minecraft:bundle"
-					}
-					type: "item"
-				}
-				{
-					id: "5A39DA5091751F06"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "58F88BE9989A1B46"
-					item: {
-						count: 1
-						id: "numismatics:bevel"
-					}
-					type: "item"
-				}
-				{
-					id: "762AE633961BE88F"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "37E0D98D0B565831"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 10.0d
 			y: -4.0d
 		}
@@ -657,40 +555,13 @@
 				id: "gravestone:gravestone"
 			}
 			id: "595AB9AA476E31E3"
-			rewards: [
-				{
-					id: "17110CD89703D047"
-					item: {
-						count: 1
-						id: "minecraft:recovery_compass"
-					}
-					type: "item"
-				}
-				{
-					id: "25F9F916FBBA14D9"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "326FC15DF12B290B"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "680E8FFDAD97FD44"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.5d
 			y: 4.0d
 		}
 		{
-			dependencies: ["595AB9AA476E31E3"]
+			dependencies: ["20421A649527E734"]
 			icon: {
 				count: 1
 				id: "comforts:sleeping_bag_red"
@@ -740,7 +611,14 @@
 			tasks: [
 				{
 					id: "474B45250DCC2DA5"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:sleeping_bags)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 6.25d
@@ -788,7 +666,10 @@
 			tasks: [
 				{
 					id: "24A05477FB7B1FC2"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:hammocks"
+					type: "observation"
 				}
 			]
 			x: 10.0d
@@ -801,36 +682,8 @@
 				id: "minecraft:goat_horn"
 			}
 			id: "3EDBC803464AD0EF"
-			rewards: [
-				{
-					id: "33C06B66D7E6FFC6"
-					item: {
-						count: 1
-						id: "minecraft:goat_horn"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "18C4334BD370E478"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "6A0AA1A90D2609AA"
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "19B5F6EA70643042"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 2.5d
 		}
@@ -841,56 +694,10 @@
 				id: "minecraft:compass"
 			}
 			id: "42A7B16DE5830ED8"
-			rewards: [
-				{
-					id: "3909E28EE4B1D592"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
-					}
-					type: "item"
-				}
-				{
-					count: 16
-					id: "18343AE1CF05DD12"
-					item: {
-						count: 1
-						id: "minecraft:golden_carrot"
-					}
-					type: "item"
-				}
-				{
-					count: 8
-					id: "14919C336C675DB0"
-					item: {
-						count: 1
-						id: "minecraft:lantern"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "285EC13F14AE2328"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-				{
-					id: "1B3135F2D58FFCED"
-					type: "xp"
-					xp: 100
-				}
-			]
+			rewards: [ ]
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "48E496AD4AD8C1B4"
-					type: "checkmark"
-				}
-			]
+			tasks: [ ]
 			x: 12.5d
 			y: 0.0d
 		}

@@ -200,7 +200,19 @@
     "&eShift + left-click&r drag force-loads claimed land.",
     "Force-loaded land keeps running when you are far away."
    ],
-   "info": true
+   "tasks": [
+    [
+     "ours",
+     "rr_land_forceloaded",
+     "Force-load some of your claimed land"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ]
   },
   {
    "key": "waystone",
@@ -224,7 +236,6 @@
    ],
    "desc": [
     "A waystone is a teleport point.",
-    "You got one from the last quest. Place it at home.",
     "Right-click it to activate it.",
     "Then you can teleport between waystones you have activated.",
     "",
@@ -341,7 +352,6 @@
    "desc": [
     "Upgrades go in the slots on the left side of the backpack.",
     "Most are crafted from an &eUpgrade Base&r.",
-    "Here are 2 bases to start with.",
     "",
     "The &aStorage&r chapter teaches each upgrade."
    ],
@@ -674,8 +684,7 @@
     "",
     "R and U: recipes. M: map. B: backpack.",
     "` : mine a vein. V: voice chat.",
-    "",
-    "Here is some gear for the road."
+    ""
    ],
    "info": true
   }

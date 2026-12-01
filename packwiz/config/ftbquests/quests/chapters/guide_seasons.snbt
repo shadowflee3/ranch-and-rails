@@ -17,19 +17,8 @@
 				id: "sereneseasons:calendar"
 			}
 			id: "7B3CCF5BEBF61141"
-			rewards: [
-				{
-					id: "01DD499B0AC61511"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "630AF0B00B186413"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -39,19 +28,8 @@
 				id: "minecraft:clock"
 			}
 			id: "56BB28DA561F7C10"
-			rewards: [
-				{
-					id: "40D871B5233A94E4"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "43214487AF7FB9C6"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: -1.5d
 		}
@@ -61,19 +39,8 @@
 				id: "minecraft:wheat"
 			}
 			id: "5EF56E7AC3015ACB"
-			rewards: [
-				{
-					id: "19D94CC6E6ED2302"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "125C323DB8B9BEF6"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: -1.5d
 		}
@@ -83,19 +50,8 @@
 				id: "farm_and_charm:corn"
 			}
 			id: "4125C2908CF30963"
-			rewards: [
-				{
-					id: "128C998D10A63A4A"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "324ED32642021D8F"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: -1.5d
 		}
@@ -105,19 +61,8 @@
 				id: "minecraft:glass"
 			}
 			id: "6319F9B3264DEE21"
-			rewards: [
-				{
-					id: "7E773393CAC27588"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "1E3FFA73D0F56913"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 1.5d
 		}
@@ -127,19 +72,8 @@
 				id: "minecraft:snowball"
 			}
 			id: "75AE0D7FFF4F23C7"
-			rewards: [
-				{
-					id: "1DF2FFD3E959AE28"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "57F37FE38102D097"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 1.5d
 		}
@@ -149,19 +83,8 @@
 				id: "numismatics:cog"
 			}
 			id: "52C0D27D013C1D33"
-			rewards: [
-				{
-					id: "3E5835249C98B9EE"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "03257C1B503B13A8"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 1.5d
 		}

@@ -585,11 +585,7 @@
 			tasks: [
 				{
 					id: "556CEDFF1604EF19"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
+					type: "custom"
 				}
 			]
 			x: 5.0d
@@ -624,11 +620,7 @@
 			tasks: [
 				{
 					id: "5DC4409522C0F012"
-					item: {
-						count: 1
-						id: "numismatics:crown"
-					}
-					type: "item"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -682,11 +674,7 @@
 			tasks: [
 				{
 					id: "61EC6F866A835404"
-					item: {
-						count: 1
-						id: "numismatics:sun"
-					}
-					type: "item"
+					type: "custom"
 				}
 			]
 			x: 11.5d

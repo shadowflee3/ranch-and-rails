@@ -551,9 +551,16 @@
      "Make plutonium"
     ],
     [
-     "adv",
-     "mekanismgenerators:burn_the_gas",
-     "Burn gas for power"
+     "item",
+     "mekanismgenerators:turbine_rotor",
+     1,
+     "Turbine rotor"
+    ],
+    [
+     "item",
+     "mekanismgenerators:rotational_complex",
+     1,
+     "Rotational complex"
     ]
    ],
    "desc": [
@@ -742,12 +749,13 @@
      "item",
      "mekanismgenerators:fusion_reactor_controller",
      1,
-     "Make a Fusion Reactor Controller"
+     "A Fusion Reactor Controller"
     ],
     [
-     "adv",
-     "mekanism:sps",
-     "Run the Supercritical Phase Shifter"
+     "item",
+     "mekanismgenerators:hohlraum",
+     1,
+     "A Hohlraum to light it"
     ]
    ],
    "desc": [
@@ -1041,11 +1049,6 @@
      "item",
      "minecraft:netherite_ingot",
      4
-    ],
-    [
-     "item",
-     "mekanism:pellet_antimatter",
-     2
     ]
    ],
    "sub": "Run the SPS"
@@ -1208,13 +1211,13 @@
    "tasks": [
     [
      "adv",
-     "mekanism:sps",
-     "Run the SPS"
+     "mekanism:polonium",
+     "Make polonium"
     ],
     [
      "ours",
      "rr_horse_flew",
-     "Fly a horse home by airship"
+     "Fly a horse by airship"
     ],
     [
      "adv",
@@ -1236,22 +1239,17 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:netherite_backpack",
-     1
-    ],
-    [
-     "item",
-     "swem:horse_armor_amethyst",
-     1
-    ],
-    [
-     "item",
      "minecraft:beacon",
      1
     ],
     [
      "xp",
      2000
+    ],
+    [
+     "item",
+     "swem:all_xp_potion",
+     4
     ]
    ],
    "size": 2.5,

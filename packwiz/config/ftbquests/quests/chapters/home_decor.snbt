@@ -117,7 +117,24 @@
 			tasks: [
 				{
 					id: "65BF779F41866F4A"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:kitchen_sinks"
+					type: "observation"
+				}
+				{
+					id: "6C25E36FA44FC07B"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:counters"
+					type: "observation"
+				}
+				{
+					id: "321ADF37E9AB80E1"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:furniture_tables"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -166,7 +183,10 @@
 			tasks: [
 				{
 					id: "043A01A99EBDB924"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:crockery"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -224,7 +244,17 @@
 			tasks: [
 				{
 					id: "209E9044A93194F0"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:jar"
+					type: "observation"
+				}
+				{
+					id: "69D28C76420CF70C"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:sack"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -272,7 +302,17 @@
 			tasks: [
 				{
 					id: "1FB03DBA83BC5EFC"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:couches"
+					type: "observation"
+				}
+				{
+					id: "624C300E3E08EA34"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:coffee_tables"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -329,7 +369,24 @@
 			tasks: [
 				{
 					id: "21BED07218A312F3"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:bookshelves"
+					type: "observation"
+				}
+				{
+					id: "4A7B677C6831194F"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:seats"
+					type: "observation"
+				}
+				{
+					id: "6B5319C27CDD3EB0"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:lamps"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -394,7 +451,10 @@
 			tasks: [
 				{
 					id: "7A0551CD563AA6E8"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:pedestals"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -443,7 +503,24 @@
 			tasks: [
 				{
 					id: "420D3935ECCCF411"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:beds"
+					type: "observation"
+				}
+				{
+					id: "073DC295D861CF20"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:nightstands"
+					type: "observation"
+				}
+				{
+					id: "4942960395D8D017"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:wardrobes"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -493,7 +570,10 @@
 				}
 				{
 					id: "17501E3B4135C587"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:hammocks"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -618,7 +698,7 @@
 			tasks: [
 				{
 					id: "650547413CC358B2"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -666,7 +746,7 @@
 			tasks: [
 				{
 					id: "7DBAD184428C50BE"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -714,7 +794,7 @@
 			tasks: [
 				{
 					id: "73DD6F54127E9A56"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -772,7 +852,7 @@
 			tasks: [
 				{
 					id: "0B44C8915B5AD202"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -829,7 +909,10 @@
 			tasks: [
 				{
 					id: "0F4536A1D6E76CCB"
-					type: "checkmark"
+					observation_type: "entity_type"
+					timer: 20L
+					to_observe: "minecraft:painting"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -878,7 +961,10 @@
 			tasks: [
 				{
 					id: "38A359B3C5440A8D"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:curtains"
+					type: "observation"
 				}
 			]
 			x: 2.0d
@@ -936,7 +1022,17 @@
 			tasks: [
 				{
 					id: "716AB4EB8B6729E2"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:shutters"
+					type: "observation"
+				}
+				{
+					id: "1C4AFC956740001B"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:flower_boxes"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -1003,7 +1099,9 @@
 			tasks: [
 				{
 					id: "5526B4D53A1734DA"
-					type: "checkmark"
+					stat: "minecraft:pot_flower"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 6.0d
@@ -1086,7 +1184,45 @@
 			tasks: [
 				{
 					id: "295D85CBEB33AAAC"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:kitchen_sinks"
+					type: "observation"
+				}
+				{
+					id: "6A8EA87AB2A54FD3"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:couches"
+					type: "observation"
+				}
+				{
+					id: "45DEBFBAA0EE936B"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:wardrobes"
+					type: "observation"
+				}
+				{
+					id: "29C370BA38996F46"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:baths"
+					type: "observation"
+				}
+				{
+					id: "049719866A5501C5"
+					observation_type: "entity_type"
+					timer: 20L
+					to_observe: "minecraft:painting"
+					type: "observation"
+				}
+				{
+					id: "3A0F88551CF5FF4D"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:plant_pots"
+					type: "observation"
 				}
 			]
 			x: 9.0d

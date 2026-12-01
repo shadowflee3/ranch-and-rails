@@ -53,13 +53,8 @@
 			size: 1.25d
 			tasks: [
 				{
-					count: 16L
 					id: "4DB1768DEB812FDA"
-					item: {
-						count: 1
-						id: "minecraft:torch"
-					}
-					type: "item"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -629,10 +624,7 @@
 			tasks: [
 				{
 					id: "3269884E839EEF35"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "minecraft:fence_gates"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -681,10 +673,7 @@
 			tasks: [
 				{
 					id: "1625CEFCBBAE63C1"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:paths"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 10.0d

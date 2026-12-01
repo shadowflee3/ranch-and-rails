@@ -500,11 +500,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:paths",
-     1,
-     "A path"
+     "ours",
+     "rr_made_path",
+     "Make a path with a shovel"
     ],
     [
      "look",

@@ -1021,9 +1021,9 @@
     ],
     [
      "item",
-     "item_tag(c:ores)",
+     "or(item_tag(c:ores)item_tag(c:raw_materials))",
      64,
-     "Have 64 ore blocks it mined"
+     "Have 64 ores or raw ores it mined"
     ]
    ],
    "desc": [
@@ -1827,11 +1827,6 @@
     [
      "stage",
      "rr:endgame"
-    ],
-    [
-     "item",
-     "sophisticatedbackpacks:diamond_backpack",
-     1
     ],
     [
      "item",

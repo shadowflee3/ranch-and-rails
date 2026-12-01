@@ -463,19 +463,19 @@
 			id: "38ACA5964F2C38A2"
 			rewards: [
 				{
-					count: 4
 					id: "21AB423E678486F6"
 					item: {
 						count: 1
-						id: "minecraft:iron_block"
+						id: "numismatics:cog"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "534554E6CE378FDC"
 					item: {
 						count: 1
-						id: "numismatics:cog"
+						id: "sophisticatedbackpacks:upgrade_base"
 					}
 					type: "item"
 				}

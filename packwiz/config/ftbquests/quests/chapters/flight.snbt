@@ -162,8 +162,16 @@
 			]
 			tasks: [
 				{
+					advancement: "simulated:applied_kinematics"
+					criterion: ""
 					id: "3FF4AFB1A519AFFB"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:super_glue"
+					criterion: ""
+					id: "26327402DDC23AD4"
+					type: "advancement"
 				}
 			]
 			x: 6.0d
@@ -241,8 +249,10 @@
 			]
 			tasks: [
 				{
+					advancement: "simulated:get_a_grip"
+					criterion: ""
 					id: "4DDB41A65EFAEFB8"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 6.0d
@@ -282,8 +292,16 @@
 			]
 			tasks: [
 				{
+					count: 32L
 					id: "28630A880D33F919"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:envelopes)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -486,8 +504,10 @@
 			size: 1.5d
 			tasks: [
 				{
+					advancement: "aeronautics:head_in_the_clouds"
+					criterion: ""
 					id: "2C4CF063A7550CFD"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 12.0d
@@ -638,8 +658,16 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "2F73F58C402287FC"
-					type: "checkmark"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(ranchrails:sails)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
 				}
 			]
 			x: 16.0d
@@ -785,8 +813,10 @@
 			]
 			tasks: [
 				{
+					advancement: "simulated:i_declare_thee"
+					criterion: ""
 					id: "3CB3591A3216404D"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 18.0d
@@ -850,7 +880,7 @@
 			id: "5A75B9347C69AF23"
 			rewards: [
 				{
-					count: 32
+					count: 8
 					id: "0C34AB95EDD2EED2"
 					item: {
 						count: 1
@@ -884,8 +914,10 @@
 			]
 			tasks: [
 				{
+					advancement: "aeronautics:unidentified_floating_object"
+					criterion: ""
 					id: "0E2E379BA3E50717"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 18.0d
@@ -1097,8 +1129,10 @@
 			]
 			tasks: [
 				{
+					advancement: "simulated:learning_the_ropes"
+					criterion: ""
 					id: "3315EFC26F445028"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 18.0d
@@ -1150,8 +1184,10 @@
 					type: "item"
 				}
 				{
+					advancement: "simulated:steamless_engine"
+					criterion: ""
 					id: "6E1FA29C79A33731"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 8.0d
@@ -1247,7 +1283,10 @@
 				}
 				{
 					id: "66BD7F9ACD8B67E7"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "offroad:wheel_mount"
+					type: "observation"
 				}
 			]
 			x: 12.0d
@@ -1296,8 +1335,23 @@
 			size: 1.5d
 			tasks: [
 				{
+					advancement: "simulated:steamless_engine"
+					criterion: ""
 					id: "33F26F6BA79528FB"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					id: "2555EE794E5C8F82"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "offroad:wheel_mount"
+					type: "observation"
+				}
+				{
+					id: "36F82643CF9F13BB"
+					stat: "simulated:interact_with_steering_wheel"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 14.0d
@@ -1462,7 +1516,7 @@
 			tasks: [
 				{
 					id: "78F372ECF6C6A8D6"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 20.0d
@@ -1536,7 +1590,13 @@
 			tasks: [
 				{
 					id: "3B45E606A24E4131"
-					type: "checkmark"
+					type: "custom"
+				}
+				{
+					advancement: "aeronautics:for_every_action"
+					criterion: ""
+					id: "344FF58961CD3812"
+					type: "advancement"
 				}
 			]
 			x: 22.5d

@@ -17,6 +17,15 @@ const RR_CHECK_TASKS = {
  "rr_coat_lapis": [
   "22CB669AC5975641"
  ],
+ "rr_earned_4096": [
+  "61EC6F866A835404"
+ ],
+ "rr_earned_512": [
+  "5DC4409522C0F012"
+ ],
+ "rr_earned_64": [
+  "556CEDFF1604EF19"
+ ],
  "rr_far_ride": [
   "43039EF5D8FC7BB0"
  ],
@@ -65,6 +74,16 @@ const RR_CHECK_TASKS = {
  "rr_jump_5": [
   "38B63F211E02161E"
  ],
+ "rr_land_claimed": [
+  "3F9D0380D82E21F5"
+ ],
+ "rr_land_forceloaded": [
+  "0D872E5ACC127281"
+ ],
+ "rr_made_path": [
+  "1625CEFCBBAE63C1",
+  "701A18BEB438C9BE"
+ ],
  "rr_mare_stallion": [
   "4F105E026FE819B9"
  ],
@@ -74,10 +93,37 @@ const RR_CHECK_TASKS = {
  "rr_picnic": [
   "5C4FD98C426D92C4"
  ],
+ "rr_placed_bath": [
+  "650547413CC358B2"
+ ],
+ "rr_placed_candle": [
+  "0B44C8915B5AD202"
+ ],
+ "rr_placed_gate": [
+  "7EC0BD4ABEEE6086",
+  "3269884E839EEF35"
+ ],
+ "rr_placed_glass_32": [
+  "552B781E4ACA7EE9"
+ ],
+ "rr_placed_lamp": [
+  "73DD6F54127E9A56"
+ ],
+ "rr_placed_rug": [
+  "7DBAD184428C50BE"
+ ],
+ "rr_placed_torch": [
+  "4DB1768DEB812FDA"
+ ],
+ "rr_placed_way_sign": [
+  "51D99B8B72033D2D"
+ ],
  "rr_ride_together": [
   "5838C3D79E9B361D",
-  "6A0744C61028DA13",
   "2376F60E170C4DFE"
+ ],
+ "rr_ride_together_far": [
+  "6A0744C61028DA13"
  ],
  "rr_rose_feed": [
   "72596B8A606A9E89"

@@ -13,217 +13,85 @@
 	quests: [
 		{
 			id: "7C367EF5ABB70BC9"
-			rewards: [
-				{
-					id: "3AD191E24D0C1967"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "4DD9930C711AA7D6"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			id: "3AA9838A956DEC51"
-			rewards: [
-				{
-					id: "31B56960F30FDA28"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "551957109C5A28EE"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			id: "71B669D7D6236568"
-			rewards: [
-				{
-					id: "5024ECFE9A38EC65"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "122C6A4903162562"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			id: "1A1E95683B54B16D"
-			rewards: [
-				{
-					id: "7EE33804559CAFD1"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "5E1D6F71EFDD712D"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			id: "3126D03ADBA14B91"
-			rewards: [
-				{
-					id: "0BEE42ED04341DF8"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "0CB01246BD6B2571"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			id: "7C99694DAB30B31A"
-			rewards: [
-				{
-					id: "36B0F2F3FBF7ED8E"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "5C7B026BF78951FB"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 10.0d
 			y: 0.0d
 		}
 		{
 			id: "11310E0186D7232D"
-			rewards: [
-				{
-					id: "242D2305F9B15074"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "71BD7E0236830E21"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			id: "51CF493C70403A5C"
-			rewards: [
-				{
-					id: "4F2186D0080DC5DE"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "0F0B04D30BA28529"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			id: "36FBCCB8E11AA84E"
-			rewards: [
-				{
-					id: "173B87F57BDBACBF"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "3D38FEC32D6B36FD"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 2.0d
 		}
 		{
 			id: "5C7941767018C743"
-			rewards: [
-				{
-					id: "3003F34B98ADA3DB"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "4A452CBEC317B895"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 2.0d
 		}
 		{
 			id: "79567674BB83ECEA"
-			rewards: [
-				{
-					id: "6920E67846C78BF4"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "3413B64CDDD95A0A"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 8.0d
 			y: 2.0d
 		}
 		{
 			id: "58447C75514AD8D8"
-			rewards: [
-				{
-					id: "1D41D9B5CA91CA38"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "69459B6080D48309"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 10.0d
 			y: 2.0d
 		}

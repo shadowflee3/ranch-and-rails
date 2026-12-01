@@ -48,8 +48,7 @@
     "Shops want exact coins. A Cog will not pay a 2 Sprocket price.",
     "You cannot craft coins into other coins.",
     "Use the square &ecoin change&r quests just below. They are free.",
-    "You can repeat them as often as you like.",
-    "Here are 15 Spurs in small coins to try it."
+    "You can repeat them as often as you like."
    ],
    "deps": [
     "ship"
@@ -539,9 +538,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "numismatics:cog",
-     1
+     "ours",
+     "rr_earned_64",
+     "Earn 64 Spurs from the Shipping Bin"
     ]
    ],
    "rewards": [
@@ -574,9 +573,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "numismatics:crown",
-     1
+     "ours",
+     "rr_earned_512",
+     "Earn 512 Spurs from the Shipping Bin"
     ]
    ],
    "rewards": [
@@ -611,9 +610,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "numismatics:sun",
-     1
+     "ours",
+     "rr_earned_4096",
+     "Earn 4,096 Spurs from the Shipping Bin"
     ]
    ],
    "rewards": [

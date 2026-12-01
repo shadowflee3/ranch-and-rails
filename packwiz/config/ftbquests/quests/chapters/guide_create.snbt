@@ -17,19 +17,8 @@
 				id: "create:shaft"
 			}
 			id: "4AC4E77081615973"
-			rewards: [
-				{
-					id: "1E13C11388657571"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "71D43B091D994E0D"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -39,19 +28,8 @@
 				id: "create:goggles"
 			}
 			id: "68A654B463F77D90"
-			rewards: [
-				{
-					id: "212F37CEBE907E73"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "43540A535752C1B0"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 0.0d
 		}
@@ -61,19 +39,8 @@
 				id: "create:clipboard"
 			}
 			id: "4EE342E6525EF360"
-			rewards: [
-				{
-					id: "0BC78A3286F2DC18"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "6A3834784F30EA07"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 0.0d
 		}
@@ -83,19 +50,8 @@
 				id: "create:large_cogwheel"
 			}
 			id: "30E996E0376CA21A"
-			rewards: [
-				{
-					id: "6BD03BC37196A266"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "29E2669A39D48446"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 0.0d
 		}
@@ -105,19 +61,8 @@
 				id: "create:blaze_burner"
 			}
 			id: "26B0F2D5F94B29F6"
-			rewards: [
-				{
-					id: "436C9ACE0DEFD12C"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "5895A7CC5A618ACD"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 8.0d
 			y: 0.0d
 		}
@@ -127,19 +72,8 @@
 				id: "create:encased_fan"
 			}
 			id: "3EE67D8FD9660B85"
-			rewards: [
-				{
-					id: "410F079AB50CEF4A"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "16BA048ABB6FFA18"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 0.0d
 			y: 1.5d
 		}
@@ -149,19 +83,8 @@
 				id: "create:precision_mechanism"
 			}
 			id: "11C903C4CA2C4F32"
-			rewards: [
-				{
-					id: "20B28260D6BC98EC"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "44BB83FB74B83AFF"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 2.0d
 			y: 1.5d
 		}
@@ -171,19 +94,8 @@
 				id: "create:super_glue"
 			}
 			id: "301765A0052565FD"
-			rewards: [
-				{
-					id: "62C06B88FEE27371"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "054D900451E93C09"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 4.0d
 			y: 1.5d
 		}
@@ -193,19 +105,8 @@
 				id: "create:track"
 			}
 			id: "328DDD6EC7D45F25"
-			rewards: [
-				{
-					id: "5D9BF985860F4FC9"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "07DAD0D8EDDCB280"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 6.0d
 			y: 1.5d
 		}
@@ -215,19 +116,8 @@
 				id: "create:cardboard_package_12x12"
 			}
 			id: "0BA7EA028BAA4FEF"
-			rewards: [
-				{
-					id: "72572C4266414044"
-					type: "xp"
-					xp: 10
-				}
-			]
-			tasks: [
-				{
-					id: "2299C0C10E9023E2"
-					type: "checkmark"
-				}
-			]
+			rewards: [ ]
+			tasks: [ ]
 			x: 8.0d
 			y: 1.5d
 		}

@@ -908,10 +908,7 @@
 			tasks: [
 				{
 					id: "7EC0BD4ABEEE6086"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "minecraft:fence_gates"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 12.5d
@@ -1223,16 +1220,8 @@
 					type: "item"
 				}
 				{
-					id: "521FF4255C40C871"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:refill_upgrade"
-					}
-					type: "item"
-				}
-				{
 					count: 32
-					id: "4CCF4291FCA3C37D"
+					id: "521FF4255C40C871"
 					item: {
 						count: 1
 						id: "minecraft:andesite"
@@ -1241,7 +1230,7 @@
 				}
 				{
 					count: 4
-					id: "37BB64A5C5E11A8C"
+					id: "4CCF4291FCA3C37D"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1249,7 +1238,7 @@
 					type: "item"
 				}
 				{
-					id: "2E1BEC30C9EFE9E3"
+					id: "37BB64A5C5E11A8C"
 					type: "xp"
 					xp: 100
 				}

@@ -342,7 +342,7 @@
      "block_tag",
      "ranchrails:pedestals",
      1,
-     "A pedestal, shelf or frame"
+     "A pedestal or item shelf"
     ]
    ],
    "rewards": [
@@ -539,11 +539,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:baths",
-     1,
-     "A basin, tub or tap"
+     "ours",
+     "rr_placed_bath",
+     "Place a basin, tub or tap"
     ]
    ],
    "rewards": [
@@ -587,11 +585,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:carpets",
-     1,
-     "A rug"
+     "ours",
+     "rr_placed_rug",
+     "Lay a rug"
     ]
    ],
    "rewards": [
@@ -631,11 +627,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:lamps",
-     1,
-     "A lamp"
+     "ours",
+     "rr_placed_lamp",
+     "Place a lamp"
     ]
    ],
    "rewards": [
@@ -674,11 +668,9 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:lamps",
-     1,
-     "A candle or sconce"
+     "ours",
+     "rr_placed_candle",
+     "Place a candle or sconce"
     ]
    ],
    "rewards": [
@@ -868,11 +860,10 @@
    ],
    "tasks": [
     [
-     "look",
-     "block_tag",
-     "ranchrails:plant_pots",
+     "stat",
+     "minecraft:pot_flower",
      1,
-     "A potted plant"
+     "Pot a plant"
     ]
    ],
    "rewards": [

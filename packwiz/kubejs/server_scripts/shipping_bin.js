@@ -77,10 +77,17 @@ function rrPay(player, today) {
       if (n > 0) { player.give(Item.of(coin, n)); spurs -= n * value }
     }
     player.tell(Text.of(`Shipping paid out: ${paid} spurs. Good work, rancher!`).green())
+    if (paid >= 500) rrCheck(player, 'rr_paid_500')
+    let earned = player.persistentData.getInt('rr_earned_total') + paid
+    player.persistentData.putInt('rr_earned_total', earned)
+    if (earned >= 64) rrCheck(player, 'rr_earned_64')
+    if (earned >= 512) rrCheck(player, 'rr_earned_512')
+    if (earned >= 4096) rrCheck(player, 'rr_earned_4096')
   }
   data.pending = leftover
   data.day = today
   data.sold = {}
+  data.made = 0
   rrSave(player, data)
 }
 
@@ -115,6 +122,18 @@ BlockEvents.rightClicked('kubejs:shipping_bin', event => {
   data.pending += value
   rrSave(player, data)
   const soldId = stack.id
+  // Quest checks (quest_checks.js)
+  rrCheck(player, 'rr_sold_any')
+  if (Object.keys(data.sold).length >= 3) rrCheck(player, 'rr_sold_3_kinds_day')
+  if (rrIsMadeFood(stack)) {
+    rrCheck(player, 'rr_sold_cooked')
+    data.made = (data.made || 0) + count
+    if (data.made >= 16) rrCheck(player, 'rr_sold_16_day')
+    let total = player.persistentData.getInt('rr_made_total') + count
+    player.persistentData.putInt('rr_made_total', total)
+    if (total >= 16) rrCheck(player, 'rr_sold_16_cooked')
+    rrSave(player, data)
+  }
   stack.shrink(count)
   if (soldId === 'minecraft:milk_bucket') player.give(Item.of('minecraft:bucket', count))
   player.tell(Text.of(`Shipped ${count} for ${value} spurs (paid at sunrise).`).green())

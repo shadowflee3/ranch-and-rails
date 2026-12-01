@@ -698,10 +698,7 @@
 			tasks: [
 				{
 					id: "650547413CC358B2"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:baths"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -749,10 +746,7 @@
 			tasks: [
 				{
 					id: "7DBAD184428C50BE"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:carpets"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -800,10 +794,7 @@
 			tasks: [
 				{
 					id: "73DD6F54127E9A56"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:lamps"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 2.0d
@@ -861,10 +852,7 @@
 			tasks: [
 				{
 					id: "0B44C8915B5AD202"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:lamps"
-					type: "observation"
+					type: "custom"
 				}
 			]
 			x: 4.0d
@@ -1111,10 +1099,9 @@
 			tasks: [
 				{
 					id: "5526B4D53A1734DA"
-					observation_type: "block_tag"
-					timer: 20L
-					to_observe: "ranchrails:plant_pots"
-					type: "observation"
+					stat: "minecraft:pot_flower"
+					type: "stat"
+					value: 1
 				}
 			]
 			x: 6.0d

@@ -78,6 +78,11 @@ function rrPay(player, today) {
     }
     player.tell(Text.of(`Shipping paid out: ${paid} spurs. Good work, rancher!`).green())
     if (paid >= 500) rrCheck(player, 'rr_paid_500')
+    let earned = player.persistentData.getInt('rr_earned_total') + paid
+    player.persistentData.putInt('rr_earned_total', earned)
+    if (earned >= 64) rrCheck(player, 'rr_earned_64')
+    if (earned >= 512) rrCheck(player, 'rr_earned_512')
+    if (earned >= 4096) rrCheck(player, 'rr_earned_4096')
   }
   data.pending = leftover
   data.day = today

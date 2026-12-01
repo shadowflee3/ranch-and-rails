@@ -5,7 +5,7 @@
 // The task ids come from quest_check_ids.js, which tools/gen_quests.py writes.
 // No quest in the book can be finished by clicking: every task is checked by the game or here.
 
-const RR_FAR = 300          // blocks from world spawn that count as "far from home"
+const RR_FAR = 300          // blocks from home (bed or respawn point) that count as "far from home"
 const RR_SCAN = 48          // how far around a player we look for their horses
 
 // ---------- completing a check ----------
@@ -35,10 +35,20 @@ function rrJson(player, key, fallback) {
   try { return JSON.parse(raw) } catch (e) { return fallback }
 }
 
-function rrFromSpawn(player) {
-  let s = player.level.getSharedSpawnPos()
+// Distance from home: the player's bed or respawn point, or world spawn if they have none.
+function rrFromHome(player) {
+  let s = null
+  try { s = player.getRespawnPosition() } catch (e) { s = null }
+  if (s == null) s = player.level.getSharedSpawnPos()
   let dx = player.x - s.x, dz = player.z - s.z
   return Math.sqrt(dx * dx + dz * dz)
+}
+
+function rrAboveGround(e) {
+  let HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
+  // Physics ships are not part of the world's height map, so this is the real ground under the horse.
+  let ground = e.level.getHeight(HM.MOTION_BLOCKING_NO_LEAVES, Math.floor(e.x), Math.floor(e.z))
+  return e.y - ground
 }
 
 function rrIsSwemHorse(e) { return e && String(e.type) === 'swem:swem_horse' }
@@ -60,16 +70,13 @@ function rrBehavior(nbt, id) {
   return null
 }
 
+// What tack a SWEM horse wears, using SWEM's own getters (the inventory field is not visible to scripts).
 function rrTack(horse) {
-  let ids = []
-  try {
-    let box = horse.inventory
-    for (let i = 0; i < box.getContainerSize(); i++) {
-      let st = box.getItem(i)
-      if (!st.isEmpty()) ids.push(String(st.id))
-    }
-  } catch (e) { }
-  return ids
+  let worn = {}
+  for (let part of ['Bridle', 'Blanket', 'Saddle', 'GirthStrap', 'SaddleBag']) {
+    try { worn[part] = !horse['get' + part]().isEmpty() } catch (e) { worn[part] = false }
+  }
+  return worn
 }
 
 function rrScanHorses(player) {
@@ -82,7 +89,7 @@ function rrScanHorses(player) {
 
   let foals = rrJson(player, 'rr_foals', [])
   let foalsChanged = false
-  let mare = false, stallion = false, bornHere = 0
+  let mare = false, stallion = false, bornHere = 0, careMissed = false, careFed = false
   for (let h of mine) {
     let nbt = h.nbt
     let uuid = String(h.uuid)
@@ -92,11 +99,11 @@ function rrScanHorses(player) {
 
     // Tack
     let tack = rrTack(h)
-    if (tack.some(i => i.indexOf('bridle') >= 0)) rrCheck(player, 'rr_tack_bridle')
-    if (tack.some(i => i.indexOf('blanket') >= 0 && i.indexOf('pasture') < 0)) rrCheck(player, 'rr_tack_blanket')
-    if (tack.some(i => /saddle(?!_bag|_rack)/.test(i))) rrCheck(player, 'rr_tack_saddle')
-    if (tack.some(i => i.indexOf('girth_strap') >= 0)) rrCheck(player, 'rr_tack_girth')
-    if (tack.some(i => i.indexOf('saddle_bag') >= 0)) rrCheck(player, 'rr_tack_saddlebag')
+    if (tack.Bridle) rrCheck(player, 'rr_tack_bridle')
+    if (tack.Blanket) rrCheck(player, 'rr_tack_blanket')
+    if (tack.Saddle) rrCheck(player, 'rr_tack_saddle')
+    if (tack.GirthStrap) rrCheck(player, 'rr_tack_girth')
+    if (tack.SaddleBag) rrCheck(player, 'rr_tack_saddlebag')
 
     // Leading and tying up
     if (h.isLeashed()) {
@@ -116,7 +123,8 @@ function rrScanHorses(player) {
     // Daily care: fed a few times and nothing missed
     let needs = nbt.getCompound('Needs')
     let hunger = needs.getCompound('Hunger'), thirst = needs.getCompound('Thirst')
-    if (hunger.getInt('TotalTimesFed') >= 3 && hunger.getInt('MissedMeals') === 0 && thirst.getInt('MissedDrinks') === 0) rrCheck(player, 'rr_care_routine')
+    if (hunger.getInt('MissedMeals') > 0 || thirst.getInt('MissedDrinks') > 0) careMissed = true
+    if (hunger.getInt('TotalTimesFed') >= 1) careFed = true
 
     // Breeding
     if (!baby && female) mare = true
@@ -133,16 +141,24 @@ function rrScanHorses(player) {
     }
 
     // A horse high in the sky, near its owner: it is on an airship
-    if (h.y >= 160 && !h.isPassenger() && h.distanceTo(player) < 32) rrCheck(player, 'rr_horse_flew')
+    if (!h.isPassenger() && h.distanceTo(player) < 32 && rrAboveGround(h) >= 50) rrCheck(player, 'rr_horse_flew')
   }
   if (mare && stallion) rrCheck(player, 'rr_mare_stallion')
+  // A week of good care: 7 in-game days in a row where your horses were fed and missed nothing.
+  let day = Math.floor(Number(player.level.getDayTime()) / 24000)
+  let care = rrJson(player, 'rr_care', { day: -1, streak: 0 })
+  if (careMissed) care.streak = 0
+  else if (careFed && day !== care.day) care.streak = (care.day === day - 1 ? care.streak : 0) + 1
+  if (day !== care.day && !careMissed && careFed) care.day = day
+  player.persistentData.putString('rr_care', JSON.stringify(care))
+  if (care.streak >= 7) rrCheck(player, 'rr_care_routine')
   if (mine.length >= 6 && bornHere >= 2) rrCheck(player, 'rr_herd')
   if (foalsChanged) player.persistentData.putString('rr_foals', JSON.stringify(foals))
 }
 
 // ---------- the player out and about ----------
 function rrScanPlayer(player) {
-  let far = rrFromSpawn(player)
+  let far = rrFromHome(player)
   let vehicle = player.getVehicle()
   let onHorse = rrIsSwemHorse(vehicle)
   if (onHorse && far >= 500) rrCheck(player, 'rr_far_ride')
@@ -151,6 +167,7 @@ function rrScanPlayer(player) {
       if (String(other.uuid) !== String(player.uuid) && rrIsSwemHorse(other.getVehicle()) &&
           other.level === player.level && other.distanceTo(player) <= 16) {
         rrCheck(player, 'rr_ride_together'); rrCheck(other, 'rr_ride_together')
+        if (far >= 1000) { rrCheck(player, 'rr_ride_together_far'); rrCheck(other, 'rr_ride_together_far') }
       }
     })
   }
@@ -160,6 +177,18 @@ function rrScanPlayer(player) {
     let FTBTeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
     let team = FTBTeamsAPI.api().getManager().getTeamForPlayer(player)
     if (team.isPresent() && team.get().isPartyTeam()) rrCheck(player, 'rr_in_party')
+  } catch (e) { }
+
+  // Land claimed / force-loaded (FTB Chunks)
+  try {
+    let Teams = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI')
+    let Chunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
+    let team = Teams.api().getManager().getTeamForPlayer(player)
+    if (team.isPresent()) {
+      let data = Chunks.api().getManager().getOrCreateData(team.get())
+      if (data.getClaimedChunks().size() > 0) rrCheck(player, 'rr_land_claimed')
+      if (data.getForceLoadedChunks().size() > 0) rrCheck(player, 'rr_land_forceloaded')
+    }
   } catch (e) { }
 
   // Seasons seen (Serene Seasons)
@@ -180,7 +209,7 @@ function rrScanSleep(player) {
   let pos = player.getSleepingPos()
   if (!pos.isPresent()) return
   let id = String(player.level.getBlock(pos.get()).id)
-  if (id.indexOf('comforts:sleeping_bag') === 0 && rrFromSpawn(player) >= RR_FAR) rrCheck(player, 'rr_camp_trail')
+  if (id.indexOf('comforts:sleeping_bag') === 0 && rrFromHome(player) >= RR_FAR) rrCheck(player, 'rr_camp_trail')
 }
 
 ServerEvents.tick(event => {
@@ -201,7 +230,7 @@ ItemEvents.entityInteracted(event => {
   let id = String(event.item.id)
   if (RR_GOLDEN.indexOf(id) >= 0) rrCheck(player, 'rr_golden_treat')
   if (id === 'minecraft:lapis_lazuli') rrCheck(player, 'rr_coat_lapis')
-  if (id.indexOf('rose_feed') >= 0 && id.indexOf('opened') >= 0) {
+  if (id === 'swem:feed_rose_open') {
     let fed = rrJson(player, 'rr_rose_fed', [])
     let uuid = String(horse.uuid)
     if (fed.indexOf(uuid) < 0) { fed.push(uuid); player.persistentData.putString('rr_rose_fed', JSON.stringify(fed)) }
@@ -212,7 +241,7 @@ ItemEvents.entityInteracted(event => {
 // ---------- a meal far from home ----------
 ItemEvents.foodEaten(event => {
   let player = event.player
-  if (!player || rrFromSpawn(player) < RR_FAR) return
+  if (!player || rrFromHome(player) < RR_FAR) return
   if (rrIsMadeFood(event.item)) rrCheck(player, 'rr_picnic')
 })
 
@@ -226,3 +255,35 @@ function rrIsMadeFood(stack) {
   try { food = stack.getFoodProperties(null) } catch (e) { food = null }
   return food != null
 }
+
+
+// ---------- blocks you placed yourself ----------
+// "Look at it" tasks would also count blocks every village has (gates, lanterns, carpets...).
+// These count only blocks the player places.
+const RR_PLACED = [
+  ['rr_placed_gate', b => b.hasTag('minecraft:fence_gates')],
+  ['rr_placed_lamp', b => b.hasTag('ranchrails:lamps')],
+  ['rr_placed_candle', b => b.hasTag('ranchrails:candles')],
+  ['rr_placed_rug', b => b.hasTag('ranchrails:carpets')],
+  ['rr_placed_bath', b => b.hasTag('ranchrails:baths')],
+  ['rr_placed_torch', b => /^minecraft:(wall_)?torch$/.test(String(b.id)) || String(b.id).indexOf('lantern') >= 0],
+  ['rr_placed_way_sign', b => String(b.id).indexOf('supplementaries:way_sign') === 0]
+]
+BlockEvents.placed(event => {
+  let player = event.player
+  if (!player || !player.isPlayer()) return
+  let b = event.block
+  for (let [check, test] of RR_PLACED) { try { if (test(b)) rrCheck(player, check) } catch (e) { } }
+  if (String(b.id) === 'minecraft:glass' || b.hasTag('c:glass_blocks')) {
+    let n = player.persistentData.getInt('rr_glass_placed') + 1
+    player.persistentData.putInt('rr_glass_placed', n)
+    if (n >= 32) rrCheck(player, 'rr_placed_glass_32')
+  }
+})
+
+// A path made with a shovel (village paths don't count)
+BlockEvents.rightClicked(event => {
+  let player = event.player
+  if (!player || String(event.block.id) !== 'minecraft:grass_block') return
+  if (event.item.hasTag('minecraft:shovels') || String(event.item.id).indexOf('shovel') >= 0) rrCheck(player, 'rr_made_path')
+})

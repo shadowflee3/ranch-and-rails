@@ -905,7 +905,7 @@
 			id: "59F4A4F7281AE04D"
 			rewards: [
 				{
-					count: 64
+					count: 16
 					id: "5D3BDD8BB3750D35"
 					item: {
 						count: 1
@@ -914,7 +914,7 @@
 					type: "item"
 				}
 				{
-					count: 18
+					count: 9
 					id: "070A824C686B4B34"
 					item: {
 						count: 1
@@ -939,8 +939,10 @@
 			]
 			tasks: [
 				{
+					advancement: "create:fan_processing"
+					criterion: ""
 					id: "0869CA0C3F0BD1D1"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 10.0d
@@ -983,8 +985,19 @@
 			]
 			tasks: [
 				{
+					advancement: "create:fan_processing"
+					criterion: ""
 					id: "6ADF1A12F02D0D5C"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					count: 16L
+					id: "3F0DF132F728017C"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -1415,6 +1428,13 @@
 					}
 					type: "item"
 				}
+				{
+					id: "17278C08643D64AE"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "create:mechanical_harvester"
+					type: "observation"
+				}
 			]
 			x: 14.0d
 			y: 1.5d
@@ -1612,21 +1632,13 @@
 					id: "28CA38D8F504ACC8"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
-					}
-					type: "item"
-				}
-				{
-					id: "512593117BEB5DFB"
-					item: {
-						count: 1
 						id: "sophisticatedbackpacks:magnet_upgrade"
 					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "652E7E9DE152AF55"
+					id: "512593117BEB5DFB"
 					item: {
 						count: 1
 						id: "create:zinc_ingot"
@@ -1635,7 +1647,7 @@
 				}
 				{
 					count: 4
-					id: "378FE5E9F10CF24F"
+					id: "652E7E9DE152AF55"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1643,7 +1655,7 @@
 					type: "item"
 				}
 				{
-					id: "33800ECA619EA479"
+					id: "378FE5E9F10CF24F"
 					type: "xp"
 					xp: 200
 				}
@@ -1661,8 +1673,22 @@
 					type: "item"
 				}
 				{
+					advancement: "create:mechanical_press"
+					criterion: ""
 					id: "257D66BCBC66D946"
-					type: "checkmark"
+					type: "advancement"
+				}
+				{
+					advancement: "create:mechanical_mixer"
+					criterion: ""
+					id: "18FD7C5BF3C7A859"
+					type: "advancement"
+				}
+				{
+					advancement: "create:encased_fan"
+					criterion: ""
+					id: "7A76941F16128724"
+					type: "advancement"
 				}
 			]
 			x: 16.5d

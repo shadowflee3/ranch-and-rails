@@ -676,10 +676,20 @@
 					type: "advancement"
 				}
 				{
-					advancement: "mekanismgenerators:burn_the_gas"
-					criterion: ""
 					id: "6FA2AE377CC02F30"
-					type: "advancement"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					type: "item"
+				}
+				{
+					id: "78FD9B36E8F656AF"
+					item: {
+						count: 1
+						id: "mekanismgenerators:rotational_complex"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -913,10 +923,12 @@
 					type: "item"
 				}
 				{
-					advancement: "mekanism:sps"
-					criterion: ""
 					id: "6A921F98B4C79D7D"
-					type: "advancement"
+					item: {
+						count: 1
+						id: "mekanismgenerators:hohlraum"
+					}
+					type: "item"
 				}
 			]
 			x: 14.0d
@@ -1241,16 +1253,7 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "610ABDCD19879140"
-					item: {
-						count: 1
-						id: "mekanism:pellet_antimatter"
-					}
-					type: "item"
-				}
-				{
-					id: "246C112D0F35A173"
 					type: "xp"
 					xp: 25
 				}
@@ -1461,37 +1464,30 @@
 					id: "30F3B1F64C43F9F8"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:netherite_backpack"
-					}
-					type: "item"
-				}
-				{
-					id: "51CF4A942B442700"
-					item: {
-						count: 1
-						id: "swem:horse_armor_amethyst"
-					}
-					type: "item"
-				}
-				{
-					id: "604725A5842D4BBC"
-					item: {
-						count: 1
 						id: "minecraft:beacon"
 					}
 					type: "item"
 				}
 				{
-					id: "1F68632CEE8C008A"
+					id: "51CF4A942B442700"
 					type: "xp"
 					xp: 2000
+				}
+				{
+					count: 4
+					id: "604725A5842D4BBC"
+					item: {
+						count: 1
+						id: "swem:all_xp_potion"
+					}
+					type: "item"
 				}
 			]
 			shape: "gear"
 			size: 2.5d
 			tasks: [
 				{
-					advancement: "mekanism:sps"
+					advancement: "mekanism:polonium"
 					criterion: ""
 					id: "1CA989977563A764"
 					type: "advancement"

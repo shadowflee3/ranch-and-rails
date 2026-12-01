@@ -205,8 +205,27 @@
 				id: "minecraft:oak_fence"
 			}
 			id: "6EC93DB779BC9AB8"
-			rewards: [ ]
-			tasks: [ ]
+			rewards: [
+				{
+					id: "5C0187CBB41E6F10"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "53BEA34621E2BD0E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "0D872E5ACC127281"
+					type: "custom"
+				}
+			]
 			x: 5.0d
 			y: -2.0d
 		}

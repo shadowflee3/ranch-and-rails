@@ -54,7 +54,7 @@
 			tasks: [
 				{
 					id: "4DB1768DEB812FDA"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 0.0d
@@ -307,8 +307,13 @@
 			]
 			tasks: [
 				{
+					count: 8L
 					id: "4B243C9F549E434E"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "supplementaries:timber_frame"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -356,7 +361,10 @@
 			tasks: [
 				{
 					id: "06464FFFD671105B"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:roofs"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -404,7 +412,10 @@
 			tasks: [
 				{
 					id: "6280C61AAC0F5AC5"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:mcw_windows"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -451,7 +462,10 @@
 			tasks: [
 				{
 					id: "71190F3A1027CC6A"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:mcw_doors"
+					type: "observation"
 				}
 			]
 			x: 4.0d
@@ -500,7 +514,10 @@
 			tasks: [
 				{
 					id: "0BE5C6DAAE479874"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:garden_lights"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -548,7 +565,17 @@
 			tasks: [
 				{
 					id: "34A3DB21F9CB9673"
-					type: "checkmark"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:doormat"
+					type: "observation"
+				}
+				{
+					id: "162CC1CE49EDD5B0"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:wind_vane"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -597,7 +624,7 @@
 			tasks: [
 				{
 					id: "3269884E839EEF35"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 8.0d
@@ -646,7 +673,7 @@
 			tasks: [
 				{
 					id: "1625CEFCBBAE63C1"
-					type: "checkmark"
+					type: "custom"
 				}
 			]
 			x: 10.0d
@@ -703,7 +730,17 @@
 			tasks: [
 				{
 					id: "1FA3FC9BB9252853"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:benches"
+					type: "observation"
+				}
+				{
+					id: "19F08452CA8C3948"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:plant_pots"
+					type: "observation"
 				}
 			]
 			x: 6.0d
@@ -743,7 +780,10 @@
 			tasks: [
 				{
 					id: "7455D9EAF1DCAD32"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:waystones"
+					type: "observation"
 				}
 			]
 			x: 8.0d
@@ -818,7 +858,31 @@
 			tasks: [
 				{
 					id: "1B399E1AD2838CA9"
-					type: "checkmark"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:roofs"
+					type: "observation"
+				}
+				{
+					id: "6A5F50E32F31651D"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:mcw_windows"
+					type: "observation"
+				}
+				{
+					id: "4DAB477F5FB9539B"
+					observation_type: "block_tag"
+					timer: 20L
+					to_observe: "ranchrails:garden_lights"
+					type: "observation"
+				}
+				{
+					id: "26EC7E3DA2A9EE53"
+					observation_type: "block"
+					timer: 20L
+					to_observe: "supplementaries:doormat"
+					type: "observation"
 				}
 			]
 			x: 11.0d
