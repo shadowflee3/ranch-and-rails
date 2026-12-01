@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "84290ff75e0c2ac160c44ce3ba6bded792ee2f86e97364b1cd0777405fdc02bb"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "39e918c4432a1e667133daf5192450d59f3a3a3c924da0f9f045cd0eadd1b9dd"
 
@@ -427,6 +431,11 @@ hash = "fc3636e729b3c7dcfa3bf2b7930d7f00e73f68a4545bd8ee230b26cac6f8266e"
 metafile = true
 
 [[files]]
+file = "mods/default-options.pw.toml"
+hash = "b94bca5ee8690abf72ab431c62314876887a22831f59fd2aa131bc4ea2b69d43"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "14718ec5468566bb8b95acdb6a57df7e75d613640d888c2af69669ffe8d6c234"
 metafile = true
@@ -524,6 +533,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "f01133f037c01d5c0db70be8c5a7579dde8f487b33add967cd5a960506603566"
+metafile = true
+
+[[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "ef993a9b74532c030af7a57709d88678ab4dbfe432f3834ddaedaa7d1eee8bfc"
 metafile = true
 
 [[files]]

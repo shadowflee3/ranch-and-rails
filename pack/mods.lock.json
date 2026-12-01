@@ -1079,6 +1079,34 @@
    "sha1": "592af3bc4768c804c4929af16961ca2a1a916942",
    "side": "both",
    "wanted_by": "pack"
+  },
+  {
+   "name": "Keybind Atlas",
+   "group": "Quality of life",
+   "source": "modrinth",
+   "id": "keybind-atlas",
+   "version": "3.0.0",
+   "type": "release",
+   "date": "2026-11-11",
+   "file": "KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fokFjwwh/versions/r5GwaT7L/KeybindAtlas-v3.0.0-mc1.21.1-neoforge.jar",
+   "sha1": "c52b5c7b9409f5b202b9dc24aa3a43b9da395bfb",
+   "side": "client",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "Default Options",
+   "group": "Quality of life",
+   "source": "modrinth",
+   "id": "default-options",
+   "version": "21.1.8+neoforge-1.21.1",
+   "type": "release",
+   "date": "2026-07-24",
+   "file": "defaultoptions-neoforge-1.21.1-21.1.8.jar",
+   "url": "https://cdn.modrinth.com/data/WEg59z5b/versions/1zt17WsC/defaultoptions-neoforge-1.21.1-21.1.8.jar",
+   "sha1": "d682687ec41236092c5206a21e2ed34bdb7f6b79",
+   "side": "client",
+   "wanted_by": "pack"
   }
  ]
 }

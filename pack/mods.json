@@ -450,6 +450,20 @@
    "source": "modrinth",
    "id": "iris-veil-compat",
    "side": "client"
+  },
+  {
+   "group": "Quality of life",
+   "name": "Keybind Atlas",
+   "source": "modrinth",
+   "id": "keybind-atlas",
+   "side": "client"
+  },
+  {
+   "group": "Quality of life",
+   "name": "Default Options",
+   "source": "modrinth",
+   "id": "default-options",
+   "side": "client"
   }
  ]
 }

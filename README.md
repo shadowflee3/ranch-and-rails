@@ -146,6 +146,34 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 * Airships flying over FTB Chunks claims.
 * Server RAM with a full stable of SWEM horses.
 
+## Keys
+
+Press **K** in game to open Keybind Atlas: a picture of the keyboard and mouse showing what every key does.
+You can change keys right on that picture.
+
+The pack moves some mods' keys so they don't clash (`overrides/config/defaultoptions/keybindings.txt`,
+read by Default Options). A player's key only moves if they never changed it, so their own choices are kept.
+
+| What | Key |
+| --- | --- |
+| Horse speed up / slow down | H / G |
+| Horse flight / tank controls / wings | J / N / . |
+| Horse saddlebag and bedroll | I |
+| Map | M |
+| Backpack | B |
+| Tom's Storage terminal | R |
+| Quiver | Z |
+| Voice chat menu / mute mic / voice on-off | V / U / Y |
+| Shader menu / shaders on-off | O / Alt+O |
+| Mekanism suit and tool modes | Alt + N, V, G, J, B, H |
+| Ultimine | ` (key left of 1) |
+
+Voice group and hide icons have no key; they are buttons in the V menu. Shader reload and the KubeJS item
+list also have no key (EMI shows items). Shared on purpose because they only apply in one situation:
+Shift / Space for horse flight, Alt for horse camera lock and Create's tool menu, Ctrl for sprint and
+Mekanism boost, Tab for the player list and the airship rotate mode, middle mouse for pick block, horse
+frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by its own default.
+
 ## Known issues
 
 * Tre's Tack Shop 5.2.1 logs about 90 errors at boot: some of its own recipes and loot tables point at items
@@ -252,6 +280,9 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 | Polymorph | 1.1.0+1.21.1 | 2025-07-21 | both | modrinth |
 | Clumps | 19.0.0.1 | 2024-08-13 | both | modrinth |
 | Simple Voice Chat | neoforge-1.21.1-2.6.22 | 2026-08-08 | both | modrinth |
+| Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
+| Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
+| Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |
 
 ### Performance and visuals
 

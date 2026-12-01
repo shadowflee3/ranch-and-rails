@@ -1,0 +1,37 @@
+# Ranch & Rails default keys (read by the Default Options mod).
+# Format: key_<keybind name>:<key>:<modifier>   modifier = NONE, SHIFT, CONTROL or ALT
+# Only keys that differ from the mods' own defaults are listed.
+# A player's key moves to the new default only if they never changed it.
+
+# Keybind Atlas: keyboard picture of every key
+key_key.keybindatlas.open_keyboard:key.keyboard.k:NONE
+
+# Horse saddlebag / bedroll (was K)
+key_key.swem.horse.toggle_saddlebag_and_bedroll:key.keyboard.i:NONE
+
+# Simple Voice Chat (V menu stays; group and hide icons are buttons in the V menu)
+key_key.mute_microphone:key.keyboard.u:NONE
+key_key.disable_voice_chat:key.keyboard.y:NONE
+key_key.voice_chat_group:key.keyboard.unknown:NONE
+key_key.hide_icons:key.keyboard.unknown:NONE
+
+# Supplementaries quiver (was V)
+key_supplementaries.keybind.quiver:key.keyboard.z:NONE
+
+# Tom's Simple Storage terminal (was B)
+key_key.toms_storage.open_terminal:key.keyboard.r:NONE
+
+# Iris shaders: reload has no key, on/off is Alt+O (O is the shader menu)
+key_iris.keybind.reload:key.keyboard.unknown:NONE
+key_iris.keybind.toggleShaders:key.keyboard.o:ALT
+
+# KubeJS item list (EMI does the same job)
+key_key.kubejs.kubedex:key.keyboard.unknown:NONE
+
+# Mekanism suit and tool keys: Alt + the same letter
+key_key.mekanism.mode:key.keyboard.n:ALT
+key_key.mekanism.head_mode:key.keyboard.v:ALT
+key_key.mekanism.chest_mode:key.keyboard.g:ALT
+key_key.mekanism.legs_mode:key.keyboard.j:ALT
+key_key.mekanism.feet_mode:key.keyboard.b:ALT
+key_key.mekanism.key_hud:key.keyboard.h:ALT
