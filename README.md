@@ -196,6 +196,7 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | Daily login reward: a Sprocket, plus a Cog every 7th day in a row (Pacific days) | KubeJS | `RR_DAILY`, `RR_DAILY_STREAK` |
 | `/top`: most earned from the Shipping Bin; `/leaderboard`: playtime, deaths... | KubeJS + FTB Essentials | |
 | One-player sleep | gamerule `playersSleepingPercentage 1` | |
+| No phantoms | gamerule `doInsomnia false` (saved in the world) | `/gamerule doInsomnia true` to bring them back |
 | No explosions or mob griefing in claimed land | FTB Chunks defaults (`def_allow_explosions`, `def_mob_griefing`) | `config/ftbchunks-world.snbt` |
 | Block logging: who placed/broke/took what | GriefLogger: `/grieflogger inspect`, `/grieflogger lookup user:<name> time:1d radius:20` | admins |
 | Rollback | GriefLogger Rollback Addon: `/gl rollback u:<name> t:2h r:30` (undo: `/gl rollback undo`). Its web UI is off | admins |
