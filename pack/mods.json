@@ -471,6 +471,20 @@
    "source": "modrinth",
    "id": "default-options",
    "side": "client"
+  },
+  {
+   "group": "Server",
+   "name": "FTB Essentials",
+   "source": "curseforge",
+   "id": 410811,
+   "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "FTB Ranks",
+   "source": "curseforge",
+   "id": 314905,
+   "side": "server"
   }
  ]
 }

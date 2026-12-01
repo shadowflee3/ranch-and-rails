@@ -1,0 +1,29 @@
+# Ranch & Rails ranks (FTB Ranks). Used when a world has no ranks yet.
+# Live file: world/serverconfig/ftbranks/ranks.snbt. Reload with /ftbranks reload.
+# A rank's "command.<name>": true/false allows or blocks a command; unset = the normal op rule.
+# Higher power wins. Everyone is a member; ops are admins.
+{
+	member: {
+		name: "Member"
+		power: 1
+		condition: "always_active"
+		"ftbessentials.home.max": 3
+		"ftbessentials.back.max": 10
+		"command.enderchest": false
+	}
+	vip: {
+		name: "VIP"
+		power: 50
+		"ftbranks.name_format": "&bVIP {name}"
+		"ftbessentials.home.max": 6
+		"command.enderchest": true
+	}
+	admin: {
+		name: "Admin"
+		power: 1000
+		condition: "op"
+		"ftbranks.name_format": "&2{name}"
+		"ftbessentials.home.max": 20
+		command: true
+	}
+}

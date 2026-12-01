@@ -317,6 +317,10 @@ file = "config/progressivestages/stages/steel/stage.toml"
 hash = "bf4324d151c9743e73133b7dc2347ac3ca318e50e292146233d637352021ccd5"
 
 [[files]]
+file = "defaultconfigs/ftbranks/ranks.snbt"
+hash = "88cf3a48cfbe96e83cb20f861b770bcba45c556467a114dd8bd5eec53b04bc7e"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "7e9fb86a2ac1abaf60038514ff4cc940b852c27ff5e60087df2cf2459044db76"
 
@@ -327,6 +331,10 @@ hash = "3a8b556c15ce8947158d3293c6662366f63aeb82db9c29ba4d6504c867c4d33f"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/shipping_bin_top.png"
 hash = "b1e2a3e2b3d9e42638526cda19d73f3c048f8f1cd0a3a8b46d84cc147269bdac"
+
+[[files]]
+file = "kubejs/server_scripts/commands.js"
+hash = "902de682f5c2ccabecf6a06391b50b99057de7dcadb873c017de534926cbf6fd"
 
 [[files]]
 file = "kubejs/server_scripts/quest_check_ids.js"
@@ -483,6 +491,11 @@ hash = "73b74c3a64ef55651c5b30940611c363deaadfc619b3c4fa7a1311e90f8f7dea"
 metafile = true
 
 [[files]]
+file = "mods/ftb-essentials.pw.toml"
+hash = "13814ee37ec7895e32c6d1c73eaad935c4ba49b50ece19375d32bf165e864b05"
+metafile = true
+
+[[files]]
 file = "mods/ftb-filter-system.pw.toml"
 hash = "26d7f3a26bda3bc317b07be4ae53ac42313f26168a70b9571a27c90a215471da"
 metafile = true
@@ -495,6 +508,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-quests.pw.toml"
 hash = "4b8a0daf8be7a45d34ccf1ef84dec47f53a7dc7b382773b6ea990f2446fd38d4"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ranks.pw.toml"
+hash = "f23fadf2ddc43d48d6410de2bbf6495c861086c86c46c9deb0943814848438aa"
 metafile = true
 
 [[files]]

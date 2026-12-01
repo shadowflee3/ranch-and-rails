@@ -58,7 +58,8 @@ with zipfile.ZipFile(mr, "w", zipfile.ZIP_DEFLATED) as z:
         data = open(os.path.join(CACHE, m["file"]), "rb").read()
         entries.append({"path": f"mods/{m['file']}",
                         "hashes": {"sha1": hashlib.sha1(data).hexdigest(), "sha512": hashlib.sha512(data).hexdigest()},
-                        "env": {"client": "required", "server": "unsupported" if client_side_only(m) else "required"},
+                        "env": {"client": "unsupported" if m["side"] == "server" else "required",
+                                "server": "unsupported" if client_side_only(m) else "required"},
                         "downloads": [m["url"]], "fileSize": len(data)})
     index = {"formatVersion": 1, "game": "minecraft", "versionId": VERSION, "name": NAME,
              "summary": "SWEM horses, Create and Aeronautics, heavy tech, cozy farming, gated quests.",

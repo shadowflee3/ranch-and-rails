@@ -1121,6 +1121,34 @@
    "sha1": "77181915b5850f6e6685f4a3145b0dce84e01f73",
    "side": "both",
    "wanted_by": "pack"
+  },
+  {
+   "name": "FTB Essentials",
+   "group": "Server",
+   "source": "curseforge",
+   "id": 410811,
+   "version": "8442866",
+   "type": "release",
+   "date": "2026-07-16",
+   "file": "ftb-essentials-neoforge-2101.1.10.jar",
+   "url": "https://edge.forgecdn.net/files/8442/866/ftb-essentials-neoforge-2101.1.10.jar",
+   "sha1": "fa7b3d1b06c0285dcbe8e53a27d44cd7f8d15726",
+   "side": "server",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "FTB Ranks",
+   "group": "Server",
+   "source": "curseforge",
+   "id": 314905,
+   "version": "8878560",
+   "type": "release",
+   "date": "2026-09-14",
+   "file": "ftb-ranks-neoforge-2101.1.5.jar",
+   "url": "https://edge.forgecdn.net/files/8878/560/ftb-ranks-neoforge-2101.1.5.jar",
+   "sha1": "04fc76654d3818e658e35b597a056265b09920c2",
+   "side": "server",
+   "wanted_by": "pack"
   }
  ]
 }

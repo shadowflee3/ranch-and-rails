@@ -179,6 +179,24 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 * Airships flying over FTB Chunks claims.
 * Server RAM with a full stable of SWEM horses.
 
+## Commands and permissions
+
+Server-only mods (players don't need them): **FTB Essentials** (commands) and **FTB Ranks** (permissions).
+
+| Who | Gets |
+| --- | --- |
+| Everyone (rank `member`) | `/home`, `/sethome`, `/delhome`, `/listhomes` (3 homes), `/spawn`, `/back`, `/tpa`, `/tpahere`, `/tpaccept`, `/tpdeny`, `/rtp`, `/warp`, `/listwarps`, `/trashcan`, `/near` |
+| `vip` (added by an admin: `/ftbranks add <player> vip`) | Same, 6 homes, `/enderchest` |
+| Ops (rank `admin`) | Every command, 20 homes, `/setspawn`, `/setwarp`, `/fly`, `/heal`, `/invsee` ... |
+
+`/setspawn` (admins) sets the world spawn where you stand, so `/spawn` and new players land there. It is a KubeJS
+command in `overrides/kubejs/server_scripts/commands.js`.
+
+Ranks live in `world/serverconfig/ftbranks/ranks.snbt` on the server (reload with `/ftbranks reload`). New worlds
+copy `overrides/defaultconfigs/ftbranks/ranks.snbt`. Any command can be allowed or blocked per rank with
+`"command.<name>": true/false`; the full list of command nodes is in `world/serverconfig/ftbranks/README.txt`.
+FTB Essentials' own settings (cooldowns, warmups) are in `world/serverconfig/ftbessentials-server.snbt`.
+
 ## Keys
 
 Press **K** in game to open Keybind Atlas: a picture of the keyboard and mouse showing what every key does.
@@ -314,6 +332,8 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Polymorph | 1.1.0+1.21.1 | 2025-07-21 | both | modrinth |
 | Clumps | 19.0.0.1 | 2024-08-13 | both | modrinth |
 | Simple Voice Chat | neoforge-1.21.1-2.6.22 | 2026-08-08 | both | modrinth |
+| FTB Essentials | ftb-essentials-neoforge-2101.1.10.jar | 2026-07-16 | server | curseforge |
+| FTB Ranks | ftb-ranks-neoforge-2101.1.5.jar | 2026-09-14 | server | curseforge |
 | Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
 | Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
 | Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |

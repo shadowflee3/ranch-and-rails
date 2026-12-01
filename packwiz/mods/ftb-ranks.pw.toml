@@ -1,0 +1,8 @@
+name = "FTB Ranks"
+filename = "ftb-ranks-neoforge-2101.1.5.jar"
+side = "server"
+
+[download]
+url = "https://edge.forgecdn.net/files/8878/560/ftb-ranks-neoforge-2101.1.5.jar"
+hash-format = "sha1"
+hash = "04fc76654d3818e658e35b597a056265b09920c2"
