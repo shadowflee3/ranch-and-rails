@@ -35,6 +35,8 @@ These zips bundle third-party mod jars. They're for our private server group onl
 ## Auto-update (Prism Launcher)
 
 Players import `RanchAndRails-Prism-autoupdate.zip` into Prism once (Add Instance → Import → pick the zip).
+Download it here: https://github.com/shadowflee3/ranch-and-rails/raw/main/prism/RanchAndRails-Prism-autoupdate.zip
+(Prism's Import box also takes that link directly.) It only holds the launcher settings and the small updater, no mods.
 Every time they press Play, Prism runs `packwiz-installer-bootstrap.jar` first. It reads
 `packwiz/pack.toml` from GitHub and downloads only what changed. No jars are stored in this repo: each
 `packwiz/mods/*.pw.toml` holds the mod's official download link and its sha1, which the installer checks.

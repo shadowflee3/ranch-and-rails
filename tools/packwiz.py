@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the auto-update pack (packwiz format) into packwiz/ and the one-time Prism instance into dist/.
+"""Write the auto-update pack (packwiz format) into packwiz/ and the one-time Prism instance into prism/.
 
 packwiz/pack.toml       what Prism's pre-launch step reads (via packwiz-installer)
 packwiz/index.toml      every file with its sha256
@@ -69,8 +69,8 @@ print(f"packwiz: {len([e for e in entries if e[1]])} mods, {len([e for e in entr
 # one-time Prism instance: NeoForge + a pre-launch step that syncs the pack on every launch
 boot = os.path.join(ROOT, "cache", "packwiz-installer-bootstrap.jar")
 if os.path.exists(boot):
-    os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
-    zpath = os.path.join(ROOT, "dist", "RanchAndRails-Prism-autoupdate.zip")
+    os.makedirs(os.path.join(ROOT, "prism"), exist_ok=True)
+    zpath = os.path.join(ROOT, "prism", "RanchAndRails-Prism-autoupdate.zip")
     cfg = ("InstanceType=OneSix\nname=Ranch & Rails\niconKey=default\n"
            "OverrideCommands=true\n"
            f'PreLaunchCommand="$INST_JAVA" -jar packwiz-installer-bootstrap.jar {BASE}/pack.toml\n'
