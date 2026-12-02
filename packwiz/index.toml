@@ -341,6 +341,10 @@ file = "kubejs/server_scripts/commands.js"
 hash = "902de682f5c2ccabecf6a06391b50b99057de7dcadb873c017de534926cbf6fd"
 
 [[files]]
+file = "kubejs/server_scripts/grave_xp.js"
+hash = "c23d8335761ce0b2210130f799d0bc82799522e34387c3f5e48cab16ffcf5b49"
+
+[[files]]
 file = "kubejs/server_scripts/quest_check_ids.js"
 hash = "4ccedd1215d2f63e3b572035dbc9a6d76b27879daa79f8484839258afbe6edef"
 

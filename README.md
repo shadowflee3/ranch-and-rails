@@ -233,6 +233,10 @@ FTB Essentials' own settings (cooldowns, warmups) are in `config/ftbessentials.s
 
 Waystones cost no experience: `enableCosts = false` in `overrides/config/waystones-common.toml` (owner request, 2026-12-02). Cooldowns and warp-stone durability are unchanged.
 
+## Experience after death
+
+You keep **80%** of your experience when you die (owner request 2026-12-02). GraveStone keeps items only; vanilla drops 7 x level, max 100 points. `overrides/kubejs/server_scripts/grave_xp.js` saves 80% of your total experience points at death (and zeroes your level first, so no vanilla orbs drop) and gives it back when you break your own grave within 16 blocks sideways of the death spot, same dimension. Change `RR_GRAVE_XP_SHARE` to adjust. A death with no grave keeps its saved experience until you break a grave near that spot.
+
 ## Server list
 
 New installs start with **Ranch & Rails** (`wings.ethernode.org:25577`) in the Multiplayer list. The file is `overrides/servers.dat`, made by `tools/make_servers_dat.py` (edit `SERVERS` there, re-run, then `tools/packwiz.py`). In packwiz it is marked `preserve = true`: it is only installed when the player has no `servers.dat` yet, so updates never overwrite a player's own server list (tested with packwiz-installer 2026-12-02: fresh install got it; a changed list survived an update). Existing installs keep their own list.
