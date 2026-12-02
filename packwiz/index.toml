@@ -342,7 +342,7 @@ hash = "4ccedd1215d2f63e3b572035dbc9a6d76b27879daa79f8484839258afbe6edef"
 
 [[files]]
 file = "kubejs/server_scripts/quest_checks.js"
-hash = "d5412f3f207d123282bcd523d3b6ab92511035bc8ba366d2526df5490edf3cab"
+hash = "eacaab3a153af64d06cc7607f3376c234647d560146259387a8e1e36a1f5b125"
 
 [[files]]
 file = "kubejs/server_scripts/quest_tags.js"

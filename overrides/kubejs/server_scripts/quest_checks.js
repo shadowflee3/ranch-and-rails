@@ -77,6 +77,9 @@ function rrUnstickTasks(player) {
     if (!data.canStartTasks(task.getQuest())) return
     let id = String(task.getCodeString())
     console.info(`[rr quests] ${player.username}: unstuck task ${id} (${task.getQuest().getTitle().getString()})`)
+    // "complete" alone is a no-op here: the progress is already at max, so nothing changes.
+    // Reset to 0 first so the complete is a real change and FTB marks the task done.
+    player.server.runCommandSilent(`ftbquests change_progress ${player.username} reset ${id}`)
     player.server.runCommandSilent(`ftbquests change_progress ${player.username} complete ${id}`)
   })
 }
