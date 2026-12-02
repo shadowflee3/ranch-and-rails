@@ -266,7 +266,7 @@ hash = "34a0a64dcc766ebfe0bb2d4ffc4942645b8b0971e7bbd7162695c693f6c66ef7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fefeef66b9650fcb500947cfc23e8535cc54689414cbeeed30c04ac905abc5e9"
+hash = "56715936d8fc91c4c0e3b99e3eab7416d5324c8c667b0d85107828bfaabb3342"
 
 [[files]]
 file = "config/progressivestages/stages/brass/progression.toml"
@@ -342,7 +342,7 @@ hash = "4ccedd1215d2f63e3b572035dbc9a6d76b27879daa79f8484839258afbe6edef"
 
 [[files]]
 file = "kubejs/server_scripts/quest_checks.js"
-hash = "686adde578ed3b1ad7a2b89e92182c36a0e00c43940f90cdb85f245d1bccf329"
+hash = "d5412f3f207d123282bcd523d3b6ab92511035bc8ba366d2526df5490edf3cab"
 
 [[files]]
 file = "kubejs/server_scripts/quest_tags.js"

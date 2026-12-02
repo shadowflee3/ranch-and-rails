@@ -568,6 +568,7 @@
     "About 20 by 40 blocks is a good size.",
     "Sand makes a nice floor.",
     "Leave room for show jumps. Each one needs a gap of 5 blocks between its posts.",
+    "To build one, throw an &eXC Jump Spawn&r (bronze, silver or gold). It builds the jump for you.",
     "For an indoor arena, make the roof at least 11 blocks high."
    ],
    "pos": [
@@ -582,7 +583,7 @@
     [
      "place",
      "#ranchrails:jumps",
-     "Put a show jump in your arena"
+     "Build a show jump: throw an XC Jump Spawn"
     ]
    ],
    "rewards": [
@@ -680,7 +681,7 @@
     [
      "place",
      "#ranchrails:jumps",
-     "An arena with a jump"
+     "An arena with a show jump (throw an XC Jump Spawn)"
     ]
    ],
    "rewards": [

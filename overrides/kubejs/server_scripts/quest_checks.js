@@ -59,6 +59,28 @@ function rrCheck(player, check) {
   try { rrTryTasks(player, check) } catch (e) { console.warn('[rr quests] complete: ' + e) }
 }
 
+// Stuck-task fixer. FTB Quests only completes a task when its progress number changes. If the progress
+// filled up while the quest was still locked (an earlier quest not done), it never changes again, so the
+// task stays "full but not done" forever (seen 2026-12-02: One kilometer at 100000/100000, Warp Stone, Rope,
+// Find a village, Feed Room). Every 20 s, for each online player: any task that is full, not done, and whose
+// quest is now unlocked gets completed. Locked quests are left alone, so the order still holds.
+function rrUnstickTasks(player) {
+  let SQF = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile')
+  let file = SQF.INSTANCE
+  let data = file.getTeamData(player)
+  if (!data.isPresent()) return
+  data = data.get()
+  file.getAllTasks().forEach(task => {
+    if (data.isCompleted(task)) return
+    let max = Number(task.getMaxProgress())
+    if (!(max > 0) || Number(data.getProgress(task)) < max) return
+    if (!data.canStartTasks(task.getQuest())) return
+    let id = String(task.getCodeString())
+    console.info(`[rr quests] ${player.username}: unstuck task ${id} (${task.getQuest().getTitle().getString()})`)
+    player.server.runCommandSilent(`ftbquests change_progress ${player.username} complete ${id}`)
+  })
+}
+
 function rrTryFacts(player) {
   for (let check of rrFacts(player)) {
     try { rrTryTasks(player, check) } catch (e) { console.warn('[rr quests] complete: ' + e) }
@@ -263,6 +285,19 @@ ServerEvents.tick(event => {
     try { rrScanPlayer(p) } catch (e) { console.warn('[rr quests] player: ' + e) }
     try { rrTryFacts(p) } catch (e) { console.warn('[rr quests] facts: ' + e) }
   })
+  if (t % 400 === 113) event.server.players.forEach(p => {
+    try { rrUnstickTasks(p) } catch (e) { console.warn('[rr quests] unstick: ' + e) }
+  })
+})
+
+// Show jumps: in this SWEM version you don't place jump blocks yourself. You throw an
+// "XC Jump Spawn" item (bronze/silver/gold, straight or diagonal), and its egg builds the whole jump.
+// So the thrown egg counts as building a show jump for the player who threw it (nearest within 8 blocks).
+EntityEvents.spawned(event => {
+  let e = event.entity
+  if (String(e.type) !== 'swem:egg_jump') return
+  let p = e.level.getNearestPlayer(e, 8)
+  if (p) rrCheck(p, 'rr_place_jumps')
 })
 
 // ---------- right-clicking your horse with something ----------
