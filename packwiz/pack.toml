@@ -1,6 +1,6 @@
 name = "Ranch & Rails"
 author = "Joshua Doty"
-version = "1.7.4"
+version = "1.7.5"
 pack-format = "packwiz:1.1.0"
 
 [index]

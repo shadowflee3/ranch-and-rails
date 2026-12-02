@@ -229,7 +229,7 @@ command in `overrides/kubejs/server_scripts/commands.js`.
 Ranks live in `world/serverconfig/ftbranks/ranks.snbt` on the server (reload with `/ftbranks reload`). New worlds
 copy `overrides/defaultconfigs/ftbranks/ranks.snbt`. Any command can be allowed or blocked per rank with
 `"command.<name>": true/false`; the full list of command nodes is in `world/serverconfig/ftbranks/README.txt`.
-FTB Essentials' own settings (cooldowns, warmups) are in `config/ftbessentials.snbt` (the copy in `world/serverconfig/` only says the file moved). Shipped from `server-overrides/config/ftbessentials.snbt`. Every teleport command (`/home`, `/spawn`, `/tpa`, `/warp`, `/rtp`, `/back`, player spawn) has a **10 second warmup**: stand still for 10 s before it teleports (set 2026-12-02 at the owner's request). Ranks could override it with `ftbessentials.<cmd>.warmup`; none do.
+FTB Essentials' own settings (cooldowns, warmups) are in `config/ftbessentials.snbt` (the copy in `world/serverconfig/` only says the file moved). Shipped from `server-overrides/config/ftbessentials.snbt`. Every teleport command (`/home`, `/spawn`, `/tpa`, `/warp`, `/rtp`, `/back`, player spawn) has a **5 second warmup**: stand still for 5 s before it teleports (set 2026-12-02 at the owner's request; first 10 s, then 5 s). Ranks could override it with `ftbessentials.<cmd>.warmup`; none do.
 
 Waystones cost no experience: `enableCosts = false` in `overrides/config/waystones-common.toml` (owner request, 2026-12-02). Cooldowns and warp-stone durability are unchanged.
 
