@@ -912,3 +912,8 @@ metafile = true
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "728f99169e21027de9e0b84a0eb17ea0e940312993e9f78c2b27aaa01635e6c1"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "b892597df18a6fcfcb9ed7acb0d7eff1b97d2497dd93ee99c3a539c8c929f055"
+preserve = true

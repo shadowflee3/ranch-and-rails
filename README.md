@@ -233,6 +233,10 @@ FTB Essentials' own settings (cooldowns, warmups) are in `config/ftbessentials.s
 
 Waystones cost no experience: `enableCosts = false` in `overrides/config/waystones-common.toml` (owner request, 2026-12-02). Cooldowns and warp-stone durability are unchanged.
 
+## Server list
+
+New installs start with **Ranch & Rails** (`wings.ethernode.org:25577`) in the Multiplayer list. The file is `overrides/servers.dat`, made by `tools/make_servers_dat.py` (edit `SERVERS` there, re-run, then `tools/packwiz.py`). In packwiz it is marked `preserve = true`: it is only installed when the player has no `servers.dat` yet, so updates never overwrite a player's own server list (tested with packwiz-installer 2026-12-02: fresh install got it; a changed list survived an update). Existing installs keep their own list.
+
 ## Keys
 
 Press **K** in game to open Keybind Atlas: a picture of the keyboard and mouse showing what every key does.

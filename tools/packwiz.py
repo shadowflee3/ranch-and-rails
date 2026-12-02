@@ -53,11 +53,16 @@ for base, _, files in os.walk(src):
         shutil.copy2(os.path.join(base, f), dst)
         entries.append((rel, False))
 
+# Files the player may change themselves: installed only if missing, never overwritten on update.
+PRESERVE = {"servers.dat"}
+
 idx = 'hash-format = "sha256"\n'
 for rel, meta in sorted(entries):
     idx += f"\n[[files]]\nfile = {q(rel)}\nhash = {q(sha256(os.path.join(OUT, rel)))}\n"
     if meta:
         idx += "metafile = true\n"
+    if rel in PRESERVE:
+        idx += "preserve = true\n"
 open(os.path.join(OUT, "index.toml"), "w").write(idx)
 
 pack = (f'name = "Ranch & Rails"\nauthor = "Joshua Doty"\nversion = {q(VERSION)}\npack-format = "packwiz:1.1.0"\n\n'
