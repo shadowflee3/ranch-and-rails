@@ -205,7 +205,7 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | Staff chat | KubeJS: `/sc <message>` (ops only) | |
 | Horse races | KubeJS: `/race start`, `/race finish` (stand on the line), `/race go`, `/race stop`. Everyone within 30 blocks of the start races; top 3 win a Cog / 2 Sprockets / 1 Sprocket | `RR_RACE_PRIZES` |
 | Warps | FTB Essentials: admins `/setwarp <name>`, everyone `/warp <name>`, `/listwarps` | |
-| World pre-generation, only while nobody is online | Chunky + KubeJS `chunky_pause.js`: pauses the moment anyone joins, resumes when the server is empty (checked every 10 s, re-sent every 2.5 min, so it also resumes after the daily restart). Progress is logged once a minute. Admins: `/chunky progress`, `/chunky pause`, `/chunky continue`, `/chunky cancel` | `server-overrides/kubejs/server_scripts/chunky_pause.js`, `server-overrides/config/chunky/config.json`. First task (1.7.0): overworld, square 3000 blocks around spawn (~140k chunks, ~3 h of empty-server time, ~3 GB) |
+| World pre-generation, only overnight (01:00-09:00 Pacific) and only while nobody is online | Chunky + KubeJS `chunky_pause.js`: pauses the moment anyone joins, runs only in the night window with the server empty (checked every 10 s, re-sent every 2.5 min, so it also resumes after the daily restart). Progress is logged once a minute. Admins: `/chunky progress`, `/chunky pause`, `/chunky continue`, `/chunky cancel` | `server-overrides/kubejs/server_scripts/chunky_pause.js`, `server-overrides/config/chunky/config.json`. First task (1.7.0): overworld, square 3000 blocks around spawn (~140k chunks, ~3 h of empty-server time, ~3 GB) |
 | Log spam guard | Log Begone drops log lines containing a listed phrase. Added after the 2026-12-01 freeze, when Sable (Create Aeronautics) wrote ~20 full error reports a second for "Aborting entity get for abnormally large AABB" (66 MB in 20 min). Filtered lines are gone from both the console and latest.log, so remove a phrase while debugging | `server-overrides/config/logbegone.json` (`phrases`) |
 | Web map | BlueMap, 1 render thread. Reachable inside the network at http://192.168.0.101:8100 through the forwarder `ranchrails-map.service` on the wings host | `server-overrides/config/bluemap/` |
 
@@ -261,6 +261,10 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 
 ## Known issues
 
+* The world is on spinning disks (ZFS raidz1, pool `data`). With `sync-chunk-writes=true` (the vanilla default) every
+  chunk save is forced to disk one by one. Chunky made saves faster than that, and players who joined waited behind the
+  backlog: black screen, 0% CPU, 3-4 minute freezes (2026-12-02). Fixed by `sync-chunk-writes=false` in the live
+  server.properties (that file is not in this repo, so set it again on any new server) and by keeping Chunky to the night.
 * With the world mods, 4 achievements don't load (two from When Dungeons Arise, plus `wander_add_map` and
   `give_quest_trader_trade`) because an achievement they hang off isn't there. Nothing else is affected.
 * IDAS (Integrated Dungeons and Structures) was left out on purpose: it requires Quark, which changes a lot
