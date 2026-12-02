@@ -266,7 +266,7 @@ hash = "34a0a64dcc766ebfe0bb2d4ffc4942645b8b0971e7bbd7162695c693f6c66ef7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "56715936d8fc91c4c0e3b99e3eab7416d5324c8c667b0d85107828bfaabb3342"
+hash = "bb2029d0ee6136b61fe83965709e5088322e91d9221a8e4b5efeac0bd314a94a"
 
 [[files]]
 file = "config/progressivestages/stages/brass/progression.toml"
@@ -315,6 +315,10 @@ hash = "2cb87268e92a816ee5c9acc81f796194fd52468d97beea94dc0c22cb2c18719b"
 [[files]]
 file = "config/progressivestages/stages/steel/stage.toml"
 hash = "bf4324d151c9743e73133b7dc2347ac3ca318e50e292146233d637352021ccd5"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "fac32181e80b5b5b92909b615ec4d86c7f2267672b11cf0a372a25ff85f11a86"
 
 [[files]]
 file = "defaultconfigs/ftbranks/ranks.snbt"

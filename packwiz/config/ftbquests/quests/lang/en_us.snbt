@@ -1347,7 +1347,7 @@
 	quest.3498EAEF85D779A5.quest_desc: ["Little grows outside in winter.", "Mushrooms and glow berries grow all year round.", "", "Fill every slot in this row. The bonus then completes by itself."]
 	quest.3498EAEF85D779A5.quest_subtitle: "Set bonus"
 	quest.3498EAEF85D779A5.title: "Winter Basket"
-	quest.34B9AB90D51A034E.quest_desc: ["A Waystone is a teleport point.", "Right-click one to turn it on for you.", "Then any waystone can send you to another one you have used.", "A jump can cost some experience. The list shows the cost.", "Recipe and steps: &aExploring the Valley&r, quest Build a waystone."]
+	quest.34B9AB90D51A034E.quest_desc: ["A Waystone is a teleport point.", "Right-click one to turn it on for you.", "Then any waystone can send you to another one you have used.", "Jumps are free. They cost no experience.", "Recipe and steps: &aExploring the Valley&r, quest Build a waystone."]
 	quest.34B9AB90D51A034E.title: "Waystones"
 	quest.34C1F7BCE9886364.quest_desc: ["Price: 1 Cog (64 Spurs).", "Jars, shelves, a clock, a doormat and pedestals.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.34C1F7BCE9886364.title: "Curio pack"

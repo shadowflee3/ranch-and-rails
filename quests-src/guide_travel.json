@@ -19,7 +19,7 @@
     "A Waystone is a teleport point.",
     "Right-click one to turn it on for you.",
     "Then any waystone can send you to another one you have used.",
-    "A jump can cost some experience. The list shows the cost.",
+    "Jumps are free. They cost no experience.",
     "Recipe and steps: &aExploring the Valley&r, quest Build a waystone."
    ],
    "info": true
