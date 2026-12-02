@@ -653,6 +653,13 @@
    "source": "modrinth",
    "id": "chunky",
    "side": "server"
+  },
+  {
+   "group": "Server",
+   "name": "Log Begone",
+   "source": "modrinth",
+   "id": "log-begone",
+   "side": "server"
   }
  ]
 }

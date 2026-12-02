@@ -660,6 +660,11 @@ hash = "3fbfa85d446a60e74c15461c1bf666e7f4b8fedcfa346e8aaa7b328973068799"
 metafile = true
 
 [[files]]
+file = "mods/log-begone.pw.toml"
+hash = "7d8f12b1b48d853286fde7687822faef7510f067801bd23fbee5c70500cf699a"
+metafile = true
+
+[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "84fc8837d34e3bf3acc3e7f8f3ade094aae0f45fa704ecfdae75a2a986bffe26"
 metafile = true

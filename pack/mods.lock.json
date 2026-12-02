@@ -1513,6 +1513,20 @@
    "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
    "side": "server",
    "wanted_by": "pack"
+  },
+  {
+   "name": "Log Begone",
+   "group": "Server",
+   "source": "modrinth",
+   "id": "log-begone",
+   "version": "1.0.3",
+   "type": "release",
+   "date": "2024-08-08",
+   "file": "logbegone-neoforge-1.21.1-1.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/9ON3zv6e/versions/1OrkaiPD/logbegone-neoforge-1.21.1-1.0.3.jar",
+   "sha1": "ee401552a031798993fffb7c9761742bdf6789e8",
+   "side": "server",
+   "wanted_by": "pack"
   }
  ]
 }
