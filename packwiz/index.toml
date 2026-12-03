@@ -608,11 +608,6 @@ hash = "3bc3599cc95c8b326a5744ec720f31d0141764addfca8d8e8f239359b9817f2d"
 metafile = true
 
 [[files]]
-file = "mods/hilt.pw.toml"
-hash = "4b32a42783d2062b294ba0a1bddfbace89dfc25fe35e7f00f527cd707c6900ac"
-metafile = true
-
-[[files]]
 file = "mods/immersiveengineering.pw.toml"
 hash = "1eb5f0c381938947a0e6e2927731142d8c18e02451483ff40a12eedfe6b0a183"
 metafile = true
@@ -720,11 +715,6 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "6aa26656e73101e2366c614a1dae865595e2b3029ecc6679878ad108bf62cc1d"
-metafile = true
-
-[[files]]
-file = "mods/modern-foundry-unofficial-tinkers-construct-port.pw.toml"
-hash = "f98766d9f1aa23073d3e9050a9af34c59108e5c67ae62b257770df75e016899a"
 metafile = true
 
 [[files]]

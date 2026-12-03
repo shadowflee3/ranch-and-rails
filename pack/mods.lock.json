@@ -1527,35 +1527,6 @@
    "sha1": "ee401552a031798993fffb7c9761742bdf6789e8",
    "side": "server",
    "wanted_by": "pack"
-  },
-  {
-   "name": "Modern Foundry (unofficial Tinkers' Construct port)",
-   "group": "Tools",
-   "source": "url",
-   "id": "modern-foundry-4.1.8-built",
-   "version": "1.21.1-4.1.8-NeoForge",
-   "type": "release",
-   "date": "2026-10-16",
-   "file": "ModernFoundry-1.21.1-4.1.8-NeoForge.jar",
-   "url": "https://raw.githubusercontent.com/shadowflee3/ranch-and-rails/06d305b78294f35b2f67d798d33465e95098cf64/jars/modernfoundry/ModernFoundry-1.21.1-4.1.8-NeoForge.jar",
-   "sha1": "659738073979a86fa5d1a2093fc16098af3b59e0",
-   "side": "both",
-   "wanted_by": "pack",
-   "note": "built unchanged from upstream tag v4.1.8 (see jars branch README)"
-  },
-  {
-   "name": "Hilt",
-   "group": "Libraries",
-   "source": "modrinth",
-   "id": "hilt",
-   "version": "1.13",
-   "type": "release",
-   "date": "2026-08-17",
-   "file": "Hilt-1.21.1-1.13.jar",
-   "url": "https://cdn.modrinth.com/data/N9hghN3F/versions/IiE1PFla/Hilt-1.21.1-1.13.jar",
-   "sha1": "30bb87a03f5755f4130a034611a8c442d996ed6b",
-   "side": "both",
-   "wanted_by": "pack"
   }
  ]
 }
