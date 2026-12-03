@@ -172,6 +172,7 @@ On a sandbox NeoForge 21.1.268 server, 2026-11-29:
 
 ## Not tested yet (needs a real client)
 
+* Modern Foundry in play: smelting, part building, tool assembly, modifiers. Sandbox only proved boot, worldgen (slime islands) and block load/save.
 * Chunky pausing when a player joins (the test server has no players). Resuming with nobody on, and after a restart, is tested.
 * Client-only mods (Sodium, Iris, Iris Veil Compat, SwemCull, Mouse Tweaks) and the shipping bin texture.
 * Right-click selling and the sunrise payout with a real player.
@@ -401,6 +402,17 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Tom's Simple Storage | 1.21-2.4.2 | 2026-08-30 | both | modrinth |
 | Keybind Atlas | 3.0.0 | 2026-11-11 | client | modrinth |
 | Default Options | 21.1.8+neoforge-1.21.1 | 2026-07-24 | client | modrinth |
+
+### Tools (Tinkers)
+
+Tinkers' Construct has no official 1.21.1 release yet (SlimeKnights plans Mantle and Metalborn first). Added at the owner's request: **Modern Foundry**, an unofficial, independent NeoForge 1.21.1 port by Modern Mods (MIT). Items are under `modernfoundry:` instead of `tconstruct:`.
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Modern Foundry | 1.21.1-4.1.8 (built from upstream tag v4.1.8, unchanged) | 2026-10-16 | both | `jars` branch, `jars/modernfoundry/` |
+| Hilt (its library) | 1.13 | 2026 | both | modrinth |
+
+Why a self-built jar: 4.1.8 is not published on Modrinth/CurseForge, and the newest published build (4.1.6) lacks fixes for Crafting Station item duplication, smeltery saving, and multi-block tools not firing BreakEvent (GriefLogger rollback and claim protection). Built 2026-12-02 with `./gradlew build` (195 upstream tests passed); see `jars/modernfoundry/README.md` on the `jars` branch for the commit and sha1. When the official Tinkers' Construct 1.21.1 ships, plan a switch: the two do not share item ids, so tools made here will not carry over.
 
 ### Worlds and dungeons
 

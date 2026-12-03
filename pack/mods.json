@@ -660,6 +660,21 @@
    "source": "modrinth",
    "id": "log-begone",
    "side": "server"
+  },
+  {
+   "group": "Tools",
+   "name": "Modern Foundry (unofficial Tinkers' Construct port)",
+   "source": "url",
+   "id": "modern-foundry-4.1.8-built",
+   "side": "both",
+   "url": "https://raw.githubusercontent.com/shadowflee3/ranch-and-rails/06d305b78294f35b2f67d798d33465e95098cf64/jars/modernfoundry/ModernFoundry-1.21.1-4.1.8-NeoForge.jar"
+  },
+  {
+   "group": "Libraries",
+   "name": "Hilt",
+   "source": "modrinth",
+   "id": "hilt",
+   "side": "both"
   }
  ]
 }

@@ -1,0 +1,8 @@
+name = "Modern Foundry (unofficial Tinkers' Construct port)"
+filename = "ModernFoundry-1.21.1-4.1.8-NeoForge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/shadowflee3/ranch-and-rails/06d305b78294f35b2f67d798d33465e95098cf64/jars/modernfoundry/ModernFoundry-1.21.1-4.1.8-NeoForge.jar"
+hash-format = "sha1"
+hash = "659738073979a86fa5d1a2093fc16098af3b59e0"
