@@ -108,3 +108,16 @@ const RR_ENTITY_TAGS = { 'ranchrails:fish_mounts': /^aquaculture:[a-z_]+_fish_mo
 ServerEvents.tags('entity_type', event => {
   for (let name in RR_ENTITY_TAGS) event.add(name, RR_ENTITY_TAGS[name])
 })
+
+// Book of Dragons roosts in Biomes O' Plenty biomes. Book of Dragons ships roost biome tags for vanilla and
+// Terralith only, so without this no dragon roosts generate in BOP biomes. Our own picks, matched to each
+// roost type (cliff = high/rugged, cave = windswept hills, glade = old forests, wetland = swamps,
+// barrens = dry lands). Roosts only generate in NEW chunks (the world is pre-generated to 3000 blocks).
+ServerEvents.tags('worldgen/biome', event => {
+  const bop = (l) => l.map(b => 'biomesoplenty:' + b)
+  event.add('bookofdragons:has_roost_cliff', bop(['crag', 'jade_cliffs', 'snowy_maple_woods']))
+  event.add('bookofdragons:has_roost_cave', bop(['highland', 'moor', 'rocky_shrubland', 'field']))
+  event.add('bookofdragons:has_roost_glade', bop(['redwood_forest', 'old_growth_woodland', 'rainforest', 'mystic_grove', 'maple_woods', 'seasonal_forest', 'coniferous_forest', 'tropics']))
+  event.add('bookofdragons:has_roost_wetland', bop(['bayou', 'bog', 'marsh', 'wetland', 'floodplain', 'fungal_jungle']))
+  event.add('bookofdragons:has_roost_barrens', bop(['lush_desert', 'wasteland', 'volcanic_plains', 'dryland', 'scrubland', 'lush_savanna']))
+})

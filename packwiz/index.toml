@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bookofdragons-common.toml"
+hash = "ba6d557586ccb575f3b2fd01bc247175631285c0df1bd28d5051d028f6b32263"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "84290ff75e0c2ac160c44ce3ba6bded792ee2f86e97364b1cd0777405fdc02bb"
 
@@ -354,7 +358,7 @@ hash = "eacaab3a153af64d06cc7607f3376c234647d560146259387a8e1e36a1f5b125"
 
 [[files]]
 file = "kubejs/server_scripts/quest_tags.js"
-hash = "4f07ecb531f951c7433d0873953f2fbe6c1a11675b2f42c6ea3fa70ee255a761"
+hash = "66016b86b16dd4afc1d7a96429971cc94ef1f417f974631aef82a78fa10131c8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
@@ -435,6 +439,11 @@ metafile = true
 [[files]]
 file = "mods/bluemap.pw.toml"
 hash = "d36aea2559def1ae648e8758493d0a5babc74c60e8bbff26e344293c56159d68"
+metafile = true
+
+[[files]]
+file = "mods/book-of-dragons.pw.toml"
+hash = "bd907a9d812c0ac63f75221db177fd2200b4fba0634d35efa159fa24df4ce63f"
 metafile = true
 
 [[files]]
@@ -520,6 +529,11 @@ metafile = true
 [[files]]
 file = "mods/farming-for-blockheads.pw.toml"
 hash = "23c841512334ade9c2c5eabccd106aad4de4e8f0834eaa3999853f895c15825b"
+metafile = true
+
+[[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "b1eb954c40937b8317ddeec1492e0336a421d99dde449cf65f135cde6db3e0ab"
 metafile = true
 
 [[files]]

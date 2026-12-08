@@ -1527,6 +1527,34 @@
    "sha1": "ee401552a031798993fffb7c9761742bdf6789e8",
    "side": "server",
    "wanted_by": "pack"
+  },
+  {
+   "name": "Book of Dragons",
+   "group": "Wildlife",
+   "source": "modrinth",
+   "id": "book-of-dragons",
+   "version": "1.4.2-1.21.1",
+   "type": "release",
+   "date": "2026-11-18",
+   "file": "bookofdragons-1.4.2-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/fJee0CPJ/versions/j1PQ6mlI/bookofdragons-1.4.2-1.21.1.jar",
+   "sha1": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096",
+   "side": "both",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "FAUNA Engine",
+   "group": "Libraries",
+   "source": "modrinth",
+   "id": "fauna-engine",
+   "version": "1.3",
+   "type": "release",
+   "date": "2026-11-18",
+   "file": "faunaengine-1.3+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/94WRYNtT/versions/jSD5oqK8/faunaengine-1.3%2B1.21.1-neoforge.jar",
+   "sha1": "6895a5e4324930dd9538cff249fde2e434f67e58",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }

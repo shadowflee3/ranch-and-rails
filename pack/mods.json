@@ -660,6 +660,20 @@
    "source": "modrinth",
    "id": "log-begone",
    "side": "server"
+  },
+  {
+   "group": "Wildlife",
+   "name": "Book of Dragons",
+   "source": "modrinth",
+   "id": "book-of-dragons",
+   "side": "both"
+  },
+  {
+   "group": "Libraries",
+   "name": "FAUNA Engine",
+   "source": "modrinth",
+   "id": "fauna-engine",
+   "side": "both"
   }
  ]
 }

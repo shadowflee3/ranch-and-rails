@@ -207,6 +207,7 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | Warps | FTB Essentials: admins `/setwarp <name>`, everyone `/warp <name>`, `/listwarps` | |
 | World pre-generation, only overnight (01:00-09:00 Pacific) and only while nobody is online | Chunky + KubeJS `chunky_pause.js`: pauses the moment anyone joins, runs only in the night window with the server empty (checked every 10 s, re-sent every 2.5 min, so it also resumes after the daily restart). Progress is logged once a minute. Admins: `/chunky progress`, `/chunky pause`, `/chunky continue`, `/chunky cancel` | `server-overrides/kubejs/server_scripts/chunky_pause.js`, `server-overrides/config/chunky/config.json`. First task (1.7.0): overworld, square 3000 blocks around spawn (~140k chunks, ~3 h of empty-server time, ~3 GB) |
 | Log spam guard | Log Begone drops log lines containing a listed phrase. Added after the 2026-12-01 freeze, when Sable (Create Aeronautics) wrote ~20 full error reports a second for "Aborting entity get for abnormally large AABB" (66 MB in 20 min). Filtered lines are gone from both the console and latest.log, so remove a phrase while debugging | `server-overrides/config/logbegone.json` (`phrases`) |
+| No fire spread | Game rule `doFireTick false` (set live 2026-12-08, owner request). Fire still burns in place and campfires, furnaces and flint and steel work; it just does not spread or burn blocks away | world game rule (in `level.dat`), not a file in this repo |
 | Web map | BlueMap, 1 render thread. Reachable inside the network at http://192.168.0.101:8100 through the forwarder `ranchrails-map.service` on the wings host | `server-overrides/config/bluemap/` |
 
 **Web map, public address (not done):** `*.ethernode.org` is a wildcard pointing at the Aegis box (184.23.228.150),
@@ -405,6 +406,15 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 ### Tools (Tinkers): removed
 
 Modern Foundry 4.1.8 (an unofficial Tinkers' Construct port, built from upstream tag v4.1.8) was added in 1.8.0 and removed again in 1.8.1 the same evening (2026-12-03 UTC). The owner does not want a mod that could risk world corruption: it is a small, AI-assisted, unofficial port with an uncertain update future, and its items would not carry over to the official Tinkers' Construct. Wait for the official 1.21.1 release. The built jar stays on the `jars` branch for reference.
+
+### Dragons
+
+**Book of Dragons** by MrMagister (How to Train Your Dragon-style dragons: tame, raise, breed by genes, ride with 3D flight), on its **FAUNA Engine**. Dragons only come from **roosts** (cliff, cave, glade, wetland, barrens structures) that generate in NEW chunks, so in this world they are past the 3000-block pre-generated square. Book of Dragons only tags vanilla and Terralith biomes for roosts; `quest_tags.js` adds matching Biomes O' Plenty biomes (our own picks; the third-party BOP compat datapack was not used because it also replaces the roost spawn table with an older copy). `overrides/config/bookofdragons-common.toml`: fire and block breaking stay off (defaults), `strangerReaction = 0.0` so dragons leave SWEM horses and other modded animals alone.
+
+| Mod | Version | Updated | Side | Source |
+| --- | --- | --- | --- | --- |
+| Book of Dragons | 1.4.2-1.21.1 | 2026-11-18 | both | modrinth |
+| FAUNA Engine | 1.3 | 2026-11-18 | both | modrinth |
 
 ### Worlds and dungeons
 
