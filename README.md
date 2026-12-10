@@ -191,7 +191,7 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | Daily restart 05:00 Pacific, warnings at 10/5/1 min | systemd timer `ranchrails-restart.timer` on the wings host (CT 101) running `/root/ranchandrails/daily-restart.sh`; log `/var/log/ranchrails-restart.log` | the script; it also handles the "container hangs after stop" issue |
 | Lag checks | spark: `/spark tps`, `/spark profiler start` / `stop` | admins |
 | Whitelist | vanilla, on; shadowflee and LoveHorses1234 added | `/whitelist add <name>` |
-| Welcome message, starter kit (first join), `/rules` | KubeJS `server_features.js` | `RR_RULES`, `RR_STARTER` at the top of the script |
+| Welcome message, starter kit (first join: bread, torches, bed, Quest Book, Book of Dragons, Engineer's Manual, AE2 Guide), `/rules` | KubeJS `server_features.js` | `RR_RULES`, `RR_STARTER`, `RR_STARTER_BOOKS` at the top of the script. Alex's Mobs gives its own Animal Dictionary. |
 | Tips every 20 min | KubeJS | `RR_TIPS`, `RR_TIP_EVERY` |
 | AFK after 5 min idle, `/afk` | KubeJS (announces only, no kick) | `RR_AFK_AFTER` |
 | Daily login reward: a Sprocket, plus a Cog every 7th day in a row (Pacific days) | KubeJS | `RR_DAILY`, `RR_DAILY_STREAK` |
