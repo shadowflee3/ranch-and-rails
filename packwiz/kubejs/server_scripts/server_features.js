@@ -23,6 +23,9 @@ const RR_TIPS = [
 const RR_TIP_EVERY = 20 * 60 * 20   // ticks between tips (20 minutes)
 const RR_AFK_AFTER = 5 * 60 * 20    // ticks idle before someone is AFK (5 minutes)
 const RR_STARTER = [['minecraft:bread', 16], ['minecraft:torch', 16], ['minecraft:white_bed', 1]]
+// Guide books given on first join (owner request 2026-12-09). Not listed: alexsmobs:animal_dictionary (Alex's Mobs gives it
+// itself, amc.json giveBookOnStartup), numismatics:banking_guide (a crafting tool, not a book), mekanism:dictionary (a tool).
+const RR_STARTER_BOOKS = [['ftbquests:book', 1], ['bookofdragons:book_of_dragons', 1], ['immersiveengineering:manual', 1], ['ae2:guide', 1]]
 const RR_DAILY = [['numismatics:sprocket', 1]]          // every day (16 Spurs)
 const RR_DAILY_STREAK = [['numismatics:cog', 1]]        // extra on every 7th day in a row (64 Spurs)
 const RR_RACE_PRIZES = [[['numismatics:cog', 1]], [['numismatics:sprocket', 2]], [['numismatics:sprocket', 1]]]
@@ -43,8 +46,9 @@ PlayerEvents.loggedIn(event => {
   if (first) {
     p.persistentData.putBoolean('rr_joined', true)
     rrGive(p, RR_STARTER)
+    rrGive(p, RR_STARTER_BOOKS)
     p.server.tell(Text.gold(`Welcome to Ranch & Rails, ${p.username}!`))
-    p.tell(Text.green('Here is a starter kit: bread, torches and a bed.'))
+    p.tell(Text.green('Here is a starter kit: bread, torches, a bed, your Quest Book and guide books (Book of Dragons, Engineer\'s Manual, AE2 Guide).'))
   } else {
     p.tell(Text.gold(`Welcome back, ${p.username}!`))
   }

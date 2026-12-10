@@ -366,7 +366,7 @@ hash = "7339a7330581683613c28544bebea2239b818c704941fae36b17d00b01665c52"
 
 [[files]]
 file = "kubejs/server_scripts/server_features.js"
-hash = "7df0bfb7a0d1906ba22628d825689fd24c0de98374ab107ba756082b5adb94e6"
+hash = "5d3744f57fb04c745eb5cd2060eee137b2c287c96f1c9a66eb4f27da64658d43"
 
 [[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
