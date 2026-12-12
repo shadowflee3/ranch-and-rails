@@ -412,6 +412,8 @@ Modern Foundry 4.1.8 (an unofficial Tinkers' Construct port, built from upstream
 
 **Book of Dragons** by MrMagister (How to Train Your Dragon-style dragons: tame, raise, breed by genes, ride with 3D flight), on its **FAUNA Engine**. Dragons only come from **roosts** (cliff, cave, glade, wetland, barrens structures) that generate in NEW chunks, so in this world they are past the 3000-block pre-generated square. Book of Dragons only tags vanilla and Terralith biomes for roosts; `quest_tags.js` adds matching Biomes O' Plenty biomes (our own picks; the third-party BOP compat datapack was not used because it also replaces the roost spawn table with an older copy). `overrides/config/bookofdragons-common.toml`: fire and block breaking stay off (defaults), `strangerReaction = 0.0` so dragons leave SWEM horses and other modded animals alone.
 
+**Quest chapter "Dragons"** (side group, `quests-src/dragons.json`, 25 quests): Book, Viking Anvil and Hooligan trades, roost maps, finding a roost, reading what a wild dragon asks, riding out the bucking, taming, flying, whistle and Rattle-Staff, a home Dragon Roost, bonding, scales and scalemail, Night Fury, and "tame every species" as the capstone. Almost every task is one of Book of Dragons' own advancements, so the game checks it. Facts in the text were read from the mod jar (recipes, trades, lang). `pack/registered-*.json` were re-dumped 2026-12-12 so the checker knows the mod's ids.
+
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
 | Book of Dragons | 1.4.2-1.21.1 | 2026-11-18 | both | modrinth |

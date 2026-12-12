@@ -95,6 +95,8 @@
 	chapter.55FFA17280BC31D7.title: "AE2 Basics"
 	chapter.57913337478DA9AA.chapter_subtitle: ["Parts for Create Aeronautics"]
 	chapter.57913337478DA9AA.title: "Airship"
+	chapter.581D46D615FD05C8.chapter_subtitle: ["Find a roost, win a dragon's trust, and fly."]
+	chapter.581D46D615FD05C8.title: "Dragons"
 	chapter.592CFE850ADD36C7.chapter_subtitle: ["Furniture sets, lamps, curtains, art and plants. Whole-house packs for big coins"]
 	chapter.592CFE850ADD36C7.title: "Decor Shop"
 	chapter.5F0013BF3C50C162.chapter_subtitle: ["Decorate the inside: kitchen, living room, bedroom, bathroom, lights, art and plants"]
@@ -193,10 +195,14 @@
 	quest.0306C1F7DCA1BFD3.title: "Nether Quartz"
 	quest.03172733EC88C04D.quest_desc: ["Fill the kettle with a water bucket. Put fuel in the oven.", "Add Hops, a dried grain and Yeast. Press the timer button.", "Brewing takes 1 minute. Parts act up while it brews.", "Reward: a &eSentry Armor Trim&r template. You need it for whiskey."]
 	quest.03172733EC88C04D.title: "Brew a beer"
+	quest.032B7883C8A02621.quest_desc: ["When it lets you, climb on.", "It will buck to throw you off.", "Hold on until it calms down."]
+	quest.032B7883C8A02621.title: "Ride it out"
 	quest.0340A247B3DDC93B.quest_desc: ["Pipes do not pull by themselves.", "Sneak + right-click a pipe end with a Configurator to change it.", "&ePull&r takes things out of the block. &ePush&r only puts things in.", "Or skip pulling: let the machine auto-eject into the pipe.", "Transporter: items. Mechanical Pipe: liquids. Pressurized Tube: chemicals."]
 	quest.0340A247B3DDC93B.title: "Pipes: push and pull"
 	quest.03CBDF56D37DCD4C.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.03CBDF56D37DCD4C.title: "Apple"
+	quest.03D94831B99467DE.quest_desc: ["A fireproof cloth woven from dragon scales.", "Craft: 8 dragon scales around 1 slime ball.", "Lava and fire can't burn it."]
+	quest.03D94831B99467DE.title: "Fireproof Scalemail"
 	quest.03F1E07D3DF79C09.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.03F1E07D3DF79C09.title: "White Jungle Grapes"
 	quest.04017895817B9B6E.quest_desc: ["Price: 1 Cog (64 Spurs).", "Farm \\& Charm Dungarees to wear.", "And a Scarecrow to stand in your field.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
@@ -244,6 +250,8 @@
 	quest.05D9A65AC8DC1085.quest_desc: ["Huge ore veins hide under the ground. You cannot mine them by hand.", "Use &eSurvey Tools&r on stone or dirt. They point toward a vein.", "Walk a little and test again to close in.", "Then place a &eCore Sample Drill&r and give it power.", "Right-click the drill to take the &ecore sample&r.", "It lists the ores in the vein."]
 	quest.05D9A65AC8DC1085.quest_subtitle: "Survey Tools and Core Sample Drill"
 	quest.05D9A65AC8DC1085.title: "Find a mineral vein"
+	quest.05F4DD776090670C.quest_desc: ["Fire your dragon's breath from its back.", "Dragon fire does not burn blocks or start fires on this server."]
+	quest.05F4DD776090670C.title: "Fire!"
 	quest.05F63DF81CD1CA3D.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full.", "", "An Iron Sheet on a belt. Deployers add a Cogwheel, a Shaft and a Brass Nugget."]
 	quest.05F63DF81CD1CA3D.title: "Gyroscopic Mechanism"
 	quest.060C85FA15FA80EF.quest_desc: ["Treats keep a horse happy.", "", "Fill every slot in this row. The bonus then completes by itself."]
@@ -297,6 +305,9 @@
 	quest.078E17A8A4A2D85F.title: "First ride"
 	quest.0795B398AB9E68F4.quest_desc: ["Price: 2 Sprockets (32 Spurs).", "Barley, oat, lettuce, strawberry and tomato.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.0795B398AB9E68F4.title: "Farm \\& Charm seeds"
+	quest.07A204FE4613A3FF.quest_desc: ["Keep doing what it asks until it is yours.", "Every dragon has its own way to be won over. Read the book.", "Well done, Viking!"]
+	quest.07A204FE4613A3FF.quest_subtitle: "Your first dragon"
+	quest.07A204FE4613A3FF.title: "Dragon Tamer"
 	quest.07AA2D694EE4E8B9.quest_desc: ["A &6Mechanical Harvester&r cuts ripe crops and replants them.", "It only works while it is moving on a contraption.", "Glue a row of harvesters to an arm on a Mechanical Bearing.", "Plant crops in a circle under the arm and let it sweep.", "Tip: a Mechanical Plough on the arm tills dirt as it passes."]
 	quest.07AA2D694EE4E8B9.title: "Auto harvest"
 	quest.07ABD1EE65D89BF1.quest_desc: ["Have one in your inventory. You keep it."]
@@ -507,6 +518,8 @@
 	quest.1020E02549F325E4.title: "Pantry Bundle"
 	quest.1025A640C96ECB04.quest_desc: ["Hand in 8.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.1025A640C96ECB04.title: "Raw Beef"
+	quest.1027C09E02855F77.quest_desc: ["Put a normal saddle on your dragon.", "Climb on and take off.", "Start slow. Flying takes practice."]
+	quest.1027C09E02855F77.title: "Take off"
 	quest.1039D9B3BF75BC3F.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.1039D9B3BF75BC3F.title: "Bread"
 	quest.10413388FB43002B.quest_desc: ["You caught every fish in the valley.", "", "Prize: 3 &6Neptune's Bounty&r chests. Open them for Neptunium.", "Also a Nether Star Hook and a Heart of the Sea."]
@@ -533,6 +546,8 @@
 	quest.1121E429F302393F.title: "48 Clay"
 	quest.11310E0186D7232D.quest_desc: ["Armor needs a full set of &eAdventure&r tack on the horse first.", "Each tier is crafted from the one before it.", "Leather and Cloth: basic protection. Copper: heals when badly hurt.", "Iron: no damage from cactus or berry bushes. Gold: frost walk on water.", "Diamond: fireproof and walks on lava. Netherite: the toughest.", "Amethyst: your horse can fly."]
 	quest.11310E0186D7232D.title: "Horse armor"
+	quest.11378CBE1E8347F4.quest_desc: ["The Rattle-Staff gives orders to your dragons.", "Shift+right-click a dragon to bind it.", "Click: follow, move, stand down. Hold: sit, attack, or roost here.", "Craft: iron ingot, iron nugget, 3 bones, 3 sticks."]
+	quest.11378CBE1E8347F4.title: "Rattle-Staff"
 	quest.1156B700AA263ADA.quest_desc: ["Craft it from a book and a lever.", "It has a page for every machine and every item in the mod.", "Big machines are shown as a 3D picture.", "You can step through the picture layer by layer.", "Click a coloured word to jump to that page.", "When a quest says 'see the manual', this is the book it means."]
 	quest.1156B700AA263ADA.title: "The Engineer's Manual"
 	quest.117D7D5562B71BB6.quest_desc: ["Have one in your inventory. You keep it."]
@@ -668,6 +683,8 @@
 	quest.177CD08098A1A4F7.title: "Mooshroom Plushie"
 	quest.17855EE0F3FB28C5.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.17855EE0F3FB28C5.title: "Carrot"
+	quest.17AABF7F63B7820A.quest_desc: ["Hooligans sell dragon things for emeralds.", "They buy fish and meat, and sell the Book of Dragons.", "A Hooligan Drifter also wanders by now and then, like a wandering trader."]
+	quest.17AABF7F63B7820A.title: "Meet the Hooligans"
 	quest.17D504EF45B69419.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.17D504EF45B69419.title: "Oat Beer"
 	quest.17F51FA9A45298D4.quest_desc: ["Have one in your inventory. You keep it."]
@@ -686,6 +703,8 @@
 	quest.182AA89946F84C25.title: "Energized Smelter"
 	quest.18456230F658BABB.quest_desc: ["Price: 2 Sprockets (32 Spurs).", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.18456230F658BABB.title: "64 Birch Logs"
+	quest.1861BF0B568D9BA7.quest_desc: ["Wild dragons live at roosts out in the wild.", "Roosts are in new land, far from spawn. Pack food and a bed.", "Each roost type sits in its own kind of land: caves, glades, wetlands, barrens and cliffs.", "A roost map makes this much easier."]
+	quest.1861BF0B568D9BA7.title: "On the trail"
 	quest.189154A82A34F56A.quest_desc: ["Hand in 16.", "You get paid right away. It pays more than the Shipping Bin.", "", "Rice grows in shallow water."]
 	quest.189154A82A34F56A.title: "Rice"
 	quest.189EA92D9EAAF9EA.quest_desc: ["Have one in your inventory. You keep it."]
@@ -713,6 +732,8 @@
 	quest.191472ACCE870BF8.title: "Town square"
 	quest.192C63C11C86E9A6.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.192C63C11C86E9A6.title: "Mechanical Drill"
+	quest.194377D26D315CB6.quest_desc: ["Look at a wild dragon to read what it wants.", "It may want you to stand still, come slowly, pet it, brush it, share a meal or bring prey.", "When it asks, hold out your hand.", "Dragons eat meat and fish. Each has a favorite and a food it refuses."]
+	quest.194377D26D315CB6.title: "Give it what it asks"
 	quest.1963A494E95EA2D7.quest_desc: ["Price: 3 Sprockets (48 Spurs).", "Flower boxes, planters and pots.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.1963A494E95EA2D7.title: "Plant pack"
 	quest.196A8E6D19D9B263.quest_desc: ["Take your horse out of the arena.", "Horses swim on their own in deep water. Swimming is slow.", "A fall of 9 blocks or more hurts the horse.", "The &eTrail Riding&r chapter has the long rides. It pays for them too."]
@@ -788,6 +809,8 @@
 	quest.1C7B4041D27C4D6D.quest_desc: ["Money is coins. The smallest coin is the Spur.", "Bevel = 8 Spurs. Sprocket = 16. Cog = 64.", "Crown = 512. Sun = 4096.", "", "You earn coins from quests and from the &6Shipping Bin&r.", "Spend them in the &eShop&r chapters."]
 	quest.1C7B4041D27C4D6D.quest_subtitle: "Coins"
 	quest.1C7B4041D27C4D6D.title: "How money works"
+	quest.1CC2C657D46B71B9.quest_desc: ["Fill in every dragon's page in the Book of Dragons."]
+	quest.1CC2C657D46B71B9.title: "Dragon Master"
 	quest.1CCB153D561259FB.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.1CCB153D561259FB.title: "Strad Wine"
 	quest.1CE5876A731092CE.quest_desc: ["Cones mark out a riding pattern.", "Recipe: 3 dried kelp and 1 dye make 4 cones. Any color works.", "Try a line of cones and weave through them at a trot.", "Then try it at a canter.", "Tip: press &eN&r to steer with A and D. The mouse then only looks around."]
@@ -805,6 +828,8 @@
 	quest.1D860141D1C729E6.quest_desc: ["&6Brass&r is copper and zinc mixed with heat.", "Zinc ore is found underground, like iron.", "Put copper and zinc ingots in a Basin with a fed Blaze Burner below it.", "The Mixer above turns each pair into 2 brass.", "Tip: press some brass into sheets right away. You will need them."]
 	quest.1D860141D1C729E6.quest_subtitle: "Copper and zinc"
 	quest.1D860141D1C729E6.title: "Brass"
+	quest.1D945BCEFF3BB5F8.quest_desc: ["The whistle calls your dragon to you.", "Craft: 2 bones and 1 iron nugget.", "Right-click your tamed dragon to bind it.", "It only works outside, in the Overworld."]
+	quest.1D945BCEFF3BB5F8.title: "Dragon Whistle"
 	quest.1D9F687E3F4CE1DD.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.1D9F687E3F4CE1DD.title: "Fence Tool"
 	quest.1DA28E4A0C508CE8.quest_desc: ["Farm \\& Charm oat is for the kitchen. SWEM oat is for horses."]
@@ -842,6 +867,8 @@
 	quest.1E6D488C0685DB31.title: "Antimatter"
 	quest.1E71E08A87EF9C96.quest_desc: ["Solar Generators make power from sunlight.", "Craft Solar Panels first. Three panels go into one generator.", "They need open sky and only work in the day.", "Tip: add an Energy Cube so your machines get through the night."]
 	quest.1E71E08A87EF9C96.title: "Solar power"
+	quest.1E780E9A419D4406.quest_desc: ["Give your dragons a home at the ranch.", "Craft: 2 sticks and 3 hay bales.", "Then use the Rattle-Staff (hold) to tell them to roost there."]
+	quest.1E780E9A419D4406.title: "Dragon roost at home"
 	quest.1E8A2CF9A0ED97E1.quest_desc: ["Now make the farm work for your horses.", "Plant &6timothy&r under a harvester arm. It gives timothy bushels.", "4 bushels around 1 string make a Timothy Bale for the barn.", "Oats and alfalfa work the same way.", "Later, Mechanical Crafters can craft the bales for you."]
 	quest.1E8A2CF9A0ED97E1.quest_subtitle: "Hay for the horses"
 	quest.1E8A2CF9A0ED97E1.title: "Automatic feed"
@@ -1358,6 +1385,8 @@
 	quest.3507268AE70C8C4A.quest_desc: ["A &6Vendor&r is a shop that runs while you are away.", "It is made from parts of this chapter.", "Top to bottom: Framed Glass, Brass Casing, Electron Tube.", "Cut Framed Glass from glass in a stonecutter.", "The Market chapter shows how to run the shop. See Open a shop there."]
 	quest.3507268AE70C8C4A.quest_subtitle: "For the Numismatics Vendor"
 	quest.3507268AE70C8C4A.title: "Shop parts"
+	quest.350937917A6752B3.quest_desc: ["Dragon plushies are made from wool, string and scales.", "Your dragon may like to play with it."]
+	quest.350937917A6752B3.title: "A friend to hug"
 	quest.350A4C8CCDCF317A.quest_desc: ["Monsters come out at night.", "Build a small hut with a door before dark.", "", "A bed is 3 wool and 3 planks. Shear or hunt sheep for wool.", "Sleeping in a bed sets your spawn point.", "The reward is a red sleeping bag. 3 wool of any one color make another."]
 	quest.350A4C8CCDCF317A.title: "A roof for the night"
 	quest.35179E1CCA6C0280.quest_desc: ["Villagers trade for emeralds.", "Villages have beds, farms and often a waystone.", "Bring one emerald home to finish this quest.", "Sell a villager some crops, or look in the village chests.", "Tip: put a waypoint on every village you find."]
@@ -1396,6 +1425,8 @@
 	quest.360B09C5E01137DD.title: "Leg Wraps"
 	quest.360B87F1F9016658.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.360B87F1F9016658.title: "Barley Seeds"
+	quest.36175426D065F905.quest_desc: ["Dragons come in classes, like Strike, Boulder and Stoker.", "See one dragon of each class."]
+	quest.36175426D065F905.title: "Every class"
 	quest.361C0CCACCB71B1E.quest_desc: ["Hand in 2.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.361C0CCACCB71B1E.title: "Andesite Propeller"
 	quest.362244022FF49863.quest_desc: ["The &eHot Air Burner&r fills the balloon above it.", "It only runs with a redstone signal.", "A stronger signal makes more hot air.", "Lift gets weaker the higher you go. So the ship floats at one height.", "More heat means higher. Less heat means lower.", "Recipe: Iron Sheets, a Block of Coal, Andesite Alloy and Redstone."]
@@ -1445,6 +1476,8 @@
 	quest.373389F37E365153.title: "Baked Potato"
 	quest.3747ACA7D5AEED44.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.3747ACA7D5AEED44.title: "Dolphin Plushie"
+	quest.374FB82C565A8058.quest_desc: ["Keep watching one kind of dragon.", "Fill most of its chapter in the book.", "The book tells you its favorite food and what it hates."]
+	quest.374FB82C565A8058.title: "Know one well"
 	quest.3762D6B860B9790D.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.3762D6B860B9790D.title: "Spruce Sapling"
 	quest.3781B53714983400.quest_desc: ["Shops want exact coins. A Cog will not pay a 2 Sprocket price.", "You cannot craft coins into other coins.", "Use the square &ecoin change&r quests just below. They are free.", "You can repeat them as often as you like."]
@@ -1727,6 +1760,8 @@
 	quest.43230B52F450A9D0.title: "Your first ME network"
 	quest.4326A332274946A2.quest_desc: ["This tower boils liquid with the heat of the sun.", "Base: 4 x 4 Thermal Evaporation Blocks. Walls: 3 to 18 blocks tall, hollow.", "Put the Controller and 2 Valves in the walls, not on an edge.", "Water in gives brine. Brine in a second tower gives lithium.", "Taller and hotter is faster.", "Tip: Advanced Solar Generators on the top corners add heat."]
 	quest.4326A332274946A2.title: "Thermal Evaporation Plant"
+	quest.4339FF917D2F47BC.quest_desc: ["The rarest dragon of all.", "Fast, smart and hard to win over.", "Read its chapter in the book before you try."]
+	quest.4339FF917D2F47BC.title: "Night Fury"
 	quest.433A65415C18F5DD.quest_desc: ["Most Bakery breads are baked in the Farm \\& Charm stove.", "You need dough and yeast first.", "The &6Kitchen and Bakery&r chapter shows each step.", "", "Fill every slot in this row. The bonus then completes by itself."]
 	quest.433A65415C18F5DD.quest_subtitle: "Set bonus"
 	quest.433A65415C18F5DD.title: "Bread Shelf"
@@ -1753,6 +1788,9 @@
 	quest.442115B95B37396D.title: "Copper Ingot"
 	quest.4430A6617CEB76F8.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.4430A6617CEB76F8.title: "Mixed Salad"
+	quest.44459402084984B0.quest_desc: ["Everything you learn about dragons goes in this book.", "New players get one when they first join.", "Lost it? A Hooligan villager trades one for 1 iron ingot.", "Tip: Shift+right-click your tamed dragon with the book to see its details."]
+	quest.44459402084984B0.quest_subtitle: "Start here"
+	quest.44459402084984B0.title: "The Book of Dragons"
 	quest.444BDCFA6665ABE9.quest_desc: ["A full year of farming.", "Bring a big harvest.", "", "Reward: the Neptunium Hoe.", "Farmland tilled with it stays wet."]
 	quest.444BDCFA6665ABE9.quest_subtitle: "Chapter capstone"
 	quest.444BDCFA6665ABE9.title: "Harvest festival"
@@ -2099,6 +2137,8 @@
 	quest.52E2D9415D7AB042.title: "Andesite Alloy"
 	quest.52E6803501EB1BF8.quest_desc: ["Tritium is the other half of fusion fuel. It is made from lithium.", "A Rotary Condensentrator turns liquid lithium into a gas.", "Pipe the gas into a &eSolar Neutron Activator&r. It becomes tritium.", "The Activator needs open sky and only works in the day."]
 	quest.52E6803501EB1BF8.title: "Tritium"
+	quest.530618D51FECBF84.quest_desc: ["Spend time with your dragon. Feed it, ride it, keep it company.", "Its bond grows: wild, curious, tolerant, friendly, devoted, bonded.", "Higher bond unlocks orders, a chest and new moves.", "Check its bond in the book."]
+	quest.530618D51FECBF84.title: "True Bond"
 	quest.532D96F98F97CF85.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.532D96F98F97CF85.title: "Water Trough"
 	quest.532DA26A6C97C7B9.quest_desc: ["Have one in your inventory. You keep it."]
@@ -2114,6 +2154,8 @@
 	quest.538D9F97F18213A2.title: "Diesel Generator"
 	quest.53B7675E8E93B579.quest_desc: ["&eCompacting&r presses items into their packed form.", "The basic one only does 2x2 recipes.", "Advanced also does 3x3, like ingots into blocks.", "&eVoid&r destroys the items you pick in its filter.", "&6Careful:&r voided items are gone for good."]
 	quest.53B7675E8E93B579.title: "Compacting and Void"
+	quest.53C4CA25576C4E25.quest_desc: ["Dodge to the side while flying.", "Handy when something shoots at you."]
+	quest.53C4CA25576C4E25.title: "Dodge"
 	quest.53C94FBC256637C9.quest_desc: ["A Storage Terminal shows every item in the network.", "Place it on a connected chest.", "Needs glowstone, so it comes after a Nether trip."]
 	quest.53C94FBC256637C9.title: "See everything"
 	quest.53E8A6CCF84AC72B.quest_desc: ["Have one in your inventory. You keep it."]
@@ -2184,6 +2226,8 @@
 	quest.564ED89051FBBA0E.title: "Iron Mechanical Component"
 	quest.566506A6C21A7149.quest_desc: ["Tier upgrades make a placed chest or barrel bigger.", "Use one on the block. The items stay inside.", "&eBasic to Iron&r: 8 iron ingots and a lever.", "The &eBasic Tier Upgrade&r turns a vanilla chest into a sophisticated one.", "Have any Basic to Iron upgrade to finish this quest."]
 	quest.566506A6C21A7149.title: "Tier upgrades"
+	quest.5688757AC91F076D.quest_desc: ["The Viking Anvil is the job block of the &eHooligan&r villager.", "Place it near a villager with no job and it becomes a Hooligan.", "Craft: 1 iron block, 1 iron ingot and 3 logs (any wood)."]
+	quest.5688757AC91F076D.title: "Viking Anvil"
 	quest.569708711E2BF141.quest_desc: ["Hand in 16.", "You get coins right away. The big prize comes when the bundle is full."]
 	quest.569708711E2BF141.title: "Gold Ingot"
 	quest.56A19F09A78EC5F4.quest_desc: ["The house looks lovely.", "Prize: a Panda and a Cat plushie to start your shelf.", "Also fabric, stuffing and thread. Sew more at a &6Sewing Machine&r.", "And an hourglass, a wind vane, flower boxes and a hammock.", "The backpack upgrade is a Carpenter's Table you can carry."]
@@ -2415,6 +2459,8 @@
 	quest.5ECF060703152137.quest_desc: ["Coal coke comes from a Coke Oven.", "Steel comes from a Blast Furnace. Any mod's steel makes the rods and plates.", "", "Fill every slot in this row. The bonus then completes by itself."]
 	quest.5ECF060703152137.quest_subtitle: "Set bonus"
 	quest.5ECF060703152137.title: "Foundry"
+	quest.5ED20C21F57967D9.quest_desc: ["Watch a dragon for a while.", "The book writes down what you learn: what it eats, what it likes and how to tame it.", "Open the book to read it."]
+	quest.5ED20C21F57967D9.title: "Taking notes"
 	quest.5EF013822B585B32.quest_desc: ["A foal grows up in about 30 minutes.", "It follows adult horses around. You can lead it and tie it up.", "You cannot ride a foal or put tack on it.", "It eats and drinks like the others, so keep hay and water close.", "The halter is white. Craft it with any dye to change the color.", "A halter is only for looks. A lead does the leading."]
 	quest.5EF013822B585B32.title: "Raising a foal"
 	quest.5EF56E7AC3015ACB.quest_desc: ["Spring: carrot, potato, onion, sweet berries.", "Summer: wheat, melon, sugar cane, cocoa, tomato, rice.", "Autumn: wheat, pumpkin, beetroot, carrot, cabbage, onion, rice.", "Winter: cabbage, sweet berries.", "All year: mushrooms, nether wart, glow berries.", "Out of season, a crop still grows, but very slowly."]
@@ -2439,6 +2485,8 @@
 	quest.5FA04EBCD40030FB.title: "Netherite Horse Armor"
 	quest.5FB00648A3CBDB54.quest_desc: ["Hand in 2.", "You get paid right away. It pays more than the Shipping Bin."]
 	quest.5FB00648A3CBDB54.title: "Red Wine"
+	quest.5FB37B6B18E6FF8B.quest_desc: ["Just look at a dragon.", "Your book fills in as you watch it."]
+	quest.5FB37B6B18E6FF8B.title: "We Have Dragons!"
 	quest.5FD2B67300DD6E84.quest_desc: ["Feeders keep hay tidy. Horses walk to them when hungry.", "Paddock Feeder: 2 planks and 2 iron bars. It holds 3 bales.", "Slow Feeder: 5 sticks, 3 dried kelp, 1 dye. It holds 1 bale.", "Right-click a feeder with a SWEM bale to fill it.", "Horses look for food and water within 15 blocks."]
 	quest.5FD2B67300DD6E84.title: "Hay feeders"
 	quest.5FDBD537F30E8F9C.quest_desc: ["Raw food fills very little.", "Cook meat in a furnace or on a campfire.", "Three wheat in a row makes bread.", "", "A flint knife is flint on top of a stick.", "Cut grass with a knife to get straw."]
@@ -2532,6 +2580,8 @@
 	quest.633F503FB21AC050.title: "Cow Plushie"
 	quest.635FD31691CF4FD3.quest_desc: ["Silver XC jumps are the next set of designs.", "Recipe: 2 wooden fences, 2 iron ingots, 2 logs.", "There is a diagonal version of every XC jump too.", "Work up to these once your horse has a few Jump levels."]
 	quest.635FD31691CF4FD3.title: "Bigger fences"
+	quest.638EFC3A4222CEAD.quest_desc: ["Step inside the roost.", "Move slowly. The dragons are watching you.", "Tip: put a waystone near the roost so you can come back."]
+	quest.638EFC3A4222CEAD.title: "Roost Discoverer"
 	quest.63A63EE282996C00.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.63A63EE282996C00.title: "Red Grouper"
 	quest.63B57C88F0FB9C6F.quest_desc: ["A brush is a wooden slab on top of dried kelp.", "You got dried kelp when you tamed your horse.", "Use the brush on your horse once a day.", "", "It builds &eaffinity&r, the bond between you.", "A horse with more affinity bucks and refuses less."]
@@ -2560,6 +2610,8 @@
 	quest.645EDA90A305AE53.title: "Witch Plushie"
 	quest.6469094B78A8F285.quest_desc: ["A fair swap. No fee.", "You can do this as many times as you like.", "The top row makes small coins. The bottom row makes big coins.", "A Bank Terminal does the same job. &eYour first Cog&r gives you one."]
 	quest.6469094B78A8F285.title: "Change: 1 Bevel into 8 Spurs"
+	quest.6484AB79B26AFFCF.quest_desc: ["Dragons drop scales. Pick them up near roosts and pens.", "Any kind of scale counts."]
+	quest.6484AB79B26AFFCF.title: "Dragon scales"
 	quest.64CE2D32A03E83B2.quest_desc: ["The dynamo turns spinning into power.", "It only works with this mod's own windmill and water wheel.", "Create shafts will not turn it.", "Place the dynamo first. Then put the mill on its face.", "Put a connector on the dynamo and run a wire to your machines."]
 	quest.64CE2D32A03E83B2.quest_subtitle: "Spin in, power out"
 	quest.64CE2D32A03E83B2.title: "Kinetic Dynamo"
@@ -3040,6 +3092,9 @@
 	quest.79B7421D322427B2.title: "Vegetable patch"
 	quest.79BC4AB83023B053.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.79BC4AB83023B053.title: "Atlantic Cod"
+	quest.79F4B2E3F51D0791.quest_desc: ["Tame one of every kind of dragon.", "You are now a true dragon master of the ranch.", "Congratulations!"]
+	quest.79F4B2E3F51D0791.quest_subtitle: "The last dragon quest"
+	quest.79F4B2E3F51D0791.title: "The Soul of a Dragon"
 	quest.7A36EED6A2914A98.quest_desc: ["Baked goods from the Bakery mod.", "", "Collect every item in this row. The bonus then completes by itself."]
 	quest.7A36EED6A2914A98.quest_subtitle: "Row reward"
 	quest.7A36EED6A2914A98.title: "Bakery Window"
@@ -3093,6 +3148,8 @@
 	quest.7BD31971918F5773.title: "Front porch"
 	quest.7BE0ABDE6DA9F936.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.7BE0ABDE6DA9F936.title: "Linzer Tart"
+	quest.7BF308834CEBF953.quest_desc: ["A roost map points to the nearest dragon roost of its kind.", "Right-click it to find the roost.", "Hooligans sell them as they level up: Cave, then Glade, Wetland, then Barrens and Cliff.", "Each costs 20 emeralds plus something extra."]
+	quest.7BF308834CEBF953.title: "Roost map"
 	quest.7BF44C46572AD6A4.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.7BF44C46572AD6A4.title: "Mechanical Harvester"
 	quest.7C2D57EB2CE453C8.quest_desc: ["The Tackle Box stores your fishing gear.", "Put a rod in its rod slot.", "Then add a hook, bait, a Fishing Line and a Bobber to that rod."]
@@ -3198,6 +3255,7 @@
 	task.013D1E31BCA8093E.title: "Finish the quests in this set"
 	task.0167D9C5D0EBC208.title: "Activate 2 waystones"
 	task.0240408F8967CC8F.title: "Finish the quests in this set"
+	task.02773B9095816819.title: "Bind a dragon to a whistle or staff"
 	task.031F45B60CEE30D5.title: "Own a horse"
 	task.0367560A1DA1EDA7.title: "Place a sharestone"
 	task.036BAA633E7BCBA5.title: "Place a linked tack box"
@@ -3213,6 +3271,7 @@
 	task.052BE670E026D4AA.title: "Finish the quests in this set"
 	task.0622A2272C0718A7.title: "Finish the quests in this set"
 	task.06464FFFD671105B.title: "Put a Macaw's roof on your house"
+	task.070E781304F52477.title: "Place a Dragon Roost"
 	task.073DC295D861CF20.title: "A nightstand"
 	task.082FEBA6CE55B04B.title: "1 gold armor piece"
 	task.0869CA0C3F0BD1D1.title: "Process items with a fan"
@@ -3221,6 +3280,7 @@
 	task.0A6A30EFEF3D5D2A.title: "A horse at Speed level 2"
 	task.0B44C8915B5AD202.title: "Place a candle or sconce"
 	task.0BE5C6DAAE479874.title: "A garden light, street lamp or wall lantern"
+	task.0CF438BC77330FF3.title: "Tame a dragon of every species"
 	task.0D4EA9D41DB52C77.title: "Reach a village"
 	task.0D872E5ACC127281.title: "Force-load some of your claimed land"
 	task.0DD85CBF880D6A93.title: "Fill every slot in this bundle"
@@ -3240,12 +3300,14 @@
 	task.12756EE8E26DC0C4.title: "Build a Mechanical Arm"
 	task.127EE389D5D1DA54.title: "Brew any whiskey"
 	task.12C188717B323E97.title: "Finish the quests in this set"
+	task.135FE7D577A0243D.title: "Take off on a dragon"
 	task.13E9ED7734187C4B.title: "Finish the quests in this set"
 	task.13F700EB1DF7FEC7.title: "A young tree"
 	task.140902EA5AEA2A8D.title: "Sell 16 cooked meals or drinks in one day"
 	task.141736B266958710.title: "Finish the quests in this set"
 	task.143A99CCD66BFB92.title: "Station"
 	task.145969514DA928B9.title: "Finish the quests in this set"
+	task.1480743B95A8E25D.title: "Pick up a dragon plush"
 	task.1498C88EA91EFD2D.title: "Finish the quests in this set"
 	task.15D2E9A181F6A288.title: "Run a train"
 	task.1609C9A48A9213E8.title: "Finish the quests in this set"
@@ -3260,7 +3322,9 @@
 	task.1727630CFF83B43F.title: "Ride 1,500 blocks in total"
 	task.17278C08643D64AE.title: "A Mechanical Harvester at work"
 	task.17501E3B4135C587.title: "Hang a hammock"
+	task.17BA133C9A575D50.title: "Trade with a Hooligan"
 	task.17E588462991A97D.title: "Jump 50 times (on foot or on horseback)"
+	task.181915B4EFA468BB.title: "See a dragon"
 	task.18332DB563831811.title: "Have a Western blanket, any color"
 	task.1841C0DD1721BC6E.title: "Awnings over the stalls"
 	task.18D293B68CB5EBCC.title: "Have tomato seeds, either kind"
@@ -3269,6 +3333,7 @@
 	task.19F08452CA8C3948.title: "A potted plant"
 	task.19F31C4DE72E8394.title: "Collect every item in this collection"
 	task.1AA397235EE25E03.title: "Finish the quests in this set"
+	task.1AAE37A879D6CDAC.title: "Tame your first dragon"
 	task.1ACC80D52C6813B4.title: "Make a Cooking Pot (press R on it in EMI for the recipe)"
 	task.1B399E1AD2838CA9.title: "Roof"
 	task.1B728438D19D8CAD.title: "Finish the quests in this set"
@@ -3303,6 +3368,7 @@
 	task.2370F626ABD726B2.title: "Form a Diesel Generator"
 	task.2376F60E170C4DFE.title: "Ride together"
 	task.237F36F9E94447A8.title: "Finish the quests in this set"
+	task.23C14556B68ECC7C.title: "Use your dragon's breath while riding"
 	task.23EB6561DEA5CB67.title: "Finish the quests in this set"
 	task.24A05477FB7B1FC2.title: "Hang a hammock"
 	task.2555EE794E5C8F82.title: "Wheel mounts with tires"
@@ -3375,8 +3441,10 @@
 	task.394E5C0DF764D92D.title: "Have a set of leg wraps, any color"
 	task.3A0F88551CF5FF4D.title: "Plants"
 	task.3A9497A7344B0A0B.title: "Have any Neptunium armor piece"
+	task.3AD324ACC93F701D.title: "See a dragon of every class"
 	task.3AF7B32D86DA8CF6.title: "Place a Sophisticated chest or barrel"
 	task.3B45E606A24E4131.title: "Fly with a horse on board"
+	task.3B813B27D4668E57.title: "Write a first fact in the book"
 	task.3BFED654BA576B86.title: "Breed 8 farm animals"
 	task.3CB3591A3216404D.title: "Name your ship with a Nameplate"
 	task.3CFC556ED2AAA407.title: "Ride 1 km in total"
@@ -3384,6 +3452,7 @@
 	task.3F0DF132F728017C.title: "16 steak cooked by a fan"
 	task.3F9D0380D82E21F5.title: "Claim land on the map (M, then C)"
 	task.3FE27F00FE065253.title: "Finish the quests in this set"
+	task.3FE785719F45869A.title: "Walk into a dragon roost"
 	task.3FF4AFB1A519AFFB.title: "Get a Physics Assembler"
 	task.40834AEAD820FDEA.title: "Your mare is pregnant"
 	task.40B67978D68B993D.title: "Bank"
@@ -3391,6 +3460,7 @@
 	task.4178439CA1832943.title: "A whiskey"
 	task.41AB9CB0517DCAB2.title: "Build an ME Controller"
 	task.420D3935ECCCF411.title: "A bed"
+	task.4270D0169BD97D5A.title: "Fill every dragon's entry in the book"
 	task.428F16E7C1ACF858.title: "Finish the quests in this set"
 	task.4301834AD9ED2475.title: "Bottle any jam"
 	task.43039EF5D8FC7BB0.title: "Ride 500 blocks away from spawn"
@@ -3403,6 +3473,7 @@
 	task.44FEE0BCB430969C.title: "Finish the quests in this set"
 	task.44FF0E61669BA04E.title: "Finish the quests in this set"
 	task.45DEBFBAA0EE936B.title: "Bedroom"
+	task.460A5346C3F4190D.title: "Do what a wild dragon asks"
 	task.466A1EB92927F298.title: "Have a pasture blanket, any color"
 	task.47254AA031E786DB.title: "Hay in the loft"
 	task.473482FDA689A020.title: "Water"
@@ -3425,6 +3496,7 @@
 	task.4CC315C201496E07.title: "Have a English bridle, any color"
 	task.4D137809FDA321D9.title: "Buy something from a Vendor"
 	task.4D4128E9413A6F71.title: "Finish the quests in this set"
+	task.4D56961CCE1A5905.title: "Hold on until a wild dragon stops bucking"
 	task.4D5756810294F948.title: "Place Friendly Bars"
 	task.4DAB477F5FB9539B.title: "Yard lights"
 	task.4DB1768DEB812FDA.title: "Place a torch to mark a corner"
@@ -3470,6 +3542,8 @@
 	task.58ED5F994E0AE5B5.title: "Have oat, either kind"
 	task.5938C2D2825D7935.title: "Craft any knife"
 	task.594A432BD2E30C62.title: "A grain feeder"
+	task.599AE104F36C1095.title: "Get near a dragon roost"
+	task.599BBEA5F2BFAC70.title: "Bond with a dragon"
 	task.599E988D57352F8F.title: "Place a grain feeder"
 	task.59C1A59F0D119E08.title: "Street lamps"
 	task.59DAA33F684F32DB.title: "Shavings on the floor"
@@ -3480,6 +3554,7 @@
 	task.5C2ACD6FCF88C935.title: "Finish the quests in this set"
 	task.5C4FD98C426D92C4.title: "Eat a cooked meal far from home"
 	task.5C817B040A71AD03.title: "Make a Geiger Counter"
+	task.5CD998E2CA047A58.title: "8 dragon scales (any kind)"
 	task.5D06F3DF0B616DC4.title: "Finish the quests in this set"
 	task.5D5F7EBA6645DF1E.title: "A hitching post in town"
 	task.5DAA9DC37B8F8608.title: "Stalls"
@@ -3489,6 +3564,7 @@
 	task.5EBD131A00E2CEF6.title: "Ride 500 blocks, trying every gait"
 	task.5FC36732ECFF2014.title: "Sleep in a sleeping bag far from home"
 	task.609E14D2DF53E47E.title: "Sleep in a bed"
+	task.60F30BFA6DDED9C9.title: "Dodge in the air"
 	task.60F9AB29E3E2B426.title: "Fill every slot in this bundle"
 	task.617468F996DB253D.title: "Have 4 electrum ingots"
 	task.61A123F5BB6C5B44.title: "Own 6 horses, 2 of them born on your ranch"
@@ -3518,6 +3594,7 @@
 	task.6748FDBD5B6EA810.title: "A beer"
 	task.681142080795AC0F.title: "Set out cones"
 	task.695DB502B60FB978.title: "Benches"
+	task.696A92EAD9A54CC3.title: "Any roost map"
 	task.69D28C76420CF70C.title: "A sack"
 	task.69D8F67EA404694D.title: "Finish the quests in this set"
 	task.69E9562053977892.title: "Finish the quests in this set"
@@ -3528,6 +3605,7 @@
 	task.6A8EA87AB2A54FD3.title: "Living room"
 	task.6A921F98B4C79D7D.title: "A Hohlraum to light it"
 	task.6AA9A4D946F322A7.title: "A finished cake"
+	task.6AC4C22923ED07B7.title: "Tame a Night Fury"
 	task.6AC6AAF851D4EFF0.title: "Form a Crusher"
 	task.6ADF1A12F02D0D5C.title: "Process items with a fan"
 	task.6AEC44A5095DFD9E.title: "Fill every slot in this bundle"
@@ -3592,6 +3670,7 @@
 	task.7A76941F16128724.title: "A Fan"
 	task.7AAFFE002FA81027.title: "Build a show jump: throw an XC Jump Spawn"
 	task.7B4A0D48CB59B6A3.title: "Finish the quests in this set"
+	task.7B4D33056D134E27.title: "Learn most of one species"
 	task.7C39AEBAC89F184D.title: "A Fusion Reactor Controller"
 	task.7D0EED678E6E636B.title: "8 onions, any kind"
 	task.7D3008F8CE4D5842.title: "Form an Excavator"

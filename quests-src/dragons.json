@@ -1,0 +1,894 @@
+{
+ "name": "dragons",
+ "title": "Dragons",
+ "icon": "bookofdragons:book_of_dragons",
+ "group": "side",
+ "order": 18,
+ "subtitle": "Find a roost, win a dragon's trust, and fly.",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "book",
+   "title": "The Book of Dragons",
+   "desc": [
+    "Everything you learn about dragons goes in this book.",
+    "New players get one when they first join.",
+    "Lost it? A Hooligan villager trades one for 1 iron ingot.",
+    "Tip: Shift+right-click your tamed dragon with the book to see its details."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "bookofdragons:book_of_dragons",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cooked_cod",
+     8
+    ],
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Start here",
+   "size": 1.5,
+   "shape": "square"
+  },
+  {
+   "key": "anvil",
+   "title": "Viking Anvil",
+   "desc": [
+    "The Viking Anvil is the job block of the &eHooligan&r villager.",
+    "Place it near a villager with no job and it becomes a Hooligan.",
+    "Craft: 1 iron block, 1 iron ingot and 3 logs (any wood)."
+   ],
+   "pos": [
+    2,
+    -2.5
+   ],
+   "deps": [
+    "book"
+   ],
+   "tasks": [
+    [
+     "item",
+     "bookofdragons:viking_anvil",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ]
+  },
+  {
+   "key": "hooligan",
+   "title": "Meet the Hooligans",
+   "desc": [
+    "Hooligans sell dragon things for emeralds.",
+    "They buy fish and meat, and sell the Book of Dragons.",
+    "A Hooligan Drifter also wanders by now and then, like a wandering trader."
+   ],
+   "pos": [
+    4,
+    -2.5
+   ],
+   "deps": [
+    "anvil"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:meet_hooligan",
+     "Trade with a Hooligan"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:emerald",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "map",
+   "title": "Roost map",
+   "desc": [
+    "A roost map points to the nearest dragon roost of its kind.",
+    "Right-click it to find the roost.",
+    "Hooligans sell them as they level up: Cave, then Glade, Wetland, then Barrens and Cliff.",
+    "Each costs 20 emeralds plus something extra."
+   ],
+   "pos": [
+    6,
+    -2.5
+   ],
+   "deps": [
+    "hooligan"
+   ],
+   "tasks": [
+    [
+     "item",
+     "or(item(bookofdragons:cave_roost_map)item(bookofdragons:glade_roost_map)item(bookofdragons:wetland_roost_map)item(bookofdragons:barrens_roost_map)item(bookofdragons:cliff_roost_map))",
+     1,
+     "Any roost map"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:spyglass",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "tracker",
+   "title": "On the trail",
+   "desc": [
+    "Wild dragons live at roosts out in the wild.",
+    "Roosts are in new land, far from spawn. Pack food and a bed.",
+    "Each roost type sits in its own kind of land: caves, glades, wetlands, barrens and cliffs.",
+    "A roost map makes this much easier."
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "book"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:trail_tracker",
+     "Get near a dragon roost"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cooked_salmon",
+     8
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "roost",
+   "title": "Roost Discoverer",
+   "desc": [
+    "Step inside the roost.",
+    "Move slowly. The dragons are watching you.",
+    "Tip: put a waystone near the roost so you can come back."
+   ],
+   "pos": [
+    4,
+    0
+   ],
+   "deps": [
+    "tracker"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:roost_discoverer",
+     "Walk into a dragon roost"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "waystones:warp_stone",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "see",
+   "title": "We Have Dragons!",
+   "desc": [
+    "Just look at a dragon.",
+    "Your book fills in as you watch it."
+   ],
+   "pos": [
+    2,
+    2.5
+   ],
+   "deps": [
+    "book"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:we_have_dragons",
+     "See a dragon"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cooked_beef",
+     8
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "fact",
+   "title": "Taking notes",
+   "desc": [
+    "Watch a dragon for a while.",
+    "The book writes down what you learn: what it eats, what it likes and how to tame it.",
+    "Open the book to read it."
+   ],
+   "pos": [
+    4,
+    2.5
+   ],
+   "deps": [
+    "see"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:everything_we_know",
+     "Write a first fact in the book"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ],
+    [
+     "xp",
+     50
+    ]
+   ]
+  },
+  {
+   "key": "species",
+   "title": "Know one well",
+   "desc": [
+    "Keep watching one kind of dragon.",
+    "Fill most of its chapter in the book.",
+    "The book tells you its favorite food and what it hates."
+   ],
+   "pos": [
+    6,
+    2.5
+   ],
+   "deps": [
+    "fact"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:kill_on_sight",
+     "Learn most of one species"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ],
+    [
+     "xp",
+     100
+    ]
+   ]
+  },
+  {
+   "key": "classes",
+   "title": "Every class",
+   "desc": [
+    "Dragons come in classes, like Strike, Boulder and Stoker.",
+    "See one dragon of each class."
+   ],
+   "pos": [
+    8,
+    4
+   ],
+   "deps": [
+    "species"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:class_collector",
+     "See a dragon of every class"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "ask",
+   "title": "Give it what it asks",
+   "desc": [
+    "Look at a wild dragon to read what it wants.",
+    "It may want you to stand still, come slowly, pet it, brush it, share a meal or bring prey.",
+    "When it asks, hold out your hand.",
+    "Dragons eat meat and fish. Each has a favorite and a food it refuses."
+   ],
+   "pos": [
+    6,
+    0
+   ],
+   "deps": [
+    "roost",
+    "fact"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:sworn_you_had_teeth",
+     "Do what a wild dragon asks"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:brush",
+     1
+    ],
+    [
+     "item",
+     "minecraft:cooked_beef",
+     16
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "minecraft:brush"
+  },
+  {
+   "key": "buck",
+   "title": "Ride it out",
+   "desc": [
+    "When it lets you, climb on.",
+    "It will buck to throw you off.",
+    "Hold on until it calms down."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "ask"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:dragon_rider",
+     "Hold on until a wild dragon stops bucking"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:golden_apple",
+     1
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "tame",
+   "title": "Dragon Tamer",
+   "desc": [
+    "Keep doing what it asks until it is yours.",
+    "Every dragon has its own way to be won over. Read the book.",
+    "Well done, Viking!"
+   ],
+   "pos": [
+    10,
+    0
+   ],
+   "deps": [
+    "buck"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:dragon_tamer",
+     "Tame your first dragon"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:saddle",
+     1
+    ],
+    [
+     "item",
+     "sophisticatedbackpacks:iron_backpack",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     200
+    ]
+   ],
+   "sub": "Your first dragon",
+   "size": 2,
+   "shape": "hexagon"
+  },
+  {
+   "key": "fly",
+   "title": "Take off",
+   "desc": [
+    "Put a normal saddle on your dragon.",
+    "Climb on and take off.",
+    "Start slow. Flying takes practice."
+   ],
+   "pos": [
+    12,
+    -2
+   ],
+   "deps": [
+    "tame"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:nice_and_slow",
+     "Take off on a dragon"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "minecraft:saddle"
+  },
+  {
+   "key": "breath",
+   "title": "Fire!",
+   "desc": [
+    "Fire your dragon's breath from its back.",
+    "Dragon fire does not burn blocks or start fires on this server."
+   ],
+   "pos": [
+    14,
+    -3
+   ],
+   "deps": [
+    "fly"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:not_so_fireproof",
+     "Use your dragon's breath while riding"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "dodge",
+   "title": "Dodge",
+   "desc": [
+    "Dodge to the side while flying.",
+    "Handy when something shoots at you."
+   ],
+   "pos": [
+    14,
+    -1
+   ],
+   "deps": [
+    "fly"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:position_four",
+     "Dodge in the air"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "whistle",
+   "title": "Dragon Whistle",
+   "desc": [
+    "The whistle calls your dragon to you.",
+    "Craft: 2 bones and 1 iron nugget.",
+    "Right-click your tamed dragon to bind it.",
+    "It only works outside, in the Overworld."
+   ],
+   "pos": [
+    12,
+    0
+   ],
+   "deps": [
+    "tame"
+   ],
+   "tasks": [
+    [
+     "item",
+     "bookofdragons:dragon_whistle",
+     1
+    ],
+    [
+     "adv",
+     "bookofdragons:i_alone_control",
+     "Bind a dragon to a whistle or staff"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "staff",
+   "title": "Rattle-Staff",
+   "desc": [
+    "The Rattle-Staff gives orders to your dragons.",
+    "Shift+right-click a dragon to bind it.",
+    "Click: follow, move, stand down. Hold: sit, attack, or roost here.",
+    "Craft: iron ingot, iron nugget, 3 bones, 3 sticks."
+   ],
+   "pos": [
+    14,
+    1
+   ],
+   "deps": [
+    "whistle"
+   ],
+   "tasks": [
+    [
+     "item",
+     "bookofdragons:rattlestaff",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "home",
+   "title": "Dragon roost at home",
+   "desc": [
+    "Give your dragons a home at the ranch.",
+    "Craft: 2 sticks and 3 hay bales.",
+    "Then use the Rattle-Staff (hold) to tell them to roost there."
+   ],
+   "pos": [
+    16,
+    1
+   ],
+   "deps": [
+    "staff"
+   ],
+   "tasks": [
+    [
+     "place",
+     "bookofdragons:roost_controller",
+     "Place a Dragon Roost"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:hay_block",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "bond",
+   "title": "True Bond",
+   "desc": [
+    "Spend time with your dragon. Feed it, ride it, keep it company.",
+    "Its bond grows: wild, curious, tolerant, friendly, devoted, bonded.",
+    "Higher bond unlocks orders, a chest and new moves.",
+    "Check its bond in the book."
+   ],
+   "pos": [
+    12,
+    2.5
+   ],
+   "deps": [
+    "tame"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:true_bond",
+     "Bond with a dragon"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:feeding_upgrade",
+     1
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "scales",
+   "title": "Dragon scales",
+   "desc": [
+    "Dragons drop scales. Pick them up near roosts and pens.",
+    "Any kind of scale counts."
+   ],
+   "pos": [
+    6,
+    5
+   ],
+   "deps": [
+    "see"
+   ],
+   "tasks": [
+    [
+     "item",
+     "item_tag(bookofdragons:dragon_scales)",
+     8,
+     "8 dragon scales (any kind)"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "scalemail",
+   "title": "Fireproof Scalemail",
+   "desc": [
+    "A fireproof cloth woven from dragon scales.",
+    "Craft: 8 dragon scales around 1 slime ball.",
+    "Lava and fire can't burn it."
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "deps": [
+    "scales"
+   ],
+   "tasks": [
+    [
+     "item",
+     "bookofdragons:fireproof_scalemail",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:slime_ball",
+     4
+    ],
+    [
+     "coins",
+     96
+    ]
+   ]
+  },
+  {
+   "key": "plush",
+   "title": "A friend to hug",
+   "desc": [
+    "Dragon plushies are made from wool, string and scales.",
+    "Your dragon may like to play with it."
+   ],
+   "pos": [
+    4,
+    5
+   ],
+   "deps": [
+    "see"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:first_plush",
+     "Pick up a dragon plush"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "fury",
+   "title": "Night Fury",
+   "desc": [
+    "The rarest dragon of all.",
+    "Fast, smart and hard to win over.",
+    "Read its chapter in the book before you try."
+   ],
+   "pos": [
+    12,
+    5
+   ],
+   "deps": [
+    "bond"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:lightning_and_death",
+     "Tame a Night Fury"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "bookofdragons:fury_plush",
+     1
+    ],
+    [
+     "coins",
+     512
+    ]
+   ],
+   "size": 1.5,
+   "shape": "diamond"
+  },
+  {
+   "key": "all",
+   "title": "The Soul of a Dragon",
+   "desc": [
+    "Tame one of every kind of dragon.",
+    "You are now a true dragon master of the ranch.",
+    "Congratulations!"
+   ],
+   "pos": [
+    16,
+    4
+   ],
+   "deps": [
+    "fury",
+    "home"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:soul_of_a_dragon",
+     "Tame a dragon of every species"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "item",
+     "numismatics:crown",
+     2
+    ],
+    [
+     "xp",
+     1000
+    ]
+   ],
+   "sub": "The last dragon quest",
+   "size": 2.5,
+   "shape": "gear"
+  },
+  {
+   "key": "master",
+   "title": "Dragon Master",
+   "desc": [
+    "Fill in every dragon's page in the Book of Dragons."
+   ],
+   "pos": [
+    14,
+    6.5
+   ],
+   "deps": [
+    "classes",
+    "fury"
+   ],
+   "tasks": [
+    [
+     "adv",
+     "bookofdragons:dragon_master",
+     "Fill every dragon's entry in the book"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     500
+    ]
+   ],
+   "optional": true
+  }
+ ]
+}
