@@ -1,0 +1,992 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragons"
+	group: "6C692513DC16BD2C"
+	icon: {
+		count: 1
+		id: "bookofdragons:book_of_dragons"
+	}
+	id: "581D46D615FD05C8"
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44459402084984B0"
+			rewards: [
+				{
+					count: 8
+					id: "6FCB680503EA6D48"
+					item: {
+						count: 1
+						id: "minecraft:cooked_cod"
+					}
+					type: "item"
+				}
+				{
+					id: "6CB13ED9A6EC0F75"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "63FF4518E53E7E20"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [
+				{
+					id: "66ED38FC0A38CF38"
+					item: {
+						count: 1
+						id: "bookofdragons:book_of_dragons"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44459402084984B0"]
+			id: "5688757AC91F076D"
+			rewards: [
+				{
+					count: 8
+					id: "692408FCABCAC6AA"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "100A103C471089BE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F262BC04EADE0D6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2D83C13A4E2601DE"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "3F84B0544B141FD1"
+					item: {
+						count: 1
+						id: "bookofdragons:viking_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5688757AC91F076D"]
+			id: "17AABF7F63B7820A"
+			rewards: [
+				{
+					count: 16
+					id: "031480446CF41E37"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "312FE02B021DF32F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "239454B39EAFA84A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:meet_hooligan"
+					criterion: ""
+					id: "17BA133C9A575D50"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["17AABF7F63B7820A"]
+			id: "7BF308834CEBF953"
+			rewards: [
+				{
+					id: "29F31D44697419B7"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					id: "4510A2F42921E926"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "50C1806BC2F0577E"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "696A92EAD9A54CC3"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(bookofdragons:cave_roost_map)item(bookofdragons:glade_roost_map)item(bookofdragons:wetland_roost_map)item(bookofdragons:barrens_roost_map)item(bookofdragons:cliff_roost_map))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["44459402084984B0"]
+			id: "1861BF0B568D9BA7"
+			rewards: [
+				{
+					count: 8
+					id: "42963D3B814E6B9F"
+					item: {
+						count: 1
+						id: "minecraft:cooked_salmon"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "14BD7375D4E7DAFA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "08D479DDCF5562D8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:trail_tracker"
+					criterion: ""
+					id: "599AE104F36C1095"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1861BF0B568D9BA7"]
+			id: "638EFC3A4222CEAD"
+			rewards: [
+				{
+					id: "17B88ADD8D9C8C49"
+					item: {
+						count: 1
+						id: "waystones:warp_stone"
+					}
+					type: "item"
+				}
+				{
+					id: "4CEBEA45F0C1744E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6800A1280DA1A528"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:roost_discoverer"
+					criterion: ""
+					id: "3FE785719F45869A"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44459402084984B0"]
+			id: "5FB37B6B18E6FF8B"
+			rewards: [
+				{
+					count: 8
+					id: "5DF67C84CE819244"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3EDA0C82727B12A5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0EB86F7BFBAEACD5"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:we_have_dragons"
+					criterion: ""
+					id: "181915B4EFA468BB"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FB37B6B18E6FF8B"]
+			id: "5ED20C21F57967D9"
+			rewards: [
+				{
+					count: 2
+					id: "4AFBAE64BAE76A8B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3714BE165E3F6986"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:everything_we_know"
+					criterion: ""
+					id: "3B813B27D4668E57"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5ED20C21F57967D9"]
+			id: "374FB82C565A8058"
+			rewards: [
+				{
+					id: "321589D23FC80B20"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7EB16CE436F0DE07"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3757AF805CE02F60"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:kill_on_sight"
+					criterion: ""
+					id: "7B4D33056D134E27"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["374FB82C565A8058"]
+			id: "36175426D065F905"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5E3A75D63F8D775B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "22F001B0A59B97D1"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:class_collector"
+					criterion: ""
+					id: "3AD324ACC93F701D"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["638EFC3A4222CEAD", "5ED20C21F57967D9"]
+			icon: {
+				count: 1
+				id: "minecraft:brush"
+			}
+			id: "194377D26D315CB6"
+			rewards: [
+				{
+					id: "42FE600E6C8E5A7A"
+					item: {
+						count: 1
+						id: "minecraft:brush"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5BF2317DCA2837DD"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "321911B5C3D20D94"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0AC67A7A05C893D3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:sworn_you_had_teeth"
+					criterion: ""
+					id: "460A5346C3F4190D"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["194377D26D315CB6"]
+			id: "032B7883C8A02621"
+			rewards: [
+				{
+					id: "10E89848E5606117"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "2C1D24D53918CDE5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1AB17AFAA509A142"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_rider"
+					criterion: ""
+					id: "4D56961CCE1A5905"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["032B7883C8A02621"]
+			id: "07A204FE4613A3FF"
+			rewards: [
+				{
+					id: "08CB8905CE2974F4"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "34600996E171341A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31D224CE9A989F44"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4ACE94104E2A2EAF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_tamer"
+					criterion: ""
+					id: "1AAE37A879D6CDAC"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07A204FE4613A3FF"]
+			icon: {
+				count: 1
+				id: "minecraft:saddle"
+			}
+			id: "1027C09E02855F77"
+			rewards: [
+				{
+					id: "75B77E06023818B1"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "13DFECDEEB53FBBF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:nice_and_slow"
+					criterion: ""
+					id: "135FE7D577A0243D"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1027C09E02855F77"]
+			id: "05F4DD776090670C"
+			rewards: [
+				{
+					id: "33027C407205DE89"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2D7A92CA7CC1D484"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:not_so_fireproof"
+					criterion: ""
+					id: "23C14556B68ECC7C"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1027C09E02855F77"]
+			id: "53C4CA25576C4E25"
+			rewards: [
+				{
+					id: "22B273157F0FBF78"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4009B55F70A4B3A6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:position_four"
+					criterion: ""
+					id: "60F30BFA6DDED9C9"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07A204FE4613A3FF"]
+			id: "1D945BCEFF3BB5F8"
+			rewards: [
+				{
+					id: "0B58ED751C2E5FF6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "2A73CE84D284A21B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "38680E09E99459EC"
+					item: {
+						count: 1
+						id: "bookofdragons:dragon_whistle"
+					}
+					type: "item"
+				}
+				{
+					advancement: "bookofdragons:i_alone_control"
+					criterion: ""
+					id: "02773B9095816819"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D945BCEFF3BB5F8"]
+			id: "11378CBE1E8347F4"
+			rewards: [
+				{
+					id: "56277F4C89455449"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "109120B5EF0CB7A3"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5AF6F7BD23B9E50F"
+					item: {
+						count: 1
+						id: "bookofdragons:rattlestaff"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["11378CBE1E8347F4"]
+			id: "1E780E9A419D4406"
+			rewards: [
+				{
+					count: 8
+					id: "55E382E13FF02DA9"
+					item: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					type: "item"
+				}
+				{
+					id: "14F8A269E256133A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1759BF1196134099"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "070E781304F52477"
+					type: "custom"
+				}
+			]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07A204FE4613A3FF"]
+			id: "530618D51FECBF84"
+			rewards: [
+				{
+					id: "045201210E94D806"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "000A633336A0DC76"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "73C5532A42A75642"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:true_bond"
+					criterion: ""
+					id: "599BBEA5F2BFAC70"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FB37B6B18E6FF8B"]
+			id: "6484AB79B26AFFCF"
+			rewards: [
+				{
+					id: "5B331FEF715BBDAD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0C3A79E0997BACA8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5CD998E2CA047A58"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item_tag(bookofdragons:dragon_scales)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6484AB79B26AFFCF"]
+			id: "03D94831B99467DE"
+			rewards: [
+				{
+					count: 4
+					id: "0F19C2EEAC8734F3"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "4FB7F58CDBC2BE19"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "278D0C59AC5FA164"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5ACA9B4D43B28F53"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "41E78623D48070A9"
+					item: {
+						count: 1
+						id: "bookofdragons:fireproof_scalemail"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5FB37B6B18E6FF8B"]
+			id: "350937917A6752B3"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "13F0D6D432EDCA26"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2992CE9E4EAB1E3A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:first_plush"
+					criterion: ""
+					id: "1480743B95A8E25D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["530618D51FECBF84"]
+			id: "4339FF917D2F47BC"
+			rewards: [
+				{
+					id: "4228483B9CB3BCCE"
+					item: {
+						count: 1
+						id: "bookofdragons:fury_plush"
+					}
+					type: "item"
+				}
+				{
+					id: "3F2B6168AD043E79"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "5744226AFCFC0DD6"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:lightning_and_death"
+					criterion: ""
+					id: "6AC4C22923ED07B7"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4339FF917D2F47BC", "1E780E9A419D4406"]
+			id: "79F4B2E3F51D0791"
+			rewards: [
+				{
+					id: "7DD4C3A04064647C"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "31FBD44FD12154AB"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "16F71ECD07016AB6"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [
+				{
+					advancement: "bookofdragons:soul_of_a_dragon"
+					criterion: ""
+					id: "0CF438BC77330FF3"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["36175426D065F905", "4339FF917D2F47BC"]
+			id: "1CC2C657D46B71B9"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "7CDE3547EA27498B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7518B300244DA739"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_master"
+					criterion: ""
+					id: "4270D0169BD97D5A"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 6.5d
+		}
+	]
+}

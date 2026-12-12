@@ -125,6 +125,10 @@ file = "config/ftbquests/quests/chapters/decor_shop.snbt"
 hash = "8710bfe474b37eda1fa2874340e95f52e9495576a69046c5eb4b60b61fc094e8"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/dragons.snbt"
+hash = "408fe9b80a16e99e880ec24040c6cf1fda0f137f575cbeaec1d5d39efafab6e4"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/electric.snbt"
 hash = "1761583bf2882086cb8d8006bd0ba0d396a7edef876eb331a575116fcde33461"
 
@@ -270,7 +274,7 @@ hash = "34a0a64dcc766ebfe0bb2d4ffc4942645b8b0971e7bbd7162695c693f6c66ef7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "bb2029d0ee6136b61fe83965709e5088322e91d9221a8e4b5efeac0bd314a94a"
+hash = "cc4d0f9654efd519d425285bae20d81b90415f4fea0a3031d79072cb30304ad9"
 
 [[files]]
 file = "config/progressivestages/stages/brass/progression.toml"
@@ -350,7 +354,7 @@ hash = "c23d8335761ce0b2210130f799d0bc82799522e34387c3f5e48cab16ffcf5b49"
 
 [[files]]
 file = "kubejs/server_scripts/quest_check_ids.js"
-hash = "4ccedd1215d2f63e3b572035dbc9a6d76b27879daa79f8484839258afbe6edef"
+hash = "618caa460de7d822514ee7880c928161c97eecf6e13765bea97f54ef952e34b3"
 
 [[files]]
 file = "kubejs/server_scripts/quest_checks.js"

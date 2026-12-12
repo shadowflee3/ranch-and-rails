@@ -231,6 +231,9 @@ const RR_CHECK_TASKS = {
   "06464FFFD671105B",
   "1B399E1AD2838CA9"
  ],
+ "rr_place_roost_controller": [
+  "070E781304F52477"
+ ],
  "rr_place_rubber_mats": [
   "75DCDB0D38BF4A63"
  ],
@@ -428,6 +431,7 @@ const RR_PLACE_RULES = {
  "rr_place_pedestals": "#ranchrails:pedestals",
  "rr_place_plant_pots": "#ranchrails:plant_pots",
  "rr_place_roofs": "#ranchrails:roofs",
+ "rr_place_roost_controller": "bookofdragons:roost_controller",
  "rr_place_rubber_mats": "#ranchrails:rubber_mats",
  "rr_place_sack": "supplementaries:sack",
  "rr_place_safe": "supplementaries:safe",
