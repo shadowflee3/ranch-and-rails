@@ -1,8 +1,8 @@
 name = "Amendments"
-filename = "amendments-1.21-2.3.1-neoforge.jar"
+filename = "amendments-1.21-2.3.6-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/6iTJugQR/versions/EjotNYSA/amendments-1.21-2.3.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/6iTJugQR/versions/DrinyXMY/amendments-1.21-2.3.6-neoforge.jar"
 hash-format = "sha1"
-hash = "3e23b7371475204f73bfd663fb14cee9cd75d677"
+hash = "c48dd5fccabf4089ac43767b5efc0575456c35d5"

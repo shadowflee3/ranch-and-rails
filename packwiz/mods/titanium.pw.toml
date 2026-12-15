@@ -1,0 +1,8 @@
+name = "Titanium"
+filename = "titanium-1.21-4.0.57.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1Ro7m06l/versions/fsFYHbBa/titanium-1.21-4.0.57.jar"
+hash-format = "sha1"
+hash = "995f2fbd37ca63161a44f1683fa389675417e09a"

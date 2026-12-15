@@ -1,0 +1,8 @@
+name = "QuarryPlus"
+filename = "AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jhxX1zVW/versions/MbZ6fFih/AdditionalEnchantedMiner-1.21.1-neoforge-21.1.171.jar"
+hash-format = "sha1"
+hash = "955b07a01e76c7607687cb141e1d0c6449eda312"

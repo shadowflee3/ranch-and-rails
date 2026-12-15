@@ -1,8 +1,8 @@
 name = "FTB Ultimine"
-filename = "ftb-ultimine-neoforge-2101.1.15.jar"
+filename = "ftb-ultimine-neoforge-2101.1.16.jar"
 side = "both"
 
 [download]
-url = "https://edge.forgecdn.net/files/8231/400/ftb-ultimine-neoforge-2101.1.15.jar"
+url = "https://edge.forgecdn.net/files/10133/110/ftb-ultimine-neoforge-2101.1.16.jar"
 hash-format = "sha1"
-hash = "c96a7cc0b52bf919660ea61c1536cebd9d5773b3"
+hash = "05f903f5e9950b415582d0b1fd540e1eca7bff9d"
