@@ -295,7 +295,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | SWEM | swem-1.21.1-1.6.14.jar | 2026-10-13 | both | curseforge |
 | Tre's Tack Shop | 5.2.1--1.21.1 | 2026-10-19 | both | modrinth |
 | SwemCull | swemcull-1.21.1-1.1.0.jar | 2026-10-14 | client | curseforge |
-| GeckoLib | 4.9.5 | 2026-11-27 | both | modrinth |
+| GeckoLib | 4.9.6 | 2026-11-30 | both | modrinth |
 | PlayerAnimator | 2.0.4+1.21.1-forge | 2025-12-28 | both | modrinth |
 
 ### Create and flight
@@ -321,9 +321,9 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
-| FTB Quests | ftb-quests-neoforge-2101.1.39.jar | 2026-11-16 | both | curseforge |
+| FTB Quests | ftb-quests-neoforge-2101.1.41.jar | 2026-12-08 | both | curseforge |
 | FTB Filter System | ftb-filter-system-neoforge-21.1.5.jar | 2026-11-19 | both | curseforge |
-| FTB Library | ftb-library-neoforge-2101.1.40.jar | 2026-11-16 | both | curseforge |
+| FTB Library | ftb-library-neoforge-2101.1.41.jar | 2026-12-07 | both | curseforge |
 | FTB Teams | ftb-teams-neoforge-2101.1.12.jar | 2026-11-04 | both | curseforge |
 | ProgressiveStages | 3.1.1 | 2026-10-21 | both | modrinth |
 | KubeJS | 2101.7.2-build.381 | 2026-11-01 | both | modrinth |
@@ -333,15 +333,15 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
 | Farmer's Delight | 1.21.1-1.3.4 | 2026-08-29 | both | modrinth |
-| Let's Do Farm & Charm | 1.1.30 | 2026-11-22 | both | modrinth |
+| Let's Do Farm & Charm | 1.1.31 | 2026-12-08 | both | modrinth |
 | Let's Do Vinery | 1.5.6 | 2026-10-16 | both | modrinth |
-| Let's Do Brewery | 2.1.14 | 2026-11-22 | both | modrinth |
+| Let's Do Brewery | 2.1.15 | 2026-12-08 | both | modrinth |
 | Let's Do Bakery | 2.1.12 | 2026-11-22 | both | modrinth |
 | Let's Do HerbalBrews | 1.1.4 | 2026-09-19 | both | modrinth |
 | Handcrafted | 4.0.3 | 2025-03-22 | both | modrinth |
 | Macaw's Furniture | 3.4.1 | 2025-11-24 | both | modrinth |
 | Macaw's Roofs | 2.3.2 | 2025-05-04 | both | modrinth |
-| Supplementaries | 1.21.1-4.1.4 | 2026-11-20 | both | modrinth |
+| Supplementaries | 1.21.1-4.1.6 | 2026-12-11 | both | modrinth |
 | Comforts | 9.0.5+1.21.1 | 2026-01-24 | both | modrinth |
 | Plushie Buddies | 1.0.1-neofroge-1.21.1 | 2026-06-01 | both | modrinth |
 | Serene Seasons | 10.1.0.9 | 2026-09-05 | both | modrinth |
@@ -357,8 +357,8 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Macaw's Paintings | 1.1.0 | 2026-03-30 | both | modrinth |
 | Macaw's Trapdoors | 1.1.5 | 2025-11-24 | both | modrinth |
 | Chipped | 4.0.2 | 2024-10-15 | both | modrinth |
-| Amendments | 1.21-2.3.1 | 2026-11-26 | both | modrinth |
-| Every Compat | 1.21-2.11.62 | 2026-11-25 | both | modrinth |
+| Amendments | 1.21-2.3.6 | 2026-12-09 | both | modrinth |
+| Every Compat | 1.21-2.11.64 | 2026-12-06 | both | modrinth |
 
 ### Market and fishing
 
@@ -374,11 +374,11 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | --- | --- | --- | --- | --- |
 | EMI | 1.1.24+1.21.1+neoforge | 2026-05-13 | both | modrinth |
 | Jade | 15.10.6+neoforge | 2026-08-06 | both | modrinth |
-| FTB Chunks | ftb-chunks-neoforge-2101.1.24.jar | 2026-11-13 | both | curseforge |
-| Waystones | 21.1.47+neoforge-1.21.1 | 2026-11-15 | both | modrinth |
-| Sophisticated Backpacks | 1.21.1-3.26.23.2263 | 2026-11-22 | both | modrinth |
-| Sophisticated Storage | 1.21.1-1.6.23.2253 | 2026-11-29 | both | modrinth |
-| FTB Ultimine | ftb-ultimine-neoforge-2101.1.15.jar | 2026-06-11 | both | curseforge |
+| FTB Chunks | ftb-chunks-neoforge-2101.1.25.jar | 2026-12-07 | both | curseforge |
+| Waystones | 21.1.48+neoforge-1.21.1 | 2026-12-04 | both | modrinth |
+| Sophisticated Backpacks | 1.21.1-3.26.27.2292 | 2026-12-11 | both | modrinth |
+| Sophisticated Storage | 1.21.1-1.6.28.2278 | 2026-12-11 | both | modrinth |
+| FTB Ultimine | ftb-ultimine-neoforge-2101.1.16.jar | 2026-12-08 | both | curseforge |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | 2024-08-17 | client | modrinth |
 | AppleSkin | 3.0.9+mc1.21 | 2026-04-01 | both | modrinth |
 | Carry On | 2.2.6 | 2026-07-26 | both | modrinth |
@@ -394,7 +394,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Simple Backups | 1.21-4.0.21 | 2025-10-26 | server | modrinth |
 | spark | 1.10.124-neoforge | 2025-02-23 | server | modrinth |
 | GriefLogger | 1.2.10-1.21.1 | 2026-07-31 | server | modrinth |
-| SuperMartijn642's Config Lib | 1.1.8 | 2024-07-19 | server | modrinth |
+| SuperMartijn642's Config Lib | 1.1.8-neoforge-mc1.21 | 2024-07-19 | server | modrinth |
 | GriefLogger Rollback Addon | 1.0.0 | 2025-11-29 | server | modrinth |
 | BlueMap | 5.7-neoforge | 2025-02-26 | server | modrinth |
 | Vanishmod | 1.1.21 | 2026-02-23 | server | modrinth |
@@ -411,6 +411,17 @@ Modern Foundry 4.1.8 (an unofficial Tinkers' Construct port, built from upstream
 ### Far view (Distant Horizons)
 
 **Distant Horizons** 3.4.1 (added 1.10.0, client and server) draws far land as low-detail LODs. The server sends LODs to players, so they see far without raising `view-distance` (still 10). `server-overrides/config/DistantHorizons.toml` sets `chunkGeneratorMode = "PRE_EXISTING_ONLY"`: the server only makes LODs from chunks that already exist (the pre-generated 3000-block square and anything explored), and never generates new land for the far view (HDD server, many worldgen mods). LOD data is stored per dimension in `world/.../data/DistantHorizons.sqlite`. Players can turn it off or change the distance in its own settings (DH button in Video Settings). Tested on the sandbox server: boots and stops cleanly. A test stop sent ~10 s after boot threw an InterruptedException in DH shutdown because BlueMap (no internet in the sandbox) was still loading; with a normal delay it stops cleanly. Not tested on a real client with the Sodium 0.8 backport + Iris beta.
+
+## Automation (Industrial Foregoing, Pipez, QuarryPlus)
+
+Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", "item pipes and quarries that work together").
+* **Industrial Foregoing** 3.6.40 (CurseForge; Modrinth only had a 2025 build) + **Titanium** library. Plant Sower + Plant Gatherer make crop and tree farms; lots of other machines. FE power (Mekanism / IE generators work).
+* **Pipez**: item, fluid and energy pipes, low lag, connect to any NeoForge inventory/tank/FE block.
+* **QuarryPlus** (Additional Enchanted Miner) 21.1.171 + **Scalable Cat's Force** library: FE quarry; output goes into an adjacent inventory or pipe.
+* Crops and trees can also be done with Create (Mechanical Harvester / Saw on a contraption). No auto-fishing mod was added.
+* Sandbox test: boots, all KubeJS scripts load, world saves. On stop the JVM sometimes stays alive because of a non-daemon `Timer-0` thread started at shutdown (source not found; not any of the new mods' own Timer calls). World is already saved when this happens; the live server has the same kind of stop hang, handled by force-stopping after "All dimensions are saved".
+
+Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
 ## Dragons
 
@@ -452,7 +463,7 @@ These only change land nobody has visited yet. Land you've already explored stay
 | --- | --- | --- | --- | --- |
 | ModernFix | 5.28.0+mc1.21.1 | 2026-11-28 | both | modrinth |
 | FerriteCore | 7.0.3-neoforge | 2026-01-25 | both | modrinth |
-| Sodium | mc1.21.1-0.8.13-neoforge | 2026-08-28 | client | modrinth |
+| Sodium | mc1.21.1-0.8.15-neoforge | 2026-12-08 | client | modrinth |
 | Iris | 1.8.14-beta.1+1.21.1-neoforge | 2026-06-13 | client | modrinth |
 | Iris Veil Compat | 1.21.1+0.3.0-beta | 2026-06-19 | client | modrinth |
 | Distant Horizons | 3.4.1-1.21.1 | 2026-12-09 | both | modrinth |
@@ -469,8 +480,13 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Architectury API | 13.0.12+neoforge | 2026-11-14 | both | modrinth |
 | [Let's Do] Foundation | 1.1.0-neoforge | 2026-11-21 | both | modrinth |
 | Resourceful Lib | 3.0.12 | 2024-12-08 | both | modrinth |
-| Moonlight Lib | 1.21.1-3.8.5 | 2026-11-23 | both | modrinth |
+| Moonlight Lib | 1.21.1-3.9.6 | 2026-12-13 | both | modrinth |
 | GlitchCore | 2.1.0.2 | 2026-05-18 | both | modrinth |
 | Athena | 4.0.6 | 2026-05-09 | both | modrinth |
-| Balm | 21.0.67+neoforge-1.21.1 | 2026-11-02 | both | modrinth |
-| Sophisticated Core | 1.21.1-1.5.44.2506 | 2026-11-29 | both | modrinth |
+| Balm | 21.0.68+neoforge-1.21.1 | 2026-12-04 | both | modrinth |
+| Sophisticated Core | 1.21.1-1.5.49.2524 | 2026-12-09 | both | modrinth |
+| Industrial Foregoing | industrialforegoing-1.21-3.6.40.jar | 2026-11-29 | both | curseforge |
+| Titanium | 1.21-4.0.57 | 2026-11-29 | both | modrinth |
+| Pipez | neoforge-1.21.1-1.2.31 | 2026-07-01 | both | modrinth |
+| QuarryPlus | 21.1.171 | 2026-11-28 | both | modrinth |
+| Scalable Cat's Force | 3.7.1-build-11 | 2025-07-06 | both | modrinth |

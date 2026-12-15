@@ -96,6 +96,34 @@
   },
   {
    "group": "Heavy tech",
+   "name": "Industrial Foregoing",
+   "source": "curseforge",
+   "id": 266515,
+   "side": "both"
+  },
+  {
+   "group": "Libraries",
+   "name": "Titanium",
+   "source": "modrinth",
+   "id": "titanium",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "Pipez",
+   "source": "modrinth",
+   "id": "pipez",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "QuarryPlus",
+   "source": "modrinth",
+   "id": "additional-enchanted-miner",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
    "name": "Applied Energistics 2",
    "source": "modrinth",
    "id": "ae2",
