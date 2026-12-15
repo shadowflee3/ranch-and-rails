@@ -511,6 +511,11 @@ hash = "b94bca5ee8690abf72ab431c62314876887a22831f59fd2aa131bc4ea2b69d43"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "8bb7f4f1b9360d2e31ffed401f6d542dce2208a5a58aac84078e349fc32ea9be"
+metafile = true
+
+[[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "d3c3c8381a390573eab7eee40345330ba156c83458a8d024cb43ef4d9ed50fe0"
 metafile = true

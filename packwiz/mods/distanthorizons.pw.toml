@@ -1,0 +1,8 @@
+name = "Distant Horizons"
+filename = "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar"
+hash-format = "sha1"
+hash = "6646ca07ee59ceb2545d3301e396a100401f4537"
