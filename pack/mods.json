@@ -470,7 +470,8 @@
    "name": "Sodium",
    "source": "modrinth",
    "id": "sodium",
-   "side": "client"
+   "side": "client",
+   "pin": "mc1.21.1-0.8.13-neoforge"
   },
   {
    "group": "Performance and visuals",

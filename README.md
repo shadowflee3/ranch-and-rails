@@ -423,6 +423,14 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Compatibility check (`tools/compat.py`)
+
+Run `python3 -I tools/compat.py` after any mod change. It reads every jar in the lock (and the libraries bundled inside them, newest bundled copy wins), then checks every declared dependency for client and server: required mods and their versions, **incompatible** and **discouraged** rules, optional version ranges, and duplicate mods. `tools/build.py check` only checks that required mods exist.
+
+Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)` but load fine on 1.21.1.
+
+**1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
+
 ## Dragons
 
 **Book of Dragons** by MrMagister (How to Train Your Dragon-style dragons: tame, raise, breed by genes, ride with 3D flight), on its **FAUNA Engine**. Dragons only come from **roosts** (cliff, cave, glade, wetland, barrens structures) that generate in NEW chunks, so in this world they are past the 3000-block pre-generated square. Book of Dragons only tags vanilla and Terralith biomes for roosts; `quest_tags.js` adds matching Biomes O' Plenty biomes (our own picks; the third-party BOP compat datapack was not used because it also replaces the roost spawn table with an older copy). `overrides/config/bookofdragons-common.toml`: fire and block breaking stay off (defaults), `strangerReaction = 0.0` so dragons leave SWEM horses and other modded animals alone.
@@ -463,7 +471,7 @@ These only change land nobody has visited yet. Land you've already explored stay
 | --- | --- | --- | --- | --- |
 | ModernFix | 5.28.0+mc1.21.1 | 2026-11-28 | both | modrinth |
 | FerriteCore | 7.0.3-neoforge | 2026-01-25 | both | modrinth |
-| Sodium | mc1.21.1-0.8.15-neoforge | 2026-12-08 | client | modrinth |
+| Sodium | mc1.21.1-0.8.13-neoforge | 2026-08-28 | client | modrinth |
 | Iris | 1.8.14-beta.1+1.21.1-neoforge | 2026-06-13 | client | modrinth |
 | Iris Veil Compat | 1.21.1+0.3.0-beta | 2026-06-19 | client | modrinth |
 | Distant Horizons | 3.4.1-1.21.1 | 2026-12-09 | both | modrinth |
