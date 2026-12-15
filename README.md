@@ -432,6 +432,17 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## Computers, redstone and AE2 add-ons (1.12.0)
+
+* **CC: Tweaked** 1.122.0: computers, turtles, monitors, modems. Ties in:
+  * **Advanced Peripherals** 0.7.62b (beta, the only 1.21.1 line): ME Bridge (AE2), Mekanism integration, Chat Box, Player/Environment detectors, and more.
+  * **CC:C Bridge** 1.7.3: Create peripherals (train stations, display sources and more). Create, Mekanism and Create Crafts & Additions also expose their own CC peripherals.
+* **ProjectRed** 4.23.0 (Core, Transmission, Integration) + CodeChicken Lib + CB Multipart: red alloy wire, insulated wire, **bundled cable** (16 colours in one cable) and logic gates. Bundled cables talk to CC computers directly: `redstone.getBundledInput(side)`, `redstone.setBundledOutput(side, colors.combine(...))`, `colors.test(...)`.
+* **Create power to FE and back** was already possible with **Create Crafts & Additions**: the Alternator (rotation to FE) and the Electric Motor (FE to rotation).
+* **AE2 add-ons:** MEGA Cells 4.11.0 (1M to 256M cells, MEGA crafting CPUs), ExtendedAE 2.2.35 (+ Glodium; extended pattern providers, Assembler Matrix, wireless connector and more), Applied Mekanistics 1.6.3 (Mekanism chemicals in ME cells).
+* AE2 is in the main "Electric" chapter (main 5 of 7) of the quest book.
+* Test: sandbox boots and stops cleanly with all of these. `tools/compat.py`: no new findings. Harmless: ExtendedAE logs a loot-table error for `ex_emc_interface` (ProjectE block, not installed). ProjectRed/CB Multipart rendering with the Sodium 0.8 backport has not been checked on a real client.
+
 ## Dragons
 
 **Book of Dragons** by MrMagister (How to Train Your Dragon-style dragons: tame, raise, breed by genes, ride with 3D flight), on its **FAUNA Engine**. Dragons only come from **roosts** (cliff, cave, glade, wetland, barrens structures) that generate in NEW chunks, so in this world they are past the 3000-block pre-generated square. Book of Dragons only tags vanilla and Terralith biomes for roosts; `quest_tags.js` adds matching Biomes O' Plenty biomes (our own picks; the third-party BOP compat datapack was not used because it also replaces the roost spawn table with an older copy). `overrides/config/bookofdragons-common.toml`: fire and block breaking stay off (defaults), `strangerReaction = 0.0` so dragons leave SWEM horses and other modded animals alone.
@@ -499,3 +510,15 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Pipez | neoforge-1.21.1-1.2.31 | 2026-07-01 | both | modrinth |
 | QuarryPlus | 21.1.171 | 2026-11-28 | both | modrinth |
 | Scalable Cat's Force | 3.7.1-build-11 | 2025-07-06 | both | modrinth |
+| CC: Tweaked | 1.122.0 | 2026-11-19 | both | modrinth |
+| Advanced Peripherals | 1.21.1-0.7.62b | 2026-06-10 | both | modrinth |
+| CC:C Bridge | 1.7.3 | 2026-06-11 | both | modrinth |
+| ProjectRed Core | 4.23.0 | 2026-07-25 | both | modrinth |
+| ProjectRed Transmission | 4.23.0 | 2026-07-25 | both | modrinth |
+| ProjectRed Integration | 4.23.0 | 2026-07-25 | both | modrinth |
+| CodeChicken Lib | 4.6.1.529 | 2026-07-23 | both | modrinth |
+| CB Multipart | 3.5.0.155 | 2025-12-01 | both | modrinth |
+| MEGA Cells | 4.11.0 | 2026-04-19 | both | modrinth |
+| ExtendedAE | 1.21-2.2.35-neoforge | 2026-08-08 | both | modrinth |
+| Applied Mekanistics | 1.6.3 | 2025-10-12 | both | modrinth |
+| Glodium | 1.21-2.2-neoforge | 2025-02-04 | both | modrinth |

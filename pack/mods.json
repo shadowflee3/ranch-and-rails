@@ -123,10 +123,73 @@
    "side": "both"
   },
   {
+   "group": "Computers and redstone",
+   "name": "CC: Tweaked",
+   "source": "modrinth",
+   "id": "cc-tweaked",
+   "side": "both"
+  },
+  {
+   "group": "Computers and redstone",
+   "name": "Advanced Peripherals",
+   "source": "modrinth",
+   "id": "advancedperipherals",
+   "side": "both"
+  },
+  {
+   "group": "Computers and redstone",
+   "name": "CC:C Bridge",
+   "source": "modrinth",
+   "id": "cccbridge",
+   "side": "both"
+  },
+  {
+   "group": "Computers and redstone",
+   "name": "ProjectRed Core",
+   "source": "modrinth",
+   "id": "project-red-core",
+   "side": "both"
+  },
+  {
+   "group": "Computers and redstone",
+   "name": "ProjectRed Transmission",
+   "source": "modrinth",
+   "id": "project-red-transmission",
+   "side": "both"
+  },
+  {
+   "group": "Computers and redstone",
+   "name": "ProjectRed Integration",
+   "source": "modrinth",
+   "id": "project-red-integration",
+   "side": "both"
+  },
+  {
    "group": "Heavy tech",
    "name": "Applied Energistics 2",
    "source": "modrinth",
    "id": "ae2",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "MEGA Cells",
+   "source": "modrinth",
+   "id": "mega",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "ExtendedAE",
+   "source": "modrinth",
+   "id": "extended-ae",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "Applied Mekanistics",
+   "source": "modrinth",
+   "id": "applied-mekanistics",
    "side": "both"
   },
   {
