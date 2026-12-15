@@ -1807,6 +1807,48 @@
    "sha1": "9f61a3162665ad0b37f6f268339ac98097af1a87",
    "side": "both",
    "wanted_by": "ExtendedAE"
+  },
+  {
+   "name": "Refined Storage",
+   "group": "Heavy tech",
+   "source": "modrinth",
+   "id": "refined-storage",
+   "version": "2.0.9",
+   "type": "release",
+   "date": "2026-06-07",
+   "file": "refinedstorage-neoforge-2.0.9.jar",
+   "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/lHHiI26k/refinedstorage-neoforge-2.0.9.jar",
+   "sha1": "59d8e734ccb6eaab4cdf04093c55872af7a3e23a",
+   "side": "both",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "Refined Storage EMI Integration",
+   "group": "Heavy tech",
+   "source": "modrinth",
+   "id": "refined-storage-emi-integration",
+   "version": "1.0.0",
+   "type": "release",
+   "date": "2025-03-28",
+   "file": "refinedstorage-emi-integration-neoforge-1.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/TCSDwmbf/versions/zpz6Pcxn/refinedstorage-emi-integration-neoforge-1.0.0.jar",
+   "sha1": "2d8ba2d110687b1f3bd7ea9498c5105f3858e7a4",
+   "side": "both",
+   "wanted_by": "pack"
+  },
+  {
+   "name": "Refined Storage Mekanism Integration",
+   "group": "Heavy tech",
+   "source": "modrinth",
+   "id": "refined-storage-mekanism-integration",
+   "version": "1.2.0",
+   "type": "release",
+   "date": "2026-10-14",
+   "file": "refinedstorage-mekanism-integration-1.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/QHMDf0Sd/versions/tBhhaBqM/refinedstorage-mekanism-integration-1.2.0.jar",
+   "sha1": "a514a0a42fe62781b8f75327f35d7d894efe6449",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }

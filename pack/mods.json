@@ -193,6 +193,27 @@
    "side": "both"
   },
   {
+   "group": "Heavy tech",
+   "name": "Refined Storage",
+   "source": "modrinth",
+   "id": "refined-storage",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "Refined Storage EMI Integration",
+   "source": "modrinth",
+   "id": "refined-storage-emi-integration",
+   "side": "both"
+  },
+  {
+   "group": "Heavy tech",
+   "name": "Refined Storage Mekanism Integration",
+   "source": "modrinth",
+   "id": "refined-storage-mekanism-integration",
+   "side": "both"
+  },
+  {
    "group": "Quests and gating",
    "name": "FTB Quests",
    "source": "curseforge",

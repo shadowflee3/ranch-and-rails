@@ -432,6 +432,10 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## Refined Storage (1.13.0)
+
+Added at the owner's request as an easier, mid-game storage network next to AE2. **Refined Storage** 2.0.9 + official **EMI Integration** 1.0.0 and **Mekanism Integration** 1.2.0 (chemical storage). Advanced Peripherals' RS Bridge lets CC computers use it. ReDone Storage (bigger RS disks) was looked at and left out: 104 downloads, CurseForge page lists 1.20.1 while the file says 1.21.1, single uploader. MEGA Cells covers very large storage on the AE2 side. Test: boots and stops cleanly; a mixin warning about `refinedstorage.block.shape.ShapeCache` comes from another mod's optional RS1 mixin and is harmless. `tools/compat.py`: no new findings. No quests for RS yet.
+
 ## Computers, redstone and AE2 add-ons (1.12.0)
 
 * **CC: Tweaked** 1.122.0: computers, turtles, monitors, modems. Ties in:
@@ -522,3 +526,6 @@ These only change land nobody has visited yet. Land you've already explored stay
 | ExtendedAE | 1.21-2.2.35-neoforge | 2026-08-08 | both | modrinth |
 | Applied Mekanistics | 1.6.3 | 2025-10-12 | both | modrinth |
 | Glodium | 1.21-2.2-neoforge | 2025-02-04 | both | modrinth |
+| Refined Storage | 2.0.9 | 2026-06-07 | both | modrinth |
+| Refined Storage EMI Integration | 1.0.0 | 2025-03-28 | both | modrinth |
+| Refined Storage Mekanism Integration | 1.2.0 | 2026-10-14 | both | modrinth |
