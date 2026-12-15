@@ -408,7 +408,11 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 
 Modern Foundry 4.1.8 (an unofficial Tinkers' Construct port, built from upstream tag v4.1.8) was added in 1.8.0 and removed again in 1.8.1 the same evening (2026-12-03 UTC). The owner does not want a mod that could risk world corruption: it is a small, AI-assisted, unofficial port with an uncertain update future, and its items would not carry over to the official Tinkers' Construct. Wait for the official 1.21.1 release. The built jar stays on the `jars` branch for reference.
 
-### Dragons
+### Far view (Distant Horizons)
+
+**Distant Horizons** 3.4.1 (added 1.10.0, client and server) draws far land as low-detail LODs. The server sends LODs to players, so they see far without raising `view-distance` (still 10). `server-overrides/config/DistantHorizons.toml` sets `chunkGeneratorMode = "PRE_EXISTING_ONLY"`: the server only makes LODs from chunks that already exist (the pre-generated 3000-block square and anything explored), and never generates new land for the far view (HDD server, many worldgen mods). LOD data is stored per dimension in `world/.../data/DistantHorizons.sqlite`. Players can turn it off or change the distance in its own settings (DH button in Video Settings). Tested on the sandbox server: boots and stops cleanly. A test stop sent ~10 s after boot threw an InterruptedException in DH shutdown because BlueMap (no internet in the sandbox) was still loading; with a normal delay it stops cleanly. Not tested on a real client with the Sodium 0.8 backport + Iris beta.
+
+## Dragons
 
 **Book of Dragons** by MrMagister (How to Train Your Dragon-style dragons: tame, raise, breed by genes, ride with 3D flight), on its **FAUNA Engine**. Dragons only come from **roosts** (cliff, cave, glade, wetland, barrens structures) that generate in NEW chunks, so in this world they are past the 3000-block pre-generated square. Book of Dragons only tags vanilla and Terralith biomes for roosts; `quest_tags.js` adds matching Biomes O' Plenty biomes (our own picks; the third-party BOP compat datapack was not used because it also replaces the roost spawn table with an older copy). `overrides/config/bookofdragons-common.toml`: fire and block breaking stay off (defaults), `strangerReaction = 0.0` so dragons leave SWEM horses and other modded animals alone.
 
@@ -451,6 +455,7 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Sodium | mc1.21.1-0.8.13-neoforge | 2026-08-28 | client | modrinth |
 | Iris | 1.8.14-beta.1+1.21.1-neoforge | 2026-06-13 | client | modrinth |
 | Iris Veil Compat | 1.21.1+0.3.0-beta | 2026-06-19 | client | modrinth |
+| Distant Horizons | 3.4.1-1.21.1 | 2026-12-09 | both | modrinth |
 
 ### Libraries
 

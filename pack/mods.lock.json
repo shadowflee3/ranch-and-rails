@@ -1555,6 +1555,20 @@
    "sha1": "6895a5e4324930dd9538cff249fde2e434f67e58",
    "side": "both",
    "wanted_by": "pack"
+  },
+  {
+   "name": "Distant Horizons",
+   "group": "Performance and visuals",
+   "source": "modrinth",
+   "id": "distanthorizons",
+   "version": "3.4.1-1.21.1",
+   "type": "release",
+   "date": "2026-12-09",
+   "file": "DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+   "sha1": "6646ca07ee59ceb2545d3301e396a100401f4537",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }
