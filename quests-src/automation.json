@@ -1,0 +1,871 @@
+{
+ "name": "automation",
+ "title": "Automation",
+ "icon": "industrialforegoing:plant_gatherer",
+ "group": "side",
+ "order": 19,
+ "subtitle": "Auto farms, fishing, pipes and quarries.",
+ "repeatable": false,
+ "quests": [
+  {
+   "key": "gear",
+   "title": "Gears",
+   "desc": [
+    "Industrial Foregoing machines are built from gears and machine frames.",
+    "Iron Gear: 4 iron ingots in a ring (top, sides, bottom).",
+    "Gold and Diamond Gears are made the same way."
+   ],
+   "pos": [
+    0,
+    0
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:iron_gear",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Start here",
+   "size": 1.5,
+   "shape": "square"
+  },
+  {
+   "key": "pity",
+   "title": "Pity Machine Frame",
+   "desc": [
+    "The first machine frame. Almost every machine starts with one.",
+    "Craft: logs in the 4 corners, iron ingots on the 4 sides, a redstone block in the centre."
+   ],
+   "pos": [
+    2,
+    0
+   ],
+   "deps": [
+    "gear"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:machine_frame_pity",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:redstone_block",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "power",
+   "title": "First power",
+   "desc": [
+    "Machines need FE power.",
+    "The Pitiful Generator burns coal or wood to make a little.",
+    "Mekanism and Immersive Engineering generators work too, and make much more."
+   ],
+   "pos": [
+    4,
+    -2
+   ],
+   "deps": [
+    "pity"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:pitiful_generator",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal",
+     32
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "extractor",
+   "title": "Tapping trees",
+   "desc": [
+    "Place the Fluid Extractor facing a log of a tree.",
+    "With power it slowly pulls latex out of the log.",
+    "Dark oak, cherry and jungle logs give the most."
+   ],
+   "pos": [
+    4,
+    2
+   ],
+   "deps": [
+    "pity"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:fluid_extractor",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "rubber",
+   "title": "Dry rubber",
+   "desc": [
+    "The Latex Processing Unit turns latex and water into dry rubber.",
+    "Pipe in latex, water and power."
+   ],
+   "pos": [
+    6,
+    2
+   ],
+   "deps": [
+    "extractor",
+    "power"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:latex_processing_unit",
+     1
+    ],
+    [
+     "item",
+     "industrialforegoing:dryrubber",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "plastic",
+   "title": "Plastic!",
+   "desc": [
+    "Smelt dry rubber in a furnace to get plastic.",
+    "Nearly every machine needs plastic, so make plenty."
+   ],
+   "pos": [
+    8,
+    0
+   ],
+   "deps": [
+    "rubber"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:plastic",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "industrialforegoing:plastic",
+     8
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "size": 1.5,
+   "shape": "hexagon"
+  },
+  {
+   "key": "sower",
+   "title": "Plant Sower",
+   "desc": [
+    "Plants seeds and saplings in the area in front of it.",
+    "Fill its slots with what you want to grow.",
+    "Works for crop farms and tree farms."
+   ],
+   "pos": [
+    10,
+    -2
+   ],
+   "deps": [
+    "plastic"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:plant_sower",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bone_meal",
+     32
+    ],
+    [
+     "coins",
+     64
+    ]
+   ],
+   "icon": "industrialforegoing:plant_sower"
+  },
+  {
+   "key": "gatherer",
+   "title": "Plant Gatherer",
+   "desc": [
+    "Harvests ripe crops and whole trees in front of it.",
+    "Pair it with a Plant Sower over the same area for a farm that runs by itself.",
+    "A button in its screen picks trees, plants or both.",
+    "Pipe the harvest into a chest."
+   ],
+   "pos": [
+    12,
+    -2
+   ],
+   "deps": [
+    "sower"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:plant_gatherer",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "industrialforegoing:plant_gatherer"
+  },
+  {
+   "key": "chamber",
+   "title": "Dissolution Chamber",
+   "desc": [
+    "A crafting machine that mixes items with a fluid.",
+    "You need it for better frames and machine upgrades.",
+    "Needs a Diamond Gear to build."
+   ],
+   "pos": [
+    10,
+    2
+   ],
+   "deps": [
+    "plastic"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:dissolution_chamber",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "industrialforegoing:gold_gear",
+     2
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "simple",
+   "title": "Simple Machine Frame",
+   "desc": [
+    "Made in the Dissolution Chamber with latex.",
+    "Inputs: Pity frame, 2 plastic, 2 nether bricks, 2 iron and a Gold Gear."
+   ],
+   "pos": [
+    12,
+    2
+   ],
+   "deps": [
+    "chamber"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:machine_frame_simple",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "fertilizer",
+   "title": "Plant Fertilizer",
+   "desc": [
+    "Uses fertilizer to make plants in its area grow faster.",
+    "Put it over the same area as your sower and gatherer."
+   ],
+   "pos": [
+    14,
+    -1
+   ],
+   "deps": [
+    "gatherer",
+    "simple"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:plant_fertilizer",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "fisher",
+   "title": "Marine Fisher",
+   "desc": [
+    "Automatic fishing!",
+    "Place it over a pool of water and give it power.",
+    "Pipe the catch into a chest."
+   ],
+   "pos": [
+    14,
+    3
+   ],
+   "deps": [
+    "simple"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:marine_fisher",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:cooked_salmon",
+     16
+    ],
+    [
+     "coins",
+     96
+    ]
+   ],
+   "icon": "industrialforegoing:marine_fisher"
+  },
+  {
+   "key": "range",
+   "title": "Bigger area",
+   "desc": [
+    "Range Addons make a machine's area bigger.",
+    "Made in the Dissolution Chamber with latex.",
+    "Put it in the machine's addon slot."
+   ],
+   "pos": [
+    16,
+    -2
+   ],
+   "deps": [
+    "fertilizer"
+   ],
+   "tasks": [
+    [
+     "item",
+     "or(item(industrialforegoing:range_addon_tier_0)item(industrialforegoing:range_addon_tier_1)item(industrialforegoing:range_addon_tier_2))",
+     1,
+     "Any Range Addon"
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "wrench",
+   "title": "Pipe Wrench",
+   "desc": [
+    "Pipez pipes move items, fluids and power.",
+    "Use the wrench on a pipe's end to make it pull out of a block (extract).",
+    "Craft: 2 flint and 2 sticks."
+   ],
+   "pos": [
+    0,
+    6
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "pipez:wrench",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     16
+    ]
+   ],
+   "sub": "Pipes",
+   "size": 1.5,
+   "shape": "square"
+  },
+  {
+   "key": "item_pipe",
+   "title": "Item Pipes",
+   "desc": [
+    "Moves items from one block to another.",
+    "Wrench the side touching the chest or machine you want to empty.",
+    "Items go to the nearest block that can take them."
+   ],
+   "pos": [
+    2,
+    6
+   ],
+   "deps": [
+    "wrench"
+   ],
+   "tasks": [
+    [
+     "item",
+     "pipez:item_pipe",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:redstone",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "energy_pipe",
+   "title": "Energy Pipes",
+   "desc": [
+    "Moves FE power from generators to machines."
+   ],
+   "pos": [
+    4,
+    5
+   ],
+   "deps": [
+    "item_pipe"
+   ],
+   "tasks": [
+    [
+     "item",
+     "pipez:energy_pipe",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "fluid_pipe",
+   "title": "Fluid Pipes",
+   "desc": [
+    "Moves water, latex and other fluids."
+   ],
+   "pos": [
+    4,
+    7
+   ],
+   "deps": [
+    "item_pipe"
+   ],
+   "tasks": [
+    [
+     "item",
+     "pipez:fluid_pipe",
+     16
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:bucket",
+     2
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
+  },
+  {
+   "key": "universal",
+   "title": "Universal Pipe",
+   "desc": [
+    "One pipe for items, fluids and power at once.",
+    "Saves space next to busy machines."
+   ],
+   "pos": [
+    6,
+    6
+   ],
+   "deps": [
+    "energy_pipe",
+    "fluid_pipe"
+   ],
+   "tasks": [
+    [
+     "item",
+     "pipez:universal_pipe",
+     6
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "upgrade",
+   "title": "Faster pipes",
+   "desc": [
+    "Upgrades make a pipe move more, faster, and let you filter.",
+    "Wrench-click the pipe end and put the upgrade in.",
+    "Basic, then Improved, Advanced and Ultimate."
+   ],
+   "pos": [
+    8,
+    6
+   ],
+   "deps": [
+    "universal",
+    "item_pipe"
+   ],
+   "tasks": [
+    [
+     "item",
+     "pipez:basic_upgrade",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:gold_ingot",
+     4
+    ],
+    [
+     "coins",
+     48
+    ]
+   ]
+  },
+  {
+   "key": "marker",
+   "title": "Markers",
+   "desc": [
+    "Markers set the area a quarry digs.",
+    "Place them at the corners of a rectangle and right-click one to link them.",
+    "Only quarry far from builds: it digs everything down to bedrock."
+   ],
+   "pos": [
+    0,
+    10
+   ],
+   "deps": [],
+   "tasks": [
+    [
+     "item",
+     "quarryplus:marker",
+     4
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:glowstone_dust",
+     8
+    ],
+    [
+     "coins",
+     24
+    ]
+   ],
+   "sub": "Quarries",
+   "size": 1.5,
+   "shape": "square"
+  },
+  {
+   "key": "fuel_quarry",
+   "title": "Solid Fuel Quarry",
+   "desc": [
+    "A quarry that burns coal, no power needed.",
+    "Place it next to a linked marker.",
+    "Put a chest or item pipe next to it for what it digs."
+   ],
+   "pos": [
+    2,
+    9
+   ],
+   "deps": [
+    "marker"
+   ],
+   "tasks": [
+    [
+     "item",
+     "quarryplus:solid_fuel_quarry",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:coal_block",
+     4
+    ],
+    [
+     "coins",
+     64
+    ]
+   ]
+  },
+  {
+   "key": "quarry",
+   "title": "Quarry",
+   "desc": [
+    "The full quarry. It runs on FE power and is much faster.",
+    "Feed it power with an Energy Pipe.",
+    "Enchant it to dig faster or get more ore."
+   ],
+   "pos": [
+    4,
+    10
+   ],
+   "deps": [
+    "fuel_quarry",
+    "energy_pipe"
+   ],
+   "tasks": [
+    [
+     "item",
+     "quarryplus:quarry",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     128
+    ]
+   ],
+   "size": 1.5,
+   "shape": "hexagon"
+  },
+  {
+   "key": "dig",
+   "title": "Dig it!",
+   "desc": [
+    "Place your quarry next to a linked marker and power it.",
+    "Pipe the output into storage."
+   ],
+   "pos": [
+    6,
+    10
+   ],
+   "deps": [
+    "quarry",
+    "item_pipe"
+   ],
+   "tasks": [
+    [
+     "place",
+     "quarryplus:quarry",
+     "Place a Quarry"
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "minecraft:diamond",
+     2
+    ],
+    [
+     "coins",
+     128
+    ]
+   ]
+  },
+  {
+   "key": "pump",
+   "title": "Pump Module",
+   "desc": [
+    "Put it in the quarry to remove water and lava from the hole."
+   ],
+   "pos": [
+    8,
+    9
+   ],
+   "deps": [
+    "dig"
+   ],
+   "tasks": [
+    [
+     "item",
+     "quarryplus:pump_module",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "filter",
+   "title": "Filter Module",
+   "desc": [
+    "Stops the quarry keeping junk like dirt and stone."
+   ],
+   "pos": [
+    8,
+    11
+   ],
+   "deps": [
+    "dig"
+   ],
+   "tasks": [
+    [
+     "item",
+     "quarryplus:filter_module",
+     1
+    ]
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ]
+   ],
+   "optional": true
+  },
+  {
+   "key": "auto",
+   "title": "Fully automatic",
+   "desc": [
+    "Crops, trees, fish and ore, all running by themselves.",
+    "Your ranch is now automated!"
+   ],
+   "pos": [
+    16,
+    6
+   ],
+   "deps": [
+    "gatherer",
+    "fisher",
+    "upgrade",
+    "dig"
+   ],
+   "tasks": [
+    [
+     "item",
+     "industrialforegoing:plant_gatherer",
+     1
+    ],
+    [
+     "item",
+     "industrialforegoing:marine_fisher",
+     1
+    ],
+    [
+     "item",
+     "quarryplus:quarry",
+     1
+    ],
+    [
+     "item",
+     "pipez:item_pipe",
+     32
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "sophisticatedbackpacks:gold_backpack",
+     1
+    ],
+    [
+     "coins",
+     256
+    ],
+    [
+     "xp",
+     500
+    ]
+   ],
+   "sub": "The last automation quest",
+   "size": 2,
+   "shape": "gear"
+  }
+ ]
+}

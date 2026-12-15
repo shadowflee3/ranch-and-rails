@@ -418,6 +418,7 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 * **Industrial Foregoing** 3.6.40 (CurseForge; Modrinth only had a 2025 build) + **Titanium** library. Plant Sower + Plant Gatherer make crop and tree farms; lots of other machines. FE power (Mekanism / IE generators work).
 * **Pipez**: item, fluid and energy pipes, low lag, connect to any NeoForge inventory/tank/FE block.
 * **QuarryPlus** (Additional Enchanted Miner) 21.1.171 + **Scalable Cat's Force** library: FE quarry; output goes into an adjacent inventory or pipe.
+* **Quest chapter "Automation"** (side group, `quests-src/automation.json`, 26 quests, added 1.11.2): three tracks: Industrial Foregoing (gears, frames, power, latex, plastic, sower/gatherer, Dissolution Chamber, fertilizer, Marine Fisher), Pipez (wrench, item/energy/fluid/universal pipes, upgrades), QuarryPlus (markers, Solid Fuel Quarry, Quarry, placing it, pump/filter modules), and a "Fully automatic" capstone. Recipe text was read from the mod jars.
 * Crops and trees can also be done with Create (Mechanical Harvester / Saw on a contraption). No auto-fishing mod was added.
 * Sandbox test: boots, all KubeJS scripts load, world saves. On stop the JVM sometimes stays alive because of a non-daemon `Timer-0` thread started at shutdown (source not found; not any of the new mods' own Timer calls). World is already saved when this happens; the live server has the same kind of stop hang, handled by force-stopping after "All dimensions are saved".
 

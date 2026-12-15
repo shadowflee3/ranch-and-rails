@@ -227,6 +227,9 @@ const RR_CHECK_TASKS = {
   "19F08452CA8C3948",
   "3A0F88551CF5FF4D"
  ],
+ "rr_place_quarry": [
+  "4556195550AC81C2"
+ ],
  "rr_place_roofs": [
   "06464FFFD671105B",
   "1B399E1AD2838CA9"
@@ -430,6 +433,7 @@ const RR_PLACE_RULES = {
  "rr_place_painting": "@minecraft:painting",
  "rr_place_pedestals": "#ranchrails:pedestals",
  "rr_place_plant_pots": "#ranchrails:plant_pots",
+ "rr_place_quarry": "quarryplus:quarry",
  "rr_place_roofs": "#ranchrails:roofs",
  "rr_place_roost_controller": "bookofdragons:roost_controller",
  "rr_place_rubber_mats": "#ranchrails:rubber_mats",
