@@ -1,12 +1,12 @@
 name = "Ranch & Rails"
 author = "Joshua Doty"
-version = "1.11.0"
+version = "1.11.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "024745c3215bb6a90dcdad514a524a19b34b5a13bd796475c31c34d83e72fc26"
+hash = "0c32a37a566a9a04d8a0bb3300299d1dbccb6365a73e10d92ba97566ef7a48e4"
 
 [versions]
 minecraft = "1.21.1"
