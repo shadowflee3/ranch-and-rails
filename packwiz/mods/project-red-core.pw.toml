@@ -1,0 +1,8 @@
+name = "ProjectRed Core"
+filename = "ProjectRed-1.21.1-4.23.0-core.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zIlxygxr/versions/RueNBgM9/ProjectRed-1.21.1-4.23.0-core.jar"
+hash-format = "sha1"
+hash = "bcc5cb2a7b7fd9acae27280d32d8568369cc6880"

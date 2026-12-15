@@ -390,6 +390,11 @@ hash = "c87fce75f0021ad3649335468142609b31a8b152936d434ad70d39cdfd635b72"
 metafile = true
 
 [[files]]
+file = "mods/advancedperipherals.pw.toml"
+hash = "8a79eb6b7383f5f72c25635cc06137900221fc662c460fffe1795128f424969a"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "4b09d3ee1d3df38d224d796fa4875c061d8b0122dfcb26b1835d8c7a701ab693"
 metafile = true
@@ -417,6 +422,11 @@ metafile = true
 [[files]]
 file = "mods/appleskin.pw.toml"
 hash = "e057e81006a8710e67e30bd83a06b3fb4340590394fe54e6269e3a5a48c46f76"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "bd6552b0446626dcf9cc5dd9c2c66bc7d61646a7e5b278dd72cc9112f2fc658e"
 metafile = true
 
 [[files]]
@@ -465,6 +475,21 @@ hash = "9f6370195457b1c21332e9d8ead5f9e1bc7af70023302fdc2e6d30ceee4e8e36"
 metafile = true
 
 [[files]]
+file = "mods/cb-multipart.pw.toml"
+hash = "0dce1350b1b5aa9840277ded87d895db06f456265f1f542581879fb6ab0530f0"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "4aa27b42e3c6ea313dac890f48e4f5b5d7ae69e2040667e40965de0a52ed0e0a"
+metafile = true
+
+[[files]]
+file = "mods/cccbridge.pw.toml"
+hash = "955082a065ebcfc274d13eb084e28d44eb46012e83f4476e1b1d2b7a2231926b"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "1a3b3828b7613810938115022af0372c727ac14f0951ba482ce8e816feb402b3"
 metafile = true
@@ -477,6 +502,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "ca09b8c7471058f98c687a93bcbcb1ab9687e92a0e91fcb34d6097d445b13efa"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib.pw.toml"
+hash = "5492934febaad50d65b30669e177dc572a0fbf5f86bf27bb3951e91e2ffe0ede"
 metafile = true
 
 [[files]]
@@ -537,6 +567,11 @@ metafile = true
 [[files]]
 file = "mods/every-compat.pw.toml"
 hash = "24507e830dd2da9c3e17b5b75bc922e7517e225c50b9f01eeca118cefdb736d4"
+metafile = true
+
+[[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "4b19653b64110cb0244076931bbbb0998afce7a45bc01ad352df7942e3ea3756"
 metafile = true
 
 [[files]]
@@ -612,6 +647,11 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "1dc2a4ba680137a58147d6300a12a07766213e27f35c12cf4b3e46edd48e7dc2"
+metafile = true
+
+[[files]]
+file = "mods/glodium.pw.toml"
+hash = "68a5b4dd37964c53ca6261bb01b66c590a61db58f8a6fb3d769f03c1914c6a59"
 metafile = true
 
 [[files]]
@@ -745,6 +785,11 @@ hash = "1bc35d254927fa1c7bc60aba3555059fb4b98efc89e42bf36cc9df79337cca21"
 metafile = true
 
 [[files]]
+file = "mods/mega.pw.toml"
+hash = "23695abf7d796d117ed1641a2e33fbf15f5a21528a532d5b0b131c78de5def25"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "a8fb22c7730b3e7f77182d78e4784fed0bcb6505861dc0cce38814b945b29b53"
 metafile = true
@@ -797,6 +842,21 @@ metafile = true
 [[files]]
 file = "mods/progressivestages.pw.toml"
 hash = "41afdf5afe5cf39ead6de8f61dc903a94f3a391088078b02d8141c6071b5831e"
+metafile = true
+
+[[files]]
+file = "mods/project-red-core.pw.toml"
+hash = "d52801c84d53426cb214058988800ff8ed65589ed5ac3b81989dc5d57daf4f15"
+metafile = true
+
+[[files]]
+file = "mods/project-red-integration.pw.toml"
+hash = "fefacc0e83a11e57499f03517c5ac218637e3763f30647d017d2baf38d98740a"
+metafile = true
+
+[[files]]
+file = "mods/project-red-transmission.pw.toml"
+hash = "255c5b89a7dc491521ba173b12c9d0750516baad32670964b126b393f60fca1e"
 metafile = true
 
 [[files]]

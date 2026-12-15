@@ -1,0 +1,8 @@
+name = "ProjectRed Integration"
+filename = "ProjectRed-1.21.1-4.23.0-integration.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3JruZJb0/versions/iM7enYpN/ProjectRed-1.21.1-4.23.0-integration.jar"
+hash-format = "sha1"
+hash = "ddaa7d72e9433a215da18f1272627b5eaf5decd6"

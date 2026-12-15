@@ -1,0 +1,8 @@
+name = "ProjectRed Transmission"
+filename = "ProjectRed-1.21.1-4.23.0-transmission.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dXmH4rEw/versions/YCCf1wi9/ProjectRed-1.21.1-4.23.0-transmission.jar"
+hash-format = "sha1"
+hash = "107c31ebf56db13150a29f63a6816cc6c7167ffc"
