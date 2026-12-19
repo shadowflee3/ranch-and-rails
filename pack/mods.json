@@ -102,6 +102,13 @@
    "side": "both"
   },
   {
+   "group": "Heavy tech",
+   "name": "Ender IO",
+   "source": "modrinth",
+   "id": "enderio",
+   "side": "both"
+  },
+  {
    "group": "Libraries",
    "name": "Titanium",
    "source": "modrinth",
@@ -456,6 +463,13 @@
    "name": "Waystones",
    "source": "modrinth",
    "id": "waystones",
+   "side": "both"
+  },
+  {
+   "group": "Quality of life",
+   "name": "ElevatorMod",
+   "source": "modrinth",
+   "id": "elevatormod",
    "side": "both"
   },
   {

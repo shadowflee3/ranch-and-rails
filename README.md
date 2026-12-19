@@ -432,6 +432,13 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## Elevators and Ender IO (1.14.0)
+
+* **ElevatorMod** 1.11.4 (VsnGamer): elevator blocks (8 wool + ender pearl, dyeable). Stack them in a column: jump to go up, sneak to go down.
+* **Ender IO** v8.2.15-beta: conduits (several types in one block) and machines (SAG Mill, Alloy Smelter, solar, soul binder...). Beta is the only 1.21.1 line; the owner chose to add it after being told. Bundles its own modules in one jar.
+* Test: sandbox boots and stops cleanly; no Ender IO errors (the rest of the log errors are the old tretackshop recipe ones). `tools/compat.py`: no new findings.
+* Release flow from 1.14.0: the packwiz update is pushed to branch `next` first and to `main` only right when the server restarts (1.13.0 was pushed early and players could not join for 1.5 h).
+
 ## Refined Storage (1.13.0)
 
 Added at the owner's request as an easier, mid-game storage network next to AE2. **Refined Storage** 2.0.9 + official **EMI Integration** 1.0.0 and **Mekanism Integration** 1.2.0 (chemical storage). Advanced Peripherals' RS Bridge lets CC computers use it. ReDone Storage (bigger RS disks) was looked at and left out: 104 downloads, CurseForge page lists 1.20.1 while the file says 1.21.1, single uploader. MEGA Cells covers very large storage on the AE2 side. Test: boots and stops cleanly; a mixin warning about `refinedstorage.block.shape.ShapeCache` comes from another mod's optional RS1 mixin and is harmless. `tools/compat.py`: no new findings. No quests for RS yet.
@@ -529,3 +536,5 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Refined Storage | 2.0.9 | 2026-06-07 | both | modrinth |
 | Refined Storage EMI Integration | 1.0.0 | 2025-03-28 | both | modrinth |
 | Refined Storage Mekanism Integration | 1.2.0 | 2026-10-14 | both | modrinth |
+| ElevatorMod | neoforge-1.21.1-1.11.4 | 2025-02-16 | both | modrinth |
+| Ender IO | v8.2.15-beta | 2026-12-14 | both | modrinth |
