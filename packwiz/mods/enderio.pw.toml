@@ -1,0 +1,8 @@
+name = "Ender IO"
+filename = "enderio-8.2.15-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/49ZofO4f/versions/Lh2nXYYM/enderio-8.2.15-beta.jar"
+hash-format = "sha1"
+hash = "4a1e75fa24a68132c75a4a505aaed03c2650f9cd"

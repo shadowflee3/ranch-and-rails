@@ -560,8 +560,18 @@ hash = "d3c3c8381a390573eab7eee40345330ba156c83458a8d024cb43ef4d9ed50fe0"
 metafile = true
 
 [[files]]
+file = "mods/elevatormod.pw.toml"
+hash = "b482aa7313a42370f6fb64baa9f0d2b80d1335756dba577e00ac354c53289d94"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "14718ec5468566bb8b95acdb6a57df7e75d613640d888c2af69669ffe8d6c234"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "5f1dc46da7ae829a245e80e6d072360dabdd67706bc5318977f26e7ef68b1d68"
 metafile = true
 
 [[files]]
