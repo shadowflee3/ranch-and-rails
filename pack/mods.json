@@ -565,6 +565,13 @@
   },
   {
    "group": "Performance and visuals",
+   "name": "Lithium",
+   "source": "modrinth",
+   "id": "lithium",
+   "side": "both"
+  },
+  {
+   "group": "Performance and visuals",
    "name": "Sodium",
    "source": "modrinth",
    "id": "sodium",

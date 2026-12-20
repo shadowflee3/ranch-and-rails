@@ -432,6 +432,14 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## Performance and Refined Storage ghost fix (1.15.0)
+
+* Profiled 2026-12-20 with spark (2 players): 20 TPS, median tick 21.5 ms, 95th percentile 29.5 ms, one spike to 314 ms; heap use about 3 GB; 406 entities. Biggest tick users: NeoForge 7%, Sable 4%, Refined Storage 1.9%, Alex's Mobs 1.8%.
+* **Lithium** mc1.21.1-0.15.4-neoforge added (client and server). Sable disables the Lithium parts it conflicts with (`unpushable_cramming`, `world.chunk_access`) by itself. Sandbox: boots and stops cleanly, no mixin failures.
+* **JVM flags** (live `user_jvm_args.txt`, not in the repo): `-Xms12G -Xmx12G` plus Aikar-style G1 flags: `-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1`. 12 GB (not 13) leaves room for native memory inside the 16 GiB container limit.
+* simulation-distance stays 8 (owner: fine as is).
+* **Refined Storage ghost items:** items whose data components hold a full ItemStack (ComputerCraft turtles with upgrades) cannot be matched on extraction (RS "inaccurate extraction"). `tools/rsfix.py` removes chosen component entries from `world/data/refinedstorage_storages.dat` (byte-identical round trip checked) and writes give commands with all components. Removed while the server was stopped: 7 turtles (5 entries), the IE "Super Special BluPrintz" blueprint, a Create Schematicannon and a Sophisticated backpack; given back to shadowflee in a shulker box. Keep turtles and other items with special data in chests, not RS.
+
 ## Elevators and Ender IO (1.14.0)
 
 * **ElevatorMod** 1.11.4 (VsnGamer): elevator blocks (8 wool + ender pearl, dyeable). Stack them in a column: jump to go up, sneak to go down.
@@ -538,3 +546,4 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Refined Storage Mekanism Integration | 1.2.0 | 2026-10-14 | both | modrinth |
 | ElevatorMod | neoforge-1.21.1-1.11.4 | 2025-02-16 | both | modrinth |
 | Ender IO | v8.2.15-beta | 2026-12-14 | both | modrinth |
+| Lithium | mc1.21.1-0.15.4-neoforge | 2026-06-27 | both | modrinth |

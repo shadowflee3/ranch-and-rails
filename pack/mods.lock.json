@@ -1877,6 +1877,20 @@
    "sha1": "4a1e75fa24a68132c75a4a505aaed03c2650f9cd",
    "side": "both",
    "wanted_by": "pack"
+  },
+  {
+   "name": "Lithium",
+   "group": "Performance and visuals",
+   "source": "modrinth",
+   "id": "lithium",
+   "version": "mc1.21.1-0.15.4-neoforge",
+   "type": "release",
+   "date": "2026-06-27",
+   "file": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+   "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
+   "side": "both",
+   "wanted_by": "pack"
   }
  ]
 }
