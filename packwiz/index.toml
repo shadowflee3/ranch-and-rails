@@ -337,6 +337,18 @@ file = "defaultconfigs/ftbranks/ranks.snbt"
 hash = "899c3d4a8d8b2d10757ca8f1244e4d2a9f6ea3576c04298c7ec4698693e2955c"
 
 [[files]]
+file = "kubejs/assets/ftbessentials/lang/en_us.json"
+hash = "b8cf38f4b177371b4142c06be6d470006fa68825586d0b89c3f4571eb534eb5e"
+
+[[files]]
+file = "kubejs/assets/grieflogger/lang/en_us.json"
+hash = "4a9384a9ef5066c2d8a0940b8810df8256cd09e3dcfd249dbc43b4473a000fd9"
+
+[[files]]
+file = "kubejs/assets/griefloggerrollbackaddon/lang/en_us.json"
+hash = "5773b6ebb3bfa9f1f3aacf88222945e12e2d5552fa7d6105547803fd07fc6952"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
 hash = "7e9fb86a2ac1abaf60038514ff4cc940b852c27ff5e60087df2cf2459044db76"
 
@@ -347,6 +359,10 @@ hash = "3a8b556c15ce8947158d3293c6662366f63aeb82db9c29ba4d6504c867c4d33f"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/shipping_bin_top.png"
 hash = "b1e2a3e2b3d9e42638526cda19d73f3c048f8f1cd0a3a8b46d84cc147269bdac"
+
+[[files]]
+file = "kubejs/assets/simplebackups/lang/en_us.json"
+hash = "1f75d888f02a77de917a65a46145cde8005003c39781e7f4224acadd16f6c0bb"
 
 [[files]]
 file = "kubejs/server_scripts/commands.js"
