@@ -141,8 +141,9 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
         want = (e['state'] or {}).get('props', {}).get('direction')
         def free(d):
             n = nb.get(d)
+            # anything that is not part of the network (air, stone, ...) is fine in front
             return n is not None and not n.startswith('refinedstorage:') and not n.startswith('?') and \
-                (n == 'minecraft:air' or n == 'minecraft:cave_air')
+                not n.startswith('advancedperipherals:rs_bridge')
         if want in ('north', 'south', 'east', 'west', 'up', 'down') and free(want): return want
         for d in ('west', 'east', 'north', 'south', 'up', 'down'):
             if free(d): return d
