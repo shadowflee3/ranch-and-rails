@@ -104,6 +104,9 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
     cmds = []
     def setb(pos, state, nbt=''):
         x, y, z = pos
+        # air first: /setblock clears a block entity's inventory and then refuses to place an identical
+        # block, which would leave it empty on a second run. Air first makes the function safe to re-run.
+        cmds.append('setblock %d %d %d air replace' % (x, y, z))
         cmds.append('setblock %d %d %d %s%s replace' % (x, y, z, state, nbt))
         report['placed'][state.split('[')[0].split('{')[0]] += 1
 
