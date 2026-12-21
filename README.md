@@ -432,6 +432,10 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## /deathback (server script)
+
+`kubejs/server_scripts/deathback.js`: `/deathback` takes a player to where they last died, once per death, with 15 s of fire resistance. It uses vanilla's last-death record. FTB Essentials' `/back` stays blocked for members (`"command.back": false` in ranks.snbt) because it also returns from `/home`, `/tpa` and other teleports. Live since 2026-12-20 via `/reload`, no restart.
+
 ## Text for server-only mods (1.16.1)
 
 Server-only mods have no language file on the client, so their chat messages showed as raw keys (for example `ftbessentials.tpa.request_sent` after `/tpa`). Their `en_us.json` files now ship in `overrides/kubejs/assets/<mod>/lang/`, which KubeJS loads on the client as a resource pack: FTB Essentials, GriefLogger, GriefLogger Rollback Addon and Simple Backups. The other server-only mods (BlueMap, Chunky, FTB Ranks, Log Begone, spark, SuperMartijn642's Config Lib, Vanish) have no language file. Client-only change, no server restart. If a server-only mod is updated, copy its new `en_us.json` too.

@@ -369,6 +369,10 @@ file = "kubejs/server_scripts/commands.js"
 hash = "902de682f5c2ccabecf6a06391b50b99057de7dcadb873c017de534926cbf6fd"
 
 [[files]]
+file = "kubejs/server_scripts/deathback.js"
+hash = "d45df5a83a3a08299e8f010e5157d01903e75557112fb466af0a695d70ae01b6"
+
+[[files]]
 file = "kubejs/server_scripts/grave_xp.js"
 hash = "c23d8335761ce0b2210130f799d0bc82799522e34387c3f5e48cab16ffcf5b49"
 
