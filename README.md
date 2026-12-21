@@ -443,6 +443,7 @@ At the owner's request, everything built with Refined Storage was switched to AE
 * **AE2 channels:** set to `INFINITE` in the live `config/ae2-common.toml` (one line), so the old RS layout works without channel planning.
 * **Gotchas found on the test copy:** AE2 drives and the access point do not connect through their front face, so they are placed facing open space or a non-network block. `/setblock` empties a block entity before placing, and skips an identical block, so the air-first step matters.
 * **Test (full copy of the world in a separate container on node4):** all 281 blocks placed; 10 drives, 24 cells, 500 item types / 66,889 items and 2 fluids visible through an ME Bridge; 250 craftable items, 2 CPUs; a test craft (1 iron block) used 9 ingots and finished.
+* **Live switch** 2026-12-21 01:04–01:10 UTC (`deploy-1.16.0.sh` on node4): all 285 AE2 blocks verified in place, controller online. Full 30 GB backup taken before, plus a world backup at the switch. The one-time conversion datapack was moved out of the world afterwards (running it again would reset storage to the snapshot).
 * The old gift functions `rr:patterns` and `rr:create_patterns` (RS pattern kits in the `turtle-base` datapack) no longer load and were removed from the live world.
 
 ## Performance and Refined Storage ghost fix (1.15.0)
