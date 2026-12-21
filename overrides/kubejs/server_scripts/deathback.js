@@ -7,6 +7,7 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('deathback')
     .executes(ctx => {
       let player = ctx.source.getPlayerOrException()
+      try {
       let last = player.getLastDeathLocation()
       if (!last.isPresent()) {
         player.tell(Text.red('You have not died yet, so there is nowhere to go back to.'))
@@ -20,7 +21,9 @@ ServerEvents.commandRegistry(event => {
         player.tell(Text.red('You already went back to your last death spot.'))
         return 0
       }
-      let level = player.server.getLevel(dimKey)
+      // server.getLevel(key) is ambiguous to Rhino (two Java overloads), so name the exact one
+      let dimName = String(dimKey.location())
+      let level = player.server['getLevel(net.minecraft.resources.ResourceKey)'](dimKey)
       if (!level) {
         player.tell(Text.red('That world is not available.'))
         return 0
@@ -31,8 +34,13 @@ ServerEvents.commandRegistry(event => {
       }
       player.persistentData.putString('rrDeathbackUsed', key)
       player.server.runCommandSilent(`effect give ${player.username} minecraft:fire_resistance 15 0 true`)
-      player.teleportTo(level, pos.x + 0.5, pos.y, pos.z + 0.5, player.yRot, player.xRot)
+      player.server.runCommandSilent(`execute in ${dimName} run tp ${player.username} ${pos.x + 0.5} ${pos.y} ${pos.z + 0.5}`)
       player.tell(Text.green('Back to where you died. You have 15 seconds of fire resistance.'))
       return 1
+      } catch (e) {
+        console.error('[deathback] ' + player.username + ': ' + e)
+        player.tell(Text.red('Sorry, /deathback hit an error. An admin can find it in the server log.'))
+        return 0
+      }
     }))
 })
