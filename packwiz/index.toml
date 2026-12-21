@@ -875,21 +875,6 @@ hash = "255c5b89a7dc491521ba173b12c9d0750516baad32670964b126b393f60fca1e"
 metafile = true
 
 [[files]]
-file = "mods/refined-storage-emi-integration.pw.toml"
-hash = "526ebbf9237965fd5a8e89ec01963cacf135f5645c51e3b2f86034323052147a"
-metafile = true
-
-[[files]]
-file = "mods/refined-storage-mekanism-integration.pw.toml"
-hash = "837b42ebdff3ee4c19dc6c11afc40c65d354f81d582450158d4726e5b84c0619"
-metafile = true
-
-[[files]]
-file = "mods/refined-storage.pw.toml"
-hash = "506f8b1fea9da14f30285119af1a0211cc3ca7c5899dfd7797b9f687df023b16"
-metafile = true
-
-[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "63129fbc993e777eb352ac1028ef959fa04264cfba9d3ad8c9cb93e631cee031"
 metafile = true

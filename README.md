@@ -432,6 +432,19 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 
 **1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
 
+## Refined Storage replaced by AE2 (1.16.0)
+
+At the owner's request, everything built with Refined Storage was switched to AE2 in place, with the stored items, and RS was removed from the pack (Refined Storage 2.0.9 + its EMI and Mekanism integrations).
+
+* **How:** `tools/rs2ae2.py` reads the RS block entities (found by `rs_extract.py` on node4), the disk contents (`world/data/refinedstorage_storages.dat`) and the RS patterns, and writes one `convert.mcfunction`. It runs once on the server after RS is removed (RS blocks are air by then) and places every AE2 block with its contents already inside. Each spot is set to air first, so the function is safe to run again.
+* **Mapping:** RS cable → AE2 cable bus with fluix covered cable. Controllers → AE2 controller (only the touching pair; a lone one becomes an energy acceptor, since two separate controllers on one network conflict). Disk drives → ME drives with 64k item and fluid cells (45 types per cell, plus 10 empty item cells and 1 empty fluid cell). Grid, crafting grid, pattern grid → terminal, crafting terminal, pattern encoding terminal (same facing). Exporters/importers → export/import buses with the same filters (capacity cards added for more than 1 filter). Constructors → formation planes. Wireless transmitter → wireless access point with 64 wireless boosters. Autocrafter wall → checkerboard of ExtendedAE extended pattern providers and molecular assemblers; the side column → 2 crafting CPUs (64k storage + accelerators). RS Bridges → ME Bridges (the turtle code already accepts both).
+* **Patterns:** AE2 crafting patterns need the recipe id. A KubeJS command on the test copy (`/rsmap`) looked up each RS grid in the real recipe manager; all 298 matched. Patterns that make RS items, and duplicates, were left out.
+* **Not carried over:** RS items themselves (spare cables, processors, quartz-enriched iron and the like) and RS items in bus filters, because the mod is gone. They are listed in `report.json` next to the function.
+* **AE2 channels:** set to `INFINITE` in the live `config/ae2-common.toml` (one line), so the old RS layout works without channel planning.
+* **Gotchas found on the test copy:** AE2 drives and the access point do not connect through their front face, so they are placed facing open space or a non-network block. `/setblock` empties a block entity before placing, and skips an identical block, so the air-first step matters.
+* **Test (full copy of the world in a separate container on node4):** all 281 blocks placed; 10 drives, 24 cells, 500 item types / 66,889 items and 2 fluids visible through an ME Bridge; 250 craftable items, 2 CPUs; a test craft (1 iron block) used 9 ingots and finished.
+* The old gift functions `rr:patterns` and `rr:create_patterns` (RS pattern kits in the `turtle-base` datapack) no longer load and were removed from the live world.
+
 ## Performance and Refined Storage ghost fix (1.15.0)
 
 * Profiled 2026-12-20 with spark (2 players): 20 TPS, median tick 21.5 ms, 95th percentile 29.5 ms, one spike to 314 ms; heap use about 3 GB; 406 entities. Biggest tick users: NeoForge 7%, Sable 4%, Refined Storage 1.9%, Alex's Mobs 1.8%.
@@ -447,9 +460,9 @@ Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)
 * Test: sandbox boots and stops cleanly; no Ender IO errors (the rest of the log errors are the old tretackshop recipe ones). `tools/compat.py`: no new findings.
 * Release flow from 1.14.0: the packwiz update is pushed to branch `next` first and to `main` only right when the server restarts (1.13.0 was pushed early and players could not join for 1.5 h).
 
-## Refined Storage (1.13.0)
+## Refined Storage (1.13.0, removed in 1.16.0)
 
-Added at the owner's request as an easier, mid-game storage network next to AE2. **Refined Storage** 2.0.9 + official **EMI Integration** 1.0.0 and **Mekanism Integration** 1.2.0 (chemical storage). Advanced Peripherals' RS Bridge lets CC computers use it. ReDone Storage (bigger RS disks) was looked at and left out: 104 downloads, CurseForge page lists 1.20.1 while the file says 1.21.1, single uploader. MEGA Cells covers very large storage on the AE2 side. Test: boots and stops cleanly; a mixin warning about `refinedstorage.block.shape.ShapeCache` comes from another mod's optional RS1 mixin and is harmless. `tools/compat.py`: no new findings. No quests for RS yet.
+Removed in 1.16.0 and replaced by AE2 (see above). Added at the owner's request as an easier, mid-game storage network next to AE2. **Refined Storage** 2.0.9 + official **EMI Integration** 1.0.0 and **Mekanism Integration** 1.2.0 (chemical storage). Advanced Peripherals' RS Bridge lets CC computers use it. ReDone Storage (bigger RS disks) was looked at and left out: 104 downloads, CurseForge page lists 1.20.1 while the file says 1.21.1, single uploader. MEGA Cells covers very large storage on the AE2 side. Test: boots and stops cleanly; a mixin warning about `refinedstorage.block.shape.ShapeCache` comes from another mod's optional RS1 mixin and is harmless. `tools/compat.py`: no new findings. No quests for RS yet.
 
 ## Computers, redstone and AE2 add-ons (1.12.0)
 
@@ -541,9 +554,6 @@ These only change land nobody has visited yet. Land you've already explored stay
 | ExtendedAE | 1.21-2.2.35-neoforge | 2026-08-08 | both | modrinth |
 | Applied Mekanistics | 1.6.3 | 2025-10-12 | both | modrinth |
 | Glodium | 1.21-2.2-neoforge | 2025-02-04 | both | modrinth |
-| Refined Storage | 2.0.9 | 2026-06-07 | both | modrinth |
-| Refined Storage EMI Integration | 1.0.0 | 2025-03-28 | both | modrinth |
-| Refined Storage Mekanism Integration | 1.2.0 | 2026-10-14 | both | modrinth |
 | ElevatorMod | neoforge-1.21.1-1.11.4 | 2025-02-16 | both | modrinth |
 | Ender IO | v8.2.15-beta | 2026-12-14 | both | modrinth |
 | Lithium | mc1.21.1-0.15.4-neoforge | 2026-06-27 | both | modrinth |
