@@ -134,10 +134,24 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
     drives = sorted(by_id['refinedstorage:disk_drive'], key=lambda e: (e['pos'][2], e['pos'][1]))
     if len(cells) > 10 * len(drives):
         sys.exit('not enough drive slots for %d cells' % len(cells))
+    # AE2 drives (and the wireless access point) do not connect through their front face, so the front must
+    # point at open space, never at another network block.
+    def open_front(e):
+        nb = e.get('neighbours') or {}
+        want = (e['state'] or {}).get('props', {}).get('direction')
+        def free(d):
+            n = nb.get(d)
+            return n is not None and not n.startswith('refinedstorage:') and not n.startswith('?') and \
+                (n == 'minecraft:air' or n == 'minecraft:cave_air')
+        if want in ('north', 'south', 'east', 'west', 'up', 'down') and free(want): return want
+        for d in ('west', 'east', 'north', 'south', 'up', 'down'):
+            if free(d): return d
+        report['notes'].append('no open side for %s at %s' % (e['id'], e['pos']))
+        return want or 'north'
     for i, e in enumerate(drives):
         mine = cells[i * 10:(i + 1) * 10]
         inv = ','.join('item%d:%s' % (k, c) for k, c in enumerate(mine))
-        setb(e['pos'], 'ae2:drive', '{inv:{%s}}' % inv if inv else '')
+        setb(e['pos'], 'ae2:drive[facing=%s]' % open_front(e), '{inv:{%s}}' % inv if inv else '')
 
     # exporters / importers / constructors -> buses on a cable bus
     def cfg(rf):
@@ -163,7 +177,7 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
 
     # wireless transmitter -> wireless access point with boosters
     for e in by_id['refinedstorage:wireless_transmitter']:
-        setb(e['pos'], 'ae2:wireless_access_point', '{inv:{item0:{id:"ae2:wireless_booster",count:%d}}}' % BOOSTERS)
+        setb(e['pos'], 'ae2:wireless_access_point[facing=%s]' % open_front(e), '{inv:{item0:{id:"ae2:wireless_booster",count:%d}}}' % BOOSTERS)
 
     # autocrafters: the main wall becomes a checkerboard of ExtendedAE pattern providers and molecular assemblers;
     # the side column becomes crafting CPUs.
