@@ -83,8 +83,23 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
     pout = json.load(open(pout_p)); pout = pout['out'] if isinstance(pout, dict) else pout
     pattern_items = []
     seen = set()
-    for po in pout:
-        p = pats[po['k']]
+    # match each RS pattern to its recipe by the 3x3 grid (not by list position), so a recipe map made on the
+    # test copy still fits if patterns were added or moved on the live server since.
+    def grid_of(p):
+        g = [None] * 9
+        for r in range(p['h']):
+            for c in range(p['w']):
+                it = p['items'][r * p['w'] + c]
+                g[(r + p.get('top', 0)) * 3 + (c + p.get('left', 0))] = it['id'] if it else None
+        return tuple(g)
+    by_grid = {tuple(po['grid']): po for po in pout}
+    matched = []
+    for p in pats:
+        po = by_grid.get(grid_of(p))
+        if po is None:
+            report['dropped_patterns'].append('no recipe found for ' + str(grid_of(p))); continue
+        matched.append((p, po))
+    for p, po in matched:
         if not po.get('recipe') or po['recipe'].startswith('refinedstorage:') or po['result'].startswith('refinedstorage:') \
            or any(g and g.startswith('refinedstorage:') for g in po['grid']):
             report['dropped_patterns'].append(po.get('recipe') or str(po['grid'])); continue
@@ -162,6 +177,8 @@ def main(blocks_p, dat_p, pats_p, pout_p, out_dir):
         out = []
         for k in sorted(rf, key=lambda s: int(s[1:])):
             r = rf[k]['resource']
+            if str(r.get('item', '')).startswith('refinedstorage:'):
+                report['notes'].append('filter item dropped (RS removed): ' + r['item']); continue
             if r.get('type') == 'refinedstorage:fluid': out.append(gstack('fluid', r['fluid'], 1))
             else: out.append(gstack('item', r['item'], 1))
         return out
