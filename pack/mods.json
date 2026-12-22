@@ -787,6 +787,14 @@
    "side": "server"
   },
   {
+   "group": "Server",
+   "name": "I'm Fast",
+   "source": "modrinth",
+   "id": "im-fast",
+   "side": "server",
+   "note": "Stops rubber-banding of fast mounts (dragons) after short server lag spikes by turning off vanilla's moved-too-quickly/moved-wrongly checks. Owner OK 2026-12-22."
+  },
+  {
    "group": "Wildlife",
    "name": "Book of Dragons",
    "source": "modrinth",

@@ -415,6 +415,14 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Night Fury rubber-banding: I'm Fast (1.17.3)
+
+Added 2026-12-22 with the owner's OK. Morgan's Night Fury jumped back while flying fast. The log showed why: right after a short server stall, the server read a burst of queued movement packets (9 in 12 ms), found the dragon more than 10 blocks from where it last saw it ("moved too quickly") or 0.25 blocks off its own calculation ("moved wrongly", values 0.25 to 0.27), and pulled it back. Stalls come from the spinning disks (see Known issues).
+
+**I'm Fast 1.0.3** (server-only, MIT, [Modrinth](https://modrinth.com/mod/im-fast)) raises vanilla's limits in `ServerGamePacketListenerImpl.handleMovePlayer` and `handleMoveVehicle` (the 100.0 and 0.0625 checks) so the server no longer pulls players or mounts back. Trade-off: those checks are also vanilla's defense against movement cheats, which only matters with untrusted players (the server is whitelisted). Too Fast 0.4.3.5 was the other option, but its mods.toml only allows Minecraft 1.21.0. To undo: remove the line from `pack/mods.json` and the jar from the server.
+
+Tested on the world copy: boots clean (only a harmless "refmap could not be read" mixin warning, because the jar ships no refmap and production uses Mojang names), a test player joined and rode a horse with it. A dragon flight could not be scripted in the test client.
+
 ## AE2 help (1.17.2)
 
 Done 2026-12-22. The owner chose to stay on AE2 (Refined Storage did not keep items reliably), so this release makes AE2 exports and imports easier to learn:

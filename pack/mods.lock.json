@@ -1529,6 +1529,20 @@
    "wanted_by": "pack"
   },
   {
+   "name": "I'm Fast",
+   "group": "Server",
+   "source": "modrinth",
+   "id": "im-fast",
+   "version": "1.0.3",
+   "type": "release",
+   "date": "2026-08-27",
+   "file": "imfast-NEOFORGE-1.21.1-1.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/PaUMOeP0/versions/FWI4gJ6y/imfast-NEOFORGE-1.21.1-1.0.3.jar",
+   "sha1": "f8e92ef61de3751f619238eed5ae9952b5a049d0",
+   "side": "server",
+   "wanted_by": "pack"
+  },
+  {
    "name": "Book of Dragons",
    "group": "Wildlife",
    "source": "modrinth",
