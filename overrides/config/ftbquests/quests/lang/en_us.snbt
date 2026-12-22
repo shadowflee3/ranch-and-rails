@@ -1926,7 +1926,7 @@
 	quest.471C6DEC4A8A1132.title: "Mine and smelt iron"
 	quest.47649EB80490433F.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.47649EB80490433F.title: "Goulash"
-	quest.4779E2C322D6AFC6.quest_desc: ["An Export Bus only sends what is in its filter slots.", "Right-click the bus. Put the item to send in the top slot.", "It starts with 1 slot. Each &eCapacity Card&r adds 4 more.", "An &eAcceleration Card&r makes it send more each time.", "Make a Capacity Card to finish. Here are two more and a speed boost."]
+	quest.4779E2C322D6AFC6.quest_desc: ["An Export Bus only sends what is in its filter slots.", "Right-click the bus. Put the item to send in any slot.", "It has 18 slots. Each &eCapacity Card&r adds 9 more.", "An &eAcceleration Card&r makes it send more each time.", "Make a Capacity Card to finish. Here are two more and a speed boost."]
 	quest.4779E2C322D6AFC6.quest_subtitle: "Fill the Export Bus"
 	quest.4779E2C322D6AFC6.title: "Send items out"
 	quest.47884DC93898A518.quest_desc: ["A goal for much later. Mekanism has powered gear.", "The &eElectric Bow&r runs on stored power.", "Charge it in an Energy Cube.", "&eFree Runners&r boots are in &66 · Electric Age&r.", "Make an Electric Bow to finish this quest."]
@@ -2313,7 +2313,7 @@
 	quest.5749F65AA60B1C4F.title: "Raw Salmon"
 	quest.575495E6E72BBD86.quest_desc: ["A fan blows air. The air can push items and mobs.", "The real trick: blow the air &6through a block&r to process items in bulk.", "Water washes. Lava smelts. Fire smokes food. Soul fire haunts.", "Put the block in front of the fan and drop items in the air after it.", "Faster spin makes the air reach further."]
 	quest.575495E6E72BBD86.title: "Encased Fan"
-	quest.576938D65BDEE396.quest_desc: ["1. Run a cable right up to the chest or machine.", "2. Right-click the cable with the bus, facing the block.", "3. Right-click the bus to open it.", "4. Put one item in the top slot. It is a copy, not used up.", "Or drag it in from EMI.", "An empty bus sends nothing."]
+	quest.576938D65BDEE396.quest_desc: ["1. Run a cable right up to the chest or machine.", "2. Right-click the cable with the bus, facing the block.", "3. Right-click the bus to open it.", "4. Put one item in a filter slot. It is a copy, not used up.", "Or drag it in from EMI.", "An empty bus sends nothing."]
 	quest.576938D65BDEE396.title: "Export Bus, step by step"
 	quest.577BBD1D291B2BD8.quest_desc: ["Price: 2 Sprockets (32 Spurs).", "From the Nether. An Empty Blaze Burner needs one block.", "Smelt it into nether brick. Steel making needs that.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.577BBD1D291B2BD8.title: "32 Netherrack"
@@ -2904,7 +2904,7 @@
 	quest.6ECFF77FC56A6868.title: "Kelp Cider"
 	quest.6F00845BD640017F.quest_desc: ["Macaw's Paintings adds many new pictures to the normal Painting.", "Place a painting on a wall. The picture is random.", "Break it and place it again to get another one.", "The size of the free wall space limits which pictures fit."]
 	quest.6F00845BD640017F.title: "Paintings"
-	quest.6F124DCDC706FC33.quest_desc: ["Cards go in the slots on the right side of a bus screen.", "&eCapacity Card&r: more filter slots. Two cards give 9 slots.", "&eAcceleration Card&r: moves more at once. 1 card moves 8, 2 cards move 32.", "&eCrafting Card&r: an Export Bus orders missing items from autocrafting.", "&eRedstone Card&r: switch the bus on and off with redstone."]
+	quest.6F124DCDC706FC33.quest_desc: ["Cards go in the slots on the right side of a bus screen.", "&eCapacity Card&r: 9 more filter slots each. A bus starts with 18.", "&eAcceleration Card&r: moves more at once. 1 card moves 8, 2 cards move 32.", "&eCrafting Card&r: an Export Bus orders missing items from autocrafting.", "&eRedstone Card&r: switch the bus on and off with redstone."]
 	quest.6F124DCDC706FC33.title: "Upgrade cards"
 	quest.6F2226354D0E425F.quest_desc: ["Shiny things from deep underground.", "", "Fill every slot in this row. The bonus then completes by itself."]
 	quest.6F2226354D0E425F.quest_subtitle: "Set bonus"

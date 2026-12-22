@@ -25,7 +25,7 @@ ItemEvents.modifyTooltips(event => {
     'Autocrafting: pushes ingredients into the machine it touches.'
   ])
   help('ae2:capacity_card', [
-    'Put it in a bus: 4 more filter slots.'
+    'Put it in a bus: 9 more filter slots.'
   ])
   help('ae2:speed_card', [
     'Put it in a bus: moves more items each time.'

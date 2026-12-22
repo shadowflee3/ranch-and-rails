@@ -1631,8 +1631,8 @@
    ],
    "desc": [
     "An Export Bus only sends what is in its filter slots.",
-    "Right-click the bus. Put the item to send in the top slot.",
-    "It starts with 1 slot. Each &eCapacity Card&r adds 4 more.",
+    "Right-click the bus. Put the item to send in any slot.",
+    "It has 18 slots. Each &eCapacity Card&r adds 9 more.",
     "An &eAcceleration Card&r makes it send more each time.",
     "Make a Capacity Card to finish. Here are two more and a speed boost."
    ],

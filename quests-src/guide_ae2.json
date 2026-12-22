@@ -73,7 +73,7 @@
     "1. Run a cable right up to the chest or machine.",
     "2. Right-click the cable with the bus, facing the block.",
     "3. Right-click the bus to open it.",
-    "4. Put one item in the top slot. It is a copy, not used up.",
+    "4. Put one item in a filter slot. It is a copy, not used up.",
     "Or drag it in from EMI.",
     "An empty bus sends nothing."
    ],
@@ -181,7 +181,7 @@
    "deps": [],
    "desc": [
     "Cards go in the slots on the right side of a bus screen.",
-    "&eCapacity Card&r: more filter slots. Two cards give 9 slots.",
+    "&eCapacity Card&r: 9 more filter slots each. A bus starts with 18.",
     "&eAcceleration Card&r: moves more at once. 1 card moves 8, 2 cards move 32.",
     "&eCrafting Card&r: an Export Bus orders missing items from autocrafting.",
     "&eRedstone Card&r: switch the bus on and off with redstone."

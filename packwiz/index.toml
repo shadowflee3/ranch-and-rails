@@ -278,7 +278,7 @@ hash = "34a0a64dcc766ebfe0bb2d4ffc4942645b8b0971e7bbd7162695c693f6c66ef7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "77172eb2810b7f2e23690854ab86ac112464895dc594c005321d4c0e34ef8791"
+hash = "d2e1d5b5a2a60bce9129579b6dbad5e223af7e7eca765103096fc52e6a1829c4"
 
 [[files]]
 file = "config/progressivestages/stages/brass/progression.toml"
@@ -366,7 +366,7 @@ hash = "1f75d888f02a77de917a65a46145cde8005003c39781e7f4224acadd16f6c0bb"
 
 [[files]]
 file = "kubejs/client_scripts/ae2_help_tooltips.js"
-hash = "1381c1548b7c899582041f5d1f023e261628b0e19aa1be36357ed17505d2099c"
+hash = "98ff32185e6d14a9606dbef9f7ee5651fc25c231bef9dafd8cd9ad06b163257e"
 
 [[files]]
 file = "kubejs/server_scripts/commands.js"
