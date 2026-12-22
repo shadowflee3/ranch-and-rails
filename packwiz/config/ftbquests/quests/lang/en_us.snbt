@@ -770,7 +770,7 @@
 	quest.198767A26CC7D451.title: "A Working Homestead"
 	quest.1995FCE98FAD7EC6.quest_desc: ["Hang rope down a cliff or a cave and climb it.", "Craft it from flax.", "Tip: sliding down a rope does not hurt you."]
 	quest.1995FCE98FAD7EC6.title: "Rope"
-	quest.19EC184C3322B519.quest_desc: ["&eImport Bus&r: pulls items from the block it touches into storage.", "&eExport Bus&r: pushes items from storage into the block it touches.", "Put the item you want in the Export Bus slot. Nothing is used up.", "Example: Export Bus on top of a furnace, Import Bus below.", "Step by step: guide &eAE2 Basics&r, page Export Bus."]
+	quest.19EC184C3322B519.quest_desc: ["&eImport Bus&r: pulls items from the block it touches into storage.", "&eExport Bus&r: pushes items from storage into the block it touches.", "Put the item you want in the Export Bus slot. Nothing is used up.", "Example: Export Bus on top of a furnace, Import Bus below.", "Step by step: guide &eAE2 Basics&r, page Export Bus.", "Hover over a bus to see a short help text."]
 	quest.19EC184C3322B519.title: "Import and Export Bus"
 	quest.1A03F4B622874D0F.quest_desc: ["Empty your hands.", "Hold &eLeft Shift&r and right-click a chest.", "You pick it up with everything still inside.", "It works on small animals too.", "It does not work on Sophisticated chests."]
 	quest.1A03F4B622874D0F.quest_subtitle: "Carry On"
@@ -1417,6 +1417,8 @@
 	quest.34B9AB90D51A034E.title: "Waystones"
 	quest.34C1F7BCE9886364.quest_desc: ["Price: 1 Cog (64 Spurs).", "Jars, shelves, a clock, a doormat and pedestals.", "You can buy this as often as you like.", "Wrong coins? See &aMarket and Trade&r: coin change."]
 	quest.34C1F7BCE9886364.title: "Curio pack"
+	quest.34D4162100B50138.quest_desc: ["ExtendedAE adds buses that need less setup.", "&eMod Export Bus&r: type a mod id, like farmersdelight. Sends all its items.", "&eTag Export Bus&r: type a tag, like c:ingots/*. Sends every item with it.", "&ePrecise Export Bus&r: sends an exact amount each time.", "&eExtended Export Bus&r: 8 times faster, more card slots.", "Hover any of them and hold &eG&r for its guide page."]
+	quest.34D4162100B50138.title: "Easier buses (ExtendedAE)"
 	quest.34E86AA5D509E724.quest_desc: ["Hand in 4.", "You get coins right away. The big prize comes when the bundle is full.", "", "Make butter from milk in a Crafting Bowl."]
 	quest.34E86AA5D509E724.title: "Butter"
 	quest.3501404A5E23CFE7.quest_desc: ["The Caking Station is your baking table. Keep the space above empty.", "Cake Dough on it becomes a cake base. Fill it with jam.", "Sweet Dough: cut it with a knife for cupcakes.", "Or roll it with the Rolling Pin, then cut it for cookies.", "Add jam to finish them.", "Mix Cake Dough and Sweet Dough in the Crafting Bowl."]
@@ -1924,6 +1926,9 @@
 	quest.471C6DEC4A8A1132.title: "Mine and smelt iron"
 	quest.47649EB80490433F.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.47649EB80490433F.title: "Goulash"
+	quest.4779E2C322D6AFC6.quest_desc: ["An Export Bus only sends what is in its filter slots.", "Right-click the bus. Put the item to send in the top slot.", "It starts with 1 slot. Each &eCapacity Card&r adds 4 more.", "An &eAcceleration Card&r makes it send more each time.", "Make a Capacity Card to finish. Here are two more and a speed boost."]
+	quest.4779E2C322D6AFC6.quest_subtitle: "Fill the Export Bus"
+	quest.4779E2C322D6AFC6.title: "Send items out"
 	quest.47884DC93898A518.quest_desc: ["A goal for much later. Mekanism has powered gear.", "The &eElectric Bow&r runs on stored power.", "Charge it in an Energy Cube.", "&eFree Runners&r boots are in &66 · Electric Age&r.", "Make an Electric Bow to finish this quest."]
 	quest.47884DC93898A518.title: "Electric gear"
 	quest.47886EB8A654BCE5.quest_desc: ["Have one in your inventory. You keep it."]
@@ -3263,6 +3268,9 @@
 	quest.7DA0998B7A38908C.title: "Map and claims"
 	quest.7DA8DE4F526DDE56.quest_desc: ["Have one in your inventory. You keep it."]
 	quest.7DA8DE4F526DDE56.title: "Sniffer Plushie"
+	quest.7DC5C008BCAEE2F5.quest_desc: ["Too many items to put in slots? ExtendedAE has two easier buses.", "&eMod Export Bus&r: type a mod id, like farmersdelight. Sends all its items.", "&eTag Export Bus&r: type a tag, like c:ingots/*. It sends every item with it.", "Both are made from an Export Bus, a book, redstone and a processor.", "Recipes are in EMI."]
+	quest.7DC5C008BCAEE2F5.quest_subtitle: "Export Buses with no slots to fill"
+	quest.7DC5C008BCAEE2F5.title: "Send a whole mod or tag"
 	quest.7DC7E661FF05BCCE.quest_desc: ["Two hammers change how furniture looks.", "Handcrafted Hammer: right-click furniture to change its look or shape.", "Furniture Hammer: does the same for Another Furniture pieces.", "All furniture comes in every wood. Use the one you like."]
 	quest.7DC7E661FF05BCCE.quest_subtitle: "Start here"
 	quest.7DC7E661FF05BCCE.title: "Decorator's tools"
@@ -3598,6 +3606,7 @@
 	task.5526B4D53A1734DA.title: "Pot a plant"
 	task.552B781E4ACA7EE9.title: "Place 32 glass blocks"
 	task.5538075D31FC0EB9.title: "Have oat seeds, either kind"
+	task.554FF8E9858EF9CC.title: "Have a Mod or Tag Export Bus"
 	task.555C811335616FD9.title: "Finish the quests in this set"
 	task.556CEDFF1604EF19.title: "Earn 64 Spurs from the Shipping Bin"
 	task.55AED126D050AA75.title: "Finish the quests in this set"

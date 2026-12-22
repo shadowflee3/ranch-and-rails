@@ -143,5 +143,16 @@
 			x: 6.0d
 			y: 4.0d
 		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:export_bus"
+			}
+			id: "34D4162100B50138"
+			rewards: [ ]
+			tasks: [ ]
+			x: 0.0d
+			y: 6.0d
+		}
 	]
 }

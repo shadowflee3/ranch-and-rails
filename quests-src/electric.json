@@ -1555,7 +1555,8 @@
     "&eExport Bus&r: pushes items from storage into the block it touches.",
     "Put the item you want in the Export Bus slot. Nothing is used up.",
     "Example: Export Bus on top of a furnace, Import Bus below.",
-    "Step by step: guide &eAE2 Basics&r, page Export Bus."
+    "Step by step: guide &eAE2 Basics&r, page Export Bus.",
+    "Hover over a bus to see a short help text."
    ],
    "rewards": [
     [
@@ -1607,6 +1608,86 @@
      "item",
      "sophisticatedstorage:stack_upgrade_tier_1",
      1
+    ]
+   ]
+  },
+  {
+   "key": "export_card",
+   "title": "Send items out",
+   "sub": "Fill the Export Bus",
+   "deps": [
+    "buses"
+   ],
+   "pos": [
+    16,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "ae2:capacity_card",
+     1
+    ]
+   ],
+   "desc": [
+    "An Export Bus only sends what is in its filter slots.",
+    "Right-click the bus. Put the item to send in the top slot.",
+    "It starts with 1 slot. Each &eCapacity Card&r adds 4 more.",
+    "An &eAcceleration Card&r makes it send more each time.",
+    "Make a Capacity Card to finish. Here are two more and a speed boost."
+   ],
+   "rewards": [
+    [
+     "coins",
+     48
+    ],
+    [
+     "item",
+     "ae2:capacity_card",
+     2
+    ],
+    [
+     "item",
+     "ae2:speed_card",
+     1
+    ]
+   ]
+  },
+  {
+   "key": "easy_buses",
+   "title": "Send a whole mod or tag",
+   "sub": "Export Buses with no slots to fill",
+   "deps": [
+    "export_card"
+   ],
+   "pos": [
+    18,
+    1
+   ],
+   "tasks": [
+    [
+     "item",
+     "or(item(extendedae:mod_export_bus)item(extendedae:tag_export_bus))",
+     1,
+     "Have a Mod or Tag Export Bus"
+    ]
+   ],
+   "desc": [
+    "Too many items to put in slots? ExtendedAE has two easier buses.",
+    "&eMod Export Bus&r: type a mod id, like farmersdelight. Sends all its items.",
+    "&eTag Export Bus&r: type a tag, like c:ingots/*. It sends every item with it.",
+    "Both are made from an Export Bus, a book, redstone and a processor.",
+    "Recipes are in EMI."
+   ],
+   "rewards": [
+    [
+     "coins",
+     64
+    ],
+    [
+     "item",
+     "ae2:speed_card",
+     2
     ]
    ]
   },

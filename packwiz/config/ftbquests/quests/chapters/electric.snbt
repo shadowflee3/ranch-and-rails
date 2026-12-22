@@ -2008,6 +2008,98 @@
 			y: 3.0d
 		}
 		{
+			dependencies: ["19EC184C3322B519"]
+			id: "4779E2C322D6AFC6"
+			rewards: [
+				{
+					count: 3
+					id: "705DFD1E2FA24744"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "16C63734D12C1BB3"
+					item: {
+						count: 1
+						id: "ae2:capacity_card"
+					}
+					type: "item"
+				}
+				{
+					id: "13E21C64C48FF639"
+					item: {
+						count: 1
+						id: "ae2:speed_card"
+					}
+					type: "item"
+				}
+				{
+					id: "0B8AF796FCF12277"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "733F210F689ACDB4"
+					item: {
+						count: 1
+						id: "ae2:capacity_card"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4779E2C322D6AFC6"]
+			id: "7DC5C008BCAEE2F5"
+			rewards: [
+				{
+					id: "3C43CAE133D2E0F7"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23DA9B13DDFAA506"
+					item: {
+						count: 1
+						id: "ae2:speed_card"
+					}
+					type: "item"
+				}
+				{
+					id: "49D9B81970270C99"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "554FF8E9858EF9CC"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(extendedae:mod_export_bus)item(extendedae:tag_export_bus))"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
 			dependencies: ["6619B6FA3348E432"]
 			id: "328F2C382138C542"
 			rewards: [

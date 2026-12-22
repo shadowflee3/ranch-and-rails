@@ -222,6 +222,25 @@
    ],
    "icon": "ae2:guide",
    "info": true
+  },
+  {
+   "key": "p12",
+   "title": "Easier buses (ExtendedAE)",
+   "pos": [
+    0,
+    6
+   ],
+   "deps": [],
+   "desc": [
+    "ExtendedAE adds buses that need less setup.",
+    "&eMod Export Bus&r: type a mod id, like farmersdelight. Sends all its items.",
+    "&eTag Export Bus&r: type a tag, like c:ingots/*. Sends every item with it.",
+    "&ePrecise Export Bus&r: sends an exact amount each time.",
+    "&eExtended Export Bus&r: 8 times faster, more card slots.",
+    "Hover any of them and hold &eG&r for its guide page."
+   ],
+   "icon": "ae2:export_bus",
+   "info": true
   }
  ]
 }

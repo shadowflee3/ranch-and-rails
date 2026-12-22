@@ -134,7 +134,7 @@ hash = "a4d34d726715378854e64635f107ce8e9d60c6b8ff8d792590851d5b5c262f7c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electric.snbt"
-hash = "1761583bf2882086cb8d8006bd0ba0d396a7edef876eb331a575116fcde33461"
+hash = "defa467d2903cd643171900438b187bd8de7f9438ef81876e5847591ecd243c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/endgame.snbt"
@@ -166,7 +166,7 @@ hash = "9a6c6c0f2b291f8a1cb96317efad3accc1cad2e54b3793237ed72595918727d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_ae2.snbt"
-hash = "59dccbcfaf0826210905487efa405f0182e3ab46f02d871fad07f3204c259710"
+hash = "90985876c4b508f3c6ec53bd93b1ec7dcecc394bdce06340e35c377d65f162eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guide_airships.snbt"
@@ -278,7 +278,7 @@ hash = "34a0a64dcc766ebfe0bb2d4ffc4942645b8b0971e7bbd7162695c693f6c66ef7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "032fcaf2a52ee7a64e751c746550a4828feb72b9ba832d89bc1e5ebb632f23a4"
+hash = "77172eb2810b7f2e23690854ab86ac112464895dc594c005321d4c0e34ef8791"
 
 [[files]]
 file = "config/progressivestages/stages/brass/progression.toml"
@@ -363,6 +363,10 @@ hash = "b1e2a3e2b3d9e42638526cda19d73f3c048f8f1cd0a3a8b46d84cc147269bdac"
 [[files]]
 file = "kubejs/assets/simplebackups/lang/en_us.json"
 hash = "1f75d888f02a77de917a65a46145cde8005003c39781e7f4224acadd16f6c0bb"
+
+[[files]]
+file = "kubejs/client_scripts/ae2_help_tooltips.js"
+hash = "1381c1548b7c899582041f5d1f023e261628b0e19aa1be36357ed17505d2099c"
 
 [[files]]
 file = "kubejs/server_scripts/commands.js"
