@@ -10,7 +10,7 @@
    "id": 582697,
    "side": "both",
    "pin": 9156395,
-   "pin_reason": "7.0 is a major rewrite; Tre's Tack Shop 5.2.1 targets 1.6.x. Hold until owner decides and a world-copy test passes."
+   "pin_reason": "Owner decided 2026-12-22 to stay on 1.6: SWEM 7 removes classes Tre's Tack Shop needs (Tre's would have to go) and deletes some old items. Hold until Tre's Tack Shop supports SWEM 7."
   },
   {
    "group": "Horses",
@@ -26,7 +26,7 @@
    "id": 1626467,
    "side": "client",
    "pin": 9183598,
-   "pin_reason": "1.2.0 may target SWEM 7; follows the SWEM pin"
+   "pin_reason": "Follows the SWEM pin (SwemCull 1.2.0 is for SWEM 7)."
   },
   {
    "group": "Horses",

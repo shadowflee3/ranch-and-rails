@@ -460,7 +460,7 @@ Done 2026-12-22 after reading the in-game chat and the quest audit. Highlights:
 
 | Mod | Kept at | Newest | Why |
 | --- | --- | --- | --- |
-| SWEM | 1.6.14 | 7.0.1 (2026-12-19) | A major new version of the horse mod. Tre's Tack Shop 5.2.1 is built for SWEM 1.6, and horses are the heart of the world. Needs the owner's OK and its own world-copy test with horses. |
+| SWEM | 1.6.14 | 7.0.1 (2026-12-19) | Tested on a world copy 2026-12-22: owned horses carry over, but SWEM 7 needs the new Star Worm Core, removes 30 classes Tre's Tack Shop uses (so Tre's, about 2,900 tack items, would have to go), and deletes some old items (rivets, plates, treated leather, whitewash, gold/copper/diamond horse armor, riding boots, Galaxy Coat books). The owner chose to stay on 1.6 to keep Tre's tack. Hold until Tre's Tack Shop supports SWEM 7. |
 | SwemCull | 1.1.0 | 1.2.0 | Follows SWEM. |
 | GriefLogger | 1.2.10 | 9.1.0 | New major version with three new libraries (Knot, YAML Config, UI Lib); the Rollback Addon 1.0.0 may not work with it. Server-only, nothing gained for players. |
 
