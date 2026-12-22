@@ -75,8 +75,8 @@
    "desc": [
     "A balloon is a closed shell of Envelope blocks or Wool.",
     "A Hot Air Burner under it fills it from the top down.",
-    "The Burner needs a redstone signal. More signal means more hot air.",
-    "A bigger balloon can lift more. Blocks inside it take space away.",
+    "The Burner needs a redstone signal. More signal, more hot air.",
+    "A bigger balloon lifts more. Blocks inside it take space.",
     "Several Burners can fill one balloon.",
     "Shafts can pass through the shell inside an Envelope block."
    ],
@@ -130,10 +130,10 @@
    "deps": [],
    "icon": "offroad:tire",
    "desc": [
-    "Wheel Mounts hold tires. Right-click the front of a mount with a tire.",
-    "Tires come in four sizes: Small, normal, Large and Monstrous.",
+    "Wheel Mounts hold tires. Right-click a mount's front with a tire.",
+    "Tires come in Small, normal, Large and Monstrous.",
     "Rotation into the mount drives the wheel.",
-    "Redstone on top brakes. Redstone on a side steers to that side.",
+    "Redstone on top brakes. On a side, it steers that way.",
     "Each mount has a suspension strength setting.",
     "A Swivel Bearing makes a joint, for a trailer or a turning axle."
    ],

@@ -35,8 +35,8 @@
    "rewards": [
     [
      "item",
-     "minecraft:crafting_table",
-     1
+     "minecraft:torch",
+     16
     ],
     [
      "coins",
@@ -207,8 +207,13 @@
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:torch",
+     32
+    ],
+    [
      "coins",
-     16
+     48
     ]
    ]
   },
@@ -235,14 +240,24 @@
    "desc": [
     "A waystone is a teleport point.",
     "Right-click it to activate it.",
-    "Then you can teleport between waystones you have activated.",
-    "",
-    "To make more: 3 stone bricks, 1 warp stone, 3 obsidian."
+    "Then you can teleport between waystones you activated.",
+    "To make more: 3 stone bricks, 1 warp stone, 3 obsidian.",
+    "Reward: the parts for a Warp Stone. See &aExploration&r."
    ],
    "rewards": [
     [
      "item",
-     "waystones:warp_stone",
+     "minecraft:ender_pearl",
+     4
+    ],
+    [
+     "item",
+     "minecraft:amethyst_shard",
+     4
+    ],
+    [
+     "item",
+     "minecraft:emerald",
      1
     ],
     [
@@ -276,13 +291,13 @@
     "Hold right-click to use it. It never runs out.",
     "It needs a short rest between uses.",
     "",
-    "A &eWarp Scroll&r does the same thing once.",
-    "Keep scrolls in your pack for emergencies."
+    "A &eReturn Scroll&r takes you to the nearest waystone, once.",
+    "Keep a few in your pack for emergencies."
    ],
    "rewards": [
     [
      "item",
-     "waystones:warp_scroll",
+     "waystones:return_scroll",
      3
     ],
     [
@@ -424,8 +439,13 @@
    "rewards": [
     [
      "item",
-     "sophisticatedstorage:basic_to_iron_tier_upgrade",
+     "sophisticatedstorage:basic_tier_upgrade",
      2
+    ],
+    [
+     "item",
+     "sophisticatedstorage:iron_to_gold_tier_upgrade",
+     1
     ],
     [
      "item",
@@ -645,13 +665,12 @@
     2.5
    ],
    "desc": [
-    "This pack has voice chat. You hear players near you.",
+    "Voice chat is on. You hear players near you.",
     "&eV&r opens the voice menu. It helps you set up your mic.",
-    "The &eGroup&r button in the V menu makes a group. Groups can talk at any distance.",
-    "",
+    "&eGroup&r (V menu) makes a group. Groups talk at any distance.",
     "&eU&r mutes your mic. &eY&r turns voice chat on or off.",
     "Press &eK&r to see every key on a picture of your keyboard.",
-    "Change them in Options, Controls, Key Binds."
+    "Change keys in Options, Controls."
    ],
    "info": true
   },

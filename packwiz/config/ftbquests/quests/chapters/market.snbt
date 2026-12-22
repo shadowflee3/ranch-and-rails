@@ -15,15 +15,25 @@
 			id: "3DBC924AD40E50F0"
 			rewards: [
 				{
+					count: 2
 					id: "6155F7D968543988"
 					item: {
 						count: 1
-						id: "numismatics:bevel"
+						id: "minecraft:chest"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "2A664AAAF79D1451"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6EEB9ECFBE2E7544"
 					type: "xp"
 					xp: 25
 				}
@@ -403,7 +413,33 @@
 			id: "37A0D7BEA7886659"
 			rewards: [
 				{
+					count: 16
 					id: "10A1717473B83AF1"
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "7BFF183AE6D6ADA1"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "05400E61135D1778"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6EB31B525E5A3449"
 					item: {
 						count: 1
 						id: "numismatics:bevel"
@@ -411,7 +447,7 @@
 					type: "item"
 				}
 				{
-					id: "7BFF183AE6D6ADA1"
+					id: "6A2DE6CAA0E62D00"
 					type: "xp"
 					xp: 25
 				}
@@ -440,7 +476,7 @@
 					id: "2820C5EF069E44EC"
 					item: {
 						count: 1
-						id: "supplementaries:sack"
+						id: "minecraft:barrel"
 					}
 					type: "item"
 				}

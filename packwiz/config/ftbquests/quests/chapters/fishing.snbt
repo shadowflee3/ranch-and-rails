@@ -434,10 +434,20 @@
 		{
 			dependencies: ["419AC3954990C1BA"]
 			id: "5125F281F8699C71"
+			optional: true
 			rewards: [
 				{
-					count: 8
+					count: 16
 					id: "7F109348FC166007"
+					item: {
+						count: 1
+						id: "aquaculture:worm"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "2EEA46ACF51248EA"
 					item: {
 						count: 1
 						id: "minecraft:paper"
@@ -445,8 +455,8 @@
 					type: "item"
 				}
 				{
-					count: 2
-					id: "2EEA46ACF51248EA"
+					count: 3
+					id: "1E2CB372598EAEC1"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -454,7 +464,7 @@
 					type: "item"
 				}
 				{
-					id: "1E2CB372598EAEC1"
+					id: "41B3CB505C2DD7D4"
 					type: "xp"
 					xp: 25
 				}

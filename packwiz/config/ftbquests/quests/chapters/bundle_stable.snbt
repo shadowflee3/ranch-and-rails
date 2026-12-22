@@ -129,7 +129,7 @@
 			id: "7A7BAA26B3DC9A7D"
 			rewards: [
 				{
-					count: 2
+					count: 3
 					id: "6CE112F09CB53F35"
 					item: {
 						count: 1
@@ -556,19 +556,20 @@
 			id: "2AE37B693CE5FEDF"
 			rewards: [
 				{
+					count: 6
 					id: "7AD6A5B1C9383A78"
 					item: {
 						count: 1
-						id: "swem:horse_armor_copper"
+						id: "minecraft:white_carpet"
 					}
 					type: "item"
 				}
 				{
-					count: 2
+					count: 6
 					id: "621F10FABA11E94F"
 					item: {
 						count: 1
-						id: "swem:shining_amethyst_shard"
+						id: "swem:rivet_copper"
 					}
 					type: "item"
 				}
@@ -577,13 +578,22 @@
 					id: "51442AAF9C77962D"
 					item: {
 						count: 1
+						id: "swem:shining_amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "23D315A5E27962AD"
+					item: {
+						count: 1
 						id: "minecraft:ender_pearl"
 					}
 					type: "item"
 				}
 				{
 					count: 3
-					id: "23D315A5E27962AD"
+					id: "36826D8A80247202"
 					item: {
 						count: 1
 						id: "swem:all_xp_potion"
@@ -592,7 +602,7 @@
 				}
 				{
 					count: 32
-					id: "36826D8A80247202"
+					id: "69100232A20E2715"
 					item: {
 						count: 1
 						id: "swem:quality_bale"
@@ -601,7 +611,7 @@
 				}
 				{
 					count: 6
-					id: "69100232A20E2715"
+					id: "6EA2BA4A70348BBF"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -609,7 +619,7 @@
 					type: "item"
 				}
 				{
-					id: "6EA2BA4A70348BBF"
+					id: "2A47A24719B79E3B"
 					type: "xp"
 					xp: 300
 				}

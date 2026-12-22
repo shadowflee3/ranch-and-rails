@@ -602,13 +602,19 @@
    "desc": [
     "Freshwater fish. Fish away from the ocean.",
     "They do not bite in deserts or jungles.",
+    "Prize: a bobber and a line for your rod.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "aquaculture:worm_farm",
+     "aquaculture:bobber",
+     1
+    ],
+    [
+     "item",
+     "aquaculture:fishing_line",
      1
     ],
     [

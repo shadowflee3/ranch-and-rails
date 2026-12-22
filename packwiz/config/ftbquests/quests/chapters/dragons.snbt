@@ -225,15 +225,25 @@
 			id: "638EFC3A4222CEAD"
 			rewards: [
 				{
+					count: 3
 					id: "17B88ADD8D9C8C49"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "waystones:return_scroll"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "4CEBEA45F0C1744E"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "6800A1280DA1A528"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -241,7 +251,7 @@
 					type: "item"
 				}
 				{
-					id: "6800A1280DA1A528"
+					id: "2F22F59AFB40912D"
 					type: "xp"
 					xp: 25
 				}
@@ -498,13 +508,22 @@
 					id: "34600996E171341A"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
+						id: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "31D224CE9A989F44"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
 					}
 					type: "item"
 				}
 				{
 					count: 4
-					id: "31D224CE9A989F44"
+					id: "4ACE94104E2A2EAF"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -512,7 +531,7 @@
 					type: "item"
 				}
 				{
-					id: "4ACE94104E2A2EAF"
+					id: "337BADC35297E9C8"
 					type: "xp"
 					xp: 200
 				}
@@ -730,10 +749,11 @@
 			id: "530618D51FECBF84"
 			rewards: [
 				{
+					count: 4
 					id: "045201210E94D806"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "minecraft:golden_apple"
 					}
 					type: "item"
 				}
@@ -747,7 +767,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "73C5532A42A75642"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5BCD8D977006FBCD"
 					type: "xp"
 					xp: 25
 				}
@@ -925,7 +954,7 @@
 					id: "7DD4C3A04064647C"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
 					}
 					type: "item"
 				}

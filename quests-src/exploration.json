@@ -120,7 +120,7 @@
    "desc": [
     "Villagers trade for emeralds.",
     "Villages have beds, farms and often a waystone.",
-    "Bring one emerald home to finish this quest.",
+    "Trade with any villager to finish this quest.",
     "Sell a villager some crops, or look in the village chests.",
     "Tip: put a waypoint on every village you find."
    ],
@@ -142,12 +142,12 @@
     [
      "item",
      "minecraft:emerald",
-     4
+     8
     ],
     [
      "item",
-     "supplementaries:sack",
-     1
+     "minecraft:bread",
+     8
     ],
     [
      "coins",
@@ -199,10 +199,10 @@
    "title": "Warp Stone",
    "desc": [
     "A stone you can use again and again.",
-    "Hold right-click to teleport to any waystone you have activated.",
-    "&aGetting Started&r gives you one. Then this quest is already done.",
+    "Hold right-click to teleport to a waystone you activated.",
     "Craft: 4 amethyst shards, 4 ender pearls and 1 emerald.",
-    "A waystone uses up a Warp Stone. The reward helps you craft a second."
+    "&aGetting Started&r gives you these parts.",
+    "A waystone uses up a Warp Stone. The reward helps make another."
    ],
    "pos": [
     2,
@@ -731,12 +731,12 @@
   },
   {
    "key": "bottle",
-   "title": "From the sea",
+   "title": "Ocean ruins",
    "desc": [
-    "Fishing can bring up more than fish.",
-    "A Message in a Bottle holds a short note.",
-    "Hold one to finish this quest. Do not open it first.",
-    "A rare catch is Neptune's Bounty, a chest of sea-metal gear."
+    "Old stone ruins sit on the sea floor near the coast.",
+    "Look for stone and brick under the water. Bring a boat.",
+    "Find one to finish this quest.",
+    "Fishing brings up treasure too. See the &aFishing&r chapter."
    ],
    "pos": [
     10,
@@ -747,9 +747,9 @@
    ],
    "tasks": [
     [
-     "item",
-     "aquaculture:message_in_a_bottle",
-     1
+     "structure",
+     "#minecraft:ocean_ruin",
+     "Find an ocean ruin"
     ]
    ],
    "rewards": [
@@ -813,7 +813,7 @@
    "desc": [
     "You know the land around your home.",
     "A village, a shipwreck and a waystone to get back.",
-    "&6Reward:&r 2 waystones, 3 Warp Scrolls and an Anvil Upgrade for your backpack.",
+    "&6Reward:&r 2 mossy waystones, 3 Return Scrolls, an Anvil Upgrade.",
     "Now go further: the Nether, a treasure hunt, the Deep Dark."
    ],
    "pos": [
@@ -844,12 +844,12 @@
    "rewards": [
     [
      "item",
-     "waystones:waystone",
+     "waystones:mossy_waystone",
      2
     ],
     [
      "item",
-     "waystones:warp_scroll",
+     "waystones:return_scroll",
      3
     ],
     [
@@ -879,12 +879,12 @@
    "key": "nether",
    "title": "The Nether",
    "desc": [
-    "You need the Nether for Blazes, quartz and nether brick.",
-    "Create brass and Immersive Engineering steel both use them.",
-    "So go when you have iron armor and a shield. It is not a late goal.",
-    "Build an obsidian frame, 4 wide and 5 tall. Light it with flint and steel.",
-    "&6Careful:&r beds explode there. Wear one gold piece so Piglins stay calm.",
-    "Mine 8 Nether Quartz to finish. Not ready? The Building Shop sells a Blaze Burner."
+    "The Nether has Blazes, quartz and nether brick.",
+    "Create brass and IE steel both need them. Go early.",
+    "Bring iron armor and a shield.",
+    "Portal: an obsidian frame, 4 wide, 5 tall. Light it with flint.",
+    "&6Careful:&r beds explode there. Wear gold so Piglins stay calm.",
+    "Not ready? The Building Shop sells a Blaze Burner."
    ],
    "pos": [
     0,

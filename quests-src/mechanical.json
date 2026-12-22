@@ -75,11 +75,11 @@
     ]
    ],
    "desc": [
-    "&6Shafts&r carry rotation in a straight line. 2 alloy make 8 shafts.",
-    "&6Cogwheels&r pass rotation sideways. Craft a shaft with 1 plank.",
-    "A &6Large Cogwheel&r is a shaft with 2 planks.",
-    "Two cogs side by side turn in opposite directions.",
-    "Tip: a large cog can turn a corner when it meets another large cog at a right angle."
+    "&6Shafts&r carry rotation in a line. 2 alloy make 8 shafts.",
+    "&6Cogwheels&r pass rotation sideways. Craft: a shaft and 1 plank.",
+    "A &6Large Cogwheel&r is a shaft and 2 planks.",
+    "Two cogs side by side turn opposite ways.",
+    "Tip: two large cogs at a right angle turn a corner."
    ],
    "rewards": [
     [
@@ -153,10 +153,10 @@
    "desc": [
     "A &6Water Wheel&r makes rotation from flowing water.",
     "Craft it from 8 planks around 1 shaft.",
-    "Place it, then let water flow over or past it. A shaft goes through the middle.",
-    "One wheel is slow: 8 RPM. RPM means turns per minute.",
-    "It gives 256 su. That is stress units: how much work it can power.",
-    "Tip: several wheels on the same shaft add their power together."
+    "Let water flow past it. A shaft goes through the middle.",
+    "One wheel turns at 8 RPM (turns per minute).",
+    "It gives 256 su: stress units, how much work it can power.",
+    "Tip: wheels on the same shaft add their power together."
    ],
    "rewards": [
     [
@@ -395,11 +395,11 @@
     ]
    ],
    "desc": [
-    "Belts move items. They also pass rotation from one shaft to another.",
-    "Craft a belt from 6 dried kelp. Smelt kelp from the sea to dry it.",
-    "Right-click one shaft, then another, to stretch a belt between them.",
+    "Belts move items. They also pass rotation between shafts.",
+    "Craft a belt from 6 dried kelp. Smelt kelp to dry it.",
+    "Right-click one shaft, then another, to stretch a belt.",
     "A belt can be up to 20 blocks long.",
-    "Tip: a Press or Deployer above a belt works on items as they pass."
+    "Tip: a Press or Deployer above a belt works on passing items."
    ],
    "rewards": [
     [
@@ -474,11 +474,11 @@
     ]
    ],
    "desc": [
-    "Every power source gives &6stress capacity&r (su). Every machine uses some.",
-    "If the machines need more than you have, the whole network stops.",
-    "Wear &6Engineer's Goggles&r and look at a part to see its numbers.",
-    "Craft them from string, 2 glass and a golden sheet (press a gold ingot).",
-    "Fix an overload by adding wheels or sails, or by slowing things down."
+    "Power sources give &6stress capacity&r (su). Machines use it.",
+    "If machines need more than you have, the network stops.",
+    "Wear &6Engineer's Goggles&r and look at a part to see numbers.",
+    "Craft: string, 2 glass and a golden sheet (press a gold ingot).",
+    "Overloaded? Add wheels or sails, or slow things down."
    ],
    "rewards": [
     [
@@ -606,10 +606,10 @@
    ],
    "desc": [
     "A &6Funnel&r moves items between a belt and a chest or machine.",
-    "Place it on the side of a chest to pull items out onto a belt.",
-    "Place it at the end of a belt, on a chest, to put items in.",
+    "On the side of a chest, it pulls items out onto a belt.",
+    "At the end of a belt, on a chest, it puts items in.",
     "A &6Chute&r drops items straight down, like a tall hopper.",
-    "Tip: sneak while placing a funnel to flip its direction."
+    "Tip: sneak while placing a funnel to flip it."
    ],
    "rewards": [
     [
@@ -648,10 +648,10 @@
    "desc": [
     "Turn your grain into food.",
     "Craft Wheat Flour with a water bucket to make &6Dough&r.",
-    "Or mix flour and water in the Basin to make it in bulk.",
+    "Or mix flour and water in the Basin for bulk.",
     "Cook dough in a furnace to get bread.",
-    "One wheat makes at least one flour, so this beats crafting bread by hand.",
-    "This is Create dough. Farm & Charm dough is a different item for the kitchen."
+    "One wheat makes at least one flour. That beats hand crafting.",
+    "This is Create dough. Farm & Charm dough is a different item."
    ],
    "rewards": [
     [
@@ -776,10 +776,10 @@
     ]
    ],
    "desc": [
-    "Fan + lava = &6blasting&r. It smelts like a furnace and needs no fuel.",
-    "Fan + fire or a campfire = &6smoking&r. It cooks food.",
-    "Fan + soul fire = &6haunting&r. It turns sand into soul sand, and more.",
-    "One fan can cook a whole belt of food for the kitchen or the Shipping Bin.",
+    "Fan + lava = &6blasting&r. It smelts like a furnace, no fuel.",
+    "Fan + fire or campfire = &6smoking&r. It cooks food.",
+    "Fan + soul fire = &6haunting&r. Sand becomes soul sand.",
+    "One fan can cook a whole belt of food.",
     "Tip: use a campfire for smoking. It never burns out."
    ],
    "rewards": [
@@ -906,17 +906,22 @@
    ],
    "desc": [
     "Join your machines into one line with belts and funnels.",
-    "Wheat goes into the Millstone. A funnel takes the flour out.",
-    "Make dough from flour and water. By hand, or in the Mixer and Basin.",
-    "Bake the dough in a furnace or smoker.",
-    "Later: a fan blowing through a campfire bakes dough right on the belt.",
-    "Bread sells well in the Shipping Bin and feeds the whole ranch."
+    "Wheat goes in the Millstone. A funnel takes the flour out.",
+    "Make dough by hand, or in the Mixer and Basin.",
+    "Bake it in a furnace or smoker.",
+    "Later: a fan through a campfire bakes dough on the belt.",
+    "Reward: more belt and campfires to grow the line."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
-     1
+     "create:belt_connector",
+     8
+    ],
+    [
+     "item",
+     "minecraft:campfire",
+     2
     ],
     [
      "item",
@@ -958,11 +963,11 @@
     ]
    ],
    "desc": [
-    "A &6contraption&r is a group of blocks that moves as one piece.",
-    "A Mechanical Bearing spins whatever is attached to its front.",
-    "Use &6Super Glue&r to join blocks: click one corner, then the opposite corner.",
-    "Give the bearing rotation and the whole build turns.",
-    "This is how doors, cranes and farms are made.",
+    "A &6contraption&r is a group of blocks that moves as one.",
+    "A Mechanical Bearing spins what is attached to its front.",
+    "&6Super Glue&r joins blocks: click one corner, then the other.",
+    "Give the bearing rotation and the build turns.",
+    "Doors, cranes and farms are made this way.",
     "Tip: glue needs a slimeball. Create dough and lime dye make one."
    ],
    "rewards": [
@@ -1082,11 +1087,11 @@
     ]
    ],
    "desc": [
-    "A chest glued onto a contraption collects what the harvesters cut.",
-    "A &6Portable Storage Interface&r empties that chest without stopping the farm.",
-    "Glue one to the contraption. Place a second one facing it, 1 or 2 blocks away.",
-    "When they pass each other they link up and items can move.",
-    "Put a funnel or chute on the fixed one to send crops to storage."
+    "A chest glued to a contraption collects the harvest.",
+    "A &6Portable Storage Interface&r empties it without stopping.",
+    "Glue one to the contraption. Put a second facing it, 1-2 blocks off.",
+    "When they pass each other, items move across.",
+    "A funnel or chute on the fixed one sends crops to storage."
    ],
    "rewards": [
     [
@@ -1096,8 +1101,8 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:pickup_upgrade",
-     1
+     "create:smart_chute",
+     2
     ],
     [
      "coins",
@@ -1182,9 +1187,9 @@
    "desc": [
     "Create moves liquids through copper &6Fluid Pipes&r.",
     "Liquids only move if a &6Mechanical Pump&r pushes them.",
-    "The arrow on the pump shows which way it pushes. Reverse the rotation to flip it.",
+    "The arrow on the pump shows the way. Reverse rotation to flip it.",
     "Point an open pipe end at water to pull it in.",
-    "Pipes need copper sheets, so press some copper ingots first."
+    "Pipes need copper sheets. Press some copper ingots first."
    ],
    "rewards": [
     [
@@ -1326,12 +1331,12 @@
     ]
    ],
    "desc": [
-    "Chapter capstone. You now know the basics of Create.",
-    "Join a Press, a Mixer and a Fan to one water wheel or windmill line.",
-    "If it all stops, there is too much stress. Add a wheel or more sails.",
-    "Then hold 16 iron sheets. You will need them next.",
-    "Next on the Main Path: &63 · Brass and Rail&r.",
-    "Brass needs a Blaze from the Nether. Go when you are ready."
+    "You know the basics of Create.",
+    "Run a Press, a Mixer and a Fan from one power line.",
+    "Stopped? Too much stress. Add a wheel or sails.",
+    "Hold 16 iron sheets. You need them next.",
+    "Next: &63 · Brass and Rail&r. It needs a Blaze from the Nether.",
+    "Reward: obsidian and flint and steel for a Nether portal."
    ],
    "rewards": [
     [
@@ -1340,7 +1345,12 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:magnet_upgrade",
+     "minecraft:obsidian",
+     10
+    ],
+    [
+     "item",
+     "minecraft:flint_and_steel",
      1
     ],
     [

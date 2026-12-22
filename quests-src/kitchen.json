@@ -301,8 +301,8 @@
     "While it lasts, your food bar does not go down.",
     "Cook two kinds of soup. EMI shows what goes in.",
     "",
-    "Reward: a Feeding Upgrade.",
-    "Put it in a backpack and the backpack feeds you by itself."
+    "Reward: the parts for a Feeding Upgrade.",
+    "Make it in &aStorage&r. Then your backpack feeds you."
    ],
    "tasks": [
     [
@@ -319,8 +319,18 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
+     "minecraft:golden_apple",
      1
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     4
+    ],
+    [
+     "item",
+     "minecraft:glistering_melon_slice",
+     2
     ],
     [
      "coins",
@@ -376,20 +386,21 @@
    "desc": [
     "Create Central Kitchen lets Create machines cook.",
     "A Mechanical Arm can put food on a Cutting Board.",
-    "A Deployer holding a knife can cut it. A Mechanical Saw can cut too.",
+    "A Deployer holding a knife can cut it. So can a Mechanical Saw.",
     "Funnels can take cooked food out of a Cooking Pot.",
-    "Good for selling the same meal every day."
+    "Good for selling the same meal every day.",
+    "Start: place a Deployer and a Cutting Board in front of it."
    ],
    "tasks": [
     [
-     "adv",
+     "place",
      "create:deployer",
-     "Build a Deployer"
+     "Place a Deployer"
     ],
     [
-     "adv",
-     "create:mechanical_arm",
-     "Build a Mechanical Arm"
+     "place",
+     "farmersdelight:cutting_board",
+     "Place a Cutting Board"
     ]
    ],
    "rewards": [
@@ -576,9 +587,8 @@
    ],
    "desc": [
     "Dough is the base of bread, pasta and pastry.",
-    "This is the Farm & Charm Dough. Create has its own Dough. It is a different item.",
-    "Mincer: wheat into Flour.",
-    "Cooking Pot: Yeast.",
+    "This is Farm & Charm Dough. Create Dough is a different item.",
+    "Mincer: wheat into Flour. Cooking Pot: Yeast.",
     "Crafting Bowl: Flour, Yeast and a water bottle.",
     "Chop Dough on the Cutting Board for Raw Pasta."
    ],
@@ -780,10 +790,10 @@
     5
    ],
    "desc": [
-    "The Caking Station is your baking table. Keep the space above it empty.",
+    "The Caking Station is your baking table. Keep the space above empty.",
     "Cake Dough on it becomes a cake base. Fill it with jam.",
     "Sweet Dough: cut it with a knife for cupcakes.",
-    "Or roll it flat with the Rolling Pin, then cut it for cookies.",
+    "Or roll it with the Rolling Pin, then cut it for cookies.",
     "Add jam to finish them.",
     "Mix Cake Dough and Sweet Dough in the Crafting Bowl."
    ],

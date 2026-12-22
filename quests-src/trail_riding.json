@@ -404,7 +404,7 @@
    "rewards": [
     [
      "item",
-     "waystones:waystone",
+     "waystones:mossy_waystone",
      1
     ],
     [
@@ -550,9 +550,9 @@
    "desc": [
     "The big one. Go together.",
     "Ride far, camp overnight and ride home the next day.",
-    "&eReward:&r a Feeding Upgrade for your backpack, warp scrolls, horse potions and feed.",
-    "Your horses earned it too.",
-    "That was the last horse chapter. The rest of the book is yours to pick from."
+    "&eReward:&r an Advanced Feeding Upgrade, Return Scrolls,",
+    "horse potions and feed. Your horses earned it too.",
+    "That was the last horse chapter. Pick any chapter next."
    ],
    "pos": [
     11,
@@ -584,12 +584,12 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
+     "sophisticatedbackpacks:advanced_feeding_upgrade",
      1
     ],
     [
      "item",
-     "waystones:warp_scroll",
+     "waystones:return_scroll",
      3
     ],
     [

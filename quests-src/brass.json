@@ -24,12 +24,12 @@
     ]
    ],
    "desc": [
-    "Brass is made with &6heat&r. Heat comes from a Blaze Burner.",
+    "Brass needs &6heat&r. Heat comes from a Blaze Burner.",
     "Craft an Empty Blaze Burner: 4 iron sheets around 1 netherrack.",
-    "Right-click a Blaze in a Nether fortress with it. A Blaze spawner works too, and is safer.",
+    "Right-click a Blaze with it. A Blaze spawner is safer.",
     "Bring fire resistance. Blazes hit hard.",
-    "Place the burner under a Basin. Right-click it with coal or wood to heat it.",
-    "Tip: mine nether quartz while you are there. Rose Quartz needs it."
+    "Put the burner under a Basin. Feed it coal or wood.",
+    "Tip: mine nether quartz too. Rose Quartz needs it."
    ],
    "rewards": [
     [
@@ -223,9 +223,9 @@
    ],
    "desc": [
     "A Deployer is a robot hand. It does what your right-click does.",
-    "Give it an item and it uses that item on the block or belt in front of it.",
-    "It can plant, place blocks, shear sheep, or add parts to items on a belt.",
-    "Craft it from an Electron Tube, Andesite Casing and a Brass Hand.",
+    "It uses its item on the block or belt in front of it.",
+    "It can plant, place blocks, shear sheep or add parts to items.",
+    "Craft it: Electron Tube, Andesite Casing and a Brass Hand.",
     "Tip: a Deployer can feed fuel to a Blaze Burner."
    ],
    "rewards": [
@@ -630,11 +630,11 @@
    ],
    "desc": [
     "Steam is the strongest power in Create.",
-    "A boiler is a block of &6Fluid Tanks&r. The smallest one is 4 tanks.",
-    "Pump water into it and put Blaze Burners under it.",
-    "More heat, more water and a bigger tank give more power.",
-    "Wear goggles and look at the tank to see its power level.",
-    "Tanks and pumps are from chapter 2. You do not need electricity for this."
+    "A boiler is a block of &6Fluid Tanks&r. The smallest is 4 tanks.",
+    "Pump water in. Put Blaze Burners under it.",
+    "More heat, water and tanks give more power.",
+    "Wear goggles and look at the tank to see its level.",
+    "No electricity needed. Tanks and pumps are from chapter 2."
    ],
    "rewards": [
     [
@@ -687,10 +687,10 @@
     ]
    ],
    "desc": [
-    "Brass Funnels can &6filter&r items and move a set amount each time.",
-    "Brass Tunnels sit on belts. They split or merge items across belts side by side.",
+    "Brass Funnels can &6filter&r items and move a set amount.",
+    "Brass Tunnels sit on belts. They split or merge items.",
     "A &6List Filter&r holds a list of items to allow or block.",
-    "Right-click the filter to set it, then put it in a funnel's filter slot.",
+    "Right-click the filter to set it. Put it in a funnel's filter slot.",
     "Use these to sort farm output into the right chests."
    ],
    "rewards": [
@@ -782,10 +782,10 @@
    ],
    "desc": [
     "A &6Stock Link&r on a Packager shares that chest with your network.",
-    "Right-click an old link with a new one before placing it to join them.",
-    "A &6Stock Ticker&r is the shop counter for your own storage.",
+    "To join two links, right-click the old one with the new one.",
+    "A &6Stock Ticker&r is a shop counter for your own storage.",
     "Seat a mob or a Blaze Burner in front of it as the keeper.",
-    "Right-click the keeper to order items. They arrive as packages."
+    "Right-click the keeper to order. Items arrive as packages."
    ],
    "rewards": [
     [
@@ -875,11 +875,11 @@
     ]
    ],
    "desc": [
-    "Mechanical Crafters build recipes that are too big for a crafting table.",
-    "Place them in a flat grid. Each one holds one item of the recipe.",
-    "Use a wrench so the arrows all lead to one crafter. That one drops the result.",
-    "Every crafter needs rotation. Crafters side by side pass it along.",
-    "One recipe makes 3: an Electron Tube, Brass Casing and a crafting table."
+    "Mechanical Crafters make recipes too big for a crafting table.",
+    "Place them in a flat grid. Each holds one item of the recipe.",
+    "Wrench them so all arrows lead to one crafter. It drops the result.",
+    "Every crafter needs rotation. Neighbors pass it along.",
+    "One recipe makes 3: Electron Tube, Brass Casing, crafting table."
    ],
    "rewards": [
     [
@@ -917,10 +917,10 @@
    ],
    "desc": [
     "Crushing Wheels grind anything, and fast.",
-    "They are built in a 5x5 grid of Mechanical Crafters. Check the recipe in EMI.",
-    "Place two wheels side by side. They must spin toward each other.",
-    "Drop items in from above. Catch the output below with a belt or chute.",
-    "Crush raw ore, then wash it with a fan to get nuggets and a bonus."
+    "Make them in a 5x5 grid of Mechanical Crafters. See EMI.",
+    "Place two side by side. They must spin toward each other.",
+    "Drop items in from above. Catch them below with a belt.",
+    "Crush raw ore, then wash it with a fan for bonus nuggets."
    ],
    "rewards": [
     [
@@ -1044,17 +1044,18 @@
     ]
    ],
    "desc": [
-    "Right-click a track with a Station, then place the station next to it.",
-    "Open the station and switch to &6Assembly Mode&r.",
-    "Use Train Casing on the track to add wheels. Glue your train on top.",
-    "Every train needs Train Controls. Then press Assemble in the station.",
-    "Sit at the controls to drive: W and S for speed, A and D to pick turns."
+    "Right-click a track with a Station. Place it next to the track.",
+    "Open the station. Switch to &6Assembly Mode&r.",
+    "Train Casing on the track adds wheels. Glue your train on top.",
+    "Add Train Controls, then press Assemble.",
+    "Sit at the controls. W and S: speed. A and D: pick turns.",
+    "Reward: a second set of controls for your next train."
    ],
    "rewards": [
     [
      "item",
-     "create:schedule",
-     2
+     "create:controls",
+     1
     ],
     [
      "item",
@@ -1110,12 +1111,17 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
-     1
+     "create:train_door",
+     4
+    ],
+    [
+     "item",
+     "create:train_trapdoor",
+     4
     ],
     [
      "coins",
-     192
+     256
     ],
     [
      "xp",
@@ -1338,10 +1344,11 @@
     ]
    ],
    "desc": [
-    "Schematics let you copy a building and build it again.",
-    "Hold the &6Schematic and Quill&r. Right-click two corners, then save with a name.",
-    "Put an Empty Schematic in the Schematic Table to load a saved build.",
-    "Hold the loaded Schematic to see a ghost of it, and right-click to place the ghost.",
+    "Schematics copy a building so you can build it again.",
+    "Hold the &6Schematic and Quill&r. Right-click two corners. Save it.",
+    "Load a save: put an Empty Schematic in the Schematic Table.",
+    "Hold the loaded Schematic to see a ghost of the build.",
+    "Right-click to place the ghost.",
     "Great for a second barn that matches the first."
    ],
    "rewards": [
@@ -1381,10 +1388,10 @@
    ],
    "desc": [
     "The Schematicannon builds a schematic for you, block by block.",
-    "Place it near the ghost and put the positioned Schematic inside.",
-    "It takes blocks from chests placed next to it.",
-    "It needs gunpowder as fuel.",
-    "It can print a list of the blocks it is missing if you give it a clipboard or book."
+    "Place it near the ghost. Put the positioned Schematic inside.",
+    "It takes blocks from chests next to it.",
+    "It burns gunpowder as fuel.",
+    "Give it a clipboard or book. It writes down missing blocks."
    ],
    "rewards": [
     [

@@ -501,9 +501,10 @@
    ],
    "desc": [
     "The fish tank is full.",
-    "Prize: a &6Diamond Fishing Rod&r. It lasts far longer than an iron rod.",
+    "Prize: a &6Diamond Fishing Rod&r. It lasts far longer than iron.",
     "Also a Gold Hook, a Double Hook, a line, a bobber and worms.",
-    "The best rod is the Neptunium Rod. That one is the goal of the &6Fishing&r chapter."
+    "The best rod is the Neptunium Rod.",
+    "That one is the goal of the &6Fishing&r chapter."
    ],
    "rewards": [
     [

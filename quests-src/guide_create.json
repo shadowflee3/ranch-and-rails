@@ -88,11 +88,11 @@
    "deps": [],
    "desc": [
     "Some Basin recipes need a Blaze Burner under the Basin.",
-    "You catch the Blaze in the Nether. See 3 · Brass and Rail.",
-    "&eNot fed:&r the blaze just sits there. No heat for recipes.",
-    "&6Heated:&r feed it coal, wood or any furnace fuel. Needed for brass.",
-    "&aSuperheated:&r feed it a Blaze Cake. Needed for a few late recipes.",
-    "EMI shows which heat a recipe needs under the Basin picture."
+    "Catch the Blaze in the Nether. See 3 · Brass and Rail.",
+    "&eNot fed:&r no heat for recipes.",
+    "&6Heated:&r feed it coal, wood or any furnace fuel. Brass needs it.",
+    "&aSuperheated:&r feed it a Blaze Cake. A few late recipes need it.",
+    "EMI shows the heat under the Basin picture."
    ],
    "icon": "create:blaze_burner",
    "info": true

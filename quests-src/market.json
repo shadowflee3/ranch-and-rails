@@ -30,8 +30,13 @@
    ],
    "rewards": [
     [
+     "item",
+     "minecraft:chest",
+     2
+    ],
+    [
      "coins",
-     8
+     32
     ]
    ],
    "sub": "Start here",
@@ -404,8 +409,18 @@
    ],
    "rewards": [
     [
-     "coins",
+     "item",
+     "minecraft:wheat_seeds",
+     16
+    ],
+    [
+     "item",
+     "minecraft:carrot",
      8
+    ],
+    [
+     "coins",
+     24
     ]
    ],
    "icon": "minecraft:wheat"
@@ -437,7 +452,7 @@
    "rewards": [
     [
      "item",
-     "supplementaries:sack",
+     "minecraft:barrel",
      2
     ],
     [
@@ -772,10 +787,10 @@
    ],
    "desc": [
     "A &6Vendor&r trades for you while you are away.",
-    "It needs brass parts. See &a3 · Brass and Rail&r (quest: Open a shop).",
+    "It needs brass parts. See &a3 · Brass and Rail&r.",
     "Sneak and right-click your Vendor to set it up.",
-    "Sell mode: pick the item and amount, set a price, add stock.",
-    "Buy mode: it buys that item from players. Put coins in to pay them.",
+    "Sell mode: pick an item, set a price, add stock.",
+    "Buy mode: it buys from players. Add coins to pay them.",
     "Players right-click to trade. Sneak to trade a whole stack."
    ],
    "deps": [

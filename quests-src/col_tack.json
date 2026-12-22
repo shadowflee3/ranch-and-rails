@@ -590,7 +590,8 @@
    "desc": [
     "Collect one of every kind of tack. Color never matters.",
     "Each one completes when that piece is in your inventory.",
-    "Prize: Diamond Horse Armor and the Elven Adventure Saddle.",
+    "Prize: the Elven Adventure Saddle, and diamond and gold parts.",
+    "Those parts take your horse armor to the Diamond tier.",
     "A horse needs the full Adventure tack set to wear armor."
    ],
    "pos": [
@@ -626,8 +627,18 @@
    "rewards": [
     [
      "item",
-     "swem:horse_armor_diamond",
-     1
+     "swem:plate_diamond",
+     4
+    ],
+    [
+     "item",
+     "swem:rivet_diamond",
+     2
+    ],
+    [
+     "item",
+     "swem:rivet_gold",
+     6
     ],
     [
      "item",
@@ -946,10 +957,10 @@
    "desc": [
     "Recipe: 8 Shining Amethyst Shards around Netherite Horse Armor.",
     "Perk: &eflight&r. Press &eJ&r to take off.",
-    "Space climbs. Left Shift goes down.",
-    "It also gives slow falling.",
+    "Space climbs. Left Shift goes down. It gives slow falling too.",
     "It keeps the perks of every tier below it.",
-    "Add an emerald, a copper ingot or a netherite ingot for the Elven, Sultan or Withered look."
+    "Add an emerald, copper ingot or netherite ingot for a new look:",
+    "Elven, Sultan or Withered."
    ],
    "pos": [
     3.75,
@@ -968,7 +979,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:diamond_backpack",
+     "sophisticatedbackpacks:stack_upgrade_tier_3",
      1
     ],
     [
@@ -978,7 +989,7 @@
     ],
     [
      "item",
-     "waystones:waystone",
+     "waystones:mossy_waystone",
      2
     ],
     [

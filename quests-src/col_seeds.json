@@ -571,6 +571,7 @@
    "desc": [
     "Seeds for the brewery, the vineyard and the stable.",
     "Horse hay seeds drop when you break grass.",
+    "Prize: fertilizer and bone meal to grow them.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
@@ -582,8 +583,8 @@
     ],
     [
      "item",
-     "vinery:grapevine_stem",
-     8
+     "minecraft:bone_meal",
+     32
     ],
     [
      "coins",

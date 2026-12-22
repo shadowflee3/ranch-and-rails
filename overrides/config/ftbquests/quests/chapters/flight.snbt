@@ -1046,7 +1046,7 @@
 					id: "7BDC65AC596034B5"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:refill_upgrade"
+						id: "sophisticatedbackpacks:deposit_upgrade"
 					}
 					type: "item"
 				}
@@ -1100,7 +1100,7 @@
 					id: "014592495C8DB2FE"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "waystones:return_scroll"
 					}
 					type: "item"
 				}
@@ -1552,7 +1552,7 @@
 					id: "5FE9B6CAC968366B"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "waystones:mossy_waystone"
 					}
 					type: "item"
 				}

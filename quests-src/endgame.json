@@ -77,7 +77,7 @@
    ],
    "desc": [
     "This tower boils liquid with the heat of the sun.",
-    "Base: 4 x 4 Thermal Evaporation Blocks. Walls: 3 to 18 blocks tall, hollow.",
+    "Base: 4x4 Evaporation Blocks. Hollow walls 3 to 18 tall.",
     "Put the Controller and 2 Valves in the walls, not on an edge.",
     "Water in gives brine. Brine in a second tower gives lithium.",
     "Taller and hotter is faster.",
@@ -313,11 +313,11 @@
    ],
    "desc": [
     "HDPE is plastic. The MekaSuit and the SPS need it.",
-    "It is made in the Pressurized Reaction Chamber (PRC).",
-    "1. Bio Fuel + water + hydrogen makes Substrate and ethene.",
-    "2. A Rotary Condensentrator turns the ethene into a liquid.",
-    "3. Substrate + liquid ethene + oxygen makes an HDPE Pellet.",
-    "4. Three pellets in the Enrichment Chamber make 1 sheet. Crops into plastic!"
+    "Make it in the Pressurized Reaction Chamber (PRC).",
+    "1. Bio Fuel + water + hydrogen: Substrate and ethene.",
+    "2. A Rotary Condensentrator makes the ethene liquid.",
+    "3. Substrate + liquid ethene + oxygen: an HDPE Pellet.",
+    "4. Enrich 3 pellets into 1 sheet."
    ],
    "rewards": [
     [
@@ -444,12 +444,12 @@
     ]
    ],
    "desc": [
-    "Fission is a choice. Take your time, or skip it.",
-    "You need it only for polonium: the MekaSuit, fusion and the SPS.",
+    "Fission is optional. Take your time, or skip it.",
+    "You only need it for polonium (MekaSuit, fusion, SPS).",
     "&6Rule 1:&r build it far from the house and the horses.",
     "&6Rule 2:&r keep water going in and steam going out.",
     "&6Rule 3:&r start at the lowest burn rate. Watch the heat.",
-    "Too hot for too long and it melts down. That spreads radiation."
+    "Too hot too long: it melts down and spreads radiation."
    ],
    "rewards": [
     [
@@ -513,10 +513,10 @@
     ]
    ],
    "desc": [
-    "This reactor makes nuclear waste. Polonium is made from the waste.",
+    "This reactor makes nuclear waste. Polonium comes from the waste.",
     "Smallest build: a 3 x 4 x 3 box of Fission Reactor Casing.",
     "Casing needs lead and steel. Any mod's lead works.",
-    "Inside: 1 Fuel Assembly with a Control Rod Assembly on top.",
+    "Inside: 1 Fuel Assembly, a Control Rod Assembly on top.",
     "Add 4 Ports: fuel in, water in, steam out, waste out.",
     "Set each Port with the Configurator."
    ],
@@ -662,10 +662,10 @@
    "desc": [
     "The biggest power source in the pack.",
     "It is a hollow 5 x 5 x 5 ball of Fusion Reactor Frame.",
-    "The Controller sits in the centre of the top layer.",
+    "The Controller sits in the center of the top layer.",
     "Swap some frames for 2 Ports and 1 Laser Focus Matrix.",
-    "One frame craft gives 4. It needs polonium pellets and Atomic Alloy.",
-    "Tip: the Mekanism wiki shows the shape layer by layer."
+    "One frame craft gives 4. It needs polonium and Atomic Alloy.",
+    "Tip: the Mekanism wiki shows each layer."
    ],
    "rewards": [
     [
@@ -867,8 +867,8 @@
     ]
    ],
    "desc": [
-    "Power armour. It uses stored energy to block damage.",
-    "Each piece: netherite armour, HDPE Sheets, polonium pellets,",
+    "Power armor. It uses stored energy to block damage.",
+    "Each piece: netherite armor, HDPE Sheets, polonium pellets,",
     "an Ultimate Control Circuit and a Basic Induction Cell.",
     "Charge it in an Energy Cube.",
     "Tip: a Radiation Shielding Unit in every piece keeps you safe from radiation."
@@ -1081,11 +1081,11 @@
    ],
    "desc": [
     "Make the network build whole machines for you.",
-    "Give every part its own pattern. AE2 chains the steps together.",
-    "Processing Patterns are for machines. You say what goes in and what comes out.",
-    "Put that Pattern Provider touching the machine.",
-    "Send results back into the provider, or use an Import Bus.",
-    "A Pattern Access Terminal shows all your providers in one screen."
+    "Give every part its own pattern. AE2 chains the steps.",
+    "Processing Patterns are for machines: what goes in and out.",
+    "Put that Pattern Provider against the machine.",
+    "Send results back to the provider, or use an Import Bus.",
+    "A Pattern Access Terminal shows every provider at once."
    ],
    "rewards": [
     [
@@ -1228,7 +1228,8 @@
    "desc": [
     "Barns, a train line, an airship port, shops and happy horses.",
     "Fusion power hums behind the hill.",
-    "The Amethyst Horse Armor goes on over Adventure tack.",
+    "Prize: 8 Shining Amethyst Shards and 6 netherite rivets.",
+    "That takes Diamond Horse Armor up to Amethyst. See Tack.",
     "Congratulations, and thank you for playing &6Ranch & Rails&r!"
    ],
    "rewards": [
@@ -1250,6 +1251,16 @@
      "item",
      "swem:all_xp_potion",
      4
+    ],
+    [
+     "item",
+     "swem:shining_amethyst_shard",
+     8
+    ],
+    [
+     "item",
+     "swem:rivet_netherite",
+     6
     ]
    ],
    "size": 2.5,

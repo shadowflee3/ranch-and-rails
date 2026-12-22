@@ -429,11 +429,11 @@
    ],
    "desc": [
     "Whiskey needs the &eCopper Brewing Station&r.",
-    "Make it in a Smithing Table. There is no other recipe.",
-    "Put in a Wooden Station, a copper ingot and a &eSentry Armor Trim&r template.",
-    "The beer quest gave you one template. More are in pillager outposts.",
+    "Smithing Table only: a Wooden Station, a copper ingot",
+    "and a &eSentry Armor Trim&r template.",
+    "The beer quest gave you a template. Pillager outposts have more.",
     "Or win a Copper Station in the &6Brewery&r bundle.",
-    "Whiskey: two dried grains and Yeast, in a glass bottle. It sells for &620 spurs&r."
+    "Whiskey: 2 dried grains and Yeast in a bottle. Sells for &620&r."
    ],
    "tasks": [
     [

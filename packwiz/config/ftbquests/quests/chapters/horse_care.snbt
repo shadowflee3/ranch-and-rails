@@ -795,7 +795,7 @@
 					id: "27243AF4581C4F38"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:pickup_upgrade"
+						id: "swem:all_xp_potion"
 					}
 					type: "item"
 				}

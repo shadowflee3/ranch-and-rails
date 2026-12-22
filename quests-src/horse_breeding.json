@@ -239,9 +239,10 @@
    "desc": [
     "A chat message tells you when the mare is pregnant.",
     "The foal arrives in about 30 minutes.",
-    "The gender icon in her inventory shows the progress in four steps.",
+    "The gender icon in her inventory shows progress in 4 steps.",
     "Keep her fed and watered while you wait.",
-    "After this the stallion rests for 15 minutes. The mare rests for 30 after the birth."
+    "Then the stallion rests for 15 minutes.",
+    "The mare rests for 30 minutes after the birth."
    ],
    "pos": [
     6,
@@ -328,11 +329,10 @@
    "title": "Raising a foal",
    "desc": [
     "A foal grows up in about 30 minutes.",
-    "It follows adult horses around. You can lead it and tie it up.",
+    "It follows adults. You can lead it and tie it up.",
     "You cannot ride a foal or put tack on it.",
-    "It eats and drinks like the others, so keep hay and water close.",
-    "The halter is white. Craft it with any dye to change the color.",
-    "A halter is only for looks. A lead does the leading."
+    "It eats and drinks like the others. Keep hay and water close.",
+    "The halter is white. Craft it with any dye to change the color."
    ],
    "pos": [
     10.5,
@@ -531,6 +531,7 @@
     "Each one needs food and water every day.",
     "Use paddock feeders and joined-up troughs for a big herd.",
     "Up to 4 troughs in a row join into one long trough.",
+    "Prize: 3 troughs and 2 paddock feeders.",
     "Next: &eStable and Arena&r. Give the herd a proper home."
    ],
    "pos": [
@@ -550,8 +551,8 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
-     1
+     "swem:water_trough",
+     3
     ],
     [
      "item",
@@ -570,7 +571,7 @@
     ],
     [
      "coins",
-     256
+     320
     ]
    ],
    "size": 2,

@@ -47,7 +47,8 @@
    "title": "Pity Machine Frame",
    "desc": [
     "The first machine frame. Almost every machine starts with one.",
-    "Craft: logs in the 4 corners, iron ingots on the 4 sides, a redstone block in the centre."
+    "Craft: logs in the 4 corners, iron ingots on the 4 sides,",
+    "and a redstone block in the center."
    ],
    "pos": [
     2,
@@ -452,8 +453,13 @@
    ],
    "rewards": [
     [
+     "item",
+     "pipez:item_pipe",
+     8
+    ],
+    [
      "coins",
-     16
+     32
     ]
    ],
    "sub": "Pipes",
@@ -596,7 +602,6 @@
     6
    ],
    "deps": [
-    "universal",
     "item_pipe"
    ],
    "tasks": [
@@ -851,7 +856,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
+     "sophisticatedbackpacks:stack_upgrade_tier_2",
      1
     ],
     [

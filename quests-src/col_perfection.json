@@ -38,11 +38,11 @@
    ],
    "desc": [
     "You collected everything the valley has to offer.",
-    "That is all ten collections. Crops, Seeds, Fish, Foods, Drinks,",
-    "Plushies, Tack, Horse Care, Minerals and Machines.",
+    "All ten collections, from Crops to Machines.",
     "Grand prize: an &6Elytra&r, a &6Netherite Backpack&r and a &6Beacon&r.",
-    "Also Netherite Horse Armor and 2 Totems.",
-    "To show off: gold, silver and bronze trophies, a Champion ribbon and 3 rare plushies."
+    "Also 2 Totems, and amethyst shards and netherite rivets.",
+    "Those take your horse armor to the top tiers.",
+    "To show off: trophies, a Champion ribbon and 3 rare plushies."
    ],
    "rewards": [
     [
@@ -67,8 +67,13 @@
     ],
     [
      "item",
-     "swem:horse_armor_netherite",
-     1
+     "swem:rivet_netherite",
+     6
+    ],
+    [
+     "item",
+     "swem:shining_amethyst_shard",
+     8
     ],
     [
      "item",

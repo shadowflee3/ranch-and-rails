@@ -422,7 +422,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "6CCC8AD97D21CFF9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5A8FC3BD9144818E"
 					type: "xp"
 					xp: 30
 				}

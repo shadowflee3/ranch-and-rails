@@ -568,18 +568,19 @@
    ],
    "desc": [
     "Bigger machines for a bigger factory.",
+    "Prize: train casing and girders for your first railway.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "create:precision_mechanism",
-     4
+     "create:railway_casing",
+     8
     ],
     [
      "item",
-     "create:brass_casing",
+     "create:metal_girder",
      16
     ],
     [

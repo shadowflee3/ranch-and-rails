@@ -569,14 +569,24 @@
     "Made in the Farmer's Delight Cooking Pot.",
     "The pot needs heat under it. Most soups need a bowl.",
     "The &6Kitchen and Bakery&r chapter shows each tool.",
-    "",
+    "Prize: the parts for a backpack Feeding Upgrade.",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "farmersdelight:stove",
+     "minecraft:golden_apple",
      1
+    ],
+    [
+     "item",
+     "minecraft:golden_carrot",
+     4
+    ],
+    [
+     "item",
+     "minecraft:glistering_melon_slice",
+     2
     ],
     [
      "item",
@@ -1155,20 +1165,21 @@
    ],
    "desc": [
     "Farm & Charm dishes.",
-    "They use the Farm & Charm Cooking Pot, Roaster, Stove and Crafting Bowl.",
+    "They use the Farm & Charm Cooking Pot, Roaster, Stove and Bowl.",
+    "Prize: barrels and bowls to store and cook more.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "farm_and_charm:roaster",
-     1
+     "sophisticatedstorage:limited_barrel_2",
+     2
     ],
     [
      "item",
-     "farm_and_charm:crafting_bowl",
-     1
+     "minecraft:bowl",
+     16
     ],
     [
      "coins",
@@ -1449,18 +1460,19 @@
    ],
    "desc": [
     "Baked goods from the Bakery mod.",
+    "Prize: a Bread Box and a Cake Display for your shop.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "bakery:baker_station",
+     "bakery:breadbox",
      1
     ],
     [
      "item",
-     "bakery:rolling_pin",
+     "bakery:cake_display",
      1
     ],
     [

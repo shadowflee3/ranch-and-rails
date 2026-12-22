@@ -630,13 +630,31 @@
 					id: "320918A830292A3C"
 					item: {
 						count: 1
-						id: "farmersdelight:stove"
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5B57739B7C24431F"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6CB2F5375ABC399D"
+					item: {
+						count: 1
+						id: "minecraft:glistering_melon_slice"
 					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "5B57739B7C24431F"
+					id: "234A13742EE977FA"
 					item: {
 						count: 1
 						id: "minecraft:bowl"
@@ -644,7 +662,7 @@
 					type: "item"
 				}
 				{
-					id: "6CB2F5375ABC399D"
+					id: "256828E0B517655B"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -652,7 +670,7 @@
 					type: "item"
 				}
 				{
-					id: "234A13742EE977FA"
+					id: "65EF7B092AB4E0D6"
 					type: "xp"
 					xp: 50
 				}
@@ -1295,18 +1313,20 @@
 			id: "12481559CE81EFCE"
 			rewards: [
 				{
+					count: 2
 					id: "5170B2C12DBE2166"
 					item: {
 						count: 1
-						id: "farm_and_charm:roaster"
+						id: "sophisticatedstorage:limited_barrel_2"
 					}
 					type: "item"
 				}
 				{
+					count: 16
 					id: "0827E89011689128"
 					item: {
 						count: 1
-						id: "farm_and_charm:crafting_bowl"
+						id: "minecraft:bowl"
 					}
 					type: "item"
 				}
@@ -1635,7 +1655,7 @@
 					id: "0BE3495B8E81B77B"
 					item: {
 						count: 1
-						id: "bakery:baker_station"
+						id: "bakery:breadbox"
 					}
 					type: "item"
 				}
@@ -1643,7 +1663,7 @@
 					id: "765D01A39CCACB0F"
 					item: {
 						count: 1
-						id: "bakery:rolling_pin"
+						id: "bakery:cake_display"
 					}
 					type: "item"
 				}

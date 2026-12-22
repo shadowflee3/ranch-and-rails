@@ -701,6 +701,45 @@
    "size": 2.25,
    "shape": "hexagon",
    "icon": "mcwroofs:oak_roof"
+  },
+  {
+   "key": "whitewash",
+   "title": "Whitewashed wood",
+   "sub": "SWEM's white painted wood",
+   "icon": "swem:whitewash_planks",
+   "deps": [
+    "claim"
+   ],
+   "pos": [
+    2,
+    3
+   ],
+   "optional": true,
+   "desc": [
+    "Whitewash is white painted wood from SWEM.",
+    "Make &eWhitewash Finish&r: 1 white dye and 1 Star Worm Goop give 16.",
+    "Craft 1 finish with any log. You get a Whitewash Log.",
+    "One log makes 4 Whitewash Planks.",
+    "Whitewash fences, doors and stall doors are made from those."
+   ],
+   "tasks": [
+    [
+     "item",
+     "swem:whitewash_planks",
+     8
+    ]
+   ],
+   "rewards": [
+    [
+     "item",
+     "swem:whitewash_finish",
+     16
+    ],
+    [
+     "coins",
+     32
+    ]
+   ]
   }
  ]
 }

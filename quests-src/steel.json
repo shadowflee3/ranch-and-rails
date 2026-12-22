@@ -103,8 +103,8 @@
     "hammer"
    ],
    "pos": [
-    4,
-    -4
+    5,
+    -3
    ],
    "tasks": [
     [
@@ -125,7 +125,7 @@
    ],
    "desc": [
     "This mod adds new ores. You need three of them soon.",
-    "&eBauxite&r smelts into aluminium.",
+    "&eBauxite&r smelts into aluminum.",
     "&eSilver&r and &enickel&r go into the Alloy Kiln.",
     "Bauxite needs a stone pickaxe. The others need iron.",
     "&eLead&r has its own quest, next to the battery.",
@@ -156,8 +156,8 @@
     "ores"
    ],
    "pos": [
-    8,
-    -4
+    9.5,
+    -3
    ],
    "tasks": [
     [
@@ -203,12 +203,11 @@
    "title": "Thermoelectric Generator",
    "sub": "Power from hot and cold",
    "deps": [
-    "kiln",
-    "steel"
+    "light"
    ],
    "pos": [
-    10,
-    -4
+    13.5,
+    -1.5
    ],
    "tasks": [
     [
@@ -245,7 +244,8 @@
      "coins",
      64
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "coke",
@@ -256,7 +256,7 @@
    ],
    "pos": [
     4,
-    -2
+    0
    ],
    "tasks": [
     [
@@ -295,7 +295,7 @@
    ],
    "pos": [
     6,
-    -2
+    0
    ],
    "tasks": [
     [
@@ -337,7 +337,7 @@
    ],
    "pos": [
     8,
-    -2
+    0
    ],
    "tasks": [
     [
@@ -381,7 +381,7 @@
    ],
    "pos": [
     10,
-    -2
+    0
    ],
    "tasks": [
     [
@@ -424,8 +424,8 @@
     "steel"
    ],
    "pos": [
-    12,
-    -4
+    14,
+    -3
    ],
    "tasks": [
     [
@@ -470,8 +470,8 @@
    "title": "Feed it and heat it",
    "sub": "Hoppers and Preheaters",
    "pos": [
-    12,
-    -6
+    14,
+    -4.5
    ],
    "deps": [
     "improved"
@@ -505,7 +505,8 @@
      "coins",
      64
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "wood",
@@ -515,8 +516,8 @@
     "coke"
    ],
    "pos": [
-    6,
-    0
+    5,
+    1.5
    ],
    "tasks": [
     [
@@ -557,8 +558,8 @@
     "wood"
    ],
    "pos": [
-    8,
-    0
+    6.5,
+    3
    ],
    "tasks": [
     [
@@ -611,8 +612,8 @@
     "steel"
    ],
    "pos": [
-    10,
-    0
+    9,
+    1.5
    ],
    "tasks": [
     [
@@ -653,8 +654,8 @@
     "hammer"
    ],
    "pos": [
-    4,
-    2
+    3,
+    4.5
    ],
    "tasks": [
     [
@@ -700,8 +701,8 @@
     "parts"
    ],
    "pos": [
-    6,
-    4
+    7.5,
+    6
    ],
    "tasks": [
     [
@@ -747,7 +748,7 @@
     "conveyor"
    ],
    "pos": [
-    10,
+    12,
     6
    ],
    "tasks": [
@@ -785,7 +786,8 @@
      "coins",
      48
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "hemp",
@@ -795,8 +797,8 @@
     "hammer"
    ],
    "pos": [
-    4,
-    4
+    4.5,
+    3
    ],
    "tasks": [
     [
@@ -832,7 +834,8 @@
      "coins",
      32
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "wire",
@@ -843,8 +846,8 @@
     "parts"
    ],
    "pos": [
-    8,
-    2
+    7.5,
+    4.5
    ],
    "tasks": [
     [
@@ -896,8 +899,8 @@
     "wire"
    ],
    "pos": [
-    10,
-    2
+    10.5,
+    3
    ],
    "tasks": [
     [
@@ -939,7 +942,7 @@
    ],
    "pos": [
     12,
-    2
+    3
    ],
    "tasks": [
     [
@@ -977,8 +980,8 @@
     "molds"
    ],
    "pos": [
-    8,
-    4
+    11.5,
+    1.5
    ],
    "tasks": [
     [
@@ -1010,7 +1013,8 @@
      "coins",
      48
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "lead",
@@ -1018,7 +1022,7 @@
    "sub": "For batteries and blueprints",
    "pos": [
     12,
-    4
+    4.5
    ],
    "deps": [
     "dynamo"
@@ -1067,7 +1071,7 @@
    ],
    "pos": [
     14,
-    2
+    3
    ],
    "tasks": [
     [
@@ -1111,7 +1115,7 @@
    ],
    "pos": [
     16,
-    2
+    1.5
    ],
    "tasks": [
     [
@@ -1158,13 +1162,13 @@
   {
    "key": "hv",
    "title": "High voltage",
-   "sub": "Steel and aluminium wire",
+   "sub": "Steel and aluminum wire",
    "deps": [
     "mv"
    ],
    "pos": [
-    18,
-    2
+    19.5,
+    1.5
    ],
    "tasks": [
     [
@@ -1185,8 +1189,8 @@
    ],
    "desc": [
     "&eHV&r passes 4,096 power per tick. HV wires reach 32 blocks.",
-    "The coil is steel and aluminium wire. The connector is aluminium.",
-    "Aluminium comes from bauxite ore.",
+    "The coil is steel and aluminum wire. The connector is aluminum.",
+    "Aluminum comes from bauxite ore.",
     "An &eHV Transformer&r joins HV to MV or to LV.",
     "The Arc Furnace, Excavator and Diesel Generator all use HV."
    ],
@@ -1217,7 +1221,7 @@
    ],
    "pos": [
     12,
-    -2
+    0
    ],
    "tasks": [
     [
@@ -1260,11 +1264,10 @@
    "title": "Metal Press",
    "sub": "3 wide, 3 tall, 1 deep",
    "deps": [
-    "molds",
     "light"
    ],
    "pos": [
-    12,
+    14,
     0
    ],
    "tasks": [
@@ -1278,7 +1281,8 @@
     "The press stamps ingots into plates, rods, wire and gears.",
     "Bottom row: scaffolding, Redstone Engineering Block, scaffolding.",
     "Middle row: conveyor, &episton&r facing down, conveyor.",
-    "Top: a Heavy Engineering Block."
+    "Top: a Heavy Engineering Block.",
+    "It needs a mold. See the quest &ePress molds&r."
    ],
    "rewards": [
     [
@@ -1316,8 +1320,8 @@
     "light"
    ],
    "pos": [
-    14,
-    -2
+    15.5,
+    3
    ],
    "tasks": [
     [
@@ -1361,8 +1365,8 @@
    "title": "Crush some ore",
    "sub": "More metal from every ore",
    "pos": [
-    16,
-    -2
+    17.5,
+    3
    ],
    "deps": [
     "crusher"
@@ -1408,8 +1412,8 @@
     "capacitor"
    ],
    "pos": [
-    14,
-    5
+    15,
+    4.5
    ],
    "tasks": [
     [
@@ -1507,7 +1511,8 @@
      128
     ]
    ],
-   "icon": "immersiveengineering:squeezer"
+   "icon": "immersiveengineering:squeezer",
+   "optional": true
   },
   {
    "key": "refinery",
@@ -1517,7 +1522,7 @@
     "biofuel"
    ],
    "pos": [
-    18,
+    19.5,
     6
    ],
    "tasks": [
@@ -1529,11 +1534,11 @@
    ],
    "desc": [
     "The refinery mixes plant oil and ethanol into &ebiodiesel&r.",
-    "It is 5 long, 3 deep and 3 tall. See the manual.",
+    "It is 5 long, 3 deep, 3 tall. See the manual.",
     "Hammer the &eHeavy Engineering Block&r in the middle layer.",
     "Put &enitrate dust&r in its slot. It is not used up.",
-    "Crush sandstone in the Crusher to get nitrate dust.",
-    "Pipe the two fluids into the sides. Biodiesel comes out the front."
+    "Crush sandstone in the Crusher for nitrate dust.",
+    "Pipe the fluids into the sides. Biodiesel comes out the front."
    ],
    "rewards": [
     [
@@ -1551,7 +1556,8 @@
      128
     ]
    ],
-   "icon": "immersiveengineering:refinery"
+   "icon": "immersiveengineering:refinery",
+   "optional": true
   },
   {
    "key": "diesel",
@@ -1562,8 +1568,8 @@
     "hv"
    ],
    "pos": [
-    20,
-    6
+    22,
+    4.5
    ],
    "tasks": [
     [
@@ -1606,7 +1612,8 @@
     ]
    ],
    "icon": "immersiveengineering:diesel_generator",
-   "size": 1.5
+   "size": 1.5,
+   "optional": true
   },
   {
    "key": "arc",
@@ -1617,8 +1624,8 @@
     "hv"
    ],
    "pos": [
-    21,
-    -2
+    21.5,
+    -3
    ],
    "tasks": [
     [
@@ -1656,7 +1663,8 @@
     ]
    ],
    "icon": "immersiveengineering:arc_furnace",
-   "size": 1.5
+   "size": 1.5,
+   "optional": true
   },
   {
    "key": "survey",
@@ -1667,7 +1675,7 @@
    ],
    "pos": [
     16,
-    -4
+    -1.5
    ],
    "tasks": [
     [
@@ -1709,7 +1717,8 @@
      "coins",
      96
     ]
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "excavator",
@@ -1721,7 +1730,7 @@
    ],
    "pos": [
     20,
-    -4
+    -1.5
    ],
    "tasks": [
     [
@@ -1732,26 +1741,21 @@
    ],
    "desc": [
     "A giant bucket wheel. It digs ore out of a mineral vein.",
-    "It does not dig a hole. Build it on top of a good vein.",
+    "It does not dig a hole. Build it over a good vein.",
     "It uses 4,096 power per tick. That is HV.",
-    "Two parts: the engine and the 7x7 bucket wheel. See the manual.",
-    "Hammer the &eHeavy Engineering Block&r at the middle of the back.",
-    "Ore comes out the back. Put a chest or a conveyor there."
+    "Engine plus a 7x7 bucket wheel. See the manual.",
+    "Hammer the &eHeavy Engineering Block&r, middle back.",
+    "Ore comes out the back. Put a chest or conveyor there."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:stack_upgrade_tier_1",
-     1
-    ],
-    [
-     "item",
      "immersiveengineering:storage_steel",
-     4
+     8
     ],
     [
      "coins",
-     384
+     448
     ],
     [
      "xp",
@@ -1759,7 +1763,8 @@
     ]
    ],
    "icon": "immersiveengineering:excavator",
-   "size": 1.5
+   "size": 1.5,
+   "optional": true
   },
   {
    "key": "gadgets",
@@ -1770,7 +1775,7 @@
    ],
    "pos": [
     22,
-    2
+    1.5
    ],
    "tasks": [
     [
@@ -1811,12 +1816,10 @@
    "title": "Master Engineer",
    "sub": "Chapter 4 complete",
    "deps": [
-    "press",
-    "crushing",
-    "cloche"
+    "press"
    ],
    "pos": [
-    24,
+    17.5,
     0
    ],
    "tasks": [
@@ -1827,8 +1830,8 @@
     ]
    ],
    "desc": [
-    "You have steel, power lines and working machines.",
-    "The workshop is running. The feed grows by itself.",
+    "You can make steel, engineering blocks and a Metal Press.",
+    "Power lines, the Cloche and the rest are side branches.",
     "Bring 16 steel plates to finish the chapter.",
     "Plates hammered from any mod's steel count.",
     "",

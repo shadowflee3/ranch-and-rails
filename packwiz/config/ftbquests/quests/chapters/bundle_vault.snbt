@@ -425,7 +425,7 @@
 			id: "569708711E2BF141"
 			rewards: [
 				{
-					count: 2
+					count: 3
 					id: "284C84E77B257923"
 					item: {
 						count: 1
@@ -498,7 +498,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5903089F7A4A1DF6"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "30B07ECBB85B3D0A"
 					type: "xp"
 					xp: 30
 				}
@@ -522,6 +531,7 @@
 			id: "502AE4AF118D0ACE"
 			rewards: [
 				{
+					count: 2
 					id: "57FD2281698D8BA7"
 					item: {
 						count: 1

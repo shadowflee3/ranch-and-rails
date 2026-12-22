@@ -666,13 +666,21 @@
 					id: "70290A360E2063DF"
 					item: {
 						count: 1
-						id: "aquaculture:worm_farm"
+						id: "aquaculture:bobber"
+					}
+					type: "item"
+				}
+				{
+					id: "205AB2ED401492D5"
+					item: {
+						count: 1
+						id: "aquaculture:fishing_line"
 					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "205AB2ED401492D5"
+					id: "147BD71BC2939A4B"
 					item: {
 						count: 1
 						id: "aquaculture:worm"
@@ -680,7 +688,7 @@
 					type: "item"
 				}
 				{
-					id: "147BD71BC2939A4B"
+					id: "5B3CB8999527F12C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -688,7 +696,7 @@
 					type: "item"
 				}
 				{
-					id: "5B3CB8999527F12C"
+					id: "0223A7B9FAE93826"
 					type: "xp"
 					xp: 50
 				}

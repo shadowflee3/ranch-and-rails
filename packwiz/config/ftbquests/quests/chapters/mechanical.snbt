@@ -1117,15 +1117,25 @@
 			id: "1805ACBE7D0AD1A9"
 			rewards: [
 				{
+					count: 8
 					id: "054DD4B62382934B"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "create:belt_connector"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "2885D4635D80AAA9"
+					item: {
+						count: 1
+						id: "minecraft:campfire"
+					}
+					type: "item"
+				}
+				{
+					id: "5ECA4A7A2D64E867"
 					item: {
 						count: 1
 						id: "minecraft:smoker"
@@ -1133,7 +1143,7 @@
 					type: "item"
 				}
 				{
-					id: "5ECA4A7A2D64E867"
+					id: "1E30C5260DB9E739"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1142,7 +1152,7 @@
 				}
 				{
 					count: 2
-					id: "1E30C5260DB9E739"
+					id: "4809C31197DA8261"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -1150,7 +1160,7 @@
 					type: "item"
 				}
 				{
-					id: "4809C31197DA8261"
+					id: "3DC56FF11BA7A987"
 					type: "xp"
 					xp: 50
 				}
@@ -1344,10 +1354,11 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "3E041A34E4DB8D11"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:pickup_upgrade"
+						id: "create:smart_chute"
 					}
 					type: "item"
 				}
@@ -1626,16 +1637,25 @@
 					type: "stage"
 				}
 				{
+					count: 10
 					id: "28CA38D8F504ACC8"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:magnet_upgrade"
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "512593117BEB5DFB"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
 					}
 					type: "item"
 				}
 				{
 					count: 16
-					id: "512593117BEB5DFB"
+					id: "652E7E9DE152AF55"
 					item: {
 						count: 1
 						id: "create:zinc_ingot"
@@ -1644,7 +1664,7 @@
 				}
 				{
 					count: 4
-					id: "652E7E9DE152AF55"
+					id: "378FE5E9F10CF24F"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -1652,7 +1672,7 @@
 					type: "item"
 				}
 				{
-					id: "378FE5E9F10CF24F"
+					id: "33800ECA619EA479"
 					type: "xp"
 					xp: 200
 				}

@@ -668,15 +668,34 @@
 			id: "23859477CA7BACAC"
 			rewards: [
 				{
+					count: 4
 					id: "5823D84C675E228C"
 					item: {
 						count: 1
-						id: "swem:horse_armor_diamond"
+						id: "swem:plate_diamond"
 					}
 					type: "item"
 				}
 				{
+					count: 2
 					id: "78C05F01C628D22B"
+					item: {
+						count: 1
+						id: "swem:rivet_diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "67EB9AE9092D3C1D"
+					item: {
+						count: 1
+						id: "swem:rivet_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "339827C160D5DE36"
 					item: {
 						count: 1
 						id: "swem:adventure_saddle_elven"
@@ -685,7 +704,7 @@
 				}
 				{
 					count: 4
-					id: "67EB9AE9092D3C1D"
+					id: "2FC88F0CCA73C7BE"
 					item: {
 						count: 1
 						id: "swem:all_xp_potion"
@@ -693,7 +712,7 @@
 					type: "item"
 				}
 				{
-					id: "339827C160D5DE36"
+					id: "6E745A7E3EA3D6B7"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -701,7 +720,7 @@
 					type: "item"
 				}
 				{
-					id: "2FC88F0CCA73C7BE"
+					id: "41F82DF4CA87AC7D"
 					type: "xp"
 					xp: 500
 				}
@@ -1076,7 +1095,7 @@
 					id: "091D40F3190E4A10"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:diamond_backpack"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
 					}
 					type: "item"
 				}
@@ -1094,7 +1113,7 @@
 					id: "7D34003962082E07"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "waystones:mossy_waystone"
 					}
 					type: "item"
 				}

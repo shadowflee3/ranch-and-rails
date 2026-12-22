@@ -36,7 +36,7 @@
 		{
 			icon: {
 				count: 1
-				id: "ae2:fluix_covered_dense_cable"
+				id: "ae2:terminal"
 			}
 			id: "2D02E4CB6EE25A4B"
 			rewards: [ ]
@@ -47,7 +47,7 @@
 		{
 			icon: {
 				count: 1
-				id: "ae2:me_p2p_tunnel"
+				id: "ae2:export_bus"
 			}
 			id: "576938D65BDEE396"
 			rewards: [ ]
@@ -98,6 +98,50 @@
 			tasks: [ ]
 			x: 6.0d
 			y: 2.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:import_bus"
+			}
+			id: "659A04369C8F0E25"
+			rewards: [ ]
+			tasks: [ ]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:capacity_card"
+			}
+			id: "6F124DCDC706FC33"
+			rewards: [ ]
+			tasks: [ ]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:interface"
+			}
+			id: "319B10C035E59227"
+			rewards: [ ]
+			tasks: [ ]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ae2:guide"
+			}
+			id: "393A63F2E6298B44"
+			rewards: [ ]
+			tasks: [ ]
+			x: 6.0d
+			y: 4.0d
 		}
 	]
 }

@@ -472,7 +472,7 @@
 					id: "0A6502D8C803D38F"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "waystones:mossy_waystone"
 					}
 					type: "item"
 				}
@@ -675,7 +675,7 @@
 					id: "737929BAB962A627"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "sophisticatedbackpacks:advanced_feeding_upgrade"
 					}
 					type: "item"
 				}
@@ -684,7 +684,7 @@
 					id: "129875694DF499CE"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "waystones:return_scroll"
 					}
 					type: "item"
 				}

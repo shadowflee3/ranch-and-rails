@@ -115,9 +115,10 @@
    "key": "map",
    "title": "Roost map",
    "desc": [
-    "A roost map points to the nearest dragon roost of its kind.",
+    "A roost map points to the nearest roost of its kind.",
     "Right-click it to find the roost.",
-    "Hooligans sell them as they level up: Cave, then Glade, Wetland, then Barrens and Cliff.",
+    "Hooligans sell them as they level up.",
+    "Order: Cave, then Glade, Wetland, then Barrens and Cliff.",
     "Each costs 20 emeralds plus something extra."
    ],
    "pos": [
@@ -153,7 +154,8 @@
    "desc": [
     "Wild dragons live at roosts out in the wild.",
     "Roosts are in new land, far from spawn. Pack food and a bed.",
-    "Each roost type sits in its own kind of land: caves, glades, wetlands, barrens and cliffs.",
+    "Each roost has its own land:",
+    "caves, glades, wetlands, barrens and cliffs.",
     "A roost map makes this much easier."
    ],
    "pos": [
@@ -207,8 +209,13 @@
    "rewards": [
     [
      "item",
-     "waystones:warp_stone",
-     1
+     "waystones:return_scroll",
+     3
+    ],
+    [
+     "item",
+     "minecraft:ender_pearl",
+     2
     ],
     [
      "coins",
@@ -254,7 +261,8 @@
    "title": "Taking notes",
    "desc": [
     "Watch a dragon for a while.",
-    "The book writes down what you learn: what it eats, what it likes and how to tame it.",
+    "The book writes down what you learn.",
+    "What it eats, what it likes and how to tame it.",
     "Open the book to read it."
    ],
    "pos": [
@@ -349,7 +357,8 @@
    "title": "Give it what it asks",
    "desc": [
     "Look at a wild dragon to read what it wants.",
-    "It may want you to stand still, come slowly, pet it, brush it, share a meal or bring prey.",
+    "It may want you to stand still, come slowly or pet it.",
+    "Or brush it, share a meal or bring prey.",
     "When it asks, hold out your hand.",
     "Dragons eat meat and fish. Each has a favorite and a food it refuses."
    ],
@@ -450,8 +459,13 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:iron_backpack",
+     "sophisticatedbackpacks:stack_upgrade_starter_tier",
      1
+    ],
+    [
+     "item",
+     "minecraft:iron_block",
+     2
     ],
     [
      "coins",
@@ -677,12 +691,12 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:feeding_upgrade",
-     1
+     "minecraft:golden_apple",
+     4
     ],
     [
      "coins",
-     128
+     160
     ]
    ]
   },
@@ -840,7 +854,7 @@
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:gold_backpack",
+     "sophisticatedbackpacks:stack_upgrade_tier_2",
      1
     ],
     [

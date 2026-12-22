@@ -144,6 +144,12 @@ const RR_CHECK_TASKS = {
  "rr_place_curtains": [
   "38A359B3C5440A8D"
  ],
+ "rr_place_cutting_board": [
+  "12756EE8E26DC0C4"
+ ],
+ "rr_place_deployer": [
+  "16B6744AE928C094"
+ ],
  "rr_place_doormat": [
   "34A3DB21F9CB9673",
   "26EC7E3DA2A9EE53"
@@ -367,8 +373,7 @@ const RR_CHECK_TASKS = {
   "3682AF652598BA1F"
  ],
  "rr_sold_cooked": [
-  "2C649FF38820DFA8",
-  "62D84B4D7B37126E"
+  "2C649FF38820DFA8"
  ],
  "rr_speed_2": [
   "0A6A30EFEF3D5D2A"
@@ -410,6 +415,8 @@ const RR_PLACE_RULES = {
  "rr_place_counters": "#ranchrails:counters",
  "rr_place_crockery": "#ranchrails:crockery",
  "rr_place_curtains": "#ranchrails:curtains",
+ "rr_place_cutting_board": "farmersdelight:cutting_board",
+ "rr_place_deployer": "create:deployer",
  "rr_place_doormat": "supplementaries:doormat",
  "rr_place_envelopes": "#ranchrails:envelopes",
  "rr_place_fish_mounts": "@#ranchrails:fish_mounts",

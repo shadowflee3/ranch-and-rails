@@ -11,10 +11,9 @@
    "key": "plan",
    "title": "Plan your barn",
    "desc": [
-    "You built a first barn in Homestead. This chapter makes it a real stable.",
-    "SWEM horses are big.",
-    "One is about 3 blocks long and 3 blocks tall to the ears.",
-    "A stall of 4 by 4 with a ceiling 4 high gives room to turn.",
+    "Homestead gave you a first barn. Now make a real stable.",
+    "SWEM horses are big: about 3 long and 3 tall to the ears.",
+    "A 4 by 4 stall, 4 high, gives room to turn.",
     "Leave an aisle wide enough to lead a horse through.",
     "Pick a spot near water and your hay field."
    ],
@@ -54,8 +53,8 @@
     "Stall doors are sized for SWEM horses.",
     "Horse door: 2 bars and 4 planks make 2. It is 2 blocks wide.",
     "Care door: 3 bars and 6 planks make 2. It is 3 blocks wide.",
-    "Any wood works. Iron bars or Friendly Bars both work.",
-    "Set the door between two solid pillars. Right-click to open it.",
+    "Any wood, iron bars or Friendly Bars work.",
+    "Set it between two solid pillars. Right-click to open it.",
     "Redstone does not open these doors."
    ],
    "pos": [
@@ -262,8 +261,9 @@
     "There is a rack for everything.",
     "Horse Armor Rack: 3 iron ingots, 3 stone, 3 stone slabs.",
     "Blanket Rack: 3 sticks, 3 stone buttons, 1 stone.",
-    "Halter and Lead Rack: 1 Bridle Rack, 1 stick, 1 stone button.",
-    "Prize: Leather Horse Armor. A horse needs the full Adventure tack set to wear it."
+    "Halter and Lead Rack: Bridle Rack, stick, stone button.",
+    "Prize: leather and nuggets for Leather Horse Armor.",
+    "The &eTack&r collection shows each armor tier."
    ],
    "pos": [
     2,
@@ -292,8 +292,13 @@
    "rewards": [
     [
      "item",
-     "swem:horse_armor_leather",
-     1
+     "minecraft:leather",
+     8
+    ],
+    [
+     "item",
+     "minecraft:iron_nugget",
+     4
     ],
     [
      "coins",
@@ -306,12 +311,12 @@
    "key": "tackbox",
    "title": "Tack box",
    "desc": [
-    "A tack box belongs to one horse. The recipe is in Horse Care.",
-    "Right-click your tamed horse with the box to link them.",
-    "Then place it like a chest. It will not open until it is linked.",
-    "It holds three sets of tack, a halter, armor and spare items.",
-    "It also shows that horse's food, water and tracker status.",
-    "It keeps its items when you break it, so you can move it."
+    "A tack box belongs to one horse. Recipe: see Horse Care.",
+    "Right-click your horse with it to link. Then place it.",
+    "It only opens once linked.",
+    "It holds 3 sets of tack, a halter, armor and spares.",
+    "It shows that horse's food, water and tracker status.",
+    "Break it and it keeps its items."
    ],
    "pos": [
     4,
@@ -565,11 +570,11 @@
    "title": "Riding arena",
    "desc": [
     "An arena is a flat fenced ring for training.",
-    "About 20 by 40 blocks is a good size.",
-    "Sand makes a nice floor.",
-    "Leave room for show jumps. Each one needs a gap of 5 blocks between its posts.",
-    "To build one, throw an &eXC Jump Spawn&r (bronze, silver or gold). It builds the jump for you.",
-    "For an indoor arena, make the roof at least 11 blocks high."
+    "About 20 by 40 blocks is good. Sand makes a nice floor.",
+    "Show jumps need a 5 block gap between their posts.",
+    "Throw an &eXC Jump Spawn&r (bronze, silver or gold).",
+    "It builds the jump for you.",
+    "Indoor arena? Make the roof at least 11 blocks high."
    ],
    "pos": [
     8,
@@ -651,7 +656,7 @@
     "Stalls, a tack room, a paddock and an arena.",
     "That is a proper equestrian center.",
     "Hang a sign with its name over the door.",
-    "Prize: Iron Horse Armor. A horse needs the full Adventure tack set to wear it.",
+    "Prize: iron plates and rivets for Iron Horse Armor.",
     "Next: &eTrail Riding&r. You have earned a long ride."
    ],
    "pos": [
@@ -687,8 +692,13 @@
    "rewards": [
     [
      "item",
-     "swem:horse_armor_iron",
-     1
+     "swem:plate_iron",
+     4
+    ],
+    [
+     "item",
+     "swem:rivet_iron",
+     2
     ],
     [
      "item",
@@ -697,7 +707,7 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:refill_upgrade",
+     "sophisticatedbackpacks:restock_upgrade",
      1
     ],
     [

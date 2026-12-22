@@ -907,15 +907,25 @@
    ],
    "desc": [
     "Your horses have everything they need.",
-    "Prize: &eGold Horse Armor&r and 4 XP potions for your horse.",
-    "A horse needs the full Adventure tack set to wear it.",
-    "Also a stack of Quality Bales."
+    "Prize: 4 XP potions for your horse and a stack of Quality Bales.",
+    "Also gold and iron parts for the next horse armor tiers.",
+    "See the &eTack&r collection for each armor recipe."
    ],
    "rewards": [
     [
      "item",
-     "swem:horse_armor_gold",
-     1
+     "swem:rivet_gold",
+     6
+    ],
+    [
+     "item",
+     "swem:plate_iron",
+     4
+    ],
+    [
+     "item",
+     "swem:rivet_iron",
+     2
     ],
     [
      "item",

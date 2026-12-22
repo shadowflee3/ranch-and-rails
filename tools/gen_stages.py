@@ -52,7 +52,9 @@ STAGES = [
 for s in STAGES:
     d = os.path.join(OUT, s["key"])
     os.makedirs(d, exist_ok=True)
-    deps = ", ".join(f'"rr:{x}"' for x in s["deps"])
+    # 2026-12-22: with gating off, a stage must not need the one before it. Chapters can be finished in any
+    # order, and ProgressiveStages would refuse a stage whose dependency is missing (no toast, no stage).
+    deps = ", ".join(f'"rr:{x}"' for x in s["deps"]) if LOCKS_ON else ""
     locked = ",\n    ".join(s["locked"])
     keep = ",\n    ".join(s["keep"])
     toml = f'''[schema]

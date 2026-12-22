@@ -1022,10 +1022,11 @@
 			id: "0DE8C5AAB2805550"
 			rewards: [
 				{
+					count: 6
 					id: "66361104C57072AE"
 					item: {
 						count: 1
-						id: "swem:horse_armor_gold"
+						id: "swem:rivet_gold"
 					}
 					type: "item"
 				}
@@ -1034,13 +1035,31 @@
 					id: "2BD1963CE7E59E0C"
 					item: {
 						count: 1
+						id: "swem:plate_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1C2308694C5979DD"
+					item: {
+						count: 1
+						id: "swem:rivet_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "252E7B755753AA4F"
+					item: {
+						count: 1
 						id: "swem:all_xp_potion"
 					}
 					type: "item"
 				}
 				{
 					count: 64
-					id: "1C2308694C5979DD"
+					id: "2FAFB0C65CE7F655"
 					item: {
 						count: 1
 						id: "swem:quality_bale"
@@ -1048,7 +1067,7 @@
 					type: "item"
 				}
 				{
-					id: "252E7B755753AA4F"
+					id: "1DF468E2A3699E1F"
 					item: {
 						count: 1
 						id: "numismatics:crown"
@@ -1056,7 +1075,7 @@
 					type: "item"
 				}
 				{
-					id: "2FAFB0C65CE7F655"
+					id: "2D174B1D922A5561"
 					type: "xp"
 					xp: 500
 				}

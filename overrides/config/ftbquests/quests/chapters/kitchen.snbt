@@ -371,13 +371,31 @@
 					id: "3D6B903BE8C03C80"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:feeding_upgrade"
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "10C37EF2C192B3BD"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "036890BB8D912337"
+					item: {
+						count: 1
+						id: "minecraft:glistering_melon_slice"
 					}
 					type: "item"
 				}
 				{
 					count: 3
-					id: "10C37EF2C192B3BD"
+					id: "77BE3B421D84CA0D"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -385,7 +403,7 @@
 					type: "item"
 				}
 				{
-					id: "036890BB8D912337"
+					id: "568C12894EAF4E61"
 					type: "xp"
 					xp: 25
 				}
@@ -486,16 +504,12 @@
 			]
 			tasks: [
 				{
-					advancement: "create:deployer"
-					criterion: ""
 					id: "16B6744AE928C094"
-					type: "advancement"
+					type: "custom"
 				}
 				{
-					advancement: "create:mechanical_arm"
-					criterion: ""
 					id: "12756EE8E26DC0C4"
-					type: "advancement"
+					type: "custom"
 				}
 			]
 			x: 8.0d

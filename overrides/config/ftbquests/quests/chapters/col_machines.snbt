@@ -632,11 +632,11 @@
 			id: "07B453C7F2024A40"
 			rewards: [
 				{
-					count: 4
+					count: 8
 					id: "3636F5D293FA1A38"
 					item: {
 						count: 1
-						id: "create:precision_mechanism"
+						id: "create:railway_casing"
 					}
 					type: "item"
 				}
@@ -645,7 +645,7 @@
 					id: "0EC5A6E95A89031F"
 					item: {
 						count: 1
-						id: "create:brass_casing"
+						id: "create:metal_girder"
 					}
 					type: "item"
 				}

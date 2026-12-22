@@ -4,7 +4,7 @@
  "icon": "ae2:controller",
  "group": "guides",
  "order": 8,
- "subtitle": "Short notes on AE2 storage, channels and autocrafting",
+ "subtitle": "How AE2 works on this server. Channels are off here.",
  "repeatable": false,
  "quests": [
   {
@@ -26,58 +26,58 @@
   },
   {
    "key": "p1",
-   "title": "Channels",
+   "title": "Channels are off here",
    "pos": [
     2,
     0
    ],
    "deps": [],
    "desc": [
-    "A channel is one device's line to the Controller.",
-    "Terminals, buses, drives and interfaces each use 1 channel.",
-    "Plain cables and Energy Acceptors use none.",
-    "Normal cable: up to 8 channels. Dense cable: up to 32.",
-    "Each Controller face gives 32 channels.",
-    "No Controller? Then the whole network gets 8 devices in total."
+    "On this server AE2 channels are turned off.",
+    "Any number of devices can share one cable.",
+    "So you can skip dense cable, P2P tunnels and channel planning.",
+    "Cable color only matters in one way: two colors do not join.",
+    "Plain fluix cable works everywhere."
    ],
    "icon": "ae2:fluix_smart_cable",
    "info": true
   },
   {
    "key": "p2",
-   "title": "Planning cables",
+   "title": "Coming from Refined Storage",
    "pos": [
     4,
     0
    ],
    "deps": [],
    "desc": [
-    "Build the network like a tree.",
-    "Trunk: dense cable from a Controller face.",
-    "Branches: normal cable, with up to 8 devices on each.",
-    "Avoid loops. Channels take the shortest path and can crowd one cable.",
-    "Smart Cable shows how many channels a cable is carrying.",
-    "Cable colour changes nothing. Different colours just do not connect."
+    "Exporter = &eExport Bus&r. Importer = &eImport Bus&r.",
+    "External Storage = &eStorage Bus&r. Grid = &eTerminal&r.",
+    "Crafting Grid = &eCrafting Terminal&r.",
+    "Pattern Grid = &ePattern Encoding Terminal&r.",
+    "Autocrafter = &ePattern Provider&r with a &eMolecular Assembler&r.",
+    "Constructor = Formation Plane. Destructor = Annihilation Plane."
    ],
-   "icon": "ae2:fluix_covered_dense_cable",
+   "icon": "ae2:terminal",
    "info": true
   },
   {
    "key": "p3",
-   "title": "You do not need P2P",
+   "title": "Export Bus, step by step",
    "pos": [
     6,
     0
    ],
    "deps": [],
    "desc": [
-    "P2P tunnels pack many channels into one cable.",
-    "They are a tool for very large bases.",
-    "A ranch network runs fine without them.",
-    "Need more channels? Add a Controller block and run another dense cable.",
-    "A Controller can be several blocks, up to 7 x 7 x 7."
+    "1. Run a cable right up to the chest or machine.",
+    "2. Right-click the cable with the bus, facing the block.",
+    "3. Right-click the bus to open it.",
+    "4. Put one item in the top slot. It is a copy, not used up.",
+    "Or drag it in from EMI.",
+    "An empty bus sends nothing."
    ],
-   "icon": "ae2:me_p2p_tunnel",
+   "icon": "ae2:export_bus",
    "info": true
   },
   {
@@ -111,7 +111,7 @@
     "Each new kind also uses up some bytes.",
     "So many small cells beat one huge cell for mixed items.",
     "Use big cells for bulk, like cobblestone or wheat.",
-    "Tip: keep damaged tools and armour out. Each one counts as its own kind."
+    "Tip: keep damaged tools and armor out. Each one counts as its own kind."
    ],
    "icon": "ae2:cell_workbench",
    "info": true
@@ -151,6 +151,76 @@
     "Tip: a provider always sends a full set of ingredients at once."
    ],
    "icon": "ae2:processing_pattern",
+   "info": true
+  },
+  {
+   "key": "p8",
+   "title": "Import Bus and Storage Bus",
+   "pos": [
+    0,
+    4
+   ],
+   "deps": [],
+   "desc": [
+    "&eImport Bus&r: pulls items from the block it faces into storage.",
+    "Empty slots: it pulls everything. Fill a slot to pull only that.",
+    "&eStorage Bus&r: makes a chest part of your storage.",
+    "The terminal shows what is inside. New items can go in there.",
+    "Place them like the Export Bus: on a cable, facing the block."
+   ],
+   "icon": "ae2:import_bus",
+   "info": true
+  },
+  {
+   "key": "p9",
+   "title": "Upgrade cards",
+   "pos": [
+    2,
+    4
+   ],
+   "deps": [],
+   "desc": [
+    "Cards go in the slots on the right side of a bus screen.",
+    "&eCapacity Card&r: more filter slots. Two cards give 9 slots.",
+    "&eAcceleration Card&r: moves more at once. 1 card moves 8, 2 cards move 32.",
+    "&eCrafting Card&r: an Export Bus orders missing items from autocrafting.",
+    "&eRedstone Card&r: switch the bus on and off with redstone."
+   ],
+   "icon": "ae2:capacity_card",
+   "info": true
+  },
+  {
+   "key": "p10",
+   "title": "Keep a chest stocked",
+   "pos": [
+    4,
+    4
+   ],
+   "deps": [],
+   "desc": [
+    "An &eME Interface&r keeps items ready for pipes, hoppers and belts.",
+    "Put an item and an amount in its top row. It keeps that many inside.",
+    "A hopper or pipe under it can then take them out.",
+    "Good for feeding a Create belt or a furnace line."
+   ],
+   "icon": "ae2:interface",
+   "info": true
+  },
+  {
+   "key": "p11",
+   "title": "Help in the game",
+   "pos": [
+    6,
+    4
+   ],
+   "deps": [],
+   "desc": [
+    "Hover over any AE2 item and hold &eG&r. Its guide page opens.",
+    "The AE2 Guide book from your starter kit has the whole manual.",
+    "The guide shows what to click, step by step, with pictures.",
+    "Tip: bind a key for the Wireless Terminal in Controls."
+   ],
+   "icon": "ae2:guide",
    "info": true
   }
  ]

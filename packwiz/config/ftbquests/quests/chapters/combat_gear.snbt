@@ -256,10 +256,11 @@
 			id: "02BB210BC2EAEECA"
 			rewards: [
 				{
+					count: 16
 					id: "750B3589264A6B1D"
 					item: {
 						count: 1
-						id: "supplementaries:quiver"
+						id: "minecraft:spectral_arrow"
 					}
 					type: "item"
 				}
@@ -868,7 +869,7 @@
 					id: "1F1DC989DE042AFD"
 					item: {
 						count: 1
-						id: "mekanism:free_runners"
+						id: "mekanism:electric_bow"
 					}
 					type: "item"
 				}

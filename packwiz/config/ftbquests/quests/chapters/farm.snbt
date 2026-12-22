@@ -388,8 +388,13 @@
 			]
 			tasks: [
 				{
+					count: 4L
 					id: "62D84B4D7B37126E"
-					type: "custom"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_sauce"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d

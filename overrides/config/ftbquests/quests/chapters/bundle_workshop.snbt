@@ -15,6 +15,7 @@
 			id: "688AD8BD38D215FF"
 			rewards: [
 				{
+					count: 2
 					id: "54C5EBDB7B30B8CF"
 					item: {
 						count: 1
@@ -64,7 +65,16 @@
 					type: "item"
 				}
 				{
+					count: 2
 					id: "5AB732F5FAE761DB"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5ACF1B02F1C4B6E4"
 					type: "xp"
 					xp: 30
 				}
@@ -213,6 +223,7 @@
 			id: "52E2D9415D7AB042"
 			rewards: [
 				{
+					count: 2
 					id: "6B4F67DC774D6890"
 					item: {
 						count: 1
@@ -221,16 +232,7 @@
 					type: "item"
 				}
 				{
-					count: 2
 					id: "7A65326D380BB6B9"
-					item: {
-						count: 1
-						id: "numismatics:sprocket"
-					}
-					type: "item"
-				}
-				{
-					id: "14133607C15EBF9F"
 					type: "xp"
 					xp: 30
 				}
@@ -287,7 +289,7 @@
 			id: "2563B285CAF9EF86"
 			rewards: [
 				{
-					count: 2
+					count: 3
 					id: "408383DE2C20E787"
 					item: {
 						count: 1

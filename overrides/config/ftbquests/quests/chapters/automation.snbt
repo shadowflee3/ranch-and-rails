@@ -540,7 +540,17 @@
 			id: "190B5729B170F780"
 			rewards: [
 				{
+					count: 8
 					id: "4620C6142110CB72"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "218150715738DB53"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -548,7 +558,7 @@
 					type: "item"
 				}
 				{
-					id: "218150715738DB53"
+					id: "0AD44015E9725CBC"
 					type: "xp"
 					xp: 25
 				}
@@ -719,7 +729,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["0BFE5E3FF331EAE5", "50DC5BB328F0C306"]
+			dependencies: ["50DC5BB328F0C306"]
 			id: "0B21063FB7A2EC38"
 			rewards: [
 				{
@@ -992,7 +1002,7 @@
 					id: "2A1138F6194B65F8"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
 					}
 					type: "item"
 				}

@@ -19,10 +19,11 @@
 			id: "20421A649527E734"
 			rewards: [
 				{
+					count: 16
 					id: "3AB54E11ABD7C199"
 					item: {
 						count: 1
-						id: "minecraft:crafting_table"
+						id: "minecraft:torch"
 					}
 					type: "item"
 				}
@@ -204,7 +205,17 @@
 			id: "6EC93DB779BC9AB8"
 			rewards: [
 				{
+					count: 32
 					id: "5C0187CBB41E6F10"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "53BEA34621E2BD0E"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -212,7 +223,7 @@
 					type: "item"
 				}
 				{
-					id: "53BEA34621E2BD0E"
+					id: "7375015B56988D47"
 					type: "xp"
 					xp: 25
 				}
@@ -235,16 +246,34 @@
 			id: "230886FFD8D0F83D"
 			rewards: [
 				{
+					count: 4
 					id: "585AF49C50FEC8F7"
 					item: {
 						count: 1
-						id: "waystones:warp_stone"
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "02A0974125FE6E10"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "0C81FFB6EA66DD86"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
 					}
 					type: "item"
 				}
 				{
 					count: 2
-					id: "02A0974125FE6E10"
+					id: "2735593000D8AEA3"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -252,7 +281,7 @@
 					type: "item"
 				}
 				{
-					id: "0C81FFB6EA66DD86"
+					id: "3A2BA81BB1D00432"
 					type: "xp"
 					xp: 25
 				}
@@ -281,7 +310,7 @@
 					id: "57D9555C6CAE3729"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "waystones:return_scroll"
 					}
 					type: "item"
 				}
@@ -430,12 +459,20 @@
 					id: "1CB4DF737ED82DF4"
 					item: {
 						count: 1
-						id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+						id: "sophisticatedstorage:basic_tier_upgrade"
 					}
 					type: "item"
 				}
 				{
 					id: "14A2F8780439F051"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_to_gold_tier_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "71A749A72254EF1B"
 					item: {
 						count: 1
 						id: "sophisticatedstorage:stack_upgrade_tier_1"
@@ -444,7 +481,7 @@
 				}
 				{
 					count: 3
-					id: "71A749A72254EF1B"
+					id: "495F1378137C8DA6"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -452,7 +489,7 @@
 					type: "item"
 				}
 				{
-					id: "495F1378137C8DA6"
+					id: "0DA2FEF882195C31"
 					type: "xp"
 					xp: 25
 				}

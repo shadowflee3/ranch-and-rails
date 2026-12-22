@@ -27,12 +27,12 @@
    "key": "p1",
    "title": "Daily care",
    "desc": [
-    "Food: one full meal a day. One Quality Bale, or four plain bales.",
-    "A horse eats at most 3 plain bales of one kind a day. Mix timothy and alfalfa.",
-    "Grain: one serving of Sweet Feed a day turns Fed into &eFully Fed&r.",
-    "Water: two drinks a day from a trough, half barrel or pond.",
-    "Horses find food and water on their own within 15 blocks.",
-    "A neglected horse gets slow and loses max health. Hunger and thirst cannot kill it."
+    "One meal a day: a Quality Bale, or four plain bales.",
+    "At most 3 plain bales of one kind. Mix timothy and alfalfa.",
+    "Sweet Feed once a day: &eFully Fed&r.",
+    "Water: two drinks a day, from a trough or pond.",
+    "Horses find food and water within 15 blocks.",
+    "Neglect slows a horse and costs max health. It cannot starve."
    ],
    "pos": [
     2,
@@ -47,7 +47,7 @@
     "&eSpeed&r: ride. More blocks covered means more XP.",
     "&eJump&r: jump over things.",
     "&eHealth&r: eat well every day. Each level adds hearts.",
-    "&eAffinity&r: ride, brush and give treats. 7 brushes a day count. It means fewer refusals.",
+    "&eAffinity&r: ride, brush, give treats. Fewer refusals.",
     "Speed, Jump and Health go to level 5. Affinity goes higher.",
     "An XP potion adds a big chunk of XP to one skill."
    ],
@@ -63,10 +63,10 @@
    "desc": [
     "Put tack on in this order.",
     "1. Bridle. 2. Blanket. 3. Saddle. 4. Girth strap.",
-    "The bridle lets you steer. The girth strap stops the saddle slipping off.",
+    "The bridle steers. The girth strap keeps the saddle on.",
     "Breast collar, leg wraps and saddle bag are extras.",
-    "Right-click the horse with each item. Sneak + right-click swaps a piece.",
-    "English, Western and Adventure tack ride the same. You can mix them."
+    "Right-click the horse with each one. Sneak + right-click swaps.",
+    "English, Western and Adventure tack ride the same. Mix them."
    ],
    "pos": [
     6,
@@ -95,12 +95,12 @@
    "key": "p5",
    "title": "Leading and finding",
    "desc": [
-    "Lead: right-click the horse with it. Then right-click a fence or post to tie up.",
-    "Halter: only for looks. It has its own slot. You do not need one to lead.",
-    "Reins: sneak + left-click a bridled horse to lead it by the reins.",
+    "Lead: right-click the horse with it. Right-click a post to tie up.",
+    "Halter: only for looks. It has its own slot.",
+    "Reins: sneak + left-click a bridled horse to lead it.",
     "Whistle: calls the horse you paired it with.",
-    "Tracker: shows the last known spot of your horses.",
-    "A bridle stops a horse lying down to sleep. Take it off at night."
+    "Tracker: shows where your horses were last seen.",
+    "A bridle stops a horse lying down. Take it off at night."
    ],
    "pos": [
     10,
@@ -181,11 +181,10 @@
    "title": "Two riders and water",
    "desc": [
     "A horse can carry two. The front rider steers.",
-    "While riding, hold Sprint and right-click a pet to lift it up behind you.",
-    "Horses swim on their own in deep water. Swimming has one slow speed.",
-    "Horses do not drown.",
-    "A fall of 9 blocks or more hurts.",
-    "Horses lie down to sleep at night if they are not wearing a bridle."
+    "Riding? Hold Sprint and right-click a pet to lift it up behind you.",
+    "Horses swim on their own in deep water, at one slow speed.",
+    "Horses do not drown. A fall of 9 blocks or more hurts.",
+    "Horses lie down at night if they wear no bridle."
    ],
    "pos": [
     8,
@@ -197,9 +196,9 @@
    "key": "p11",
    "title": "Materials",
    "desc": [
-    "&eRefined Leather&r: 1 leather, 1 water bucket, 1 dried kelp make 4.",
-    "&eStar Worm&r: mine Star Worm Cobble underground. 4 cobble make 16 worms.",
-    "&eShining Amethyst&r: found in amethyst geodes. Look for clusters with blue streaks.",
+    "&eRefined Leather&r: leather, water bucket, dried kelp make 4.",
+    "&eStar Worm&r: mine Star Worm Cobble. 4 cobble make 16 worms.",
+    "&eShining Amethyst&r: geode clusters with blue streaks.",
     "&eCantazarite&r: an ore found deep underground.",
     "&ePlates&r: 4 ingots make 4. &eRivets&r: 2 ingots make 16.",
     "Dried kelp is in almost every recipe. Start a kelp farm."

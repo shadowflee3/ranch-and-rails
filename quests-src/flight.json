@@ -143,8 +143,8 @@
     "Hold right-click on the Assembler and pull its lever.",
     "Your build is now a physics object. It can fall, tip and roll.",
     "You can still place and break blocks on it.",
-    "Parts that are not connected break off as their own object.",
-    "To undo it, pull the lever of a Physics Assembler again."
+    "Loose parts break off as their own object.",
+    "To undo it, pull the Assembler's lever again."
    ],
    "rewards": [
     [
@@ -246,7 +246,7 @@
      "item",
      "item_tag(ranchrails:envelopes)",
      32,
-     "Make 32 Envelope blocks, any colour"
+     "Make 32 Envelope blocks, any color"
     ]
    ],
    "desc": [
@@ -371,12 +371,12 @@
     ]
    ],
    "desc": [
-    "The &eThrottle Lever&r gives a redstone signal you can set by hand.",
-    "Right-click and drag it. Wire it to your burner to go up and down.",
+    "The &eThrottle Lever&r gives a redstone signal you set by hand.",
+    "Drag it. Wire it to your burner to go up and down.",
     "The &eSteering Wheel&r turns a shaft by hand.",
     "Hold right-click on it and move the mouse.",
-    "Lever recipe: a Stick on top of a Brass Casing.",
-    "Wheel recipe: Large Cogwheel, Andesite Casing, Shaft, top to bottom."
+    "Lever: a Stick on top of a Brass Casing.",
+    "Wheel: Large Cogwheel, Andesite Casing, Shaft, top to bottom."
    ],
    "rewards": [
     [
@@ -468,11 +468,11 @@
     ]
    ],
    "desc": [
-    "A spinning propeller pushes your ship. That push is called thrust.",
+    "A spinning propeller pushes your ship. That push is thrust.",
     "The &eAndesite Propeller&r is one block. Small and simple.",
-    "A &ePropeller Bearing&r spins a big propeller that you build from Sails.",
+    "A &ePropeller Bearing&r spins a big propeller built from Sails.",
     "It needs at least 2 Sails. More Sails push harder.",
-    "Click it with a Wrench to flip the push the other way.",
+    "Click it with a Wrench to flip the push.",
     "On a ship, a Portable Engine gives the rotation."
    ],
    "rewards": [
@@ -544,7 +544,7 @@
      "item",
      "item_tag(ranchrails:sails)",
      8,
-     "Make 8 sails, any colour"
+     "Make 8 sails, any color"
     ]
    ],
    "desc": [
@@ -585,11 +585,11 @@
     ]
    ],
    "desc": [
-    "The &eAltitude Sensor&r gives a redstone signal based on height.",
-    "Higher up means a stronger signal.",
-    "Its menu can flip that. It also sets the lowest and highest height.",
-    "Wear goggles and look at it to read your exact height.",
-    "Idea: flip it and wire it to the burner. The ship holds one height.",
+    "The &eAltitude Sensor&r gives a redstone signal from height.",
+    "Higher up gives a stronger signal.",
+    "Its menu flips that and sets the lowest and highest height.",
+    "Wear goggles and look at it to read your height.",
+    "Idea: flip it, wire it to the burner. The ship holds its height.",
     "Recipe: Paper, Iron Sheet, Andesite Casing, top to bottom."
    ],
    "rewards": [
@@ -674,7 +674,7 @@
     "Craft Paper, a Stick and Andesite Alloy. You get 4 &eNameplates&r.",
     "Place one on your ship. Right-click it to type a name.",
     "Every Nameplate on the same ship shows that name.",
-    "Dye changes the text colour.",
+    "Dye changes the text color.",
     "Honeycomb locks the name."
    ],
    "rewards": [
@@ -887,16 +887,16 @@
    ],
    "desc": [
     "&eDocking Connectors&r work in pairs.",
-    "When two extended connectors get close, they line up and lock.",
+    "Two extended connectors that get close line up and lock.",
     "The lock is stiff. It holds the two sides together.",
-    "Items and fluids can pass through a locked pair.",
+    "Items and fluids pass through a locked pair.",
     "Pull one back in to let go.",
-    "They are made in Mechanical Crafters. One craft gives 2."
+    "Make them in Mechanical Crafters. One craft gives 2."
    ],
    "rewards": [
     [
      "item",
-     "sophisticatedbackpacks:refill_upgrade",
+     "sophisticatedbackpacks:deposit_upgrade",
      1
     ],
     [
@@ -934,7 +934,7 @@
    "rewards": [
     [
      "item",
-     "waystones:warp_scroll",
+     "waystones:return_scroll",
      3
     ],
     [
@@ -1114,8 +1114,8 @@
    "desc": [
     "Build a flat frame. Put a Wheel Mount and tire at each corner.",
     "Add a Portable Engine. Run shafts to the mounts.",
-    "Wire redstone to the sides of the front mounts to steer.",
-    "Wire a Throttle Lever to the top of a mount as a brake.",
+    "Redstone on the sides of the front mounts steers.",
+    "A Throttle Lever on top of a mount is the brake.",
     "Glue it, assemble it and drive.",
     "Put chests on the back to haul hay and feed."
    ],
@@ -1155,11 +1155,11 @@
    ],
    "desc": [
     "A &eSwivel Bearing&r is a joint between two moving parts.",
-    "It holds the block in front of it. Glue the rest of that part together.",
-    "Turn its cog and that part becomes its own contraption.",
-    "A redstone signal unlocks the joint so it swings freely.",
-    "Idea: hang a horse trailer behind your truck with one.",
-    "Recipe: Wooden Slab, Industrial Iron Block, Cogwheel, top to bottom."
+    "It holds the block in front of it. Glue the rest of that part.",
+    "Turn its cog: that part becomes its own contraption.",
+    "A redstone signal unlocks the joint so it swings.",
+    "Idea: hang a horse trailer behind your truck.",
+    "Recipe: Wooden Slab, Industrial Iron Block, Cogwheel, top down."
    ],
    "rewards": [
     [
@@ -1245,8 +1245,8 @@
    ],
    "desc": [
     "Build an airship with a stall for one horse.",
-    "Give the stall a floor, walls and a gate so the horse cannot fall out.",
-    "Use a big balloon or Levitite for lift. Use propellers to move.",
+    "Give it a floor, walls and a gate so the horse cannot fall.",
+    "Lift: a big balloon or Levitite. Move: propellers.",
     "Check the Contraption Diagram. Keep the weight in the middle.",
     "Lead the horse on board while the ship is parked.",
     "Fly to another town, land, and lead the horse off."
@@ -1327,7 +1327,7 @@
     ],
     [
      "item",
-     "waystones:waystone",
+     "waystones:mossy_waystone",
      1
     ],
     [

@@ -94,8 +94,9 @@
    "desc": [
     "Recipe: 4 bushels and 1 string make 1 bale.",
     "A plain bale is a quarter of a day's food.",
-    "A horse eats at most 3 bales of one kind a day. So mix them, or use Quality Bales.",
-    "Place a bale on the ground, put it in a hay feeder or feed it by hand.",
+    "A horse eats at most 3 bales of one kind a day.",
+    "So mix kinds, or use Quality Bales.",
+    "Place it, put it in a hay feeder, or feed it by hand.",
     "Feeders only take SWEM bales, not vanilla hay bales."
    ],
    "pos": [
@@ -202,9 +203,9 @@
    "desc": [
     "A small tub for grain. It hangs on a wall.",
     "Recipe: 5 dried kelp and 1 dye. Any color works.",
-    "Fill it by right-clicking with an &eopened&r bag of Sweet Feed.",
+    "Fill it: right-click with an &eopened&r bag of Sweet Feed.",
     "It holds one serving.",
-    "Tip: deep shavings around a feeder can block the horse. Keep the floor near it clear."
+    "Tip: deep shavings can block the horse. Keep the floor clear."
    ],
    "pos": [
     2,
@@ -237,9 +238,9 @@
    "title": "Sweet Feed",
    "desc": [
     "Sweet Feed is grain.",
-    "Hay alone keeps a horse &eFed&r. Hay and grain make it &eFully Fed&r. That is the best.",
+    "Hay alone: &eFed&r. Hay and grain: &eFully Fed&r. That is best.",
     "Recipe: 1 oat bushel, 1 sugar, 1 egg, 1 iron nugget.",
-    "Right-click with the bag in your hand to open it.",
+    "Right-click with the bag in hand to open it.",
     "One bag has 4 servings. One serving a day is enough."
    ],
    "pos": [
@@ -310,12 +311,12 @@
    "key": "water",
    "title": "Running water",
    "desc": [
-    "Stop carrying buckets. This is a luxury, so it is optional.",
+    "Stop carrying buckets. This one is optional.",
     "Block O'Water: 4 gold rivets, 4 glass panes, 1 ender pearl.",
     "Gold rivets: 2 gold ingots make 16.",
     "Spigot: 4 iron nuggets and 1 iron ingot make 2.",
-    "Put a spigot just above a trough. Right-click it to fill the trough.",
-    "No ender pearl? The &eFeed and Tack Shop&r sells a Running Water kit."
+    "Put a spigot just above a trough. Right-click it to fill.",
+    "No pearl? The &eFeed and Tack Shop&r sells a water kit."
    ],
    "pos": [
     0,
@@ -507,10 +508,10 @@
    "desc": [
     "Horses poop and pee about twice an hour.",
     "SWEM Pitchfork: 3 iron nuggets and 2 sticks.",
-    "Farm & Charm has its own pitchfork. That one does not work here.",
-    "Wet shavings turn dark. Hit them with the pitchfork to clear them.",
+    "The Farm & Charm pitchfork does not work here.",
+    "Wet shavings turn dark. Hit them with the pitchfork.",
     "Punch a poop pile to pick it up.",
-    "Wash a pee puddle away with a hose, or cover it with fresh shavings."
+    "Pee: wash it with a hose, or cover it with fresh shavings."
    ],
    "pos": [
     6,
@@ -621,9 +622,10 @@
    "title": "Tack box",
    "desc": [
     "A tack box stores one horse's gear.",
-    "Recipe: 1 chest, 2 Star Worms, 1 iron ingot, 4 iron nuggets, 1 dye. Any color works.",
+    "Recipe: chest, 2 Star Worms, iron ingot, 4 iron nuggets, 1 dye.",
+    "Any dye color works.",
     "Star Worms come from Star Worm Cobble, underground.",
-    "The &eStable and Arena&r chapter shows how to link it and build a tack room."
+    "&eStable and Arena&r shows how to link it and build a tack room."
    ],
    "pos": [
     2,
@@ -658,11 +660,11 @@
    "title": "A week of good care",
    "sub": "Keep it up",
    "desc": [
-    "The daily list:",
-    "1. Hay in the feeder. 2. Grain in the tub. 3. Water in the trough.",
-    "4. Muck out the stall. 5. Brush your horse.",
-    "A horse that misses meals loses max health. Good care brings it back.",
-    "Health XP comes from eating, so a well-fed horse also grows more hearts.",
+    "Daily: hay in the feeder, grain in the tub, water in the trough.",
+    "Then muck out the stall and brush your horse.",
+    "A horse that misses meals loses max health.",
+    "Good care brings it back.",
+    "Health XP comes from eating. A fed horse grows more hearts.",
     "Next: &eHorse Training&r. Bond with your horse and level it up."
    ],
    "pos": [
@@ -705,7 +707,7 @@
     ],
     [
      "item",
-     "sophisticatedbackpacks:pickup_upgrade",
+     "swem:all_xp_potion",
      1
     ],
     [

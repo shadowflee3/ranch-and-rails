@@ -111,11 +111,11 @@
    ],
    "desc": [
     "The Nether is not a late goal in this pack.",
-    "Create brass needs a Blaze. Immersive Engineering steel needs nether brick.",
+    "Brass needs a Blaze. IE steel needs nether brick.",
     "Iron armor, a shield and a bow are enough.",
     "Wear one gold armor piece. Then Piglins leave you alone.",
-    "Bring blocks to build cover, and food. Never sleep in a bed there.",
-    "The trip itself is in &aExploring the Valley&r (quest: The Nether)."
+    "Bring blocks for cover, and food. Never sleep in a bed there.",
+    "The trip is in &aExploring the Valley&r (quest: The Nether)."
    ],
    "tasks": [
     [
@@ -201,7 +201,7 @@
     "Fight from far away and stay safe.",
     "Bow: 3 sticks and 3 string.",
     "Arrows: flint, stick and feather.",
-    "Tip: the reward quiver holds your arrows in one slot."
+    "Tip: a Quiver holds arrows in one slot. See &aExploration&r."
    ],
    "pos": [
     4,
@@ -225,8 +225,8 @@
    "rewards": [
     [
      "item",
-     "supplementaries:quiver",
-     1
+     "minecraft:spectral_arrow",
+     16
     ],
     [
      "item",
@@ -674,10 +674,10 @@
    "title": "Electric gear",
    "desc": [
     "A goal for much later. Mekanism has powered gear.",
-    "&eFree Runners&r are boots. They let you step up a full block.",
-    "They also stop fall damage while they have charge.",
-    "The Jetpack flies on hydrogen.",
-    "Make Free Runners to finish this quest."
+    "The &eElectric Bow&r runs on stored power.",
+    "Charge it in an Energy Cube.",
+    "&eFree Runners&r boots are in &66 · Electric Age&r.",
+    "Make an Electric Bow to finish this quest."
    ],
    "pos": [
     10,
@@ -689,7 +689,7 @@
    "tasks": [
     [
      "item",
-     "mekanism:free_runners",
+     "mekanism:electric_bow",
      1
     ]
    ],

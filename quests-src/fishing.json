@@ -349,8 +349,8 @@
     1.5
    ],
    "desc": [
-    "Sometimes you hook a Message in a Bottle.",
-    "Right-click to read it."
+    "Sometimes you hook a Message in a Bottle. It is a rare catch.",
+    "Hold one to finish this quest. Read it afterwards with a right-click."
    ],
    "tasks": [
     [
@@ -362,17 +362,23 @@
    "rewards": [
     [
      "item",
+     "aquaculture:worm",
+     16
+    ],
+    [
+     "item",
      "minecraft:paper",
      8
     ],
     [
      "coins",
-     32
+     48
     ]
    ],
    "deps": [
     "junk"
-   ]
+   ],
+   "optional": true
   },
   {
    "key": "boxes",

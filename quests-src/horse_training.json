@@ -125,9 +125,9 @@
    "title": "Learn the gaits",
    "desc": [
     "A gait is how fast the horse moves.",
-    "&eH&r: one gait faster. &eG&r: one gait slower. &eS&r: back to a walk.",
-    "The order is Walk, Trot, Canter, Extended Canter, Gallop.",
-    "A gallop only lasts a short time. Then the horse needs a rest.",
+    "&eH&r: one gait faster. &eG&r: slower. &eS&r: back to a walk.",
+    "Walk, Trot, Canter, Extended Canter, Gallop.",
+    "A gallop lasts a short time. Then the horse needs a rest.",
     "You need a bridle to steer.",
     "Press K to see every key on a picture of your keyboard."
    ],
@@ -163,11 +163,11 @@
    "title": "Horse whistle",
    "desc": [
     "A whistle calls your horse to you.",
-    "Recipe: 1 Shining Amethyst Shard, 1 Star Worm, 1 ender pearl, 1 bone.",
+    "Recipe: Shining Amethyst Shard, Star Worm, ender pearl, bone.",
     "Right-click your horse with it to pair them.",
-    "Tap right-click to call at a trot. Hold it longer to call at a canter.",
-    "The horse must be awake and in a loaded area to hear you.",
-    "Star Worm Cobble is underground. See the Horses guide, page Materials."
+    "Tap to call at a trot. Hold longer to call at a canter.",
+    "The horse must be awake and in a loaded area.",
+    "Star Worm Cobble is underground. See guide Horses, Materials."
    ],
    "pos": [
     2,
@@ -790,10 +790,10 @@
    "sub": "Invite your friends",
    "desc": [
     "Time for the big event. Gold XC jumps are the fanciest set.",
-    "Recipe: 4 wooden fences, 2 gold ingots, 2 logs, 1 Shining Amethyst Shard.",
+    "Recipe: 4 wooden fences, 2 gold ingots, 2 logs, 1 Shining Amethyst.",
     "Build a ring, set your course and invite a friend.",
-    "Hand out the trophy to the winner.",
-    "Prize: a full &eAdventure&r tack set. A horse needs that set to wear horse armor.",
+    "Hand the trophy to the winner.",
+    "Prize: a full &eAdventure&r tack set. Horse armor needs it.",
     "Next: &eHorse Breeding&r."
    ],
    "pos": [

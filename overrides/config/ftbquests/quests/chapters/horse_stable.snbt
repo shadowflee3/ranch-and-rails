@@ -318,16 +318,26 @@
 			optional: true
 			rewards: [
 				{
+					count: 8
 					id: "1ABFD4CB78414969"
 					item: {
 						count: 1
-						id: "swem:horse_armor_leather"
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6B6DA323B7880192"
+					item: {
+						count: 1
+						id: "minecraft:iron_nugget"
 					}
 					type: "item"
 				}
 				{
 					count: 3
-					id: "6B6DA323B7880192"
+					id: "3C31E6652362F9C5"
 					item: {
 						count: 1
 						id: "numismatics:sprocket"
@@ -335,7 +345,7 @@
 					type: "item"
 				}
 				{
-					id: "3C31E6652362F9C5"
+					id: "1AC7DA168229CF14"
 					type: "xp"
 					xp: 25
 				}
@@ -788,10 +798,11 @@
 			id: "6B4769B0A12BC30B"
 			rewards: [
 				{
+					count: 4
 					id: "56E049D2D54EF2FC"
 					item: {
 						count: 1
-						id: "swem:horse_armor_iron"
+						id: "swem:plate_iron"
 					}
 					type: "item"
 				}
@@ -800,21 +811,30 @@
 					id: "6060824707A50CBE"
 					item: {
 						count: 1
+						id: "swem:rivet_iron"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7035A6F855821846"
+					item: {
+						count: 1
 						id: "swem:all_xp_potion"
 					}
 					type: "item"
 				}
 				{
-					id: "7035A6F855821846"
+					id: "55BBE395534C1277"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:refill_upgrade"
+						id: "sophisticatedbackpacks:restock_upgrade"
 					}
 					type: "item"
 				}
 				{
 					count: 6
-					id: "55BBE395534C1277"
+					id: "233E7DD37FDCBA81"
 					item: {
 						count: 1
 						id: "numismatics:cog"
@@ -822,7 +842,7 @@
 					type: "item"
 				}
 				{
-					id: "233E7DD37FDCBA81"
+					id: "21C0EBAD29E884BD"
 					type: "xp"
 					xp: 25
 				}

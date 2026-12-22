@@ -1160,20 +1160,20 @@
    "desc": [
     "Grapes come in red and white.",
     "Savanna, taiga and jungle each have their own grapes.",
-    "Grow them on Grapevine Stems. See the &6Winery and Brewery&r chapter.",
-    "",
+    "Grow them on Grapevine Stems. See &6Winery and Brewery&r.",
+    "Prize: wine bottles for your first vintage.",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "vinery:grapevine_stem",
+     "vinery:wine_bottle",
      16
     ],
     [
      "item",
-     "vinery:oak_lattice",
-     8
+     "minecraft:bone_meal",
+     32
     ],
     [
      "coins",
@@ -1455,19 +1455,20 @@
    ],
    "desc": [
     "Fruit, berries and horse hay.",
+    "Prize: sugar and bottles for jams and juice.",
     "",
     "Collect every item in this row. The bonus then completes by itself."
    ],
    "rewards": [
     [
      "item",
-     "vinery:apple_tree_sapling",
-     2
+     "minecraft:sugar",
+     32
     ],
     [
      "item",
-     "vinery:dark_cherry_sapling",
-     2
+     "minecraft:glass_bottle",
+     16
     ],
     [
      "coins",

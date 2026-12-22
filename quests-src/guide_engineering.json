@@ -20,7 +20,7 @@
     "It has a page for every machine and every item in the mod.",
     "Big machines are shown as a 3D picture.",
     "You can step through the picture layer by layer.",
-    "Click a coloured word to jump to that page.",
+    "Click a colored word to jump to that page.",
     "When a quest says 'see the manual', this is the book it means."
    ],
    "icon": "immersiveengineering:manual",
@@ -75,9 +75,9 @@
    "desc": [
     "&eConnectors&r put power in or out of a block.",
     "&eRelays&r only join wires together.",
-    "Right-click one with a wire coil. Then right-click the next one.",
-    "A block in the way breaks the wire. Wire cutters take a wire down.",
-    "Bare wires with power can shock you and your animals. Hang them high.",
+    "Right-click one with a wire coil, then the next one.",
+    "A block in the way breaks the wire. Wire cutters take it down.",
+    "Bare live wires shock you and your animals. Hang them high.",
     "LV and MV also come as safe insulated coils."
    ],
    "icon": "immersiveengineering:wirecoil_copper",
@@ -92,19 +92,19 @@
    ],
    "deps": [],
    "desc": [
-    "There are three voltages. A wire only fits its own kind of connector.",
+    "Three voltages. A wire only fits its own connector.",
     "&eLV&r: copper. 256 per tick. Wires reach 16 blocks.",
     "&eMV&r: electrum. 1,024 per tick. Wires reach 16 blocks.",
-    "&eHV&r: steel and aluminium. 4,096 per tick. Wires reach 32 blocks.",
-    "A Transformer joins LV and MV. An HV Transformer joins HV to the others.",
-    "Too many connectors feeding one wire can burn it out."
+    "&eHV&r: steel and aluminum. 4,096 per tick. Reach 32 blocks.",
+    "A Transformer joins LV and MV. An HV Transformer joins HV.",
+    "Too many connectors on one wire can burn it out."
    ],
    "icon": "immersiveengineering:connector_hv",
    "info": true
   },
   {
    "key": "p5",
-   "title": "Sides, colours and redstone",
+   "title": "Sides, colors and redstone",
    "pos": [
     2,
     2
@@ -112,7 +112,7 @@
    "deps": [],
    "desc": [
     "Accumulators and pumps have sides you set with the hammer.",
-    "&9Blue&r means input. &6Orange&r means output. No colour means closed.",
+    "&9Blue&r means input. &6Orange&r means output. No color means closed.",
     "Sneak while you click to set the opposite side.",
     "Most big machines stop when their control panel gets a redstone signal.",
     "Right-click the panel with the Screwdriver to flip that."
@@ -129,12 +129,12 @@
    ],
    "deps": [],
    "desc": [
-    "A mineral vein is a huge patch of thin ore hidden in the ground.",
-    "You never see it. Only the &eExcavator&r can dig it out.",
-    "&eSurvey Tools&r: use on stone or dirt for a hint.",
+    "A mineral vein is a huge patch of thin ore in the ground.",
+    "You never see it. Only the &eExcavator&r digs it out.",
+    "&eSurvey Tools&r on stone or dirt give a hint.",
     "&eCore Sample Drill&r: shows which ores are there.",
-    "Right-click a placed core sample with a map to mark the spot.",
-    "A vein holds a lot of ore, but it does run out."
+    "Right-click a placed core sample with a map.",
+    "A vein holds lots of ore. It runs out in time."
    ],
    "icon": "immersiveengineering:coresample",
    "info": true

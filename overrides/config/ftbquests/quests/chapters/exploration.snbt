@@ -125,7 +125,7 @@
 			id: "35179E1CCA6C0280"
 			rewards: [
 				{
-					count: 4
+					count: 8
 					id: "02BD9937CAC2CC60"
 					item: {
 						count: 1
@@ -134,10 +134,11 @@
 					type: "item"
 				}
 				{
+					count: 8
 					id: "09B637B71D825AEC"
 					item: {
 						count: 1
-						id: "supplementaries:sack"
+						id: "minecraft:bread"
 					}
 					type: "item"
 				}
@@ -913,11 +914,8 @@
 			tasks: [
 				{
 					id: "336CE0519B606AD8"
-					item: {
-						count: 1
-						id: "aquaculture:message_in_a_bottle"
-					}
-					type: "item"
+					structure: "#minecraft:ocean_ruin"
+					type: "structure"
 				}
 			]
 			x: 10.0d
@@ -977,7 +975,7 @@
 					id: "5FA5F3E4B066CBCC"
 					item: {
 						count: 1
-						id: "waystones:waystone"
+						id: "waystones:mossy_waystone"
 					}
 					type: "item"
 				}
@@ -986,7 +984,7 @@
 					id: "4BDAA013AE58CC10"
 					item: {
 						count: 1
-						id: "waystones:warp_scroll"
+						id: "waystones:return_scroll"
 					}
 					type: "item"
 				}

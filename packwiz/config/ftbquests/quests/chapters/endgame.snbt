@@ -1482,6 +1482,24 @@
 					}
 					type: "item"
 				}
+				{
+					count: 8
+					id: "1F68632CEE8C008A"
+					item: {
+						count: 1
+						id: "swem:shining_amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					count: 6
+					id: "05944F54C0307B48"
+					item: {
+						count: 1
+						id: "swem:rivet_netherite"
+					}
+					type: "item"
+				}
 			]
 			shape: "gear"
 			size: 2.5d

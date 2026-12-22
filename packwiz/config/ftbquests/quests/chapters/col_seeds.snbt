@@ -638,11 +638,11 @@
 					type: "item"
 				}
 				{
-					count: 8
+					count: 32
 					id: "33AB246937277500"
 					item: {
 						count: 1
-						id: "vinery:grapevine_stem"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}

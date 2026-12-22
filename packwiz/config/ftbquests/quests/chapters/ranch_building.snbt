@@ -849,5 +849,52 @@
 			x: 11.0d
 			y: 1.75d
 		}
+		{
+			dependencies: ["0E5A62BA9398F156"]
+			icon: {
+				count: 1
+				id: "swem:whitewash_planks"
+			}
+			id: "1E2EAF6E8ECF6A4C"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "778A62B75C76FE6F"
+					item: {
+						count: 1
+						id: "swem:whitewash_finish"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1B68E65B79C46E1E"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5A6C893B6151854D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2F546CF97BF881F8"
+					item: {
+						count: 1
+						id: "swem:whitewash_planks"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
 	]
 }

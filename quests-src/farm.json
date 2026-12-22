@@ -278,15 +278,17 @@
    "desc": [
     "A raw crop sells for only a quarter spur.",
     "A cooked meal sells for 3 to 12 spurs.",
-    "Wine sells for 12, beer 8, whiskey 20 and tea 5.",
+    "Wine 12, beer 8, whiskey 20 and tea 5.",
     "So cook or brew your harvest first.",
-    "See the &6Kitchen&r and &6Winery and Brewery&r chapters."
+    "Try it: Tomato Sauce in the Cooking Pot. EMI shows how.",
+    "More in &6Kitchen&r and &6Winery and Brewery&r."
    ],
    "tasks": [
     [
-     "ours",
-     "rr_sold_cooked",
-     "Sell something you cooked or brewed"
+     "item",
+     "farmersdelight:tomato_sauce",
+     4,
+     "Cook 4 Tomato Sauce"
     ]
    ],
    "rewards": [
@@ -427,8 +429,8 @@
     "Barley and oat feed the bakery and the brewery.",
     "Look for Wild Barley and Wild Oat.",
     "Or craft Oat Seeds: 2 wheat seeds and 2 bone meal make 2.",
-    "That is the Farm & Charm oat. Kitchen and brewery recipes need this one.",
-    "Horse oat from SWEM is a different plant. It counts for this quest too.",
+    "Kitchen and brewery recipes need the Farm & Charm oat.",
+    "SWEM horse oat is a different plant. It counts here too.",
     "Nine barley or oat craft into a bale for storage."
    ],
    "tasks": [
@@ -510,11 +512,11 @@
    ],
    "desc": [
     "9 Fertilizer craft into Fertilized Soil.",
-    "Use the Farm & Charm &ePitchfork&r on it. It uses up compost and boosts plants nearby.",
-    "The SWEM Pitchfork is a different tool. It is for horse stalls.",
-    "Or use a hoe on a full block to make Fertilized Farmland.",
-    "That farmland sometimes boosts the crop on it.",
-    "Loose Fertilizer also works by hand on a few crops at once."
+    "Use the Farm & Charm &ePitchfork&r on it.",
+    "It uses up compost and boosts plants nearby.",
+    "The SWEM Pitchfork is a different tool, for horse stalls.",
+    "A hoe on a full block makes Fertilized Farmland. It boosts crops.",
+    "Loose Fertilizer works by hand on a few crops at once."
    ],
    "tasks": [
     [

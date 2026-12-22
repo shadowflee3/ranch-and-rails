@@ -1293,16 +1293,16 @@
 					id: "4B5D038290C827E3"
 					item: {
 						count: 1
-						id: "vinery:grapevine_stem"
+						id: "vinery:wine_bottle"
 					}
 					type: "item"
 				}
 				{
-					count: 8
+					count: 32
 					id: "01636B3BFF137CAE"
 					item: {
 						count: 1
-						id: "vinery:oak_lattice"
+						id: "minecraft:bone_meal"
 					}
 					type: "item"
 				}
@@ -1624,20 +1624,20 @@
 			id: "407BCB5D233B7187"
 			rewards: [
 				{
-					count: 2
+					count: 32
 					id: "5CC05FF599CB3552"
 					item: {
 						count: 1
-						id: "vinery:apple_tree_sapling"
+						id: "minecraft:sugar"
 					}
 					type: "item"
 				}
 				{
-					count: 2
+					count: 16
 					id: "295947BB188E2A05"
 					item: {
 						count: 1
-						id: "vinery:dark_cherry_sapling"
+						id: "minecraft:glass_bottle"
 					}
 					type: "item"
 				}

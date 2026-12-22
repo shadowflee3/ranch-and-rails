@@ -601,10 +601,11 @@
 			id: "16063AA418E4A6C8"
 			rewards: [
 				{
+					count: 3
 					id: "0D9D8D7A11A7D60E"
 					item: {
 						count: 1
-						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+						id: "swem:water_trough"
 					}
 					type: "item"
 				}
@@ -636,7 +637,7 @@
 					type: "item"
 				}
 				{
-					count: 4
+					count: 5
 					id: "202A3A572A4981B2"
 					item: {
 						count: 1
