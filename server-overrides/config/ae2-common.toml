@@ -1,0 +1,5 @@
+[general]
+	#Changes the channel capacity that cables provide in AE2.
+	#Ranch & Rails: INFINITE since 1.16.0 (Refined Storage layout moved to AE2 as-is). The quest book and AE2 guide assume this.
+	#Allowed Values: INFINITE, DEFAULT, X2, X3, X4
+	channels = "INFINITE"

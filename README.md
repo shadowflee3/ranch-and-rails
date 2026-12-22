@@ -2,9 +2,9 @@
 
 A Minecraft 1.21.1 (NeoForge 21.1.268) modpack: SWEM horses, Create and Create Aeronautics, heavy tech
 (Immersive Engineering, Mekanism, AE2), cozy farming, cooking and home decor, a coin economy with a
-shipping bin, and a gated FTB Quests book.
+shipping bin, and an FTB Quests book that guides without locking anything.
 
-The world is a normal world. Dirt, wood and stone are just there. The challenge comes from the quest gates.
+The world is a normal world. Dirt, wood and stone are just there. The quest book suggests an order; nothing is locked.
 
 ## What's in the box
 
@@ -80,25 +80,16 @@ python3 tools/export.py 1.0.1      # write dist/ zips
 
 ## How the pack works
 
-### Main path and stage locks
+### Main path and stages (nothing is locked)
 
-Each main chapter ends with a gate quest. Its reward is a ProgressiveStages stage for the whole team.
+Item gating was turned off on 2026-11-29 at the owner's request: every mod and item is usable from the start.
+The Main Path is a recommended order and a guide. Each main chapter still ends with a capstone quest whose reward
+is a ProgressiveStages stage (`rr:mechanical` ... `rr:endgame`); the stage only shows a "Chapter complete!" toast.
 
-| Stage | Granted by | Unlocks |
-| --- | --- | --- |
-| `rr:mechanical` | Homestead gate | Create, Create Central Kitchen, Create Dragons Plus |
-| `rr:brass` | Mechanical Age gate (bring a Blaze Burner) | Brass, trains, Crafts & Additions |
-| `rr:steel` | Brass and Rail gate (bring a Steam Engine) | Immersive Engineering |
-| `rr:flight` | Steam and Steel gate (16 steel plates) | Create Aeronautics (aeronautics, simulated, offroad) |
-| `rr:electric` | Flight gate (4 modular accumulators) | Mekanism, Mekanism Generators, AE2 |
-| `rr:endgame` | Electric Age gate (a Digital Miner) | Fusion reactor, SPS, MekaSuit, quantum items |
-
-Ores and raw metals from IE and Mekanism stay unlocked (exact ids listed in each `rules.toml`), so players can
-mine and keep them early. Numismatics coins are never locked. Type `/stage` in game to see the map.
-
-Stage files are split the way ProgressiveStages 3.1 requires: `stage.toml` (id, name, dependencies, display),
-`rules.toml` (`[items]` and `[recipes]` locks), `progression.toml` (`[unlock]` toast and sound).
-`always_unlocked` only accepts exact item ids, not tags.
+`tools/gen_stages.py` writes `stage.toml` and `progression.toml` for each stage and no `rules.toml` (that is the
+lock list; `LOCKS_ON = False`). Since 1.17.1 the stages also have no `dependencies`, so a team that finishes the
+chapters in any order still gets each stage and its toast. Set `LOCKS_ON = True` to bring back the old locks and
+the chain of dependencies.
 
 ### Shipping bin and economy
 
@@ -111,7 +102,7 @@ Stage files are split the way ProgressiveStages 3.1 requires: `stage.toml` (id, 
 
 ### Questbook layout
 
-63 chapters, 1,383 quests, in folders like the Society: Sunlit Valley book: Welcome, Shop, Main Path,
+65 chapters, 1,440 quests, in folders like the Society: Sunlit Valley book: Welcome, Shop, Main Path,
 Side Chapters, Bundles, Guides and Collections. Every chapter is open from the start.
 
 The source of truth is `quests-src/<chapter>.json`. Run `python3 tools/gen_quests.py` to write the
@@ -424,6 +415,23 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Quest book pass (1.17.1)
+
+Done 2026-12-22 after reading the in-game chat and the quest audit. Highlights:
+
+* **AE2 guide rewritten for this server.** Channels are off here (`channels = "INFINITE"` in `config/ae2-common.toml`), but the old guide and the Electric Age quests taught channel planning, dense cable and P2P. Players said in chat that exporting with AE2 was confusing after Refined Storage. The guide (`guide_ae2`) now has: channels are off, a Refined Storage to AE2 name map, Export Bus step by step, Import and Storage Bus, upgrade cards, keeping a chest stocked with an Interface, and "hold G over an item" for the built-in AE2 guide. `electric.channels`, `electric.controller` and `electric.buses` were rewritten to match.
+* **Text that was wrong:** halter (it is for looks; the lead leads), `exploration.village` (the task is a trade), `endgame.town` (now really gives the Amethyst Horse Armor it talks about), `fishing.bottle` vs `exploration.bottle`, `exploration.nether`, `market.vendor`, `steel.gate`.
+* **New quest:** `ranch_building.whitewash`, "Whitewashed wood" (a player asked in chat where it comes from): white dye + Star Worm Goop make 16 Whitewash Finish, finish + any log = Whitewash Log, 1 log = 4 planks.
+* **Rewards that completed a later teaching quest** (magnet/pickup/feeding/stack/refill upgrades, backpacks, quiver, warp stone, waystones, schedules, the horse-armor ladder) were swapped for other useful rewards.
+* **Double pays:** second copies got a new step (Tomato Sauce, Electric Bow, ocean ruin, Deployer + Cutting Board). Where a player had already finished the quest, its task was left as it was (see below).
+* **Collections:** row prizes no longer hand over the tool the row needed.
+* **Text:** every description is at most 6 lines, about 60 words and 80 characters a line (one player is dyslexic). American spelling.
+* **Steel capstone** needs 10 earlier quests instead of 22; 12 side quests are optional; the chapter map was re-laid (16 crossing lines to 2).
+* **Bundle hand-ins** that paid less than the shop price now pay more. Small item rewards for `market.ship`, `market.first_sale`, `getting_started.claim`, `automation.wrench`.
+* `automation.upgrade` no longer hangs off an optional quest. Stage files lost their dependencies (see Main path and stages).
+
+**Keeping players' progress.** FTB Quests ids come from `hid(chapter, key)`, task ids from `hid(quest, "task", index)` and reward ids from `hid(quest, "reward", index)` (coins expand to one reward per coin type). Before changing a quest's task, check the team files in `world/ftbquests/*.snbt` on the server: if any team has finished it, keep the task as it is, because a changed task can make a finished quest count as unfinished. In 1.17.1 this kept 8 quests on their old tasks. Reward changes on finished quests are safe, but a reward at a new index shows up as a new, unclaimed reward: 9 finished quests got small extras this way (a few coins, 300 XP on the stable bundle).
+
 ## Mod updates and how they are tested (1.17.0)
 
 1.17.0 (2026-12-22) updates 13 mods to their newest release builds: Sable 2.0.7, Mekanism and Mekanism Generators 10.7.20, FTB Quests 2101.1.42, ProgressiveStages 3.2.0, Supplementaries 4.1.8, Amendments 2.3.7, Every Compat 2.11.65, Sophisticated Storage 1.6.31 and Core 1.5.52, Carry On 2.2.8, [Let's Do] Foundation 1.1.2, Sodium 0.8.15 (pin removed, see Compatibility check).
@@ -472,7 +480,7 @@ At the owner's request, everything built with Refined Storage was switched to AE
 * **Mapping:** RS cable → AE2 cable bus with fluix covered cable. Controllers → AE2 controller (only the touching pair; a lone one becomes an energy acceptor, since two separate controllers on one network conflict). Disk drives → ME drives with 64k item and fluid cells (45 types per cell, plus 10 empty item cells and 1 empty fluid cell). Grid, crafting grid, pattern grid → terminal, crafting terminal, pattern encoding terminal (same facing). Exporters/importers → export/import buses with the same filters (capacity cards added for more than 1 filter). Constructors → formation planes. Wireless transmitter → wireless access point with 64 wireless boosters. Autocrafter wall → checkerboard of ExtendedAE extended pattern providers and molecular assemblers; the side column → 2 crafting CPUs (64k storage + accelerators). RS Bridges → ME Bridges (the turtle code already accepts both).
 * **Patterns:** AE2 crafting patterns need the recipe id. A KubeJS command on the test copy (`/rsmap`) looked up each RS grid in the real recipe manager; all 298 matched. Patterns that make RS items, and duplicates, were left out.
 * **Not carried over:** RS items themselves (spare cables, processors, quartz-enriched iron and the like) and RS items in bus filters, because the mod is gone. They are listed in `report.json` next to the function.
-* **AE2 channels:** set to `INFINITE` in the live `config/ae2-common.toml` (one line), so the old RS layout works without channel planning.
+* **AE2 channels:** set to `INFINITE` in `config/ae2-common.toml` (kept in `server-overrides/config/ae2-common.toml` since 1.17.1), so the old RS layout works without channel planning.
 * **Gotchas found on the test copy:** AE2 drives and the access point do not connect through their front face, so they are placed facing open space or a non-network block. `/setblock` empties a block entity before placing, and skips an identical block, so the air-first step matters.
 * **Test (full copy of the world in a separate container on node4):** all 281 blocks placed; 10 drives, 24 cells, 500 item types / 66,889 items and 2 fluids visible through an ME Bridge; 250 craftable items, 2 CPUs; a test craft (1 iron block) used 9 ingots and finished.
 * **Live switch** 2026-12-21 01:04–01:10 UTC (`deploy-1.16.0.sh` on node4): all 285 AE2 blocks verified in place, controller online. Full 30 GB backup taken before, plus a world backup at the switch. The one-time conversion datapack was moved out of the world afterwards (running it again would reset storage to the snapshot).
