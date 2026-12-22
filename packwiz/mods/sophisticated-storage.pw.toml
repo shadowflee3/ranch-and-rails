@@ -1,8 +1,8 @@
 name = "Sophisticated Storage"
-filename = "sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+filename = "sophisticatedstorage-1.21.1-1.6.31.2284.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hMlaZH8f/versions/lLMzujOC/sophisticatedstorage-1.21.1-1.6.28.2278.jar"
+url = "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar"
 hash-format = "sha1"
-hash = "c08f3a8f5fd729f49b3f1726743c38dd55cdcc24"
+hash = "84885e396d36b8629de5138baec2d1eb7dd3d3a7"

@@ -8,7 +8,9 @@
    "name": "SWEM",
    "source": "curseforge",
    "id": 582697,
-   "side": "both"
+   "side": "both",
+   "pin": 9156395,
+   "pin_reason": "7.0 is a major rewrite; Tre's Tack Shop 5.2.1 targets 1.6.x. Hold until owner decides and a world-copy test passes."
   },
   {
    "group": "Horses",
@@ -22,7 +24,9 @@
    "name": "SwemCull",
    "source": "curseforge",
    "id": 1626467,
-   "side": "client"
+   "side": "client",
+   "pin": 9183598,
+   "pin_reason": "1.2.0 may target SWEM 7; follows the SWEM pin"
   },
   {
    "group": "Horses",
@@ -554,8 +558,7 @@
    "name": "Sodium",
    "source": "modrinth",
    "id": "sodium",
-   "side": "client",
-   "pin": "mc1.21.1-0.8.13-neoforge"
+   "side": "client"
   },
   {
    "group": "Performance and visuals",
@@ -625,7 +628,9 @@
    "name": "GriefLogger",
    "source": "modrinth",
    "id": "grieflogger",
-   "side": "server"
+   "side": "server",
+   "pin": "1.2.10-1.21.1",
+   "pin_reason": "9.x adds Knot/YAML Config/UI Lib and may not work with GriefLogger Rollback Addon 1.0.0; server-only, no need to move"
   },
   {
    "group": "Server",

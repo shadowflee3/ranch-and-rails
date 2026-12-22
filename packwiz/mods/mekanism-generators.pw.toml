@@ -1,8 +1,8 @@
 name = "Mekanism Generators"
-filename = "MekanismGenerators-1.21.1-10.7.19.85.jar"
+filename = "MekanismGenerators-1.21.1-10.7.20.86.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OFVYKsAk/versions/a6gl7srE/MekanismGenerators-1.21.1-10.7.19.85.jar"
+url = "https://cdn.modrinth.com/data/OFVYKsAk/versions/iOQs2QhH/MekanismGenerators-1.21.1-10.7.20.86.jar"
 hash-format = "sha1"
-hash = "44c4d8006597580ff7e4101b5a22f7b426cdcaf6"
+hash = "9ebbbbee7cba304cb50ab6f249ad173fc3ba8921"

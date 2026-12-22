@@ -304,7 +304,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | --- | --- | --- | --- | --- |
 | Create | 6.0.10+mc1.21.1 | 2026-04-21 | both | modrinth |
 | Create Aeronautics | 1.3.3+mc1.21.1 | 2026-11-20 | both | modrinth |
-| Sable | 2.0.6+mc1.21.1 | 2026-10-03 | both | modrinth |
+| Sable | 2.0.7+mc1.21.1 | 2026-12-20 | both | modrinth |
 | Create Crafts & Additions | neoforge-1.21.1-1.7.2 | 2026-10-01 | both | modrinth |
 | Create Central Kitchen | 2.6.2b | 2026-10-09 | both | modrinth |
 
@@ -313,19 +313,19 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
 | Immersive Engineering | 12.4.2-194 | 2025-07-05 | both | modrinth |
-| Mekanism | 10.7.19.85 | 2026-04-10 | both | modrinth |
-| Mekanism Generators | 10.7.19.85 | 2026-04-10 | both | modrinth |
+| Mekanism | 10.7.20.86 | 2026-12-20 | both | modrinth |
+| Mekanism Generators | 10.7.20.86 | 2026-12-20 | both | modrinth |
 | Applied Energistics 2 | 19.2.20 | 2026-11-18 | both | modrinth |
 
 ### Quests and gating
 
 | Mod | Version | Updated | Side | Source |
 | --- | --- | --- | --- | --- |
-| FTB Quests | ftb-quests-neoforge-2101.1.41.jar | 2026-12-08 | both | curseforge |
+| FTB Quests | ftb-quests-neoforge-2101.1.42.jar | 2026-12-18 | both | curseforge |
 | FTB Filter System | ftb-filter-system-neoforge-21.1.5.jar | 2026-11-19 | both | curseforge |
 | FTB Library | ftb-library-neoforge-2101.1.41.jar | 2026-12-07 | both | curseforge |
 | FTB Teams | ftb-teams-neoforge-2101.1.12.jar | 2026-11-04 | both | curseforge |
-| ProgressiveStages | 3.1.1 | 2026-10-21 | both | modrinth |
+| ProgressiveStages | 3.2.0 | 2026-12-17 | both | modrinth |
 | KubeJS | 2101.7.2-build.381 | 2026-11-01 | both | modrinth |
 
 ### Ranch, building and cozy
@@ -341,7 +341,7 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Handcrafted | 4.0.3 | 2025-03-22 | both | modrinth |
 | Macaw's Furniture | 3.4.1 | 2025-11-24 | both | modrinth |
 | Macaw's Roofs | 2.3.2 | 2025-05-04 | both | modrinth |
-| Supplementaries | 1.21.1-4.1.6 | 2026-12-11 | both | modrinth |
+| Supplementaries | 1.21.1-4.1.8 | 2026-12-20 | both | modrinth |
 | Comforts | 9.0.5+1.21.1 | 2026-01-24 | both | modrinth |
 | Plushie Buddies | 1.0.1-neofroge-1.21.1 | 2026-06-01 | both | modrinth |
 | Serene Seasons | 10.1.0.9 | 2026-09-05 | both | modrinth |
@@ -357,8 +357,8 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | Macaw's Paintings | 1.1.0 | 2026-03-30 | both | modrinth |
 | Macaw's Trapdoors | 1.1.5 | 2025-11-24 | both | modrinth |
 | Chipped | 4.0.2 | 2024-10-15 | both | modrinth |
-| Amendments | 1.21-2.3.6 | 2026-12-09 | both | modrinth |
-| Every Compat | 1.21-2.11.64 | 2026-12-06 | both | modrinth |
+| Amendments | 1.21-2.3.7 | 2026-12-18 | both | modrinth |
+| Every Compat | 1.21-2.11.65 | 2026-12-20 | both | modrinth |
 
 ### Market and fishing
 
@@ -377,11 +377,11 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | FTB Chunks | ftb-chunks-neoforge-2101.1.25.jar | 2026-12-07 | both | curseforge |
 | Waystones | 21.1.48+neoforge-1.21.1 | 2026-12-04 | both | modrinth |
 | Sophisticated Backpacks | 1.21.1-3.26.27.2292 | 2026-12-11 | both | modrinth |
-| Sophisticated Storage | 1.21.1-1.6.28.2278 | 2026-12-11 | both | modrinth |
+| Sophisticated Storage | 1.21.1-1.6.31.2284 | 2026-12-20 | both | modrinth |
 | FTB Ultimine | ftb-ultimine-neoforge-2101.1.16.jar | 2026-12-08 | both | curseforge |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | 2024-08-17 | client | modrinth |
 | AppleSkin | 3.0.9+mc1.21 | 2026-04-01 | both | modrinth |
-| Carry On | 2.2.6 | 2026-07-26 | both | modrinth |
+| Carry On | 2.2.8 | 2026-12-21 | both | modrinth |
 | GraveStone | neoforge-1.21.1-1.0.40 | 2026-08-17 | both | modrinth |
 | Polymorph | 1.1.0+1.21.1 | 2025-07-21 | both | modrinth |
 | Clumps | 19.0.0.1 | 2024-08-13 | both | modrinth |
@@ -424,13 +424,37 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Mod updates and how they are tested (1.17.0)
+
+1.17.0 (2026-12-22) updates 13 mods to their newest release builds: Sable 2.0.7, Mekanism and Mekanism Generators 10.7.20, FTB Quests 2101.1.42, ProgressiveStages 3.2.0, Supplementaries 4.1.8, Amendments 2.3.7, Every Compat 2.11.65, Sophisticated Storage 1.6.31 and Core 1.5.52, Carry On 2.2.8, [Let's Do] Foundation 1.1.2, Sodium 0.8.15 (pin removed, see Compatibility check).
+
+**Held back on purpose** (`"pin"` and `"pin_reason"` in `pack/mods.json`):
+
+| Mod | Kept at | Newest | Why |
+| --- | --- | --- | --- |
+| SWEM | 1.6.14 | 7.0.1 (2026-12-19) | A major new version of the horse mod. Tre's Tack Shop 5.2.1 is built for SWEM 1.6, and horses are the heart of the world. Needs the owner's OK and its own world-copy test with horses. |
+| SwemCull | 1.1.0 | 1.2.0 | Follows SWEM. |
+| GriefLogger | 1.2.10 | 9.1.0 | New major version with three new libraries (Knot, YAML Config, UI Lib); the Rollback Addon 1.0.0 may not work with it. Server-only, nothing gained for players. |
+
+[Let's Do] Foundation 1.1.2 adds its own land claims. They are off by default (`enableClaims = false` in `config/foundation-common.toml`); FTB Chunks stays the claim system. Sophisticated Core 1.5.52 rewrites its config from `enabledItems` (all true) to `disabledItems = []`, which means the same.
+
+### Test method (wings host, CT 101, `/root/rr-work/`)
+
+The build tools need Python 3.11+ and git, which CT 101 does not have, so they run in a `python:3.12` container with the repo mounted at `/home/claude/ranch-and-rails` (the paths the tools expect).
+
+1. **Server, on a copy of the live world:** `save-all`, copy the live volume (without backups, logs and BlueMap) to `sandbox/`, swap in the new server-side jars, set `server-port=25599`, and boot it in the `yolks:java_21` image (`docker run --name rr-sandbox ... bash run.sh nogui` with a FIFO for console commands). Compare the normalized ERROR/WARN lines up to `Done` with the live server's last boot. `forceload` the main base and let it tick.
+2. **Client, with the exact files players download:** serve `packwiz/` over HTTP, install with `packwiz-installer-bootstrap -s client` into an empty folder, launch NeoForge 21.1.268 with portablemc under Xvfb and Mesa software OpenGL (`rr-client-test` image), and auto-join the sandbox (set to `online-mode=false` for the test only). Compare the client's ERROR/WARN lines with a client built from the current `main`.
+3. **Update path:** run the installer over a `main` install pointed at the new pack; the mods folder must equal a fresh install.
+
+1.17.0 results: server boots in 6 s on the world copy; the only new boot lines are the expected config rewrites above, a harmless missing-tag line from Foundation (`foundation:claim_allowed_items`, optional entries for mods we don't have) and messages caused by the test container having no internet. No new errors while the base ticked. The test client loaded, joined, rendered the base in spectator and stayed connected; it logged no ERROR or WARN line that the current pack's client doesn't also log. The update path gives the same 121 client mods as a fresh install.
+
 ## Compatibility check (`tools/compat.py`)
 
 Run `python3 -I tools/compat.py` after any mod change. It reads every jar in the lock (and the libraries bundled inside them, newest bundled copy wins), then checks every declared dependency for client and server: required mods and their versions, **incompatible** and **discouraged** rules, optional version ranges, and duplicate mods. `tools/build.py check` only checks that required mods exist.
 
 Known OK findings: When Dungeons Arise and Iris declare `minecraft [1.21,1.21.1)` but load fine on 1.21.1.
 
-**1.11.1:** Sodium is pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Unpin when a Sable release bundles Veil 4.5.3 or newer.
+**1.11.1 (pin removed in 1.17.0):** Sodium was pinned to 0.8.13 (`"pin"` in `pack/mods.json`). Sodium 0.8.15 marks Veil below 4.5.3 incompatible, and Sable 2.0.6 (Create Aeronautics) bundles Veil 4.3.2, so the game refused to start. Sable 2.0.7 bundles Veil 4.6.0 and itself needs Sodium 0.8.14-beta.3 or newer, so 1.17.0 removed the pin (Sodium 0.8.15).
 
 ## /deathback (server script)
 
@@ -524,7 +548,7 @@ These only change land nobody has visited yet. Land you've already explored stay
 | --- | --- | --- | --- | --- |
 | ModernFix | 5.28.0+mc1.21.1 | 2026-11-28 | both | modrinth |
 | FerriteCore | 7.0.3-neoforge | 2026-01-25 | both | modrinth |
-| Sodium | mc1.21.1-0.8.13-neoforge | 2026-08-28 | client | modrinth |
+| Sodium | mc1.21.1-0.8.15-neoforge | 2026-12-08 | client | modrinth |
 | Iris | 1.8.14-beta.1+1.21.1-neoforge | 2026-06-13 | client | modrinth |
 | Iris Veil Compat | 1.21.1+0.3.0-beta | 2026-06-19 | client | modrinth |
 | Distant Horizons | 3.4.1-1.21.1 | 2026-12-09 | both | modrinth |
@@ -539,13 +563,13 @@ These only change land nobody has visited yet. Land you've already explored stay
 | Better Advanced Tooltips | 2101.1.0-build.5 | 2026-08-04 | both | modrinth |
 | Rhino | 2101.2.7-build.85+Rhino-1.21 | 2026-06-08 | both | modrinth |
 | Architectury API | 13.0.12+neoforge | 2026-11-14 | both | modrinth |
-| [Let's Do] Foundation | 1.1.0-neoforge | 2026-11-21 | both | modrinth |
+| [Let's Do] Foundation | 1.1.2-neoforge | 2026-12-20 | both | modrinth |
 | Resourceful Lib | 3.0.12 | 2024-12-08 | both | modrinth |
 | Moonlight Lib | 1.21.1-3.9.6 | 2026-12-13 | both | modrinth |
 | GlitchCore | 2.1.0.2 | 2026-05-18 | both | modrinth |
 | Athena | 4.0.6 | 2026-05-09 | both | modrinth |
 | Balm | 21.0.68+neoforge-1.21.1 | 2026-12-04 | both | modrinth |
-| Sophisticated Core | 1.21.1-1.5.49.2524 | 2026-12-09 | both | modrinth |
+| Sophisticated Core | 1.21.1-1.5.52.2544 | 2026-12-20 | both | modrinth |
 | Industrial Foregoing | industrialforegoing-1.21-3.6.40.jar | 2026-11-29 | both | curseforge |
 | Titanium | 1.21-4.0.57 | 2026-11-29 | both | modrinth |
 | Pipez | neoforge-1.21.1-1.2.31 | 2026-07-01 | both | modrinth |
