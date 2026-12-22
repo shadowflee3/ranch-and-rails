@@ -102,7 +102,7 @@ the chain of dependencies.
 
 ### Questbook layout
 
-65 chapters, 1,440 quests, in folders like the Society: Sunlit Valley book: Welcome, Shop, Main Path,
+65 chapters, 1,443 quests, in folders like the Society: Sunlit Valley book: Welcome, Shop, Main Path,
 Side Chapters, Bundles, Guides and Collections. Every chapter is open from the start.
 
 The source of truth is `quests-src/<chapter>.json`. Run `python3 tools/gen_quests.py` to write the
@@ -415,11 +415,23 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## AE2 help (1.17.2)
+
+Done 2026-12-22. The owner chose to stay on AE2 (Refined Storage did not keep items reliably), so this release makes AE2 exports and imports easier to learn:
+
+* **Help under the item name** (`kubejs/client_scripts/ae2_help_tooltips.js`, client only): one to three plain lines on the Export, Import and Storage Bus, ME Interface, Pattern Provider, Capacity, Acceleration and Crafting Card, and ExtendedAE's Mod, Tag and Precise Export Bus. KubeJS 7 event `ItemEvents.modifyTooltips`.
+* **Two new Electric Age quests** after "Import and Export Bus": `electric.export_card` "Send items out" (make a Capacity Card; teaches the filter slots) and `electric.easy_buses` "Send a whole mod or tag" (have a Mod or Tag Export Bus from ExtendedAE, which needs no slots filled).
+* **New guide page** `guide_ae2.p12` "Easier buses (ExtendedAE)".
+* **Fixed a wrong number from 1.17.1:** in AE2 19.2 an Import, Export or Storage Bus has **18 filter slots**, and each Capacity Card adds 9 (up to 5 cards, 63 slots). Checked in the jar (`IOBusPart.availableSlots`, `StorageBusPart`). The old guide said 1 slot and "two cards give 9". Acceleration Cards: 1, 2, 3, 4 cards move 8, 32, 64, 96 items per operation. ExtendedAE's Extended Export Bus is 8 times faster (`extended_io_bus_multiplier = 8`).
+* `pack/registered-items.json` was missing ExtendedAE (the export predates it). A fresh dump on the test server found 1,370 new ids (Ender IO, MEGA Cells, ExtendedAE, Project Red, ComputerCraft and others, none removed). Only the 74 `extendedae:` ids were added this time; re-export the whole file before using ids from the other mods in quests.
+
+Tested on a copy of the live world: clean boot (only the expected offline-test lines), 1443 quests, every team's completed count unchanged, KubeJS 0 errors. A client installed from the exact packwiz files joined, received the book (7,368 objects), loaded 0 client-script errors, and a test-only script logged the real tooltips, for example "Put it in a bus: 9 more filter slots."
+
 ## Quest book pass (1.17.1)
 
 Done 2026-12-22 after reading the in-game chat and the quest audit. Highlights:
 
-* **AE2 guide rewritten for this server.** Channels are off here (`channels = "INFINITE"` in `config/ae2-common.toml`), but the old guide and the Electric Age quests taught channel planning, dense cable and P2P. Players said in chat that exporting with AE2 was confusing after Refined Storage. The guide (`guide_ae2`) now has: channels are off, a Refined Storage to AE2 name map, Export Bus step by step, Import and Storage Bus, upgrade cards, keeping a chest stocked with an Interface, and "hold G over an item" for the built-in AE2 guide. `electric.channels`, `electric.controller` and `electric.buses` were rewritten to match.
+* **AE2 guide rewritten for this server.** Channels are off here (`channels = "INFINITE"` in `config/ae2-common.toml`), but the old guide and the Electric Age quests taught channel planning, dense cable and P2P. Players said in chat that exporting with AE2 was confusing after Refined Storage. The guide (`guide_ae2`) now has: channels are off, a Refined Storage to AE2 name map, Export Bus step by step, Import and Storage Bus, upgrade cards (slot counts corrected in 1.17.2), keeping a chest stocked with an Interface, and "hold G over an item" for the built-in AE2 guide. `electric.channels`, `electric.controller` and `electric.buses` were rewritten to match.
 * **Text that was wrong:** halter (it is for looks; the lead leads), `exploration.village` (the task is a trade), `endgame.town` (now really gives the Amethyst Horse Armor it talks about), `fishing.bottle` vs `exploration.bottle`, `exploration.nether`, `market.vendor`, `steel.gate`.
 * **New quest:** `ranch_building.whitewash`, "Whitewashed wood" (a player asked in chat where it comes from): white dye + Star Worm Goop make 16 Whitewash Finish, finish + any log = Whitewash Log, 1 log = 4 planks.
 * **Rewards that completed a later teaching quest** (magnet/pickup/feeding/stack/refill upgrades, backpacks, quiver, warp stone, waystones, schedules, the horse-armor ladder) were swapped for other useful rewards.
