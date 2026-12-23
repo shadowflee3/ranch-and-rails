@@ -415,6 +415,16 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Lag profiler (spark, slow ticks only, 2026-12-23)
+
+The owner asked to profile the next lag spike. spark 1.10.124 is already in the pack, so this needed no mod or config change.
+
+- `tools/server/lagprofile.sh` (copy on CT 101 at `/root/ranchandrails/lagprofile.sh`) sends console commands through the Wings API. `start` runs `spark profiler start --only-ticks-over 500`, which records only ticks slower than 500 ms. `save` stops it with `--save-to-file` and starts a new one. `stop` saves without restarting. `read` prints a breakdown of the newest saved profile.
+- Profiles are saved on the server as `config/spark/profile-<date>.sparkprofile`. `--save-to-file` means nothing is uploaded to spark.lucko.me. Uploading for the web viewer is an external upload, so ask the owner first.
+- `daily-restart.sh` runs `lagprofile.sh stop` before its `save-all`, and `lagprofile.sh start` 30 s after the server is back up. Backup of the old script: `daily-restart.sh.bak-20261223`. Undo: copy the backup back and run `spark profiler cancel`.
+- `tools/sparkread.py <file>` reads a `.sparkprofile` without the protobuf schema and prints, for the server thread: time per mod (self and inclusive) and the slowest methods. Tested on a server copy, where it caught a 2 s chunk-loading spike after `forceload`.
+- Saving stops spark's normal background profiler for a moment; spark restarts it by itself (log line "Restarted the background profiler").
+
 ## Night Fury rubber-banding: I'm Fast (1.17.3)
 
 Added 2026-12-22 with the owner's OK. Morgan's Night Fury jumped back while flying fast. The log showed why: right after a short server stall, the server read a burst of queued movement packets (9 in 12 ms), found the dragon more than 10 blocks from where it last saw it ("moved too quickly") or 0.25 blocks off its own calculation ("moved wrongly", values 0.25 to 0.27), and pulled it back. Stalls come from the spinning disks (see Known issues).
