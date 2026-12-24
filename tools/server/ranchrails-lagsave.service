@@ -1,0 +1,5 @@
+[Unit]
+Description=Ranch & Rails: save the spark slow-tick profile and delete saved profiles older than 7 days (owner OK 2026-12-24)
+[Service]
+Type=oneshot
+ExecStart=/root/ranchandrails/lagprofile-timer.sh

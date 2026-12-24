@@ -1,0 +1,7 @@
+[Unit]
+Description=Every 30 minutes (:15 and :45): save the Ranch & Rails slow-tick profile
+[Timer]
+OnCalendar=*:15,45
+Persistent=false
+[Install]
+WantedBy=timers.target
