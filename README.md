@@ -190,8 +190,8 @@ All server-side. Players' launchers don't download any of this. Server-only sett
 | One-player sleep | gamerule `playersSleepingPercentage 1` | |
 | No phantoms | gamerule `doInsomnia false` (saved in the world) | `/gamerule doInsomnia true` to bring them back |
 | No explosions or mob griefing in claimed land | FTB Chunks defaults (`def_allow_explosions`, `def_mob_griefing`) | `config/ftbchunks-world.snbt` |
-| Block logging: who placed/broke/took what | GriefLogger: `/grieflogger inspect`, `/grieflogger lookup user:<name> time:1d radius:20` | admins |
-| Rollback | GriefLogger Rollback Addon: `/gl rollback u:<name> t:2h r:30` (undo: `/gl rollback undo`). Its web UI is off | admins |
+| Block logging: who placed/broke/took what | GriefLogger 9.1.0: `/grieflogger inspect`, `/grieflogger lookup u.<name> t.1d r.20` (filters use a dot since 9.x; `user:`/`time:` are refused) | admins |
+| Rollback | None since 1.17.4. The GriefLogger Rollback Addon was removed (it read the wrong database and failed with "no such table: blocks", and GriefLogger 9 turns it off) | admins |
 | Vanish | Vanishmod: `/vanish` | admins |
 | Staff chat | KubeJS: `/sc <message>` (ops only) | |
 | Horse races | KubeJS: `/race start`, `/race finish` (stand on the line), `/race go`, `/race stop`. Everyone within 30 blocks of the start races; top 3 win a Cog / 2 Sprockets / 1 Sprocket | `RR_RACE_PRIZES` |
@@ -384,9 +384,10 @@ frost walk and the IE railgun zoom. Immersive Engineering's magnet key is S by i
 | FTB Ranks | ftb-ranks-neoforge-2101.1.5.jar | 2026-09-14 | server | curseforge |
 | Simple Backups | 1.21-4.0.21 | 2025-10-26 | server | modrinth |
 | spark | 1.10.124-neoforge | 2025-02-23 | server | modrinth |
-| GriefLogger | 1.2.10-1.21.1 | 2026-07-31 | server | modrinth |
+| GriefLogger | 9.1.0 | 2026-12-18 | server | modrinth |
+| Knot | 9.2.1 | 2026-12-20 | server | modrinth |
+| YAML Config | 9.1.0 | 2026-12-18 | server | modrinth |
 | SuperMartijn642's Config Lib | 1.1.8-neoforge-mc1.21 | 2024-07-19 | server | modrinth |
-| GriefLogger Rollback Addon | 1.0.0 | 2025-11-29 | server | modrinth |
 | BlueMap | 5.7-neoforge | 2025-02-26 | server | modrinth |
 | Vanishmod | 1.1.21 | 2026-02-23 | server | modrinth |
 | Chunky | 1.4.23 | 2025-04-04 | server | modrinth |
@@ -415,7 +416,7 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
-## GriefLogger lag (found 2026-12-24, fix tested on a copy, not live)
+## GriefLogger lag: 1.17.4 (found and tested 2026-12-24, live after owner OK)
 
 The profiler caught a 3.9 s freeze at 20:55-20:56 UTC on Dec 24: 3,864 ms of the server thread in GriefLogger 1.2.10 `DB.prepare`, called from its `ServerPlayer` tick mixin (`ItemService.insertMap`).
 
@@ -485,7 +486,6 @@ Done 2026-12-22 after reading the in-game chat and the quest audit. Highlights:
 | --- | --- | --- | --- |
 | SWEM | 1.6.14 | 7.0.1 (2026-12-19) | Tested on a world copy 2026-12-22: owned horses carry over, but SWEM 7 needs the new Star Worm Core, removes 30 classes Tre's Tack Shop uses (so Tre's, about 2,900 tack items, would have to go), and deletes some old items (rivets, plates, treated leather, whitewash, gold/copper/diamond horse armor, riding boots, Galaxy Coat books). The owner chose to stay on 1.6 to keep Tre's tack. Hold until Tre's Tack Shop supports SWEM 7. |
 | SwemCull | 1.1.0 | 1.2.0 | Follows SWEM. |
-| GriefLogger | 1.2.10 | 9.1.0 | New major version with two new server-only libraries (Knot, YAML Config). Tested on a copy on 2026-12-24: it fixes the GriefLogger freeze, keeps history if `database.db` is moved, and turns off the Rollback Addon (which already fails today). Waiting on the owner. See "GriefLogger lag". |
 
 [Let's Do] Foundation 1.1.2 adds its own land claims. They are off by default (`enableClaims = false` in `config/foundation-common.toml`); FTB Chunks stays the claim system. Sophisticated Core 1.5.52 rewrites its config from `enabledItems` (all true) to `disabledItems = []`, which means the same.
 

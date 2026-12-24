@@ -689,18 +689,13 @@ hash = "68a5b4dd37964c53ca6261bb01b66c590a61db58f8a6fb3d769f03c1914c6a59"
 metafile = true
 
 [[files]]
-file = "mods/glra.pw.toml"
-hash = "2d6671ed1ddf76eb649fc737d95f079d5a9d4755c4b7f74db51ae82c3a1ef234"
-metafile = true
-
-[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "58eff66d1f88f1ecb161f52274c28c7bf808911fb003f032e875e0893c2537fa"
 metafile = true
 
 [[files]]
 file = "mods/grieflogger.pw.toml"
-hash = "27cae5cbeca1bb9c1fd594f3ba330683bbb61d0712c787ec6a9a2f54754815b5"
+hash = "6003caa8dc975e705fd3b995a6631c146fac1cae737b0ec6087652b61640a3fb"
 metafile = true
 
 [[files]]
@@ -746,6 +741,11 @@ metafile = true
 [[files]]
 file = "mods/keybind-atlas.pw.toml"
 hash = "ef993a9b74532c030af7a57709d88678ab4dbfe432f3834ddaedaa7d1eee8bfc"
+metafile = true
+
+[[files]]
+file = "mods/knot.pw.toml"
+hash = "48f0c01543137941a8df61d5f2c7064418d19c73c544b9a66d15955b327fa6bd"
 metafile = true
 
 [[files]]
@@ -1021,6 +1021,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "2d421207a6d4ec77256e5a97dce2dbd344226caa38563047ae92147addfe04f4"
+metafile = true
+
+[[files]]
+file = "mods/yaml-config.pw.toml"
+hash = "d0575fb1c328e3fa475908fc41ac67528044fc2fbe2fddb24f348505a930f3f6"
 metafile = true
 
 [[files]]

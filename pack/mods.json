@@ -629,21 +629,29 @@
    "source": "modrinth",
    "id": "grieflogger",
    "side": "server",
-   "pin": "1.2.10-1.21.1",
-   "pin_reason": "9.x adds Knot/YAML Config/UI Lib and may not work with GriefLogger Rollback Addon 1.0.0; server-only, no need to move"
+   "note": "9.1.0 since 2026-12-24 (owner OK): 1.2.10 prepared SQL on the game thread and froze the server while its writer thread was busy. Database is config/grieflogger/database.db."
+  },
+  {
+   "group": "Server",
+   "name": "Knot",
+   "source": "modrinth",
+   "id": "knot",
+   "side": "server",
+   "note": "Library required by GriefLogger 9.x (server only)."
+  },
+  {
+   "group": "Server",
+   "name": "YAML Config",
+   "source": "modrinth",
+   "id": "yaml-config",
+   "side": "server",
+   "note": "Library required by GriefLogger 9.x (server only). Its UI Lib dependency is client-side only and not needed on the server."
   },
   {
    "group": "Server",
    "name": "SuperMartijn642's Config Lib",
    "source": "modrinth",
    "id": "supermartijn642s-config-lib",
-   "side": "server"
-  },
-  {
-   "group": "Server",
-   "name": "GriefLogger Rollback Addon",
-   "source": "modrinth",
-   "id": "glra",
    "side": "server"
   },
   {

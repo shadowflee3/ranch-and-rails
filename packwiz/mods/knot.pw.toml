@@ -1,0 +1,8 @@
+name = "Knot"
+filename = "knot-neoforge-core-9.2.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/V9WxBDCZ/versions/aBsF9po3/knot-neoforge-core-9.2.1.jar"
+hash-format = "sha1"
+hash = "60e1ac3e282e44cace1eea235ccc7e39c7fb8693"

@@ -1,8 +1,8 @@
 name = "GriefLogger"
-filename = "grieflogger-1.2.10-1.21.1-neoforge.jar"
+filename = "grieflogger-neoforge-9.1.0.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/8oGVUFuX/versions/IrRNGJIR/grieflogger-1.2.10-1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/8oGVUFuX/versions/EF9RXu6O/grieflogger-neoforge-9.1.0.jar"
 hash-format = "sha1"
-hash = "57b15265ae4aec0c2c5182f4f26b0ea1b3ff63f4"
+hash = "6053c7ce534a3c9bf27bacafc271e90fd3516236"
