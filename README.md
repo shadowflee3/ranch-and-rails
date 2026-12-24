@@ -415,6 +415,19 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## GriefLogger lag (found 2026-12-24, fix tested on a copy, not live)
+
+The profiler caught a 3.9 s freeze at 20:55-20:56 UTC on Dec 24: 3,864 ms of the server thread in GriefLogger 1.2.10 `DB.prepare`, called from its `ServerPlayer` tick mixin (`ItemService.insertMap`).
+
+- **Cause (checked in the 1.2.10 bytecode):** GriefLogger prepares its SQL statements on the game thread, on the same SQLite connection that its background thread uses to write. sqlite-jdbc 3.47.2 makes `prepare` and `executeBatch` `synchronized`, so the game thread waits for every background write to finish. When a write is slow (disk sync on the shared pool; fsync measured at 20 ms typical, 240 ms max while idle), the server freezes.
+- **Copy test (Dec 24, live world and database):** a test client sent a command every ~2 s so GriefLogger logged it, while a script held the database write lock for 3 s, five times. With 1.2.10: 3,480 ms of slow ticks, all in GriefLogger `DB.prepare`, the same call as on live. With 9.1.0: no GriefLogger time in slow ticks, and every command was still logged (written after each lock was released).
+- **GriefLogger 9.1.0** queues each write as a task and prepares it on its own thread. It needs two more server-only mods: Knot 9.2.1 and YAML Config 9.1.0. Clients need nothing (the test client joined without them). Config moves to `config/grieflogger/grieflogger-server.yaml` (defaults match ours).
+- **History:** 9.1.0 opens `config/grieflogger/database.db` instead of `/database.db`. Moving the old file there keeps everything: all row counts matched, the integrity check passed, and a lookup as a player showed DemonicSet's entries from before the move. Lookup syntax changed from `user:Name time:1d` to `u.Name t.1d r.20` (dot, not colon). In 9.1.0, `a.craft` was refused.
+- **Rollback Addon:** it does not work today. Its `dbFile` points at `config/grieflogger/grieflogger.sqlite`, which has no `blocks` table, so `/gl rollback` fails with "no such table: blocks" (reproduced on the copy). With GriefLogger 9.1.0 it turns itself off at boot ("No suitable driver found"), because it used the SQLite driver bundled in GriefLogger 1.2.10.
+- **Undo (tested on the copy):** put the 1.2.10 jar back, remove the three 9.x jars, and copy `config/grieflogger/database.db` back to `/database.db`. 1.2.10 started cleanly on the database that 9.1.0 had used.
+- **Tools:** `tools/sparkblame.py <file> HH:MM` groups one minute of a saved profile by mod. `tools/sparkwindows.py <file> [HH:MM]` lists the minutes with slow ticks and the heaviest call chains. `tools/sparkpaths.py <file>` prints the heaviest call chains overall. All three expect `sparkread.py` at `/root/ranchandrails/tools/`.
+- **Profiler limit:** spark keeps only the last 60 minutes of a running recording (`ProfilingWindowUtils.HISTORY_SIZE`). A spike has to be saved (`lagprofile.sh save`) within an hour, or it is lost.
+
 ## Lag profiler (spark, slow ticks only, 2026-12-23)
 
 The owner asked to profile the next lag spike. spark 1.10.124 is already in the pack, so this needed no mod or config change.
@@ -472,7 +485,7 @@ Done 2026-12-22 after reading the in-game chat and the quest audit. Highlights:
 | --- | --- | --- | --- |
 | SWEM | 1.6.14 | 7.0.1 (2026-12-19) | Tested on a world copy 2026-12-22: owned horses carry over, but SWEM 7 needs the new Star Worm Core, removes 30 classes Tre's Tack Shop uses (so Tre's, about 2,900 tack items, would have to go), and deletes some old items (rivets, plates, treated leather, whitewash, gold/copper/diamond horse armor, riding boots, Galaxy Coat books). The owner chose to stay on 1.6 to keep Tre's tack. Hold until Tre's Tack Shop supports SWEM 7. |
 | SwemCull | 1.1.0 | 1.2.0 | Follows SWEM. |
-| GriefLogger | 1.2.10 | 9.1.0 | New major version with three new libraries (Knot, YAML Config, UI Lib); the Rollback Addon 1.0.0 may not work with it. Server-only, nothing gained for players. |
+| GriefLogger | 1.2.10 | 9.1.0 | New major version with two new server-only libraries (Knot, YAML Config). Tested on a copy on 2026-12-24: it fixes the GriefLogger freeze, keeps history if `database.db` is moved, and turns off the Rollback Addon (which already fails today). Waiting on the owner. See "GriefLogger lag". |
 
 [Let's Do] Foundation 1.1.2 adds its own land claims. They are off by default (`enableClaims = false` in `config/foundation-common.toml`); FTB Chunks stays the claim system. Sophisticated Core 1.5.52 rewrites its config from `enabledItems` (all true) to `disabledItems = []`, which means the same.
 
