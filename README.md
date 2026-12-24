@@ -418,6 +418,8 @@ Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/L
 
 ## GriefLogger lag: 1.17.4 (found and tested 2026-12-24, live after owner OK)
 
+**Live since 2026-12-24 23:21 UTC** (0 players online; `deploy-1.17.4.sh` on CT 101). Backup: `/root/ranchandrails/bak-1.17.4-20261224-2318` (world, `database.db`, `config/grieflogger`, the two removed jars). Undo: `/root/ranchandrails/rollback-1.17.4.sh`, then reset GitHub `main` and `next` to `5f032c6`. Checked on live: clean start (new boot warnings are the expected "version differences" line and Knot's optional Apothic Enchanting mixin), all database row counts kept, integrity check ok, and clients download nothing new. New entries and a player lookup were checked on the copy; on live they will show with the first player.
+
 The profiler caught a 3.9 s freeze at 20:55-20:56 UTC on Dec 24: 3,864 ms of the server thread in GriefLogger 1.2.10 `DB.prepare`, called from its `ServerPlayer` tick mixin (`ItemService.insertMap`).
 
 - **Cause (checked in the 1.2.10 bytecode):** GriefLogger prepares its SQL statements on the game thread, on the same SQLite connection that its background thread uses to write. sqlite-jdbc 3.47.2 makes `prepare` and `executeBatch` `synchronized`, so the game thread waits for every background write to finish. When a write is slow (disk sync on the shared pool; fsync measured at 20 ms typical, 240 ms max while idle), the server freezes.
