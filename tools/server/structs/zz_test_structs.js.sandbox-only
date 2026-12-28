@@ -1,0 +1,53 @@
+// TEST ONLY on the sandbox copy (2026-12-28). Not part of the pack. Times, converts and verifies old-format structure templates.
+// rrst kayra   : unload + load keep_kayra_main_0 and log the ms
+// rrst timeall : unload + load every id in kubejs/data/rr_old_ids.json, log ms per id and the total
+// rrst convert : load + save every id (writes world/generated/<ns>/structure/<path>.nbt at the current DataVersion)
+// rrst verify  : for every id compare the jar file run through the game's own upgrade with what the game now loads
+const RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const NbtIo = Java.loadClass('net.minecraft.nbt.NbtIo')
+const NbtAccounter = Java.loadClass('net.minecraft.nbt.NbtAccounter')
+const CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
+function ids() { let j = JsonIO.read('kubejs/data/rr_old_ids.json'); let a = []; j.ids.forEach(x => a.push(String(x))); console.info('RRST ids ' + a.length); return a }
+function timeOne(stm, id) {
+  let rl = RL.parse(id); stm.remove(rl)
+  let t = Date.now(); let o = stm.get(rl); let ms = Date.now() - t
+  return [ms, o.isPresent() ? o.get() : null]
+}
+function batch(server, list, i, fn, tag, acc) {
+  let t0 = Date.now()
+  while (i < list.length && Date.now() - t0 < 1500) { try { fn(list[i], acc) } catch (e) { acc.err = (acc.err || 0) + 1; console.info('RRST ERR ' + list[i] + ' ' + e) } i++ }
+  if (i < list.length) { server.scheduleInTicks(1, () => batch(server, list, i, fn, tag, acc)) }
+  else console.info(`RRST ${tag} DONE n=${list.length} ` + JSON.stringify(acc))
+}
+ServerEvents.commandRegistry(event => {
+  let { commands: Commands } = event
+  event.register(Commands.literal('rrst').requires(s => s.hasPermission(4))
+    .then(Commands.literal('kayra').executes(ctx => {
+      let [ms, tpl] = timeOne(ctx.source.server.structureManager, 'dungeons_arise:keep_kayra/keep_kayra_main_0')
+      console.info(`RRST kayra ms=${ms} size=${tpl ? tpl.getSize() : 'missing'}`); return 1 }))
+    .then(Commands.literal('timeall').executes(ctx => {
+      let server = ctx.source.server, stm = server.structureManager, l = ids()
+      batch(server, l, 0, (id, acc) => { let [ms, tpl] = timeOne(stm, id); acc.total += ms; if (!tpl) acc.missing++; if (ms >= 200) console.info(`RRST time ${id} ms=${ms}`); stm.remove(RL.parse(id)) }, 'timeall', { total: 0, missing: 0 })
+      return 1 }))
+    .then(Commands.literal('convert').executes(ctx => {
+      let server = ctx.source.server, stm = server.structureManager, l = ids()
+      batch(server, l, 0, (id, acc) => {
+        let rl = RL.parse(id), [ms, tpl] = timeOne(stm, id)
+        if (!tpl) { acc.missing++; console.info(`RRST convert MISSING ${id}`); return }
+        let ok = stm.save(rl); if (ok) acc.saved++; else { acc.failed++; console.info(`RRST convert FAILED ${id}`) }
+        acc.ms += ms; stm.remove(rl) }, 'convert', { saved: 0, failed: 0, missing: 0, ms: 0 })
+      return 1 }))
+    .then(Commands.literal('verify').executes(ctx => {
+      let server = ctx.source.server, stm = server.structureManager, rm = server.resourceManager, l = ids()
+      batch(server, l, 0, (id, acc) => {
+        let rl = RL.parse(id), res = rm.getResource(RL.fromNamespaceAndPath(rl.namespace, 'structure/' + rl.path + '.nbt'))
+        if (!res.isPresent()) { acc.nojar++; console.info(`RRST verify NOJAR ${id}`); return }
+        let ins = res.get().open(); let raw = NbtIo['readCompressed(java.io.InputStream,net.minecraft.nbt.NbtAccounter)'](ins, NbtAccounter.unlimitedHeap()); ins.close()
+        let a = stm.readStructure(raw).save(new CompoundTag())
+        let [ms, tpl] = timeOne(stm, id)
+        if (!tpl) { acc.missing++; console.info(`RRST verify MISSING ${id}`); return }
+        let b = tpl.save(new CompoundTag())
+        if (a.equals(b)) acc.same++; else { acc.diff++; console.info(`RRST verify DIFF ${id}`) }
+        acc.loadms += ms; stm.remove(rl) }, 'verify', { same: 0, diff: 0, missing: 0, nojar: 0, loadms: 0 })
+      return 1 })))
+})

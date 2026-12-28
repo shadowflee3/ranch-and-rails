@@ -416,6 +416,27 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Old-format building files: teleport freeze (tested on the copy 2026-12-28, NOT live)
+
+**Cause (measured).** On 2026-12-28 04:50 UTC LeonFulbuster's `/deathback` to a grave at -2396 76 4858 froze the server for about 10 s. The spark recording (`/root/ranchandrails/spark-profiles-kept/profile-2026-12-28_05.15.22.sparkprofile`, read with `tools/sparkcaller.py`) shows the server thread in `ChunkSerializer.unpackStructureStart -> SinglePoolElement.getBoundingBox -> StructureTemplateManager.loadFromResource`, with DataFixerUpper below it: loading the chunk that holds a Keep Kayra (When Dungeons Arise) made the game read that building's template file and convert it from an old Minecraft format first. The game keeps a template in memory once read, so this cost comes back once per template after every restart.
+
+**Scope (measured).** `tools/structver.py` scan of `mods/`: 4,196 structure files below DataVersion 3955 (1.21.1). By mod: Dungeons and Taverns 3,308 (namespaces `nova_structures` and `minecraft`, the vanilla buildings it replaces), When Dungeons Arise 778, small numbers in 10 other mods. `swem:barn_NOBASEMENT` has capital letters, so the game cannot load it at all (unchanged).
+
+**Fix tested on the copy.** The game itself converted every file (sandbox-only KubeJS script `tools/server/structs/zz_test_structs.js.sandbox-only`, `rrst convert`, which calls `StructureTemplateManager.save`). It writes them to `world/generated/<ns>/structures/`, which the game reads before the mod jars. Results on the copy with the live world:
+
+| | before | after |
+|---|---|---|
+| Loading the grave chunk on a fresh start (3 runs) | 7.5, 8.1, 8.8 s | 1.5, 1.2, 1.3 s (1.8 s with only the 2 big mods) |
+| Loading Keep Kayra's main file alone | 5.2 to 7.7 s | 0.8 to 1.2 s |
+| Loading all 4,195 old files once | 170 s | 19 s |
+
+The remaining 1.2 to 1.8 s is reading Keep Kayra's 44.8 MB file, with no conversion left in the recording. Checks: all 4,195 converted files are identical to what the game makes from the jar files (`rrst verify`, tag-by-tag); same block and entity counts; a new Keep Kayra placed with 109 spawners (with mobs), 57 chests and 75 loot containers; a test player joined and teleported to the grave; all 945 horses in `world/swem/horseData.json` still there. Errors seen while generating ("Block-attached entity at invalid position", "unknown attribute forge:entity_gravity") already appear in the live logs (317 and 1006 times), so they are not from this change.
+
+**Plan if approved: only When Dungeons Arise and Dungeons and Taverns** (4,086 files, 98% of the measured time). Files ready in `/root/ranchandrails/structs-20261228/stage/` with `files.sha256` and `structs-manifest.json`. `deploy.sh` (copy in `tools/server/structs/`) checks the jars, the file hashes and that nobody is online, then renames the folder into `world/generated` in one step; no restart, players download nothing (server-side only). `deploy.sh test` / `undo.sh test` were run on the copy.
+- **Undo:** `structs-20261228/undo.sh` moves `world/generated` out to `/root/ranchandrails/structs-removed-<date>`. No restart needed.
+- **Before updating or removing either mod:** run `/root/ranchandrails/structs-check.sh`. After an update the old copies would hide the mod's new buildings, so remake them on the copy (`rrst convert`) or run the undo. Removing Dungeons and Taverns also needs the undo, because `world/generated/minecraft` holds its replacements of vanilla buildings.
+- **Not measured:** how often this hits players in practice; the Dec 22 teleport freezes have no recording.
+
 ## GriefLogger lag: 1.17.4 (found and tested 2026-12-24, live after owner OK)
 
 **Live since 2026-12-24 23:21 UTC** (0 players online; `deploy-1.17.4.sh` on CT 101). Backup: `/root/ranchandrails/bak-1.17.4-20261224-2318` (world, `database.db`, `config/grieflogger`, the two removed jars). Undo: `/root/ranchandrails/rollback-1.17.4.sh`, then reset GitHub `main` and `next` to `5f032c6`. Checked on live: clean start (new boot warnings are the expected "version differences" line and Knot's optional Apothic Enchanting mixin), all database row counts kept, integrity check ok, and clients download nothing new. New entries and a player lookup were checked on the copy; on live they will show with the first player.
