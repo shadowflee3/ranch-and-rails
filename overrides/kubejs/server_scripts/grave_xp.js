@@ -26,6 +26,7 @@ function rrGraveList(player) {
 EntityEvents.death(event => {
   let p = event.entity
   if (!p.isPlayer()) return
+  if (p.server.persistentData.getCompound('rr_keepinv').contains(String(p.uuid))) return  // keep_inventory.js: these players keep all their XP
   try {
     let pts = Math.floor(rrXpPoints(p) * RR_GRAVE_XP_SHARE)
     if (pts <= 0) return

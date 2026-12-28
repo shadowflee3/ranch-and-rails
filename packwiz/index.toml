@@ -378,7 +378,7 @@ hash = "de3fc69ceb9dfc45ddecb95ebf995bb29981a91074df64c0903d55a0569f1d2c"
 
 [[files]]
 file = "kubejs/server_scripts/grave_xp.js"
-hash = "c23d8335761ce0b2210130f799d0bc82799522e34387c3f5e48cab16ffcf5b49"
+hash = "212281e8a33b9ca6007bcd416302ab76e147877455aeccc955c3c7df6fbec60d"
 
 [[files]]
 file = "kubejs/server_scripts/quest_check_ids.js"
