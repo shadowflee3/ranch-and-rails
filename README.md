@@ -432,7 +432,8 @@ Owner asked 2026-12-30: "Check for updates that will not mess the save we have u
 3. `ents.py` before and after with the dragons' chunks force-loaded: all 10 tamed dragons identical (owner, health, attributes, gear). 939 SWEM horses before and after, no owner changes.
 4. New boot lines: only config files gaining new keys (existing values unchanged) and Distant Horizons' far-view cache noting the Cooking Pot (new `on_cauldron` property) and Way Sign states. One error gone (`foundation:claim_allowed_items` tag).
 5. Test client (`rr-client`, NeoForge 21.1.268) with the 12 joined, moved between the main base and the dragon roost, no new errors. A client on the current 1.17.5 files is refused ("Incompatible client"), so every player needs 1.17.6: Prism gets it on Play; an ATLauncher install (Tornadoboi12) needs the 12 jars swapped by hand.
-6. Test client launcher (`/root/rr-work/client/run-client.sh` on CT 101): portablemc needs `neoforge::21.1.268` (two colons). With one colon it silently started 21.1.269; earlier client tests ran on 21.1.269.
+6. Update path: a fresh packwiz install of `main` (1.17.5), then the installer pointed at the branch's `pack.toml`: it swapped exactly the 12 jars, removed the old ones, and the 121 client mods match the lock by sha1.
+7. Test client launcher (`/root/rr-work/client/run-client.sh` on CT 101): portablemc needs `neoforge::21.1.268` (two colons). With one colon it silently started 21.1.269; earlier client tests ran on 21.1.269.
 
 ## Keep inventory for one player: 1.17.5 (owner request 2026-12-28, for Tornadoboi12)
 
