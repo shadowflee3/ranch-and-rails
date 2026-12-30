@@ -1,8 +1,8 @@
 name = "Every Compat"
-filename = "everycomp-1.21-2.11.65-neoforge.jar"
+filename = "everycomp-1.21-2.11.66-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eiktJyw1/versions/nXLlio7p/everycomp-1.21-2.11.65-neoforge.jar"
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/9lmsCFJb/everycomp-1.21-2.11.66-neoforge.jar"
 hash-format = "sha1"
-hash = "b3996d652d1db56633deafdcc8f36172f2e86312"
+hash = "560a4b1e8eeaf6117cc74e491188ead74d41a9d2"

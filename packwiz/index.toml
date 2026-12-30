@@ -435,7 +435,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "e9477d24326538b81ad6ae2fd3432083950a6a1389ed88ef3e5f8e3335abd3cc"
+hash = "acb5a5c63f9a49f1ed7a7a989b5a9871b152ab0eeac9b00c2e2748d7f2f96252"
 metafile = true
 
 [[files]]
@@ -505,7 +505,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "4aa27b42e3c6ea313dac890f48e4f5b5d7ae69e2040667e40965de0a52ed0e0a"
+hash = "25be061b2f81ce244b25973298e299c7018ef2126b90b8058b1760a08d0d6d3d"
 metafile = true
 
 [[files]]
@@ -555,7 +555,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
-hash = "406a19b969a84bb0f7c07f1c62cde296ccfb9aed7240f02f7a7cfeba9940955b"
+hash = "62001be2aac153fa435fe4d825ee7d3a84031ce939a0362c121c729724ac7549"
 metafile = true
 
 [[files]]
@@ -600,7 +600,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "1bf3b904892a4c48fd1a358a3996d87381f7c4a198421dc7922300cf3b052778"
+hash = "603a661fa9b4c087f68c4c918f66bc304f9835243507337d9f65dcdcff34e689"
 metafile = true
 
 [[files]]
@@ -765,12 +765,12 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-farm-charm.pw.toml"
-hash = "4e4366d2d06527ef16fdf5799c299e7b83127ac8b20c6bb91a3890e92073bef2"
+hash = "f623917278f7cdcb72ecd33f4f5e95c14d6f255f88aad8d9f3fb225c946aa5f0"
 metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "6b1402324666f84ff30d29418ab9a1e4b0dbb57970344f6be6965e1d140eb151"
+hash = "195a6ed87630934f56f0669d5c40117d83a621574249b6b79691656756eccb6c"
 metafile = true
 
 [[files]]
@@ -780,7 +780,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-vinery.pw.toml"
-hash = "3fbfa85d446a60e74c15461c1bf666e7f4b8fedcfa346e8aaa7b328973068799"
+hash = "e43d8cd83b700000db41d1b9d6be0e415028f51e806536bfae78166ea889427c"
 metafile = true
 
 [[files]]
@@ -850,7 +850,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "e68545c95f59ae4383cd97ac9d2b40e0e173e2b3e87c7e4f70059bf5be154d30"
+hash = "77bcd91a73ac0c20182e1d65118314eab664f5b2b964d60ef1c2ec190538dc6c"
 metafile = true
 
 [[files]]
@@ -945,17 +945,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "ab71c7eda0a3a146da38803ecc83b72260ae5ff19dccbb1678eb1e4ad9840d6b"
+hash = "f8306d737da2cd6964d9466ca333def22e2910fefd9cd3c6443b1a1b2dea0941"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "6cb439beb3c82d52633b950b6d3e659fab71017dcd4f5528c82e42e9711d45c8"
+hash = "6c863d9207449d0f8771f72bc36bc9beb33ec7af996a393d46cc3612f489ffa7"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "67176d8719a8009e66030355907afac6b01b21eb9726caed25eb464babf4356a"
+hash = "4238cbcca6105ecde1770ab6acf8a75af42adabff8eaa9f667c625035479a958"
 metafile = true
 
 [[files]]
@@ -970,7 +970,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "33a6c43e1f30b3444603ed2497612a0051a783b5aae58838fa1217d520967446"
+hash = "e508a61d74008b68ef342833eea30ecbb29ade690f9d68810201a113429fc935"
 metafile = true
 
 [[files]]

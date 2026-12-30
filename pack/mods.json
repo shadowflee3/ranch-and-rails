@@ -327,7 +327,9 @@
    "name": "Plushie Buddies",
    "source": "modrinth",
    "id": "plushie-buddies",
-   "side": "both"
+   "side": "both",
+   "pin": "1.0.1-neofroge-1.21.1",
+   "pin_reason": "Held 2026-12-30: 1.0.3 deletes 6 Star Wars plushies (none in the world) and adds nothing we need."
   },
   {
    "group": "Ranch, building and cozy",
@@ -572,7 +574,9 @@
    "name": "Distant Horizons",
    "source": "modrinth",
    "id": "distanthorizons",
-   "side": "both"
+   "side": "both",
+   "pin": "3.4.1-1.21.1",
+   "pin_reason": "Held 2026-12-30: 3.5.0 is a large release (new LOD format, world-gen to LOD changes); the test client can't judge rendering. Wait for a 3.5.x fix release."
   },
   {
    "group": "Performance and visuals",
@@ -807,14 +811,18 @@
    "name": "Book of Dragons",
    "source": "modrinth",
    "id": "book-of-dragons",
-   "side": "both"
+   "side": "both",
+   "pin": "1.4.2-1.21.1",
+   "pin_reason": "Held 2026-12-30: 1.4.3 (with FAUNA Engine 1.4) moves dragon data to a new format and re-rolls stats. On a world copy all 10 tamed dragons kept owner, name, looks, saddle and chest, but most Deadly Nadders lost 15-20% max health and about half their attack damage. Owner to decide."
   },
   {
    "group": "Libraries",
    "name": "FAUNA Engine",
    "source": "modrinth",
    "id": "fauna-engine",
-   "side": "both"
+   "side": "both",
+   "pin": "1.3",
+   "pin_reason": "Follows Book of Dragons (1.4.3 needs FAUNA 1.4)."
   }
  ]
 }

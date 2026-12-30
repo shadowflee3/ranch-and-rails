@@ -416,6 +416,24 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Update check and 1.17.6 (tested on a world copy 2026-12-30, NOT live; waits for the owner's yes)
+
+Owner asked 2026-12-30: "Check for updates that will not mess the save we have up". `tools/check_updates.py` (read-only, same pick rules as `build.py resolve`) found 27 mods with a newer 1.21.1 NeoForge file and NeoForge 21.1.269.
+
+**1.17.6 (branch `update-1.17.6`, not merged):** 12 fix updates. Farm & Charm 1.1.32 and [Let's Do] Foundation 1.1.5 (Foundation fixes wardrobes deleting armor, unlocked recipes lost after a restart, food portions lost; F&C fixes the last pet food vanishing and a Crafting Bowl eating a whole stack), Vinery 1.5.7, Supplementaries 4.1.10, Moonlight 3.9.12, Amendments 2.3.8 (cauldron dupe), Every Compat 2.11.66, Sophisticated Core 1.5.56, Backpacks 3.26.30 and Storage 1.6.33 (item loss from storage controllers, dupes in shared crafting, anvil and smithing upgrades), Create: Dragons Plus 1.11.10 (a recipe race that could stop the server starting), CC: Tweaked 1.123.1 (queued HTTP requests not starting, pocket computer screens not syncing).
+
+**Held back** (pins in `pack/mods.json`): SWEM 7 and SwemCull (owner's decision, Tre's tack). Book of Dragons 1.4.3 + FAUNA Engine 1.4: moves dragon data to a new format and re-rolls stats; on the copy all 10 tamed dragons kept owner, name, looks, saddle and chest, but most Deadly Nadders lost 15-20% max health and about half their attack damage, the Night Fury and Hobgobbler gained a little. Owner to decide. Distant Horizons 3.5.0: large release, the test client can't judge rendering. Plushie Buddies 1.0.3: deletes 6 Star Wars plushies (none found anywhere in the live world, inventories and AE2 included) and adds nothing.
+
+**Not worth it now:** NeoForge 21.1.269 (only a loader library bump; every player would have to change their launcher's NeoForge version), GriefLogger 9.1.1 + Knot 9.3.2 + YAML Config 9.2.0 (no listed fixes we see; a sheep killed on the copy dropped the right wool colour on the current Knot), ModernFix 5.29 (option docs only for 1.21.1), FTB Ultimine 2101.1.17, Titanium 4.0.58, CodeChicken Lib 537, CB Multipart 175, Biomes O' Plenty 0.15 (translation). SuperMartijn642's Config Lib: the project was renamed (Papyrus Config Lib) and restarted its version numbers; leave it.
+
+**How it was tested** (scripts in `tools/server/updates/`, work folder `/root/rr-work/upd/` on CT 101):
+1. Fresh copy of the live world (`sb-sync.sh`, then `sb-prep.sh`: ComputerCraft http and websockets off so the copy's turtles can't report to the live turtle dashboard, GriefLogger database copied, chunky pause off, registry dump script added).
+2. Boot on the current jars, dump every registry (`zz_rr_regdump.js`, 186 registries, 66,422 ids). Swap jars, boot, dump again, `regdiff.py`. For the 12: no block, item, entity, biome, structure or feature removed; only an unused Farm & Charm armor material (`farm_and_charm:jewelry`, 0 hits in the world) and one sound. `jardiff.py` lists asset files that vanished from jars (Farm & Charm, Vinery); the registry dump shows those were unused leftovers.
+3. `ents.py` before and after with the dragons' chunks force-loaded: all 10 tamed dragons identical (owner, health, attributes, gear). 939 SWEM horses before and after, no owner changes.
+4. New boot lines: only config files gaining new keys (existing values unchanged) and Distant Horizons' far-view cache noting the Cooking Pot (new `on_cauldron` property) and Way Sign states. One error gone (`foundation:claim_allowed_items` tag).
+5. Test client (`rr-client`, NeoForge 21.1.268) with the 12 joined, moved between the main base and the dragon roost, no new errors. A client on the current 1.17.5 files is refused ("Incompatible client"), so every player needs 1.17.6: Prism gets it on Play; an ATLauncher install (Tornadoboi12) needs the 12 jars swapped by hand.
+6. Test client launcher (`/root/rr-work/client/run-client.sh` on CT 101): portablemc needs `neoforge::21.1.268` (two colons). With one colon it silently started 21.1.269; earlier client tests ran on 21.1.269.
+
 ## Keep inventory for one player: 1.17.5 (owner request 2026-12-28, for Tornadoboi12)
 
 Vanilla `keepInventory` covers everyone, so this is a server-only KubeJS script, `server-overrides/kubejs/server_scripts/keep_inventory.js`, plus one line in `grave_xp.js`.
