@@ -416,6 +416,16 @@ Added in 1.11.0 at the owner's request ("auto farm, auto fish, auto tree farm", 
 
 Same release also updated 17 mods (all "release" builds): GeckoLib, FTB Quests/Library/Chunks/Ultimine, Let's Do Farm & Charm/Brewery, Supplementaries, Amendments, Every Compat, Waystones, Sophisticated Backpacks/Storage/Core, Sodium 0.8.15, Moonlight 3.9.6, Balm.
 
+## Underminer freezes (tested on a copy 2026-12-31, NOT live; waits for the owner's yes)
+
+The feedback watch saw a 2.3 s freeze at 6:46 PM PT Dec 30 (and about 1.2 s on Dec 29 3:47 PM and Dec 30 12:46 AM). The spark profile for 02:46 UTC puts 2,332 of 2,372 ms in Alex's Mobs `MonsterAIWalkThroughHallsOfStructure.getNearestStructure` -> `StructureCheck.tryLoadFromStorage`: an Underminer's "walk through the mineshaft" AI looking up the nearest mineshaft, which reads chunk data from the slow disks. Only `EntityUnderminer` uses that AI class (checked in the alexsmobs-2.3.0 jar).
+
+**Setting:** `config/amc.json` (server side, not shipped to players) `"underminerSpawnWeight": 50` -> `0`. Underminers are not biome spawns: Alex's Mobs adds them as an AMBIENT spawn override on the 15 mineshaft structures (vanilla and Better Mineshafts). None are saved in the world (they vanish when no player is near), so after a restart with weight 0 there are none left to run the search.
+
+**Copy test** (sandbox capped at 3 CPUs, BlueMap, SimpleBackups and Distant Horizons taken out so the copy didn't load the disks while 3 players were on; ComputerCraft http off): a sandbox-only command `/rrspawndump` (`tools/server/updates/zz_rr_spawndump.js`) dumped every biome spawn list and every structure spawn override at weight 50 and at 0. Biomes: 157 of 157 identical. Structures: exactly the 15 mineshaft overrides lose `alexsmobs:underminer 50`; nothing else changes. Inside mineshaft pieces the override no longer replaces the normal ambient list, so bats can spawn there again. The value stays 0 after a restart. No new boot errors. No quests, KubeJS scripts or recipes mention the Underminer; it has no loot table. Players lose the mob and its "Underminer" advancement can't be earned any more. Players need no file change.
+
+**Live steps:** `/root/ranchandrails/underminer/deploy.sh` (backs up amc.json, changes the one line, refuses if the line isn't `50`), then the daily 5 AM restart or a restart when nobody is on. **Undo:** `undo.sh` restores the backup (tested: byte-identical), then restart. Copies of both are in `tools/server/underminer/`.
+
 ## Keep inventory for one player: 1.17.5 (owner request 2026-12-28, for Tornadoboi12)
 
 Vanilla `keepInventory` covers everyone, so this is a server-only KubeJS script, `server-overrides/kubejs/server_scripts/keep_inventory.js`, plus one line in `grave_xp.js`.
