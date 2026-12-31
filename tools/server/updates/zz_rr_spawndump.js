@@ -46,7 +46,7 @@ function rrSpawnDump(server) {
   JsonIO.write('kubejs/rr_spawndump.json', {biomes: out, structures: sout})
   return Object.keys(out).length + ' biomes, ' + n + ' spawn entries'
 }
-// Note: Rhino keeps the first value of a const declared inside a loop, so this file uses var.
+// Note: a first version using const inside the loops dumped only 1 biome under KubeJS Rhino, so this file uses var.
 ServerEvents.commandRegistry(event => {
   event.register(event.commands.literal('rrspawndump').requires(s => s.hasPermission(2)).executes(ctx => {
     var msg = rrSpawnDump(ctx.source.server)
